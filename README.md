@@ -1,8 +1,22 @@
-# Windows Update Error 0x800F0831 + DISM Cannot Find Source 0x800F0915: FIXED! The Missing Package Hidden Inside Another Update
+# 0x800F081F – CBS_E_SOURCE_MISSING
+
+**Windows servicing, missing repair sources, package dependencies, and component-store recovery.**
+
+`0x800F081F` (`CBS_E_SOURCE_MISSING`) means Component-Based Servicing (CBS) could not locate the source for a required package or file. The named update is not necessarily the missing item: investigate the exact package or component identity, version, architecture, and language that CBS cannot resolve before choosing a repair source. An update that installs after removing an optional feature does not, by itself, establish that the original missing source was repaired or that the component store is healthy.
+
+## Start here
+
+- [Diagnostic playbook](PLAYBOOK%20-%200x800F081F%20-%20CBS_E_SOURCE_MISSING/AI-to-AI-technical-directive.md) — evidence-driven workflow for investigating servicing failures, including nested package sources.
+- [Branch map](PLAYBOOK%20-%200x800F081F%20-%20CBS_E_SOURCE_MISSING/branch-map.md) — source classes, failed approaches, and when to change direction.
+- [Verification checklist](PLAYBOOK%20-%200x800F081F%20-%20CBS_E_SOURCE_MISSING/verification-checklist.md) — distinguish staging, reboot commit, and component-store health.
+- [Evidence dossier](EVIDENCE%20-%200x800F081F%20%E2%80%93%20CBS_E_SOURCE_MISSING/00-summary/README-START-HERE.md) and [additional logs and evidence](Logs-and-Evidence/) — preserved primary evidence for the case study.
+- [Microsoft and platform references](PLAYBOOK%20-%200x800F081F%20-%20CBS_E_SOURCE_MISSING/source-register.md) — source documentation.
+
+**Case study:** The investigation below concerns the related Windows Update error `0x800F0831` and DISM error `0x800F0915`. It illustrates a missing-dependency and repair-source diagnosis applicable to `0x800F081F`, but is not a claim that every instance has the same root cause or requires the same package-level intervention.
 
 A Windows 11 update kept failing, DISM repeatedly said its repair source was missing, and SFC kept coming back clean. After months of workarounds and a day spent downloading and opening update packages one by one, the breakthrough was a set of four exact package manifests nested inside a checkpoint update.
 
-**Submission bundle:** [Microsoft support report](submission/MICROSOFT_SUPPORT_REPORT.md) | [Feedback Hub draft](submission/FEEDBACK_HUB_SUBMISSION.md) | [Evidence index](submission/EVIDENCE_INDEX.md) | [AI-to-AI technical directive](docs/AI-to-AI-technical-directive.md) | [Package contents](submission/SUBMISSION_CONTENTS.md)
+**Submission bundle:** [Microsoft support report](FEEDBACK%20-%200x800F081F%20-%20CBS_E_SOURCE_MISSING/MICROSOFT_SUPPORT_REPORT.md) | [Feedback Hub draft](FEEDBACK%20-%200x800F081F%20-%20CBS_E_SOURCE_MISSING/FEEDBACK_HUB_SUBMISSION.md) | [Evidence index](FEEDBACK%20-%200x800F081F%20-%20CBS_E_SOURCE_MISSING/EVIDENCE_INDEX.md) | [AI-to-AI technical directive](PLAYBOOK%20-%200x800F081F%20-%20CBS_E_SOURCE_MISSING/AI-to-AI-technical-directive.md) | [Package contents](FEEDBACK%20-%200x800F081F%20-%20CBS_E_SOURCE_MISSING/SUBMISSION_CONTENTS.md)
 
 ## 1. Introduction: months of updates going nowhere
 
@@ -48,14 +62,6 @@ Here is the five-step chain that broke the update deadlock:
 
 The checkpoint WIM had the four required MUM manifests, not matching direct Host-FOD catalog files or every damaged component payload. It was enough to bridge the metadata gap, but it was not a complete standalone FOD repair package. DISM still found separate `.1746` reverse-delta problems after the target update committed, and the tested RestoreHealth sources could not repair those files. The investigation continued. A later Windows Update feature-update refresh succeeded, and the final DISM and SFC checks were clean. The full troubleshooting process got Windows Update working again: the nested-package find broke the original missing-manifest deadlock, and the later servicing work completed the recovery.
 
-For the exact archive commands, four-identity table, hashes, and package-layer diagram, see the [nested-package walkthrough](docs/nested-package-walkthrough.md). The [branch map](docs/branch-map.md) explains which avenues failed and which ones should not be repeated unchanged. The [verification checklist](docs/verification-checklist.md) separates staging, reboot commit, update success, and final health checks.
-
-
-
-
-
+For the exact archive commands, four-identity table, hashes, and package-layer diagram, see the [nested-package walkthrough](PLAYBOOK%20-%200x800F081F%20-%20CBS_E_SOURCE_MISSING/nested-package-walkthrough.md). The [branch map](PLAYBOOK%20-%200x800F081F%20-%20CBS_E_SOURCE_MISSING/branch-map.md) explains which avenues failed and which ones should not be repeated unchanged. The [verification checklist](PLAYBOOK%20-%200x800F081F%20-%20CBS_E_SOURCE_MISSING/verification-checklist.md) separates staging, reboot commit, update success, and final health checks.
 
 The reusable agent workflow is in the [Windows Update Recovery skill](skills/windows-update-recovery/SKILL.md); it turns the case into a read-only-first diagnostic and recovery process.
-
-
-

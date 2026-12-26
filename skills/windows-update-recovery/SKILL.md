@@ -63,7 +63,7 @@ For FOD/capability work, follow Microsoft's supported repository/Add-Capability 
 
 ### 3. Use the case study only when it matches
 
-Read [the nested package walkthrough](../../docs/nested-package-walkthrough.md) when investigating a combined MSU containing an internal WIM. It documents the KB5127842 -> internal WIM -> four `.9750` Host-FOD MUM chain and how those metadata files were distinguished from the KB5132193 target LCU.
+Read [the nested package walkthrough](../../PLAYBOOK%20-%200x800F081F%20-%20CBS_E_SOURCE_MISSING/nested-package-walkthrough.md) when investigating a combined MSU containing an internal WIM. It documents the KB5127842 -> internal WIM -> four `.9750` Host-FOD MUM chain and how those metadata files were distinguished from the KB5132193 target LCU.
 
 The case's direct write to `C:\Windows\Servicing\Packages` required a temporary TrustedInstaller-token helper after both Administrator and SYSTEM copies failed. This operation crosses a protected servicing boundary. Do not run, generate, or recommend a similar helper as a routine repair. If a proposed fix needs direct store writes, stop at read-only evidence, explain the risk and missing supported path, and request explicit authorization or escalate to Microsoft support.
 
@@ -81,7 +81,7 @@ Report update success and component-store health as separate findings. State cle
 
 ### 6. Stop repeating unchanged failures
 
-Read [the branch map](../../docs/branch-map.md). Record tested source classes and result once. Retry only if source identity/content, package identity, or servicing state materially changes. The case's three `.1746` `r\` source hunts did not repair those records; the later successful Windows Update refresh and clean health probe occurred separately.
+Read [the branch map](../../PLAYBOOK%20-%200x800F081F%20-%20CBS_E_SOURCE_MISSING/branch-map.md). Record tested source classes and result once. Retry only if source identity/content, package identity, or servicing state materially changes. The case's three `.1746` `r\` source hunts did not repair those records; the later successful Windows Update refresh and clean health probe occurred separately.
 
 ## Required handoff
 
@@ -94,7 +94,7 @@ Return:
 5. Post-reboot update state and health results.
 6. Confirmed facts, inference, unresolved causality, and the single best next step.
 
-Read [incident reconstruction](../../docs/incident-reconstruction.md), [evidence ledger](../../docs/evidence-ledger.md), and [verification checklist](../../docs/verification-checklist.md) as applicable. Microsoft's primary references are in [source register](../../docs/source-register.md).
+Read [incident reconstruction](../../PLAYBOOK%20-%200x800F081F%20-%20CBS_E_SOURCE_MISSING/incident-reconstruction.md), [evidence ledger](../../PLAYBOOK%20-%200x800F081F%20-%20CBS_E_SOURCE_MISSING/evidence-ledger.md), and [verification checklist](../../PLAYBOOK%20-%200x800F081F%20-%20CBS_E_SOURCE_MISSING/verification-checklist.md) as applicable. Microsoft's primary references are in [source register](../../PLAYBOOK%20-%200x800F081F%20-%20CBS_E_SOURCE_MISSING/source-register.md).
 
 
 

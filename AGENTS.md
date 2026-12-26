@@ -31,9 +31,9 @@ Load the `windows-update-recovery` skill for Windows Update, CBS, DISM, Features
 ## Common workflow
 
 1. Collect and classify read-only evidence using the skill.
-2. Match complete package identity to a trusted source; use `docs/nested-package-walkthrough.md` only when nested MSU/WIM contents are relevant.
+2. Match complete package identity to a trusted source; use `PLAYBOOK - 0x800F081F - CBS_E_SOURCE_MISSING/nested-package-walkthrough.md` only when nested MSU/WIM contents are relevant.
 3. Separate staging, restart, commit, and health verification.
-4. Use `docs/branch-map.md` to avoid repeating unchanged failed experiments.
+4. Use `PLAYBOOK - 0x800F081F - CBS_E_SOURCE_MISSING/branch-map.md` to avoid repeating unchanged failed experiments.
 5. Report actual execution and remaining uncertainty, plus one concrete next step.
 
 ## Evidence labels
@@ -46,14 +46,14 @@ Load the `windows-update-recovery` skill for Windows Update, CBS, DISM, Features
 
 ## Reference map
 
-- `docs/documentation-plan.md` - audit and publication gates
-- `docs/archive-inventory.md` - current snapshot size, folder roles, payload profile, and inventory limits
-- `docs/incident-reconstruction.md` - incident phases and final state
-- `docs/nested-package-walkthrough.md` - exact `.9750` nested source path
-- `docs/branch-map.md` - useful findings, dead ends, stop rules
-- `docs/evidence-ledger.md` - provenance and confidence
-- `docs/verification-checklist.md` - reusable gates and verification
-- `docs/source-register.md` - primary vendor/platform sources
+- `PLAYBOOK - 0x800F081F - CBS_E_SOURCE_MISSING/documentation-plan.md` - audit and publication gates
+- `PLAYBOOK - 0x800F081F - CBS_E_SOURCE_MISSING/archive-inventory.md` - current snapshot size, folder roles, payload profile, and inventory limits
+- `PLAYBOOK - 0x800F081F - CBS_E_SOURCE_MISSING/incident-reconstruction.md` - incident phases and final state
+- `PLAYBOOK - 0x800F081F - CBS_E_SOURCE_MISSING/nested-package-walkthrough.md` - exact `.9750` nested source path
+- `PLAYBOOK - 0x800F081F - CBS_E_SOURCE_MISSING/branch-map.md` - useful findings, dead ends, stop rules
+- `PLAYBOOK - 0x800F081F - CBS_E_SOURCE_MISSING/evidence-ledger.md` - provenance and confidence
+- `PLAYBOOK - 0x800F081F - CBS_E_SOURCE_MISSING/verification-checklist.md` - reusable gates and verification
+- `PLAYBOOK - 0x800F081F - CBS_E_SOURCE_MISSING/source-register.md` - primary vendor/platform sources
 
 This playbook and plugin are first drafts. They do not claim line-by-line review of all 3,355 archive files; see the evidence ledger for remaining reconciliation.
 
