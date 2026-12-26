@@ -8,6 +8,7 @@
 
 ## Start here
 
+- [PowerShell scripts](SCRIPTS/README.md) — recovered original scripts, recorded results, and portable evidence-collection, hashing, and update-monitoring tools.
 - [Diagnostic playbook](PLAYBOOK%20-%200x800F081F%20-%20CBS_E_SOURCE_MISSING/AI-to-AI-technical-directive.md) — evidence-driven workflow for investigating servicing failures, including nested package sources.
 - [Branch map](PLAYBOOK%20-%200x800F081F%20-%20CBS_E_SOURCE_MISSING/branch-map.md) — source classes, failed approaches, and when to change direction.
 - [Verification checklist](PLAYBOOK%20-%200x800F081F%20-%20CBS_E_SOURCE_MISSING/verification-checklist.md) — distinguish staging, reboot commit, and component-store health.

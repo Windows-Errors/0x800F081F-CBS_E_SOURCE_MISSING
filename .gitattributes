@@ -22,3 +22,7 @@
 /EVIDENCE[[:space:]]-[[:space:]]0x800F081F[[:space:]]–[[:space:]]CBS_E_SOURCE_MISSING/17-windows-update-downloads/UUP-25H2-Dev-lineage/26340.10013/Windows11.0-KB5136255-x64.cab filter=lfs diff=lfs merge=lfs -text
 Logs-and-Evidence/Additional-Evidence-20261124/03-Windows-Setup/Panther/MigLog.xml filter=lfs diff=lfs merge=lfs -text
 Logs-and-Evidence/Additional-Evidence-20261124/03-Windows-Setup/Panther/setupact.log filter=lfs diff=lfs merge=lfs -text
+
+# Preserve exact original evidence bytes across Windows/Linux checkouts.
+SCRIPTS/Historical-Scripts/** -text
+SCRIPTS/Historical-Results/** -text

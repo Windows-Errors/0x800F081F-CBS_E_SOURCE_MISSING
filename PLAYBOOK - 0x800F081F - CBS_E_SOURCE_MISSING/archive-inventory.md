@@ -6,6 +6,9 @@ Read-only recursive inventory of `H:\WindowsUpdate-EnterpriseClientSync-Feedback
 
 `00-summary/collection-metadata.txt` reports an earlier 1,218-file / 3,655,054,266-byte collection. It is stale relative to the current tree and does not describe the full archive now present.
 
+
+The inventory describes the original dossier, not the reorganized GitHub checkout. Two original scripts were later relocated without changing their contents. See the [historical provenance and relocation map](../SCRIPTS/README.md#historical-provenance-and-relocations); the original inventory and hash manifests remain unchanged.
+
 ## Top-level structure
 
 | Folder | Files | Bytes | GiB | What it contains / role |

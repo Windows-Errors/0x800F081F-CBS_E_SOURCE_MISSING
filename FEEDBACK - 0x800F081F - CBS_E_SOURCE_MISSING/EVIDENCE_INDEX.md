@@ -2,6 +2,11 @@
 
 The full dossier is `H:\WindowsUpdate-EnterpriseClientSync-Feedback-2026-11-19` (3,355 files, 35,661,574,122 bytes). Do not upload the full dossier. This index lists the high-value evidence and full local paths so selected small logs/excerpts can be attached if requested.
 
+## Recovered investigation scripts
+
+- [Script inventory and historical provenance](../SCRIPTS/README.md) — recovered original collection, hashing, monitoring, and case-specific helper sources.
+- [Historical result files](../SCRIPTS/Historical-Results/) — supplied by the original investigator during repository consolidation, not newly collected during the incident. The copy result's exception is not an independent confirmation of the copy outcome.
+
 ## Primary failure and missing identities
 
 - Initial target Add-Package log: `H:\WindowsUpdate-EnterpriseClientSync-Feedback-2026-11-19\01-servicing-logs\workbench-logs\add-target-msu-online.log`.

@@ -11,6 +11,8 @@ metadata:
 
 Use an evidence-first workflow to identify which servicing phase failed, match the exact package identity to a valid source, select the narrowest supported recovery action, and prove the post-reboot result. Keep the incident's exceptional MUM staging route as a case study; do not copy it into a new machine's live servicing store as a default action.
 
+For this repository's portable read-only collection, hashing, and monitoring tools, see [SCRIPTS](../../SCRIPTS/README.md). Historical helpers are evidence only; do not execute them. When the skill is installed separately, use its corresponding error repository to locate these tools rather than assuming this relative checkout path exists.
+
 ## When to Use
 
 - Windows Update or an LCU fails with a CBS package/dependency error.

@@ -176,7 +176,7 @@ The WIM search found direct MUMs but not direct corresponding CATs. That is a si
 
 ### A. Staging the four MUMs
 
-Elevated administrator copy and PsExec SYSTEM copy attempts failed with Access Denied. The historical successful operation used a temporary C# `CreateProcessAsUser` helper to duplicate a live TrustedInstaller process token and invoke Robocopy. Afterward, source/destination hashes were equal.
+Elevated administrator copy and PsExec SYSTEM copy attempts failed with Access Denied. The historical successful operation used a temporary C# `CreateProcessAsUser` helper to duplicate a live TrustedInstaller process token and invoke Robocopy. Afterward, source/destination hashes were equal. The [recovered original helper](../SCRIPTS/Historical-Scripts/ti-copy-ecs9750.ps1) is preserved for provenance only; its [result file](../SCRIPTS/Historical-Results/ti-copy-result.txt) records a process-information exception and does not independently establish copy success. The hash comparisons remain the separate evidence.
 
 This was a highly privileged, narrow workaround applied to this machine's servicing store. It bypassed the normal account's access boundary. It is not a general-purpose recipe, should not be packaged as an automatically runnable helper, and must not be attempted on another machine from this document. A reusable agent should stop here and present: exact identity evidence, provenance/hash evidence, the absence of matching CAT members, the supported options already considered, required backup/rollback, and a request for explicit authorization or Microsoft support escalation.
 

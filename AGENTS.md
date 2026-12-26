@@ -6,6 +6,10 @@ This workspace turns the EnterpriseClientSync recovery investigation into a reus
 
 Load the `windows-update-recovery` skill for Windows Update, CBS, DISM, Features on Demand, component-store, servicing-source, Setup rollback, and evidence reconstruction workflows.
 
+## Investigation scripts
+
+Use the root [SCRIPTS directory](SCRIPTS/README.md) for portable read-only evidence collection, hashing, and monitoring. Preserve the historical scripts, results, and original dossier manifests; consult the relocation map for moved files. Historical privileged helpers are evidence only and must not be run by the plugin.
+
 ## Documentation guardrails
 
 - Treat `H:\WindowsUpdate-EnterpriseClientSync-Feedback-2026-11-19` as evidence. Do not edit, rename, deduplicate, or clean it as part of this work.
