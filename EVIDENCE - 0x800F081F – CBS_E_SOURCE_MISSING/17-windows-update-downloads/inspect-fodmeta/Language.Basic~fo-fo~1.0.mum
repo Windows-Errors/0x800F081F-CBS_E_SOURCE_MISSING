@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Basic typing for Faroese" displayName="Faroese typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-fo-fo-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="64" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة بالفاروية" description="الكتابة الأساسية للفاروية" />
+      <string language="bg-BG" displayName="Въвеждане на фарьорски" description="Основно въвеждане на фарьорски" />
+      <string language="cs-CZ" displayName="Psaní ve faerštině" description="Základní psaní pro faerštinu" />
+      <string language="da-DK" displayName="Færøsk indtastning" description="Grundlæggende indtastning af færøsk" />
+      <string language="de-DE" displayName="Färöisch-Eingabe" description="Allgemeine Eingabe für Färöisch" />
+      <string language="el-GR" displayName="Πληκτρολόγηση σε Φεροϊκή γλώσσα" description="Βασική πληκτρολόγηση για Φεροϊκή γλώσσα" />
+      <string language="en-GB" displayName="Faroese typing" description="Basic typing for Faroese" />
+      <string language="en-US" displayName="Faroese typing" description="Basic typing for Faroese" />
+      <string language="es-ES" displayName="Escritura para feroés" description="Escritura básica para feroés" />
+      <string language="es-MX" displayName="Escritura en feroés" description="Escritura básica para feroés" />
+      <string language="et-EE" displayName="Tippimine fääri keeles" description="Lihtne tippimine fääri keeles" />
+      <string language="fi-FI" displayName="Fäärin kirjoittaminen" description="Fäärin tavallinen kirjoittaminen" />
+      <string language="fr-CA" displayName="Saisie en Féroïen" description="Saisie de base en Féroïen" />
+      <string language="fr-FR" displayName="Saisie en Féroïen" description="Saisie de base en Féroïen" />
+      <string language="he-IL" displayName="הקלדה בפארואזית" description="הקלדה בסיסית עבור פארואזית" />
+      <string language="hr-HR" displayName="Upisivanje na farskom" description="Osnovno upisivanje za farski" />
+      <string language="hu-HU" displayName="Feröeri gépelés" description="Egyszerű feröeri gépelés" />
+      <string language="it-IT" displayName="Digitazione in faroese" description="Digitazione di base per faroese" />
+      <string language="ja-JP" displayName="フェロー語の入力" description="フェロー語の基本入力" />
+      <string language="ko-KR" displayName="페로어 입력" description="페로어에 대한 기본 입력" />
+      <string language="lt-LT" displayName="Rašymas farerų kalba" description="Paprastasis rašymas farerų kalba" />
+      <string language="lv-LV" displayName="Fēru rakstīšana" description="Fēru pamata rakstīšana" />
+      <string language="nb-NO" displayName="Skriving på færøysk" description="Grunnleggende skriving for færøysk" />
+      <string language="nl-NL" displayName="Faeröers typen" description="Eenvoudig typen voor Faeröers" />
+      <string language="pl-PL" displayName="Pisanie w języku farerskim" description="Pisanie podstawowe dla języku farerskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Faroese typing]לף" description="‏‏أبع[Basic typing for Faroese]לף" />
+      <string language="qps-ploc" displayName="[9SELy][₣àŕöєŝэ ťỳφїńģ !!!]" description="[MgLfV][Бǻѕîĉ ŧŷφίŋğ ƒõя ₣άяθĕѕε !!! !!]" />
+      <string language="pt-BR" displayName="Digitando em Faroês" description="Digitação básica em Faroês" />
+      <string language="pt-PT" displayName="Escrita Feroês" description="Escrita básica de Feroês" />
+      <string language="ro-RO" displayName="Tastare feroeză" description="Tastarea de bază pentru feroeză" />
+      <string language="ru-RU" displayName="Ввод на фарерском" description="Базовый ввод на фарерском" />
+      <string language="sk-SK" displayName="Písanie vo faerčine" description="Základné písanie pre faerčinu" />
+      <string language="sl-SI" displayName="Vnašanje v ferščini" description="Osnovno vnašanje za ferščino" />
+      <string language="sr-Latn-RS" displayName="Kucanje za farski" description="Osnovno kucanje za farski" />
+      <string language="sv-SE" displayName="Färöisk inmatning" description="Grundläggande inmatning för färöiska" />
+      <string language="th-TH" displayName="การพิมพ์แฟโร" description="การพิมพ์พื้นฐานสำหรับแฟโร" />
+      <string language="tr-TR" displayName="Faroe dilinde yazım" description="Faroe dili için temel yazım" />
+      <string language="uk-UA" displayName="Введення тексту: фарерська" description="Основне введення тексту фарерською мовою" />
+      <string language="zh-CN" displayName="法罗语输入法" description="法罗语基本输入法" />
+      <string language="zh-TW" displayName="法羅文輸入" description="法羅文的基本輸入" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="fo-fo" />
+      </capability>
+    </declareCapability>
+    <update name="f32e6c6c8b6273ba607a07f741090b14">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-fo-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="881182" />
+  </package>
+</assembly>

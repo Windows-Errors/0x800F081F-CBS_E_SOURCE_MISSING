@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling for Sesotho sa Leboa (South Africa)" displayName="Sesotho sa Leboa (South Africa) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-nso-za-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="110" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة بلغة سيسوتو سا ليبوا (جنوب أفريقيا)" description="التدقيق الإملائي لسيسوتو سا ليبوا (جنوب أفريقيا)" />
+      <string language="bg-BG" displayName="Въвеждане за Северно Сото (Южна Африка)" description="Правопис за Северно Сото (Южна Африка)" />
+      <string language="cs-CZ" displayName="Psaní v severní sotštině (Jižní Afrika)" description="Kontrola pravopisu pro severní sotštinu (Jižní Afrika)" />
+      <string language="da-DK" displayName="Indtastning på sesotho sa Leboa (Sydafrika)" description="Stavekontrol til sesotho sa Leboa (Sydafrika)" />
+      <string language="de-DE" displayName="Eingabe Sesotho sa Leboa (Südafrika)" description="Rechtschreibprüfung für Sesotho sa Leboa (Südafrika)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση για Σεσότο σα Λεμπόα (Νότιας Αφρικής)" description="Ορθογραφικός έλεγχος για Σεσότο σα Λεμπόα (Νότιας Αφρικής)" />
+      <string language="en-GB" displayName="Sesotho sa Leboa (South Africa) typing" description="Spelling for Sesotho sa Leboa (South Africa)" />
+      <string language="en-US" displayName="Sesotho sa Leboa (South Africa) typing" description="Spelling for Sesotho sa Leboa (South Africa)" />
+      <string language="es-ES" displayName="Escritura sesotho sa leboa (Sudáfrica)" description="Ortografía del sesotho sa leboa (Sudáfrica)" />
+      <string language="es-MX" displayName="Escritura para sesotho sa leboa (Sudáfrica)" description="Ortografía para sesotho sa leboa (Sudáfrica)" />
+      <string language="et-EE" displayName="Tippimine põhjasotho keeles (Lõuna-Aafrika)" description="Õigekirjakontroll põhjasotho keele jaoks (Lõuna-Aafrika)" />
+      <string language="fi-FI" displayName="Pohjoissothon (Etelä-Afrikka) kirjoittaminen" description="Pohjoissothon (Etelä-Afrikka) oikeinkirjoitus" />
+      <string language="fr-CA" displayName="Dactylographie en Sesotho sa Leboa (Afrique du Sud)" description="Orthographe du Sesotho sa Leboa (Afrique du Sud)" />
+      <string language="fr-FR" displayName="Frappe en sesotho sa leboa (Afrique du Sud)" description="Vérification d'orthographe en sesotho sa leboa (Afrique du Sud)" />
+      <string language="he-IL" displayName="הקלדה בססותו סה לבואה (דרום אפריקה)" description="איות לססותו סה לבואה (דרום אפריקה)" />
+      <string language="hr-HR" displayName="Unos teksta na sjevernom sotskom (Južnoafrička Republika)" description="Provjera pravopisa za sjeverni sotski (Južnoafrička Republika)" />
+      <string language="hu-HU" displayName="Északi szoto (Dél-Afrika) gépelés" description="Helyesírás-ellenőrzés (dél-afrikai) északi szoto nyelven" />
+      <string language="it-IT" displayName="Digitazione sesotho sa Leboa (Sudafrica)" description="Controllo ortografia per sesotho sa Leboa (Sudafrica)" />
+      <string language="ja-JP" displayName="セソト サ レボア語 (南アフリカ) 入力" description="セソト サ レボア語 (南アフリカ) のスペル チェック" />
+      <string language="ko-KR" displayName="북부 소토어(남아프리카) 입력" description="북부 소토어(남아프리카) 맞춤법" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra šiaurės sotų (Pietų Afrika) kalba" description="Rašyba šiaurės sotų (Pietų Afrika) kalba" />
+      <string language="lv-LV" displayName="Sesoto (Dienvidāfrika) valodas mašīnrakstīšana" description="Sesoto (Dienvidāfrika) valodas pareizrakstība" />
+      <string language="nb-NO" displayName="Sesotho sa Leboa (Sør-Afrika) inntasting" description="Stavekontroll for sesotho sa Leboa (Sør-Afrika)" />
+      <string language="nl-NL" displayName="Sesotho sa Leboa (Zuid-Afrika) typen" description="Spelling voor Sesotho sa Leboa (Zuid-Afrika)" />
+      <string language="pl-PL" displayName="Pisanie w języku Sesotho sa Leboa (Republika Południowej Afryki)" description="Pisownia dla języka Sesotho sa Leboa (Republika Południowej Afryki)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Sesotho sa Leboa (South Africa) typing]לף" description="‏‏أبع[Spelling for Sesotho sa Leboa (South Africa)]לף" />
+      <string language="qps-ploc" displayName="[alT3M][Ѕ℮ѕôťнθ ŝά £έъōã (Ѕŏûţħ Áƒяĩсą) τурīņĝ !!! !!! !!]" description="[wd9Dc][Ŝφèŀłĩñğ ƒбř Śėšǿтнσ śá £ëъŏä (Şбűŧн Дƒŕìçą) !!! !!! !!! ]" />
+      <string language="pt-BR" displayName="Digitação em sesoto sa leboa (África do Sul)" description="Ortografia para sesoto sa leboa (África do Sul)" />
+      <string language="pt-PT" displayName="Escrita para sesotho sa leboa (África do Sul)" description="Ortografia para sesotho sa leboa (África do Sul)" />
+      <string language="ro-RO" displayName="Tastare pentru Sesotho sa Leboa (Africa de Sud)" description="Ortografie pentru Sesotho sa Leboa (Africa de Sud)" />
+      <string language="ru-RU" displayName="Ввод текста на северном сото (Южная Африка)" description="Проверка орфографии для северного сото (Южная Африка)" />
+      <string language="sk-SK" displayName="Písanie – severná sothčina (Južná Afrika)" description="Kontrola pravopisu pre severnú sothčinu (Južná Afrika)" />
+      <string language="sl-SI" displayName="Vnašanje v severni sotojščini (Južna Afrika)" description="Črkovanje za severno sotojščino (Južna Afrika)" />
+      <string language="sr-Latn-RS" displayName="Kucanje za severni soto (Južna Afrika)" description="Pravopis za severni soto (Južna Afrika)" />
+      <string language="sv-SE" displayName="Skriva på nordsotho (Sydafrika)" description="Stavning för nordsotho (Sydafrika)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาเซโซโทซาเลบาว (แอฟริกาใต้)" description="การสะกดสำหรับภาษาเซโซโทซาเลบาว (แอฟริกาใต้)" />
+      <string language="tr-TR" displayName="Kuzey Sesotho dili (Güney Afrika) yazısı" description="Kuzey Sesotho dili (Güney Afrika) yazım denetimi" />
+      <string language="uk-UA" displayName="Введення тексту північною сото (Південна Африка)" description="Перевірка орфографії для північної сото (Південна Африка)" />
+      <string language="zh-CN" displayName="巴索托语(南非)输入法" description="巴索托语(南非)拼写" />
+      <string language="zh-TW" displayName="賴索托文 (南非) 輸入" description="適用於賴索托文 (南非) 的拼字檢查" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="nso-za" />
+      </capability>
+    </declareCapability>
+    <update name="226cc9b9901827a65c5667473b2092a1">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-nso-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="899353" />
+  </package>
+</assembly>

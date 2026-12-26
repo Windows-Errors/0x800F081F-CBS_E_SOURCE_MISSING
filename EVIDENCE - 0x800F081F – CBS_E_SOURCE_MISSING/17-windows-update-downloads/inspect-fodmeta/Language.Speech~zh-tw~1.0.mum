@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Speech recognition for Chinese (Taiwan)" displayName="Chinese (Taiwan) speech recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-zh-tw-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="314" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="التعرف على الكلام في اللغة الصينية (تايوان)" description="التعرف على الصوت للصينية (تايوان)" />
+      <string language="bg-BG" displayName="Разпознаване на говор на китайски език (Тайван)" description="Разпознаване на говор за китайски език (Тайван)" />
+      <string language="cs-CZ" displayName="Rozpoznávání řeči pro čínštinu (Tchaj-wan)" description="Rozpoznávání řeči pro čínštinu (Tchaj-wan)" />
+      <string language="da-DK" displayName="Kinesisk (Taiwan) talegenkendelse" description="Kinesisk (Taiwan) talegenkendelse" />
+      <string language="de-DE" displayName="Spracherkennung Chinesisch (Taiwan)" description="Spracherkennung für Chinesisch (Taiwan)" />
+      <string language="el-GR" displayName="Αναγνώριση ομιλίας Κινεζικών (Ταϊβάν)" description="Αναγνώριση ομιλίας για Κινεζικά (Ταϊβάν)" />
+      <string language="en-GB" displayName="Chinese (Taiwan) speech recognition" description="Speech recognition for Chinese (Taiwan)" />
+      <string language="en-US" displayName="Chinese (Taiwan) speech recognition" description="Speech recognition for Chinese (Taiwan)" />
+      <string language="es-ES" displayName="Reconocimiento de voz en chino (Taiwán)" description="Reconocimiento de voz para chino (Taiwán)" />
+      <string language="es-MX" displayName="Reconocimiento de voz en chino (Taiwán)" description="Reconocimiento de texto para chino (Taiwán)" />
+      <string language="et-EE" displayName="Hiina keele (Taiwan) kõnetuvastus" description="Hiina keele (Taiwan) kõnetuvastus" />
+      <string language="fi-FI" displayName="Kiinan (Taiwan) puheentunnistus" description="Puheentunnistus kiinalle (Taiwan)" />
+      <string language="fr-CA" displayName="Reconnaissance vocale pour le chinois (Taïwan)" description="Reconnaissance vocale du chinois (Taïwan)" />
+      <string language="fr-FR" displayName="Reconnaissance vocale en chinois (Taïwan)" description="Reconnaissance vocale en chinois (Taïwan)" />
+      <string language="he-IL" displayName="זיהוי דיבור עבור סינית (טיוואן)" description="זיהוי דיבור לסינית (טייוואן)" />
+      <string language="hr-HR" displayName="Prepoznavanje govora na kineskom (Tajvan)" description="Prepoznavanje govora za kineski (Tajvan)" />
+      <string language="hu-HU" displayName="Kínai (Tajvan) beszédfelismerés" description="Beszédfelismerés (tajvani) kínai nyelven" />
+      <string language="it-IT" displayName="Riconoscimento vocale cinese (Taiwan)" description="Riconoscimento vocale per cinese (Taiwan)" />
+      <string language="ja-JP" displayName="中国語 (台湾) の音声認識" description="中国語 (台湾) の音声認識" />
+      <string language="ko-KR" displayName="중국어(대만) 음성 인식" description="중국어(대만) 음성 인식" />
+      <string language="lt-LT" displayName="Kinų (Taivanas) kalbėjimo atpažinimas" description="Kalbėjimo kinų kalba (Taivanas) atpažinimas" />
+      <string language="lv-LV" displayName="Ķīniešu (Taivāna) valodas runas pazīšanu" description="Runas atpazīšana ķīniešu valodai (Taivāna)" />
+      <string language="nb-NO" displayName="Kinesisk talegjenkjenning (Taiwan)" description="Talegjenkjenning for kinesisk (Taiwan)" />
+      <string language="nl-NL" displayName="Spraakherkenning voor Chinees (Taiwan)" description="Spraakherkenning voor Chinees (Taiwan)" />
+      <string language="pl-PL" displayName="Rozpoznawanie mowy dla języka chińskiego (Tajwan)" description="Rozpoznawanie mowy dla języka chińskiego (Tajwan)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Chinese (Taiwan) speech recognition]לף" description="‏‏أبع[Speech recognition for Chinese (Taiwan)]לף" />
+      <string language="qps-ploc" displayName="[4MUA7][Ĉĥίлёŝê (Τªíŵαη) šρєêсĥ ŗèçσğŉĩτįôŋ !!! !!! !]" description="[sR1lC][Ѕрëėċħ ŕêςõĝŋīţίόп ƒθř €ĥĭñзśė (Ţäīẁąη) !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Reconhecimento de fala em chinês (Taiwan)" description="Reconhecimento de fala para chinês (Taiwan)" />
+      <string language="pt-PT" displayName="Reconhecimento de voz em chinês (Taiwan)" description="Reconhecimento de voz para Chinês (Taiwan)" />
+      <string language="ro-RO" displayName="Recunoașterea vorbirii pentru chineză (Taiwan)" description="Recunoașterea vorbirii pentru chineză (Taiwan)" />
+      <string language="ru-RU" displayName="Распознавание речи для китайского языка (Тайвань)" description="Распознавание речи для китайского языка (Тайвань)" />
+      <string language="sk-SK" displayName="Rozpoznávanie reči – čínština (Taiwan)" description="Rozpoznávanie reči pre čínštinu (Taiwan)" />
+      <string language="sl-SI" displayName="Prepoznavanje govora za kitajščino (Tajvan)" description="Prepoznavanje govora za kitajščino (Tajvan)" />
+      <string language="sr-Latn-RS" displayName="Prepoznavanje govora za kineski (Tajvan)" description="Prepoznavanje govora za kineski (Tajvan)" />
+      <string language="sv-SE" displayName="Taligenkänning för kinesiska (Taiwan)" description="Taligenkänning för kinesiska (Taiwan)" />
+      <string language="th-TH" displayName="การรู้จำเสียง (ไต้หวัน) ภาษาจีน" description="การรู้จำเสียงจีน (ไต้หวัน)" />
+      <string language="tr-TR" displayName="Çince (Tayvan) konuşma tanıma" description="Çince (Tayvan) için konuşma tanıma" />
+      <string language="uk-UA" displayName="Розпізнавання мовлення: китайська (Тайвань) " description="Розпізнавання мовлення: китайська (Тайвань)" />
+      <string language="zh-CN" displayName="繁体中文(台湾)语音识别" description="中文(台湾)语音识别" />
+      <string language="zh-TW" displayName="中文 (台灣) 語音辨識" description="適用於中文 (台灣) 的語音辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Speech" version="1.0" language="zh-tw" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="zh-tw" />
+      </dependency>
+    </declareCapability>
+    <update name="fbdeda48a0b7e6b6ec6c650422863201">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-zh-tw-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="76d5a84b1f44128e9b4f1ed3cf4557e4">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-zh-tw-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="73607376" />
+  </package>
+</assembly>

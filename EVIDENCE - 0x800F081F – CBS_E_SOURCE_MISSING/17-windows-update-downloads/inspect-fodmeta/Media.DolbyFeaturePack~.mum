@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Provides Dolby(TM) Audio playback support." displayName="Dolby Feature Pack" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-Dolby-Features-FoD-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" permanence="temporary" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="883" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="hidden" FeatureType="default" />
+        <mum2:DismOptions Visibility="hidden" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="en-US" displayName="Dolby Feature Pack" description="Provides Dolby(TM) Audio playback support." />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Media.DolbyFeaturePack" />
+      </capability>
+    </declareCapability>
+    <update name="72f0e08261f986cf10fd30c9905a112e">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-DolbyCodec-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="d9abf96d884fba8c3b93db868bf80b3f">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Dolby-Features-FoD-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="4511429" />
+  </package>
+</assembly>

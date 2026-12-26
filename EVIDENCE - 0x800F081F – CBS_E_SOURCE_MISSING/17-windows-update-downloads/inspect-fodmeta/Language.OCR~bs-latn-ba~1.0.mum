@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Optical character recognition for Bosnian (Latin)" displayName="Bosnian (Latin) optical character recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-bs-latn-ba-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="265" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تعرّف بصري على الحروف البوسنية (اللاتينية)" description="تعرّف بصري على الحروف البوسنية (اللاتينية)" />
+      <string language="bg-BG" displayName="Оптично разпознаване на знаци за босненски (латиница)" description="Оптично разпознаване на знаци за босненски (латиница)" />
+      <string language="cs-CZ" displayName="Technologie OCR pro bosenštinu (latinka)" description="Optické rozpoznávání znaků pro bosenštinu (latinka)" />
+      <string language="da-DK" displayName="Bosnisk (latin) optisk tegngenkendelse" description="Optisk tegngenkendelse for bosnisk (latin)" />
+      <string language="de-DE" displayName="Bosnisch (lateinisch) optische Zeichenerkennung" description="Optische Zeichenerkennung für Bosnisch (Lateinisch)" />
+      <string language="el-GR" displayName="Οπτική αναγνώριση χαρακτήρων Βοσνιακών (Λατινικά)" description="Οπτική αναγνώριση χαρακτήρων για Βοσνιακά (Λατινικά)" />
+      <string language="en-GB" displayName="Bosnian (Latin) optical character recognition" description="Optical character recognition for Bosnian (Latin)" />
+      <string language="en-US" displayName="Bosnian (Latin) optical character recognition" description="Optical character recognition for Bosnian (Latin)" />
+      <string language="es-ES" displayName="Reconocimiento óptico de caracteres del bosnio (latino)" description="Reconocimiento óptico de caracteres para bosnio (latino)" />
+      <string language="es-MX" displayName="Reconocimiento óptico de caracteres en bosnio (latino)" description="Reconocimiento óptico de caracteres para bosnio (latino)" />
+      <string language="et-EE" displayName="Bosnia keele (ladina tähestik) optiline märgituvastus" description="Optiline märgituvastus bosnia keele jaoks (ladina tähestik)" />
+      <string language="fi-FI" displayName="Bosnian (latinalainen) optinen merkkien tunnistus" description="Bosnian (latinalainen) optinen merkkien tunnistus" />
+      <string language="fr-CA" displayName="Reconnaissance optique des caractères bosniaques (latins)" description="Reconnaissance optique de caractères pour le bosniaque (latin)" />
+      <string language="fr-FR" displayName="Reconnaissance optique des caractères bosniaques (Latin)" description="Reconnaissance optique de caractères pour le bosniaque (Latin)" />
+      <string language="he-IL" displayName="זיהוי אופטי של תווים בוסניים (לטינית)" description="זיהוי תווים אופטי בבוסנית (לטיניים)" />
+      <string language="hr-HR" displayName="Optičko prepoznavanje znakova na bosanskom (latinica)" description="Optičko prepoznavanje znakova za bosanski (latinica)" />
+      <string language="hu-HU" displayName="Bosnyák (latin betűs) optikai karakterfelismerés" description="Optikai karakterfelismerés bosnyák nyelven (latin betűs)" />
+      <string language="it-IT" displayName="Bosniaco (alfabeto latino), riconoscimento ottico dei caratteri" description="Riconoscimento ottico dei caratteri per bosniaco (alfabeto latino)" />
+      <string language="ja-JP" displayName="ボスニア語 (ラテン) の光学式文字認識" description="ボスニア語 (ラテン) の光学式文字認識" />
+      <string language="ko-KR" displayName="보스니아어(라틴 문자) 광학 인식" description="보스니아어(라틴 문자) 광학 인식" />
+      <string language="lt-LT" displayName="Bosnių (lotynų) kalbos optinis ženklų atpažinimas" description="Bosnių (lotynų) kalbos optinis ženklų atpažinimas" />
+      <string language="lv-LV" displayName="Bosniešu (latīņu alfabēts) valodas optiskā rakstzīmju pazīšana" description="Bosniešu (latīņu alfabēts) valodas optiskā rakstzīmju pazīšana" />
+      <string language="nb-NO" displayName="Bosnisk (latinsk) – optisk tegngjenkjenning" description="Optisk tegngjenkjenning av for bosnisk (latinsk)" />
+      <string language="nl-NL" displayName="Bosnisch (Latijn), optische tekenherkenning" description="Optische tekenherkenning voor Bosnisch (Latijn)" />
+      <string language="pl-PL" displayName="Optyczne rozpoznawanie znaków w języku bośniackim (łacińskim)" description="Optyczne rozpoznawanie znaków dla języka bośniackiego (łacińskiego)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Bosnian (Latin) optical character recognition]לף" description="‏‏أبع[Optical character recognition for Bosnian (Latin)]לף" />
+      <string language="qps-ploc" displayName="[427Fe][βòśńіāñ (Ŀāťįл) öρťîςàŀ ċђǻřāćţзг řëćθġňіŧΐǿη !!! !!! !!! !]" description="[eCNBV][Οφŧì¢дŀ čħąґªčťéя ѓéċøġńïťĩòń ƒőѓ Ьôśηїãπ (Ŀαŧιή) !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Reconhecimento óptico de caracteres em bósnio (latino)" description="Reconhecimento óptico de caracteres para bósnio (latino)" />
+      <string language="pt-PT" displayName="Reconhecimento ótico de carateres para bósnio (latim)" description="Reconhecimento ótico de carateres para bósnio (Latim)" />
+      <string language="ro-RO" displayName="Recunoașterea optică a caracterelor pentru bosniacă (latin)" description="Recunoașterea optică a caracterelor pentru bosniacă (latin)" />
+      <string language="ru-RU" displayName="Распознавание текста для боснийского языка (латиница)" description="Распознавание текста для боснийского языка (латиница)" />
+      <string language="sk-SK" displayName="Optické rozpoznávanie znakov OCR pre bosniančinu (latinka)" description="Optické rozpoznávanie znakov OCR pre bosniančinu (latinka)" />
+      <string language="sl-SI" displayName="Optično prepoznavanje znakov za bosanščino (latinica)" description="Optično prepoznavanje znakov za bosanščino (latinica)" />
+      <string language="sr-Latn-RS" displayName="bosanski (latinica) – optičko prepoznavanje znakova" description="Optičko prepoznavanje znakova za bosanski (latinica)" />
+      <string language="sv-SE" displayName="Optisk teckenläsning för bosniska (latinsk)" description="Optisk teckenläsning för bosniska (latinsk)" />
+      <string language="th-TH" displayName="การรู้จำอักขระด้วยแสงภาษาบอสเนีย (ละติน)" description="การรู้จำอักขระด้วยแสงสำหรับภาษาบอสเนีย (ละติน)" />
+      <string language="tr-TR" displayName="Boşnakça (Latin) optik karakter tanıma" description="Boşnakça (Latin) için optik karakter tanıma" />
+      <string language="uk-UA" displayName="Оптичне розпізнавання символів: боснійська мова (латиниця)" description="Оптичне розпізнавання символів для боснійської мови (латиниця)" />
+      <string language="zh-CN" displayName="波斯尼亚语(拉丁语)光学字符识别" description="波斯尼亚语(拉丁语)光学字符识别" />
+      <string language="zh-TW" displayName="波士尼亞文 (拉丁) 光學字元辨識" description="適用於波士尼亞文 (拉丁) 的光學字元辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.OCR" version="1.0" language="bs-latn-ba" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="bs-latn-ba" />
+      </dependency>
+    </declareCapability>
+    <update name="043fd77c136ef11e5ac977df4f8a19c4">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-bs-latn-ba-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="250947" />
+  </package>
+</assembly>

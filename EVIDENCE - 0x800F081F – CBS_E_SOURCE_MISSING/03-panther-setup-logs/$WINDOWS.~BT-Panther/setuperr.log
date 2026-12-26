@@ -1,0 +1,22 @@
+﻿2026-11-18 22:26:58, Error                 MOUPG  CSetupResponseTemplate<class IDlpResponse>::OnCancel(240): Result = 0x800704C7[gle=0x00000578]
+2026-11-18 22:26:58, Error                 MOUPG  CSetupResponseTemplate<class IDlpResponse>::ExecuteRoutine(142): Result = 0x800704C7[gle=0x00000578]
+2026-11-18 22:26:58, Error                 MOUPG  CDlpResponseImpl<class CDlpErrorImpl<class CDlpObjectInternalImpl<class CUnknownImpl<class IDlpResponse> > > >::Execute(1982): Result = 0x800704C7[gle=0x00000578]
+2026-11-18 22:26:58, Error                 MOUPG  CDlpActionImpl<class CDlpErrorImpl<class CDlpObjectInternalImpl<class CUnknownImpl<class IMoSetupDlpAction> > > >::ExecuteResponse(1407): Result = 0x800704C7[gle=0x00000578]
+2026-11-18 22:26:58, Error                 MOUPG  CDlpActionDU::ExecuteDUSetup(3128): Result = 0x800704C7[gle=0x00000578]
+2026-11-18 22:26:58, Error                 MOUPG  CDlpActionDU::ExecuteRoutine(506): Result = 0x800704C7[gle=0x00000578]
+2026-11-18 22:26:58, Error                 MOUPG  CDlpActionImpl<class CDlpErrorImpl<class CDlpObjectInternalImpl<class CUnknownImpl<class IMoSetupDlpAction> > > >::Execute(503): Result = 0x800704C7
+2026-11-18 22:26:58, Error                 MOUPG  CDlpTask::ExecuteAction(3334): Result = 0x800704C7
+2026-11-18 22:26:58, Error                 MOUPG  CDlpTask::ExecuteActions(3487): Result = 0x800704C7
+2026-11-18 22:26:58, Error                 MOUPG  CDlpTask::Execute(1643): Result = 0x800704C7
+2026-11-18 22:26:58, Error                 MOUPG  CSetupManager::ExecuteTask(3435): Result = 0x800704C7
+2026-11-18 22:26:58, Error                 MOUPG  CSetupManager::ExecuteTask(3397): Result = 0x800704C7
+2026-11-18 22:26:58, Error                 MOUPG  CSetupManager::ExecuteInstallMode(1244): Result = 0x800704C7
+2026-11-18 22:26:58, Error                 MOUPG  CSetupManager::ExecuteDownlevelMode(693): Result = 0x800704C7
+2026-11-18 22:26:58, Error                 MOUPG  CDlpActionImpl<class CDlpErrorImpl<class CDlpObjectInternalImpl<class CUnknownImpl<class IMoSetupDlpAction> > > >::GetResults(742): Result = 0x8007139F
+2026-11-18 22:26:58, Error                 MOUPG  CSetupManager::GetDUSetupResults(9877): Result = 0x8007139F
+2026-11-18 22:26:59, Error                        Service DiagTrack is not available
+2026-11-18 22:26:59, Error                 MOUPG  CDlpTask::Cancel(991): Result = 0xC1800104[gle=0x00000003]
+2026-11-18 22:26:59, Error                 MOUPG  CDlpTask::Cancel(995): Result = 0xC180010A[gle=0x00000003]
+2026-11-18 22:26:59, Error                 MOUPG  CDlpTask::Cancel(991): Result = 0xC1800104[gle=0x00000003]
+2026-11-18 22:26:59, Error                 MOUPG  CSetupManager::Execute(397): Result = 0x800704C7
+2026-11-18 22:26:59, Error                 MOUPG  CSetupHost::Execute(565): Result = 0x800704C7

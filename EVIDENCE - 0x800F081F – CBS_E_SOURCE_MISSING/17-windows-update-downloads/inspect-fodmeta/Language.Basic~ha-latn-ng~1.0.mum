@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling for Hausa (Latin, Nigeria)" displayName="Hausa (Latin, Nigeria) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-ha-latn-ng-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="73" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة بالهاوسا (اللاتينية، نيجيريا)" description="التدقيق الإملائي للهاوسا (اللاتينية، نيجيريا)" />
+      <string language="bg-BG" displayName="Въвеждане на хауса (латиница, Нигерия)" description="Правопис за хауса (латиница, Нигерия)" />
+      <string language="cs-CZ" displayName="Psaní v hauštině – latinka (Nigérie)" description="Kontrola pravopisu pro hauštinu – latinka (Nigérie)" />
+      <string language="da-DK" displayName="Indtastning på hausa (latinsk, Nigeria)" description="Stavekontrol til hausa (latinsk, Nigeria)" />
+      <string language="de-DE" displayName="Eingabe Haussa (Lateinisch, Nigeria)" description="Rechtschreibprüfung für Haussa (Lateinisch, Nigeria)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση για Χάουζα (Λατινικά, Νιγηρίας)" description="Ορθογραφικός έλεγχος για Χάουζα (Λατινικά, Νιγηρίας)" />
+      <string language="en-GB" displayName="Hausa (Latin, Nigeria) typing" description="Spelling for Hausa (Latin, Nigeria)" />
+      <string language="en-US" displayName="Hausa (Latin, Nigeria) typing" description="Spelling for Hausa (Latin, Nigeria)" />
+      <string language="es-ES" displayName="Escritura hausa (latina, Nigeria)" description="Ortografía del hausa (latina, Nigeria)" />
+      <string language="es-MX" displayName="Escritura para hausa (latino, Nigeria)" description="Ortografía para hausa (latino, Nigeria)" />
+      <string language="et-EE" displayName="Tippimine hausa keeles (ladina tähestik, Nigeeria)" description="Õigekirjakontroll hausa keele jaoks (ladina tähestik, Nigeeria)" />
+      <string language="fi-FI" displayName="Hausan (latinalainen, Nigeria) kirjoittaminen" description="Hausan (latinalainen, Nigeria) oikeinkirjoitus" />
+      <string language="fr-CA" displayName="Dactylographie du haoussa (Latin, Nigéria) " description="Orthographe du haoussa (Latin, Nigéria)" />
+      <string language="fr-FR" displayName="Frappe en haoussa (Nigeria)" description="Vérification d'orthographe en haoussa (Nigeria)" />
+      <string language="he-IL" displayName="הקלדת האוסה (לטינית, ניגריה)" description="איות להאוסה (לטינית, ניגריה)" />
+      <string language="hr-HR" displayName="Unos teksta na jeziku hausa (latinica, Nigerija)" description="Provjera pravopisa za jezik hausa (latinica, Nigerija)" />
+      <string language="hu-HU" displayName="Hausza (latin betűs, Nigéria) gépelés" description="Helyesírás-ellenőrzés (latin betűs, nigériai) hausza nyelven" />
+      <string language="it-IT" displayName="Digitazione hausa (alfabeto latino, Nigeria)" description="Controllo ortografia per hausa (alfabeto latino, Nigeria)" />
+      <string language="ja-JP" displayName="ハウサ語 (ラテン、ナイジェリア) 入力" description="ハウサ語 (ラテン、ナイジェリア) のスペル チェック" />
+      <string language="ko-KR" displayName="하우사어(라틴 문자, 나이지리아) 입력" description="하우사어(라틴 문자, 나이지리아) 맞춤법" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra hausų (lotynų, Nigerija) kalba" description="Rašyba hausų (lotynų, Nigerija) kalba" />
+      <string language="lv-LV" displayName="Hausu (latīņu, Nigērija) valodas mašīnrakstīšana" description="Hausu (latīņu, Nigērija) valodas pareizrakstība" />
+      <string language="nb-NO" displayName="Hausa (latinsk, Nigeria) inntasting" description="Stavekontroll for hausa (latinsk, Nigeria)" />
+      <string language="nl-NL" displayName="Hausa (Latijns, Nigeria) typen" description="Spelling voor Hausa (Latijns, Nigeria)" />
+      <string language="pl-PL" displayName="Pisanie w języku Hausa (łaciński, Nigeria)" description="Pisownia dla języka Hausa (łaciński, Nigeria)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Hausa (Latin, Nigeria) typing]לף" description="‏‏أبع[Spelling for Hausa (Latin, Nigeria)]לף" />
+      <string language="qps-ploc" displayName="[mx781][Ħдŭšα (Ļăтϊⁿ, Иϊġεŕîă) тγрįпğ !!! !!! ]" description="[q6Y5F][Šрзļŀĩⁿğ ƒоř Нαûѕа (Ļдτìη, Лĭġεŕïā) !!! !!! !]" />
+      <string language="pt-BR" displayName="Digitação em hauçá (latino, Nigéria)" description="Ortografia para hauçá (latino, Nigéria)" />
+      <string language="pt-PT" displayName="Escrita para haúça (Latim, Nigéria)" description="Ortografia para haúça (Latim, Nigéria)" />
+      <string language="ro-RO" displayName="Tastare pentru hausa (latin, Nigeria)" description="Ortografie pentru hausa (latin, Nigeria)" />
+      <string language="ru-RU" displayName="Ввод текста на языка хауса (латиница, Нигерия)" description="Проверка орфографии для языка хауса (латиница, Нигерия)" />
+      <string language="sk-SK" displayName="Písanie – hauština (latinka, Nigéria)" description="Kontrola pravopisu pre hauštinu (latinka, Nigéria)" />
+      <string language="sl-SI" displayName="Vnašanje v hausi (latinica, Nigerija)" description="Črkovanje za hauso (latinica, Nigerija)" />
+      <string language="sr-Latn-RS" displayName="Kucanje za hausa (latinica, Nigerija)" description="Pravopis za hausa (latinica, Nigerija)" />
+      <string language="sv-SE" displayName="Skriva på hausa (latinsk, Nigeria)" description="Stavning för hausa (latinsk, Nigeria)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาเฮาซา (ละติน, ไนจีเรีย)" description="การสะกดสำหรับภาษาเฮาซา (ละติน, ไนจีเรีย)" />
+      <string language="tr-TR" displayName="Hausa dili (Latin, Nijerya) yazısı" description="Hausa dili (Latin, Nijerya) yazım denetimi" />
+      <string language="uk-UA" displayName="Введення тексту мовою хауса (латиниця, Ніґерія)" description="Перевірка орфографії для мови хауса (латиниця, Ніґерія)" />
+      <string language="zh-CN" displayName="豪撒语(拉丁语，尼日利亚)输入法" description="豪撒语(拉丁语，尼日利亚)拼写" />
+      <string language="zh-TW" displayName="豪沙文 (拉丁，奈及利亞) 輸入" description="適用於豪沙文 (拉丁，奈及利亞) 的拼字檢查" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="ha-latn-ng" />
+      </capability>
+    </declareCapability>
+    <update name="e431aea72ed06c493503c5042f53ca67">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-ha-latn-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="1514231" />
+  </package>
+</assembly>

@@ -1,0 +1,1273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CompDB xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" CreatedDate="2024-04-01T15:23:57.3343776Z" Revision="1" SchemaVersion="1.2" Product="Desktop" BuildID="95bc7bd3-e24a-fc6b-da0f-492e94898738" BuildInfo="ge_release.26100.1.240331-1435" OSVersion="10.0.26100.1" BuildArch="amd64" ReleaseType="Production" Type="Build" Name="Build~amd64~Desktop_FOD_ISO~~da-DK" xmlns="http://schemas.microsoft.com/embedded/2004/10/ImageUpdate">
+  <Tags Type="Language">
+    <Tag Name="Language" Value="da-DK" />
+    <Tag Name="UpdateType" Value="Canonical" />
+  </Tags>
+  <Features>
+    <Feature Type="OnDemandFeature" FeatureID="Windows.HyperV.OptionalFeature.VirtualMachinePlatform.Client.Disabled~" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="HyperV-OptionalFeature-VirtualMachinePlatform-Client-Disabled-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Rsat.AzureStack.HCI.Management.Tools~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-AzureStack-HCI-Management-Tools-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Microsoft.Onecore.StorageManagement~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-OneCore-StorageManagement-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-OneCore-StorageManagement-FoD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Rsat.ActiveDirectory.DS-LDS.Tools~~1.0" FMID="MSDN" Group="Microsoft">
+      <Dependencies>
+        <Feature FeatureID="Rsat.ServerManager.Tools~~1.0" Type="Required" />
+      </Dependencies>
+      <Packages>
+        <Package ID="Microsoft-Windows-ActiveDirectory-DS-LDS-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-ActiveDirectory-DS-LDS-Tools-FoD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Rsat.BitLocker.Recovery.Tools~~1.0" FMID="MSDN" Group="Microsoft">
+      <Dependencies>
+        <Feature FeatureID="Rsat.ActiveDirectory.DS-LDS.Tools~~1.0" Type="Required" />
+      </Dependencies>
+      <Packages>
+        <Package ID="Microsoft-Windows-BitLocker-Recovery-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Rsat.CertificateServices.Tools~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-CertificateServices-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Microsoft.Windows.Console.Legacy~" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-Console-Host-Legacy-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Rsat.DHCP.Tools~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-DHCP-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-DHCP-Tools-FoD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Windows.DirectoryServices.ADAM.Client.Content~" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Rsat.Dns.Tools~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-DNS-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-DNS-Tools-FoD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Windows.Desktop.EMS-SAC.Tools~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-EMS-SAC-Desktop-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Windows.WorkFolders.Client~" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Rsat.FailoverCluster.Management.Tools~~1.0" FMID="MSDN" Group="Microsoft">
+      <Dependencies>
+        <Feature FeatureID="Rsat.FileServices.Tools~~1.0" Type="Required" />
+      </Dependencies>
+      <Packages>
+        <Package ID="Microsoft-Windows-FailoverCluster-Management-Tools-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-FailoverCluster-Management-Tools-FOD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Rsat.FileServices.Tools~~1.0" FMID="MSDN" Group="Microsoft">
+      <Dependencies>
+        <Feature FeatureID="Rsat.ServerManager.Tools~~1.0" Type="Required" />
+      </Dependencies>
+      <Packages>
+        <Package ID="Microsoft-Windows-FileServices-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-FileServices-Tools-FoD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Rsat.GroupPolicy.Management.Tools~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-GroupPolicy-Management-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-GroupPolicy-Management-Tools-FoD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Browser.InternetExplorer~~11.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Rsat.IPAM.Client.Tools~~1.0" FMID="MSDN" Group="Microsoft">
+      <Dependencies>
+        <Feature FeatureID="Rsat.ServerManager.Tools~~1.0" Type="Required" />
+      </Dependencies>
+      <Packages>
+        <Package ID="Microsoft-Windows-IPAM-Client-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-IPAM-Client-FoD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Network.Irda~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-IRDA-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-IRDA-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Media.MediaFeaturePack~~1.0" FMID="MSDN" Group="Microsoft" />
+    <Feature Type="OnDemandFeature" FeatureID="Media.WindowsMediaPlayer~~12.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Microsoft.Windows.MSPaint~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-MSPaint-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-MSPaint-FoD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Rsat.NetworkController.Tools~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-NetworkController-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Rsat.NetworkLoadBalancing.Tools~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-NetworkLoadBalancing-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Microsoft.Windows.Notepad~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-Notepad-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-Notepad-FoD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Microsoft.Windows.Notepad.System~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Microsoft.Windows.PowerShell.ISE~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Print.Management.Console~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-Printing-PMCPPC-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Print.Fax.Scan~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-Printing-WFS-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Windows.Client.ProjFS~" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-ProjFS-OptionalFeature-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="RasCMAK.Client~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-RasCMAK-Client-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-RasCMAK-Client-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="RIP.Listener~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-RasRip-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Rsat.RemoteAccess.Management.Tools~~1.0" FMID="MSDN" Group="Microsoft">
+      <Dependencies>
+        <Feature FeatureID="Rsat.GroupPolicy.Management.Tools~~1.0" Type="Required" />
+        <Feature FeatureID="Rsat.ServerManager.Tools~~1.0" Type="Required" />
+      </Dependencies>
+      <Packages>
+        <Package ID="Microsoft-Windows-RemoteAccess-Management-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-RemoteAccess-Management-Tools-FoD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Rsat.RemoteDesktop.Services.Tools~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-RemoteDesktop-Services-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Microsoft.Windows.Sense.Client~" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-SenseClient-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="ServerCore.AppCompatibility~~1.0" FMID="MSDN" Group="Microsoft">
+      <Dependencies>
+        <Feature FeatureID="Edge.Webview2.Platform~" Type="Required" />
+      </Dependencies>
+      <Packages>
+        <Package ID="Microsoft-Windows-Server-AppCompat-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="ServerCoreFonts.NonCritical.Fonts.BitmapFonts.Content~" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-ServerCoreFonts-NonCritical-Fonts-BitmapFonts-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="ServerCoreFonts.NonCritical.Fonts.MinConsoleFonts.Content~" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-ServerCoreFonts-NonCritical-Fonts-MinConsoleFonts-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="ServerCoreFonts.NonCritical.Fonts.Support.Content~" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-ServerCoreFonts-NonCritical-Fonts-Support-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="ServerCoreFonts.NonCritical.Fonts.TrueType.Content~" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-ServerCoreFonts-NonCritical-Fonts-TrueType-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="ServerCoreFonts.NonCritical.Fonts.UAPFonts.Content~" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-ServerCoreFonts-NonCritical-Fonts-UAPFonts-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Rsat.ServerManager.Tools~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-ServerManager-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-ServerManager-Tools-FoD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Windows.SimpleTCP.Content~" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-SimpleTCP-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Windows.SmbDirect~" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-SmbDirect-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Microsoft.Windows.SnippingTool~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-SnippingTool-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="SNMP.Client~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="App.StepsRecorder~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Microsoft.Windows.StorageManagement~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Rsat.StorageMigrationService.Management.Tools~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-StorageMigrationService-Management-Tools-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Rsat.StorageReplica.Tools~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-StorageReplica-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Rsat.SystemInsights.Management.Tools~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-SystemInsights-Management-Tools-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Windows.Telnet.Client~" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-Telnet-Client-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Windows.TerminalServices.AppServerClient~" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Windows.TFTP.Client~" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-TFTP-Client-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Tpm.TpmDiagnostics~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="VBSCRIPT~" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Rsat.VolumeActivation.Tools~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-VolumeActivation-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Windows.WinOcr~" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="App.WirelessDisplay.Connect~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-WirelessDisplay-FOD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="WMI-SNMP-Provider.Client~~1.0" FMID="MSDN" Group="Microsoft">
+      <Dependencies>
+        <Feature FeatureID="SNMP.Client~~1.0" Type="Required" />
+      </Dependencies>
+      <Packages>
+        <Package ID="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="WMIC~" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+        <Package ID="Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~wow64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OnDemandFeature" FeatureID="Rsat.WSUS.Tools~~1.0" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-WSUS-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" PackageType="SatellitePackage" />
+      </Packages>
+    </Feature>
+  </Features>
+  <Packages>
+    <Package ID="HyperV-OptionalFeature-VirtualMachinePlatform-Client-Disabled-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="2049468" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="oNkmgg/0R7jHXlb+XevbZyok4YgIRBsiChHQSBWGNYk=" PayloadSize="324166" Path="FeaturesOnDemand\da-DK\cabsforiso\HyperV-OptionalFeature-VirtualMachinePlatform-Client-Disabled-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-AzureStack-HCI-Management-Tools-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="35939" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="OB0SLW0aBJ1U4w4nTrMCRgjD9K9Wmhd4OjCENQxCRLc=" PayloadSize="26708" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-AzureStack-HCI-Management-Tools-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-OneCore-StorageManagement-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="2027798" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="kN+ypHfiWO+GGvjKbEAvDK3b0ItdM26Cyw/xb6zgG20=" PayloadSize="128930" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-OneCore-StorageManagement-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-OneCore-StorageManagement-FoD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="1101175" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="TyLqyTK9a7NIQJPSnLi7obHA7+viGkbi4uM5ow4UpLo=" PayloadSize="84444" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-OneCore-StorageManagement-FoD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-ActiveDirectory-DS-LDS-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="5647931" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="cIy1TrP8FX0vi7TmaMGoLfLXIYiKV8qgkZODJMeqNUY=" PayloadSize="782747" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-ActiveDirectory-DS-LDS-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-ActiveDirectory-DS-LDS-Tools-FoD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="796818" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="d5t3ghlNGcufvKtqKV4E42CJhEbUjB0ZkNyVXJrbWNM=" PayloadSize="103095" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-ActiveDirectory-DS-LDS-Tools-FoD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-BitLocker-Recovery-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="33199" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="FyXrV73NV9V+lR664sA5Dtot5J7P793SwMmqKsmJKFI=" PayloadSize="25972" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-BitLocker-Recovery-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-CertificateServices-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="993543" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="hMGqy9/6gcHoprK16BmPhNNSmYTPMLzrzI4PYtkioxQ=" PayloadSize="146460" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-CertificateServices-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-Console-Host-Legacy-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="27953" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="VpTEywwuy96q2ExkGMxcqGpYOKH21uZu5KaXLIzLfC0=" PayloadSize="24261" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-Console-Host-Legacy-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-DHCP-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="1776975" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="mO9tnCq/UAeQkidNnywgGPbDZ1Tmxg2FUaOSJTeXecs=" PayloadSize="154742" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-DHCP-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-DHCP-Tools-FoD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="459690" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="msKRwmakt2aK73PXjEgngXbb4yeOcveRJkPYyMS15AM=" PayloadSize="57487" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-DHCP-Tools-FoD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="4071257" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="dx4nuF35oI7g9mGCbeS+iUWGHxn/AU3stzgV4ZPD+GY=" PayloadSize="484907" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="720621" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="487HOxn63c9ULKYEU1jKh6TXEv7jMu6TC4eZ6DjEZZ0=" PayloadSize="111972" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-DNS-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="1882434" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="MJ51RN++hluRnLbkxB87I+qjrhTTx/6UHrEZo4skPmY=" PayloadSize="175368" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-DNS-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-DNS-Tools-FoD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="12526" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="TeNvFu7QJgOfJvTIluA1dDGC09gsxexSSiDzGyk0yEo=" PayloadSize="19351" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-DNS-Tools-FoD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-EMS-SAC-Desktop-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="56604" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="btlGRg+aeMkchdAt3LLH+JOI6JlyLdAKXUmrURS4cqI=" PayloadSize="30596" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-EMS-SAC-Desktop-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="140671" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="pvPOeUy80PpqH4fdtR3OZLywZRkPJRFGjXOr65+IbtI=" PayloadSize="44511" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="23990" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="+kOaaDMM7ZCdLUgb8Q9pdNSOcJ37ESoXs1H+V0lQ32A=" PayloadSize="22666" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-FailoverCluster-Management-Tools-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="8928010" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="hAqpaZ0NZ1RBflLD9OyaYc3lSUyP1EJH0mEf1FgzSno=" PayloadSize="2361590" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-FailoverCluster-Management-Tools-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-FailoverCluster-Management-Tools-FOD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="61888" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="MU7VVCtjQOqU/TOMKWPHvcdxk+l+ZxiJutLGcK6Veik=" PayloadSize="30567" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-FailoverCluster-Management-Tools-FOD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-FileServices-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="4101533" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="Md43QAiqB/McXp1KUWruSX0GPEQgd0Sud0DVjERc0Wk=" PayloadSize="542665" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-FileServices-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-FileServices-Tools-FoD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="171320" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="C23r4E1E5rXfv4bVtQIwBulLplO93xF6l3dqv2DxPpQ=" PayloadSize="45553" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-FileServices-Tools-FoD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-GroupPolicy-Management-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="2244346" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="Skl/dXEZLmKLUaDC/T7UrTgQqgHR1N2HK65qYreqCQw=" PayloadSize="276637" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-GroupPolicy-Management-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-GroupPolicy-Management-Tools-FoD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="306280" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="oUbTViXHx/kuJGZdDZRuAHzQiDpc9IahcivOr46J/Uo=" PayloadSize="58091" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-GroupPolicy-Management-Tools-FoD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="60491" Version="11.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="otx3OXnYVqSMy1oU/0Ec3140jyqM79IN2LzIyikph/4=" PayloadSize="32813" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-IPAM-Client-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="98791" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="+DpbXQkM4wvrpsdzSSL64fNCxFkPqPMnCWI7R/hdCrM=" PayloadSize="30491" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-IPAM-Client-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-IPAM-Client-FoD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="23971" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="z2XeZJdhZrCE9Wf3T94DUUJnxtZnamKnzo7LJqz/BN8=" PayloadSize="21864" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-IPAM-Client-FoD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-IRDA-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="55993" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="Nv2lhL6OVYG6/qJRd6EjXkf+rAzkfqykvJH2e6DguTY=" PayloadSize="30259" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-IRDA-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-IRDA-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="11921" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="KZS36UGgbCPJ2RXdFrZKJHj9ylF+xDJ7ctd5eK2dAFA=" PayloadSize="18656" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-IRDA-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="923866" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="yNMg0EVwNSSfn3gkNYdCp2HT9jObarwv6lU+gRrSUdo=" PayloadSize="169142" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="167992" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="lQpIxzxskTc2j7tpIVZaMhfbrm7fX2e40GRa5wLeXx8=" PayloadSize="53792" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-MSPaint-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="71079" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="NAUUNIrn9/4J/sXmOo0npQxHpsZp0mx2FHKVzn/QQao=" PayloadSize="30777" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-MSPaint-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-MSPaint-FoD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="71173" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="1wirFtasie0TpX26AnHTFPohRE/UikH28AHkxQSQTBk=" PayloadSize="31095" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-MSPaint-FoD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-NetworkController-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="70699" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="Rd/V7VseQYuNNNdSWZYWcyWCJPUVzzfYDQFVze3Dv3o=" PayloadSize="36060" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-NetworkController-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-NetworkLoadBalancing-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="214522" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="R+800f1+H0f5FBbT7OCaFnl+bWlksO+XscLsKGMLQ/U=" PayloadSize="48335" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-NetworkLoadBalancing-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-Notepad-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="27434" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="4vdGbx1KH1YjGGyo1EgqrSQPeax8F0a5L/hz6N1cxL4=" PayloadSize="23807" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-Notepad-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-Notepad-FoD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="11845" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="qI3gtds9OqqrMGubiHEB9JA/q8ITUAQvZtKBWWsPynI=" PayloadSize="18636" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-Notepad-FoD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="27382" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="hMhQTNpJIRwV3f0jTCJCZ2lUVE1PhflbvC+fmCpo5v8=" PayloadSize="23865" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="11903" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="kXBmyFqoYFmiES+0HcPhqxqa319Y1Jbd43VKPaEtsi8=" PayloadSize="18682" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="867967" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="BXnrNDQZPirEoF357pL1ZIhdC3Fv9RekxId2+8ca8ro=" PayloadSize="305113" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="71321" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="8EOoj7X46zrUM3q/mCImGBD3H2fmKXYTQTnW7MpQww4=" PayloadSize="38458" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-Printing-PMCPPC-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="224529" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="e7X8IzbNi4DbAU8hBzUc9wrj+xDId8Lm9UFgzg739SA=" PayloadSize="49469" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-Printing-PMCPPC-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-Printing-WFS-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="528899" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="hljqqtDlyxwMU6DnNnhdDNhVUQBdl3yr5eOSV9oBDR8=" PayloadSize="147828" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-Printing-WFS-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-ProjFS-OptionalFeature-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="23452" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="sjJTQRApeUfUkuni9+Xyo0gxdE/X4Rt78g+2rnbU/yM=" PayloadSize="21702" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-ProjFS-OptionalFeature-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-RasCMAK-Client-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="251720" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="cskTi2HIZ/i/B9VKxgoH9YE7DCVii8r4RJ6QFRRJwSs=" PayloadSize="81650" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-RasCMAK-Client-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-RasCMAK-Client-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="401928" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="lhEKdpagz37HUA7erO38bjUVmh33G1oFsCLTawrQV0A=" PayloadSize="283153" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-RasCMAK-Client-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-RasRip-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="26102" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="RGC0t3gfIAaQqvcjC5VNVTDGURTMverkcbix0H6drhs=" PayloadSize="22121" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-RasRip-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-RemoteAccess-Management-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="18512163" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="CgNWkvdflcr9WtcXbCN9ZB1IQhMgOxuqaKM5FhkxzjE=" PayloadSize="4016228" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-RemoteAccess-Management-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-RemoteAccess-Management-Tools-FoD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="12891" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="5kbChvDT7yp6SA6D4Fqccc45KJCG6B98tVtSYcZVkxg=" PayloadSize="19313" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-RemoteAccess-Management-Tools-FoD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-RemoteDesktop-Services-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="1499954" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="1rEQ5RNlFG3Uhc+SykWywHAH5AR6f8ss83Eajm0WyfE=" PayloadSize="247739" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-RemoteDesktop-Services-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-SenseClient-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="75168" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="/yMq48veA3clP6exUruUviSF6/KSaUK9uwcHm1f55/E=" PayloadSize="33088" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-SenseClient-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-Server-AppCompat-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="28792990" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="4Z4sy4N6i43rtmpDmx8NGIooBfm129ghPSGVgVW/d9Q=" PayloadSize="6823081" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-Server-AppCompat-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-ServerCoreFonts-NonCritical-Fonts-BitmapFonts-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="24042" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="Us2BHRkiiINwCClvjcoHAtdbBc+ECHG2foL/k70dWcI=" PayloadSize="22600" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-ServerCoreFonts-NonCritical-Fonts-BitmapFonts-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-ServerCoreFonts-NonCritical-Fonts-MinConsoleFonts-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="23962" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="+RBZib+BhiQhvIkgApvQXZXH7t9kgqeXKuTq2JsXBDQ=" PayloadSize="22670" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-ServerCoreFonts-NonCritical-Fonts-MinConsoleFonts-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-ServerCoreFonts-NonCritical-Fonts-Support-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="39028" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="jxgVUI6YX6EBEWusryaReuhru4KSJ9yMDpxPBSRW8a4=" PayloadSize="27135" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-ServerCoreFonts-NonCritical-Fonts-Support-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-ServerCoreFonts-NonCritical-Fonts-TrueType-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="23885" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="3qcm/Y5ulPht2YbETUD5pJOh1GQ2KAAimMcIaos+kAc=" PayloadSize="21924" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-ServerCoreFonts-NonCritical-Fonts-TrueType-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-ServerCoreFonts-NonCritical-Fonts-UAPFonts-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="23986" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="8bWHudHdueSmSdtZdxYPL2gY67+Z/yhkUfCHBbuvYBE=" PayloadSize="22728" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-ServerCoreFonts-NonCritical-Fonts-UAPFonts-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-ServerManager-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="10843433" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="2QTsW9mzq4sIujoSxKXSW2hIDJUNgsiL/lIyExeq2hw=" PayloadSize="1867218" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-ServerManager-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-ServerManager-Tools-FoD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="1133959" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="3TBTTWovIRFnLIiUTY3XihG6Mgz9w0AR6b6CgsNvo50=" PayloadSize="304209" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-ServerManager-Tools-FoD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-SimpleTCP-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="32849" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="Rt924ql7iL3vRFRMfFboHsBzrvUmw1S/CEHLT7Yjs4s=" PayloadSize="24417" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-SimpleTCP-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-SmbDirect-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="63251" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="KFsuk8BCvUejK6CUI3av13Z4HPvGNwUAgfvbznqj5LA=" PayloadSize="29401" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-SmbDirect-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-SnippingTool-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="36216" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="GeeCuMWGYp6VSzkDYzoRvh5zLyvk4ZphK1mATieMykw=" PayloadSize="26448" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-SnippingTool-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="130703" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="sFa7KOgh/RMDr9Xku3i5VQ20cT4yjy7hqIQsvBzEXhQ=" PayloadSize="47223" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="130686" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="Hpb/vhxzXuD0WaxwTPnj4Fc5T+EVAEBH4B57/3cmjB0=" PayloadSize="47923" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="25413" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="5AD+bwY65sqDXbwvL1zdASWWhk77kna8pk4a80SaKZw=" PayloadSize="22671" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="12082" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="QNwTdOXbVlKOPVMNyvPJWQpp9C2vIC/sRzDokDkN0TA=" PayloadSize="18584" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="1678415" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="AxwtjfoVgPPw4DF7z0iBE0DrDcQtcPpQYfspt4dh/E4=" PayloadSize="128578" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="1103082" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="N1pJZPZBWYel0m8zcsE0UKMt5B4+2BS34o3AOHnRjPM=" PayloadSize="86324" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-StorageMigrationService-Management-Tools-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="77376" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="RAFHlRx31jEiGi2VkZFzxaRm42blrI+e6jyEYEAf8V0=" PayloadSize="35579" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-StorageMigrationService-Management-Tools-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-StorageReplica-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="398472" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="squGDmgG11r7HnMOiamlP2VzqeOw88IwIkIzsv+MFSg=" PayloadSize="65897" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-StorageReplica-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-SystemInsights-Management-Tools-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="40390" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="bDqqepge89Yycn8qwbcaP16SyBSxQo9pcIxkl/wXIgs=" PayloadSize="27222" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-SystemInsights-Management-Tools-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-Telnet-Client-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="40108" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="MmO9NiRa3rc+ChGPzKFi+5h2KV//pkr83s0GmjHtfQ0=" PayloadSize="26928" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-Telnet-Client-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="374141" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="aS08JG7v7qNk+J1GiBuNkat2bzxF3znSENMZwa2sHAE=" PayloadSize="96414" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="140253" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="5L48T98hHUS262KeN9SmQ28m/kiTvlXZ37QrPB2VTtI=" PayloadSize="48885" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-TFTP-Client-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="29862" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="lQFozVEVeqQiseDvi2tNCqQG9HEzjdQyRvBA7GVxG0w=" PayloadSize="22804" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-TFTP-Client-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="73049" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="XIpdGLqgl7OSH3LRPdQB76nntwI/LyyxuLkfigQbLn8=" PayloadSize="31572" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="11875" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="J4cltzG6y1ZrfNKouWUolP0nG0WtQy9mo+GEgAQR5TY=" PayloadSize="18420" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="36527" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="mhYY2wKwD/njOtvMLtHkT1x57CaqCs93zed8CreCuV0=" PayloadSize="26268" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="23035" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="sCI8buTzebu9UKc4s5Rb22VqGGDmTxNNurlTCeK5AdA=" PayloadSize="21844" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-VolumeActivation-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="222642" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="O/GwVuV9HvI984BK2RCaOfgGb8KMUeP35KyNn/3KPFI=" PayloadSize="140437" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-VolumeActivation-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="34649" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="X65NQV92GkUPK/iLJOQUDfBMNvnkm/99dAWBPolGEi8=" PayloadSize="25970" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="23684" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="RVFxC/qYRlXMZ7ItD0vrydXzU2L8+PzUIwL7qmRgpXA=" PayloadSize="22658" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-WirelessDisplay-FOD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="35195" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="h5mxyddjXHpS+W0NxNI2N6w/C3OzuLZ2+a6lhz2SfkE=" PayloadSize="28085" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-WirelessDisplay-FOD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="54742" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="bMQUoPWhrQnszx790+WAROeMR6MPSrikEYZx4+sJrgQ=" PayloadSize="29731" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="54648" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="MHCd0nDbsdKhEWjdxDe/ieD+0m3IQWBCdeafYna7plQ=" PayloadSize="29167" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="180912" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="80gInX2Au6fQcTHGwkw/O1jKK9anAetMJWwnEp8WOJA=" PayloadSize="45987" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~wow64~da-DK~" InstalledSize="181024" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="arch" Value="wow64" />
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="JzA6PpFqIv3z6O5nRooguhnB9QRMupcSOoCsZFSH6F4=" PayloadSize="48367" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~wow64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-WSUS-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~" InstalledSize="2919568" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <ApplyToInfo>
+          <ApplyTo Type="language" Value="da-DK" />
+        </ApplyToInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="MD1gcH4OhE2wt9m1/9OPnpKbIthTGZgfSLVOCWqVDSg=" PayloadSize="356384" Path="FeaturesOnDemand\da-DK\cabsforiso\Microsoft-Windows-WSUS-Tools-FoD-Package~31bf3856ad364e35~amd64~da-DK~.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+  </Packages>
+</CompDB>

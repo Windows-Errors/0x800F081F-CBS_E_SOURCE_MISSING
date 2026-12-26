@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Additional fonts: DaunPenh, Khmer UI, MoolBoran" displayName="Khmer Supplemental Fonts" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Khmr-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="167" />
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="خطوط ‏‏لغة الخمير التكميلية" description="الخطوط الإضافية: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="bg-BG" displayName="Допълнителни шрифтове за кхмер" description="Допълнителни шрифтове: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="cs-CZ" displayName="Khmerština – dodatečná písma" description="Další písma: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="da-DK" displayName="Supplerende skrifttyper til khmer" description="Ekstra skrifttyper: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="de-DE" displayName="Zusätzliche Schriftarten für Khmer" description="Zusätzliche Schriftarten: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="el-GR" displayName="Συμπληρωματικές γραμματοσειρές για Χμερ" description="Πρόσθετες γραμματοσειρές: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="en-GB" displayName="Khmer Supplemental Fonts" description="Additional fonts: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="en-US" displayName="Khmer Supplemental Fonts" description="Additional fonts: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="es-ES" displayName="Fuentes complementarias de khmer" description="Fuentes adicionales: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="es-MX" displayName="Fuentes complementarias de khmer" description="Fuentes adicionales: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="et-EE" displayName="Lisafondid khmeeri keele jaoks" description="Lisafondid: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="fi-FI" displayName="Khmerin lisäfontit" description="Lisäfontit: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="fr-CA" displayName="Polices supplémentaires du khmer" description="Polices supplémentaires : DaunPenh, Khmer UI, MoolBoran" />
+      <string language="fr-FR" displayName="Polices supplémentaires Khmer" description="Polices supplémentaires : DaunPenh, Khmer UI, MoolBoran" />
+      <string language="he-IL" displayName="גופנים נוספים בחמרית" description="גופנים נוספים: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="hr-HR" displayName="Dodatni fontovi za kmerski" description="Dodatni fontovi: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="hu-HU" displayName="Khmer kiegészítő betűtípusok" description="További betűtípusok: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="it-IT" displayName="Tipi di carattere supplementari khmer" description="Tipi di carattere aggiuntivi: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="ja-JP" displayName="クメール語追加フォント" description="追加フォント: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="ko-KR" displayName="크메르어 추가 글꼴" description="추가 글꼴: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="lt-LT" displayName="Khmerų papildomi šriftai" description="Papildomi šriftai: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="lv-LV" displayName="Khmeru valodas papildinošie fonti" description="Papildu fonti: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="nb-NO" displayName="Khmer tilleggsskrifter" description="Tilleggsskrifter: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="nl-NL" displayName="Aanvullende lettertypen voor Khmer" description="Aanvullende lettertypen: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="pl-PL" displayName="Khmerski — czcionki dodatkowe" description="Dodatkowe czcionki: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="qps-plocm" displayName="‏‏أبع[Khmer Supplemental Fonts]לף" description="‏‏أبع[Additional fonts: DaunPenh, Khmer UI, MoolBoran]לף" />
+      <string language="qps-ploc" displayName="[MgO7x][Ќнmэŗ Šũρρľêмέñτǻł ₣ôηţŝ !!! !!]" description="[59OoT][Åðďίţĩōиąℓ ƒбñťѕ: ĎąμπΡёиĥ, Кђmеř ŲІ, Мôöļßóѓǻň !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Fontes Complementares de Khmer" description="Fontes adicionais: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="pt-PT" displayName="Tipos de Letra Suplementares para Khmer" description="Tipos de letra adicionais: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="ro-RO" displayName="Fonturi suplimentare pentru khmeră" description="Fonturi suplimentare: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="ru-RU" displayName="Дополнительные шрифты для кхмерского языка" description="Дополнительные шрифты: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="sk-SK" displayName="Doplnkové khmérske písma" description="Ďalšie písma: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="sl-SI" displayName="Dodatne pisave za kmerščino" description="Dodatne pisave: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="sr-Latn-RS" displayName="Dodatni fontovi za kmerski" description="Dodatni fontovi: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="sv-SE" displayName="Tilläggsteckensnitt för kambodjanska" description="Ytterligare teckensnitt: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="th-TH" displayName="แบบอักษรเสริมเขมร" description="แบบอักษรเพิ่มเติม: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="tr-TR" displayName="Khmer Dili Tamamlayıcı Yazı Tipleri" description="Ek yazı tipleri: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="uk-UA" displayName="Додаткові шрифти для кхмерської мови" description="Додаткові шрифти: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="zh-CN" displayName="高棉语补充字体" description="附加字体: DaunPenh, Khmer UI, MoolBoran" />
+      <string language="zh-TW" displayName="高棉文增補字型" description="其他字型: DaunPenh, Khmer UI, MoolBoran" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Fonts.Khmr" version="1.0" language="und-Khmr" />
+      </capability>
+    </declareCapability>
+    <update name="5bd7b9c5681a72c560112c1029de5e32">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Khmr-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="1110758" />
+  </package>
+</assembly>

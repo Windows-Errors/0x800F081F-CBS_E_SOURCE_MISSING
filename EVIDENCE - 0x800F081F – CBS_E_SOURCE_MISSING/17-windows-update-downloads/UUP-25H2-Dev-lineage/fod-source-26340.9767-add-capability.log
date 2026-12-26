@@ -1,0 +1,65 @@
+﻿2026-11-18 22:20:49, Info                  DISM   PID=36216 TID=51644 Scratch directory set to 'C:\Users\Owner\AppData\Local\Temp\'. - CDISMManager::put_ScratchDir
+2026-11-18 22:20:49, Info                  DISM   PID=36216 TID=51644 DismCore.dll version: 10.0.28000.1 - CDISMManager::FinalConstruct
+2026-11-18 22:20:49, Info                  DISM   Initialized Panther logging at H:\_working\WindowsUpdate\UUP-25H2-Dev-lineage\fod-source-26340.9767-add-capability.log
+2026-11-18 22:20:49, Info                  DISM   PID=36216 TID=51644 Successfully loaded the ImageSession at "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM" - CDISMManager::LoadLocalImageSession
+2026-11-18 22:20:49, Info                  DISM   Initialized Panther logging at H:\_working\WindowsUpdate\UUP-25H2-Dev-lineage\fod-source-26340.9767-add-capability.log
+2026-11-18 22:20:49, Info                  DISM   DISM Provider Store: PID=36216 TID=51644 Found and Initialized the DISM Logger. - CDISMProviderStore::Internal_InitializeLogger
+2026-11-18 22:20:49, Info                  DISM   Initialized Panther logging at H:\_working\WindowsUpdate\UUP-25H2-Dev-lineage\fod-source-26340.9767-add-capability.log
+2026-11-18 22:20:49, Info                  DISM   DISM Manager: PID=36216 TID=51644 Successfully created the local image session and provider store. - CDISMManager::CreateLocalImageSession
+2026-11-18 22:20:49, Info                  DISM   DISM.EXE: 
+2026-11-18 22:20:49, Info                  DISM   DISM.EXE: <----- Starting Dism.exe session ----->
+2026-11-18 22:20:49, Info                  DISM   DISM.EXE: 
+2026-11-18 22:20:49, Info                  DISM   DISM.EXE: Host machine information: OS Version=10.0.26340, Running architecture=amd64, Number of processors=24
+2026-11-18 22:20:49, Info                  DISM   DISM.EXE: Instance information: Parent process=C:\PowerShell-7.7.0-preview\pwsh.exe, Parent process PID=4856
+2026-11-18 22:20:49, Info                  DISM   DISM.EXE: Dism.exe version: 10.0.28000.1
+2026-11-18 22:20:49, Info                  DISM   DISM.EXE: Executing command line: "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\dism.exe" /Online /Add-Capability /CapabilityName:Windows.WorkFolders.Client~~~~ /Source:H:\_working\WindowsUpdate\FOD-source-26340.9767 /LimitAccess /NoRestart /LogPath:H:\_working\WindowsUpdate\UUP-25H2-Dev-lineage\fod-source-26340.9767-add-capability.log
+2026-11-18 22:20:49, Info                  DISM   DISM Manager: PID=36216 TID=51644 physical location path: C:\ - CDISMManager::CreateImageSession
+2026-11-18 22:20:49, Info                  DISM   DISM Manager: PID=36216 TID=51644 Event name for current DISM session is Global\{C7CFBA2C-B9E0-449A-8B69-A73812E0E939} - CDISMManager::CheckSessionAndLock
+2026-11-18 22:20:49, Info                  DISM   DISM Manager: PID=36216 TID=51644 Create session event 0x0000000000000284 for current DISM session and event name is Global\{C7CFBA2C-B9E0-449A-8B69-A73812E0E939}  - CDISMManager::CheckSessionAndLock
+2026-11-18 22:20:49, Info                  DISM   DISM Manager: PID=36216 TID=51644 Copying DISM from "C:\WINDOWS\System32\Dism" - CDISMManager::CreateImageSessionFromLocation
+2026-11-18 22:20:49, Info                  DISM   DISM Manager: PID=36216 TID=51644 No Sandbox was created, DISM running in-place. - CDISMManager::CreateImageSessionFromLocation
+2026-11-18 22:20:49, Info                  DISM   DismHostLib: PID=36216 TID=51644 Attempting to use runtime-registered DISM host per process configuration - DismCreateObjectInHostFromCLSID
+2026-11-18 22:20:49, Info                  DISM   DISM Manager: PID=36216 TID=51644 Successfully loaded the ImageSession at "C:\WINDOWS\System32\Dism" - CDISMManager::LoadRemoteImageSession
+2026-11-18 22:20:49, Info                  DISM   DISM Image Session: PID=47736 TID=19932 Instantiating the Provider Store. - CDISMImageSession::get_ProviderStore
+2026-11-18 22:20:49, Info                  DISM   DISM OS Provider: PID=47736 TID=19932 Defaulting SystemPath to C:\ - CDISMOSServiceManager::Final_OnConnect
+2026-11-18 22:20:49, Info                  DISM   DISM OS Provider: PID=47736 TID=19932 Defaulting Windows folder to C:\Windows - CDISMOSServiceManager::Final_OnConnect
+2026-11-18 22:20:49, Info                  DISM   DISM Provider Store: PID=47736 TID=19932 Attempting to initialize the logger from the Image Session. - CDISMProviderStore::Final_OnConnect
+2026-11-18 22:20:49, Info                  DISM   Initialized Panther logging at H:\_working\WindowsUpdate\UUP-25H2-Dev-lineage\fod-source-26340.9767-add-capability.log
+2026-11-18 22:20:49, Info                  DISM   DISM Provider Store: PID=47736 TID=19932 Found and Initialized the DISM Logger. - CDISMProviderStore::Internal_InitializeLogger
+2026-11-18 22:20:49, Info                  DISM   Initialized Panther logging at H:\_working\WindowsUpdate\UUP-25H2-Dev-lineage\fod-source-26340.9767-add-capability.log
+2026-11-18 22:20:49, Info                  DISM   Initialized Panther logging at H:\_working\WindowsUpdate\UUP-25H2-Dev-lineage\fod-source-26340.9767-add-capability.log
+2026-11-18 22:20:49, Info                  DISM   DISM Manager: PID=36216 TID=51644 Image session successfully loaded from location: C:\WINDOWS\System32\Dism - CDISMManager::CreateImageSession
+2026-11-18 22:20:49, Info                  DISM   DISM.EXE: Target image information: OS Version=10.0.26340.9767, Image architecture=amd64
+2026-11-18 22:20:49, Info                  DISM   DISM.EXE: Image session version: 10.0.26100.9767
+2026-11-18 22:20:49, Info                  DISM   DISM Transmog Provider: PID=47736 TID=35244 Current image session is [ONLINE] - CTransmogManager::GetMode
+2026-11-18 22:20:49, Info                  DISM   DISM Transmog Provider: PID=47736 TID=35244 Audit Mode: [No] - CTransmogManager::Initialize
+2026-11-18 22:20:49, Info                  DISM   DISM Transmog Provider: PID=47736 TID=35244 GetProductType: ProductType = [WinNT] - CTransmogManager::GetProductType
+2026-11-18 22:20:49, Info                  DISM   DISM Transmog Provider: PID=47736 TID=35244 Product Type: [WinNT] - CTransmogManager::Initialize
+2026-11-18 22:20:49, Info                  DISM   DISM Transmog Provider: PID=47736 TID=35244 Product Type ServerNT : [No] - CTransmogManager::Initialize
+2026-11-18 22:20:49, Error                 DISM   DISM WinCS Provider: PID=47736 TID=35244 WinCS provider only supports offline images. Use WinCsFlags for online scenarios. - CWinCsManager::Initialize(hr:0x80070032)
+2026-11-18 22:20:49, Warning               DISM   DISM Provider Store: PID=47736 TID=35244 Failed to call Initialize method on IDismServicingProvider Interface - CDISMProviderStore::Internal_LoadProvider(hr:0x80070032)
+2026-11-18 22:20:49, Warning               DISM   DISM Provider Store: PID=47736 TID=35244 Failed to load the provider: C:\WINDOWS\System32\Dism\WinCsProvider.dll. - CDISMProviderStore::Internal_GetProvider(hr:0x80070032)
+2026-11-18 22:20:49, Info                  DISM   DISM OS Provider: PID=47736 TID=35244 Determined System directory to be C:\Windows\System32 - CDISMOSServiceManager::get_SystemDirectory
+2026-11-18 22:20:49, Info                  CSI    00000001 Shim considered [l:124]'\??\C:\WINDOWS\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.26100.10013_none_51abd6f274a1ba89\wcp.dll' : got STATUS_SUCCESS
+2026-11-18 22:20:49, Info                  DISM   DISM Driver Manager: PID=47736 TID=35244 Further logs for driver related operations can be found in the target operating system at %WINDIR%\inf\setupapi.offline.log - CDriverManager::Initialize
+2026-11-18 22:20:49, Info                  DISM   DISM Package Manager: PID=47736 TID=35244 Finished initializing the CbsConUI Handler. - CCbsConUIHandler::Initialize
+2026-11-18 22:20:49, Info                  DISM   DISM Package Manager: PID=47736 TID=35244 CBS is being initialized for online use. More information about CBS actions can be located at: %windir%\logs\CBS\CBS.log - CDISMPackageManager::Initialize
+2026-11-18 22:20:49, Info                  DISM   DISM Package Manager: PID=47736 TID=35244 Loaded servicing stack for online use. - CDISMPackageManager::CreateCbsSession
+2026-11-18 22:20:49, Info                  CSI    00000001 Shim considered [l:124]'\??\C:\WINDOWS\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.26100.10013_none_51abd6f274a1ba89\wcp.dll' : got STATUS_SUCCESS
+2026-11-18 22:20:49, Info                  DISM   DISM Package Manager: PID=47736 TID=35244 Processing the top level command token(add-capability). - CPackageManagerCLIHandler::Private_ValidateCmdLine
+2026-11-18 22:20:49, Info                  DISM   DISM Package Manager: PID=47736 TID=35244 Attempting to route to appropriate command handler. - CPackageManagerCLIHandler::ExecuteCmdLine
+2026-11-18 22:20:49, Info                  DISM   DISM Package Manager: PID=47736 TID=35244 Routing the command... - CPackageManagerCLIHandler::ExecuteCmdLine
+2026-11-18 22:20:50, Info                  DISM   DISM Package Manager: PID=47736 TID=35244 CBS session options=0x20100! - CDISMPackageManager::Internal_Finalize
+2026-11-18 22:20:51, Info                  DISM   DISM Package Manager: PID=47736 TID=19932  Error in operation: The package sources for on demand content is missing from available local sources. (CBS HRESULT=0x800f0912) - CCbsConUIHandler::Error
+2026-11-18 22:20:52, Error                 DISM   DISM Package Manager: PID=47736 TID=35244 Failed finalizing changes. - CDISMPackageManager::Internal_Finalize(hr:0x800f0912)
+2026-11-18 22:20:52, Error                 DISM   DISM Package Manager: PID=47736 TID=35244 The package sources for on demand content is missing from available local sources; their location must be specified using the /source option to restore the feature. - GetCbsErrorMsg
+2026-11-18 22:20:52, Error                 DISM   DISM Package Manager: PID=47736 TID=35244 Failed processing package changes with session options - CDISMPackageManager::Internal_ProcessChangesWithOptions(hr:0x800f0912)
+2026-11-18 22:20:52, Error                 DISM   DISM Package Manager: PID=47736 TID=35244 Failed to install capability. - CPackageManagerCLIHandler::ProcessCmdLine_AddCapability(hr:0x800f0912)
+2026-11-18 22:20:52, Error                 DISM   DISM Package Manager: PID=47736 TID=35244 Failed while processing command add-capability. - CPackageManagerCLIHandler::ExecuteCmdLine(hr:0x800f0912)
+2026-11-18 22:20:52, Info                  DISM   DISM Package Manager: PID=47736 TID=35244 Further logs for online package and feature related operations can be found at %WINDIR%\logs\CBS\cbs.log - CPackageManagerCLIHandler::ExecuteCmdLine
+2026-11-18 22:20:52, Info                  DISM   DISM Package Manager: PID=47736 TID=19932 Finalizing CBS core. - CDISMPackageManager::Finalize
+2026-11-18 22:20:52, Info                  DISM   DISM Manager: PID=36216 TID=51644 Closing session event handle 0x0000000000000284 - CDISMManager::CleanupImageSessionEntry
+2026-11-18 22:20:52, Info                  DISM   DISM.EXE: Image session has been closed. Reboot required=no.
+2026-11-18 22:20:52, Info                  DISM   DISM.EXE: 
+2026-11-18 22:20:52, Info                  DISM   DISM.EXE: <----- Ending Dism.exe session ----->
+2026-11-18 22:20:52, Info                  DISM   DISM.EXE: 

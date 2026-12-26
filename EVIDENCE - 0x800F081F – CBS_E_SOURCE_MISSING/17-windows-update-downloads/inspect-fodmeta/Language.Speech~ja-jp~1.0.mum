@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana and speech recognition for Japanese" displayName="Japanese speech recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-ja-jp-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="310" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <parent buildCompare="GE" revisionCompare="GE">
+      <assemblyIdentity name="Microsoft-Windows-Foundation-Package" version="10.0.10500.0" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+    </parent>
+    <parent buildCompare="GE" revisionCompare="GE">
+      <assemblyIdentity name="Microsoft-Windows-ServerCore-Package" version="10.0.10500.0" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+    </parent>
+    <localizedStrings>
+      <string language="ar-SA" displayName="التعرف على الكلام باللغة اليابانية" description="Cortana والتعرف على الكلام للغة اليابانية" />
+      <string language="bg-BG" displayName="Разпознаване на говор на японски език" description="Cortana и разпознаване на говор за японски" />
+      <string language="cs-CZ" displayName="Rozpoznávání řeči pro japonštinu" description="Cortana a rozpoznávání řeči pro japonštinu" />
+      <string language="da-DK" displayName="Japansk talegenkendelse" description="Cortana og talegenkendelse til japansk" />
+      <string language="de-DE" displayName="Spracherkennung Japanisch" description="Cortana und Spracherkennung für Japanisch" />
+      <string language="el-GR" displayName="Αναγνώριση ομιλίας Ιαπωνικών" description="Cortana και αναγνώριση ομιλίας για τα Ιαπωνικά" />
+      <string language="en-GB" displayName="Japanese speech recognition" description="Cortana and speech recognition for Japanese" />
+      <string language="en-US" displayName="Japanese speech recognition" description="Cortana and speech recognition for Japanese" />
+      <string language="es-ES" displayName="Reconocimiento de voz en japonés" description="Cortana y reconocimiento de voz para japonés" />
+      <string language="es-MX" displayName="Reconocimiento de voz en japonés" description="Cortana y reconocimiento de voz para japonés" />
+      <string language="et-EE" displayName="Jaapani keele kõnetuvastus" description="Cortana ja kõnetuvastus jaapani keele jaoks" />
+      <string language="fi-FI" displayName="Japanin puheentunnistus" description="Cortana ja puheentunnistus japanille" />
+      <string language="fr-CA" displayName="Reconnaissance vocale pour le japonais" description="Cortana et reconnaissance vocale en japonais" />
+      <string language="fr-FR" displayName="Reconnaissance vocale en japonais" description="Cortana et reconnaissance vocale pour le japonais" />
+      <string language="he-IL" displayName="זיהוי דיבור עבור יפנית" description="  Cortana וזיהוי קול עבור יפנית" />
+      <string language="hr-HR" displayName="Prepoznavanje govora na japanskom" description="Cortana i prepoznavanje govora za japanski" />
+      <string language="hu-HU" displayName="Japán beszédfelismerés" description="Cortana és beszédfelismerés japán nyelven" />
+      <string language="it-IT" displayName="Riconoscimento vocale giapponese" description="Cortana e riconoscimento vocale per giapponese" />
+      <string language="ja-JP" displayName="日本語の音声認識" description="日本語の Cortana と音声認識" />
+      <string language="ko-KR" displayName="일본어 음성 인식" description="일본어 Cortana 및 음성 인식" />
+      <string language="lt-LT" displayName="Japonų kalbėjimo atpažinimas" description="„Cortana“ ir japonų kalbos atpažinimas" />
+      <string language="lv-LV" displayName="Japāņu valodas runas pazīšana" description="Cortana un runas atpazīšana japāņu valodā" />
+      <string language="nb-NO" displayName="Japansk talegjenkjenning" description="Cortana og talegjenkjenning for japansk" />
+      <string language="nl-NL" displayName="Spraakherkenning voor Japans" description="Cortana en spraakherkenning voor Japans" />
+      <string language="pl-PL" displayName="Rozpoznawanie mowy dla języka japońskiego" description="Funkcja Cortana i rozpoznawanie mowy dla języka japońskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Japanese speech recognition]לף" description="‏‏أبع[Cortana and speech recognition for Japanese]לף" />
+      <string language="qps-ploc" displayName="[qQlUn][Ĵãρąŋзѕε ѕрέєсћ ґëćøĝήįŧíθń !!! !!!]" description="[5d0OH][Ĉσřтāŋά âήď śφёеçђ řęçόğйĩŧįöи ƒσř Јáрªηēѕє !!! !!! !!! ]" />
+      <string language="pt-BR" displayName="Reconhecimento de fala em japonês" description="Cortana e reconhecimento de fala para japonês" />
+      <string language="pt-PT" displayName="Reconhecimento de voz em japonês" description="Cortana e reconhecimento de voz para Japonês" />
+      <string language="ro-RO" displayName="Recunoașterea vorbirii pentru japoneză" description="Cortana și recunoașterea vorbirii pentru japoneză" />
+      <string language="ru-RU" displayName="Распознавание речи для японского языка" description="Cortana и распознавание речи для японского языка" />
+      <string language="sk-SK" displayName="Rozpoznávanie reči – japončina" description="Cortana a rozpoznávanie reči pre japončinu" />
+      <string language="sl-SI" displayName="Prepoznavanje govora za japonščino" description="Cortana in prepoznavanje govora za japonščino" />
+      <string language="sr-Latn-RS" displayName="Prepoznavanje govora za japanski" description="Cortana i prepoznavanje govora za japanski" />
+      <string language="sv-SE" displayName="Taligenkänning för japanska" description="Cortana och taligenkänning för japanska" />
+      <string language="th-TH" displayName="การรู้จำเสียงภาษาญี่ปุ่น" description="Cortana และการรู้จำเสียงสำหรับภาษาญี่ปุ่น" />
+      <string language="tr-TR" displayName="Japonca konuşma tanıma" description="Japonca için Cortana ve konuşma tanıma" />
+      <string language="uk-UA" displayName="Розпізнавання мовлення: японська" description="Cortana і розпізнавання мовлення для японської мови" />
+      <string language="zh-CN" displayName="日语语音识别" description="日语 Cortana 和语音识别" />
+      <string language="zh-TW" displayName="日文語音辨識" description="日文 Cortana 及語音辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Speech" version="1.0" language="ja-jp" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="ja-jp" />
+      </dependency>
+    </declareCapability>
+    <update name="289a80f0e6bd6f9e6214a6ebdb9cb1ee">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-ja-jp-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="3684a6e67fdfc4b132b790a5f28de5ce">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-ja-jp-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="57942831" />
+  </package>
+</assembly>

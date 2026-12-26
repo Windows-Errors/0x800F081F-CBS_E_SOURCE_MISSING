@@ -1,0 +1,510 @@
+[11/06/2026 04:07:43] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:43] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.applicationHost/applicationPools
+[11/06/2026 04:07:43] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.applicationHost/applicationPools" command in installation path.
+[11/06/2026 04:07:43] Success!
+[11/06/2026 04:07:43] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:43] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:43] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.applicationHost/listenerAdapters
+[11/06/2026 04:07:43] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.applicationHost/listenerAdapters" command in installation path.
+[11/06/2026 04:07:43] Success!
+[11/06/2026 04:07:43] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:43] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:43] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.applicationHost/log
+[11/06/2026 04:07:43] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.applicationHost/log" command in installation path.
+[11/06/2026 04:07:43] Success!
+[11/06/2026 04:07:43] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:43] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:43] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.applicationHost/sites
+[11/06/2026 04:07:43] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.applicationHost/sites" command in installation path.
+[11/06/2026 04:07:43] Success!
+[11/06/2026 04:07:43] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:43] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:43] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.applicationHost/webLimits
+[11/06/2026 04:07:43] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.applicationHost/webLimits" command in installation path.
+[11/06/2026 04:07:43] Success!
+[11/06/2026 04:07:43] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:43] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:43] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install SharedLibraries
+[11/06/2026 04:07:43] Successfully added IIS_IUSRS ACE to DACL at %ProgramData%\Microsoft\Windows\WER\ReportQueue.
+[11/06/2026 04:07:43] < WARNING! > Installation: Migration in progress. ClientUserProfile will not be configured during migration.
+[11/06/2026 04:07:43] Created registry value HKLM\System\CurrentControlSet\Services\WAS\Parameters\GenerateKeys
+[11/06/2026 04:07:43] Install of component SharedLibraries succeeded!
+[11/06/2026 04:07:43] Success!
+[11/06/2026 04:07:43] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install ProcessModelLibraries
+[11/06/2026 04:07:44] Successfully updated IIS_IUSRS rights.
+[11/06/2026 04:07:44] Successfully created and populated IIS_IUSRS.
+[11/06/2026 04:07:44] Install of component ProcessModelLibraries succeeded!
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install ProcessModel
+[11/06/2026 04:07:44] Successfully started APPHOSTSVC.
+[11/06/2026 04:07:44] Install of component ProcessModel succeeded!
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install CoreWebEngine
+[11/06/2026 04:07:44] Install of component CoreWebEngine succeeded!
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install W3SVC
+[11/06/2026 04:07:44] < WARNING! > Installation: Migration in progress. SiteBinding will not be configured during migration.
+[11/06/2026 04:07:44] < WARNING! > SERVICE_CONTROLLER::StartNamedService W3SVC result=0x80070422
+[11/06/2026 04:07:44] Install of component W3SVC succeeded!
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/security/access
+[11/06/2026 04:07:44] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/security/access" command in installation path.
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/handlers
+[11/06/2026 04:07:44] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/handlers" command in installation path.
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/httpCompression
+[11/06/2026 04:07:44] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/httpCompression" command in installation path.
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install HTTPLogging
+[11/06/2026 04:07:44] Install of component HttpLogging succeeded!
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install HttpLoggingBinaries
+[11/06/2026 04:07:44] Install of component HttpLoggingBinaries succeeded!
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/httpLogging
+[11/06/2026 04:07:44] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/httpLogging" command in installation path.
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.applicationHost/log
+[11/06/2026 04:07:44] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.applicationHost/log" command in installation path.
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:HttpLoggingModule -image:C:\WINDOWS\System32\inetsrv\loghttp.dll -lock:true
+[11/06/2026 04:07:44] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:HttpLoggingModule -image:%windir%\System32\inetsrv\loghttp.dll -lock:true" command in installation path.
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install CachingBase
+[11/06/2026 04:07:44] Install of component CachingBase succeeded!
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install CachingBaseBinaries
+[11/06/2026 04:07:44] Install of component CachingBaseBinaries succeeded!
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:UriCacheModule -image:C:\WINDOWS\System32\inetsrv\cachuri.dll -add:false -lock:true
+[11/06/2026 04:07:44] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:UriCacheModule -image:%windir%\System32\inetsrv\cachuri.dll -add:false -lock:true" command in installation path.
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:FileCacheModule -image:C:\WINDOWS\System32\inetsrv\cachfile.dll -add:false -lock:true
+[11/06/2026 04:07:44] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:FileCacheModule -image:%windir%\System32\inetsrv\cachfile.dll -add:false -lock:true" command in installation path.
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:TokenCacheModule -image:C:\WINDOWS\System32\inetsrv\cachtokn.dll -add:false -lock:true
+[11/06/2026 04:07:44] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:TokenCacheModule -image:%windir%\System32\inetsrv\cachtokn.dll -add:false -lock:true" command in installation path.
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install Caching
+[11/06/2026 04:07:44] Install of component Caching succeeded!
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install HttpCache
+[11/06/2026 04:07:44] Install of component HttpCache succeeded!
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install HttpCacheBinaries
+[11/06/2026 04:07:44] Install of component HttpCacheBinaries succeeded!
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/caching
+[11/06/2026 04:07:44] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/caching" command in installation path.
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:HttpCacheModule -image:C:\WINDOWS\System32\inetsrv\cachhttp.dll -lock:true
+[11/06/2026 04:07:44] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:HttpCacheModule -image:%windir%\System32\inetsrv\cachhttp.dll -lock:true" command in installation path.
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install CompressionBinaries
+[11/06/2026 04:07:44] Install of component CompressionBinaries succeeded!
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/httpCompression
+[11/06/2026 04:07:44] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/httpCompression" command in installation path.
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:StaticCompressionModule -image:C:\WINDOWS\System32\inetsrv\compstat.dll -lock:true
+[11/06/2026 04:07:44] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:StaticCompressionModule -image:%windir%\System32\inetsrv\compstat.dll -lock:true" command in installation path.
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install HttpCompressionStatic
+[11/06/2026 04:07:44] Setup did not create the C:\inetpub\temp\IIS Temporary Compressed Files directory because it all ready existed
+[11/06/2026 04:07:44] < WARNING! > Installation: Migration in progress. StaticCompressionMimeTypes will not be configured during migration.
+[11/06/2026 04:07:44] Install of component HttpCompressionStatic succeeded!
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install HttpCompressionStaticBinaries
+[11/06/2026 04:07:44] Install of component HttpCompressionStaticBinaries succeeded!
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/defaultDocument
+[11/06/2026 04:07:44] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/defaultDocument" command in installation path.
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:DefaultDocumentModule -image:C:\WINDOWS\System32\inetsrv\defdoc.dll -lock:true
+[11/06/2026 04:07:44] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:DefaultDocumentModule -image:%windir%\System32\inetsrv\defdoc.dll -lock:true" command in installation path.
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install DefaultDocument
+[11/06/2026 04:07:44] < WARNING! > Installation: Migration in progress. DefaultDocumentModule will not be configured during migration.
+[11/06/2026 04:07:44] Install of component DefaultDocument succeeded!
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install DefaultDocumentBinaries
+[11/06/2026 04:07:44] Install of component DefaultDocumentBinaries succeeded!
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/directoryBrowse
+[11/06/2026 04:07:44] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/directoryBrowse" command in installation path.
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:DirectoryListingModule -image:C:\WINDOWS\System32\inetsrv\dirlist.dll -lock:true
+[11/06/2026 04:07:44] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:DirectoryListingModule -image:%windir%\System32\inetsrv\dirlist.dll -lock:true" command in installation path.
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install DirectoryBrowse
+[11/06/2026 04:07:44] < WARNING! > Installation: Migration in progress. DirectoryBrowse will not be configured during migration.
+[11/06/2026 04:07:44] Install of component DirectoryBrowse succeeded!
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install DirectoryBrowseBinaries
+[11/06/2026 04:07:44] Install of component DirectoryBrowseBinaries succeeded!
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install HttpProtocol
+[11/06/2026 04:07:44] < WARNING! > Installation: Migration in progress. HttpProtocol will not be configured during migration.
+[11/06/2026 04:07:44] Install of component HttpProtocol succeeded!
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install HttpProtocolBinaries
+[11/06/2026 04:07:44] Install of component HttpProtocolBinaries succeeded!
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/httpProtocol
+[11/06/2026 04:07:44] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/httpProtocol" command in installation path.
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:ProtocolSupportModule -image:C:\WINDOWS\System32\inetsrv\protsup.dll -lock:true
+[11/06/2026 04:07:44] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:ProtocolSupportModule -image:%windir%\System32\inetsrv\protsup.dll -lock:true" command in installation path.
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/staticContent
+[11/06/2026 04:07:44] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/staticContent" command in installation path.
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:StaticFileModule -image:C:\WINDOWS\System32\inetsrv\static.dll -lock:true
+[11/06/2026 04:07:44] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:StaticFileModule -image:%windir%\System32\inetsrv\static.dll -lock:true" command in installation path.
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install StaticContent
+[11/06/2026 04:07:44] < WARNING! > Installation: Migration in progress. StaticContent will not be configured during migration.
+[11/06/2026 04:07:44] Install of component StaticContent succeeded!
+[11/06/2026 04:07:44] Success!
+[11/06/2026 04:07:44] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:44] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:44] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install StaticContentBinaries
+[11/06/2026 04:07:45] Install of component StaticContentBinaries succeeded!
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install AnonymousAuthentication
+[11/06/2026 04:07:45] Install of component AnonymousAuthentication succeeded!
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install AnonymousAuthenticationBinaries
+[11/06/2026 04:07:45] Install of component AnonymousAuthenticationBinaries succeeded!
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/security/authentication/anonymousAuthentication
+[11/06/2026 04:07:45] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/security/authentication/anonymousAuthentication" command in installation path.
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:AnonymousAuthenticationModule -image:C:\WINDOWS\System32\inetsrv\authanon.dll -lock:true
+[11/06/2026 04:07:45] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:AnonymousAuthenticationModule -image:%windir%\System32\inetsrv\authanon.dll -lock:true" command in installation path.
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install RequestFiltering
+[11/06/2026 04:07:45] Install of component RequestFiltering succeeded!
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install RequestFilteringBinaries
+[11/06/2026 04:07:45] Install of component RequestFilteringBinaries succeeded!
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/security/requestFiltering
+[11/06/2026 04:07:45] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/security/requestFiltering" command in installation path.
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:RequestFilteringModule -image:C:\WINDOWS\System32\inetsrv\modrqflt.dll -lock:true
+[11/06/2026 04:07:45] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:RequestFilteringModule -image:%windir%\System32\inetsrv\modrqflt.dll -lock:true" command in installation path.
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install HttpErrors
+[11/06/2026 04:07:45] Install of component HttpErrors succeeded!
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install HttpErrorsBinaries
+[11/06/2026 04:07:45] Install of component HttpErrorsBinaries succeeded!
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/httpErrors
+[11/06/2026 04:07:45] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/httpErrors" command in installation path.
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:CustomErrorModule -image:C:\WINDOWS\System32\inetsrv\custerr.dll -lock:true
+[11/06/2026 04:07:45] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:CustomErrorModule -image:%windir%\System32\inetsrv\custerr.dll -lock:true" command in installation path.
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:IsapiModule -image:C:\WINDOWS\System32\inetsrv\isapi.dll -lock:true
+[11/06/2026 04:07:45] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:IsapiModule -image:%windir%\System32\inetsrv\isapi.dll -lock:true" command in installation path.
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install ISAPIExtensions
+[11/06/2026 04:07:45] < WARNING! > Installation: Migration in progress. ISAPIExtensions will not be configured during migration.
+[11/06/2026 04:07:45] Install of component ISAPIExtensions succeeded!
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install ISAPIExtensionsBinaries
+[11/06/2026 04:07:45] Install of component ISAPIExtensionsBinaries succeeded!
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install ISAPIFilter
+[11/06/2026 04:07:45] Install of component ISAPIFilter succeeded!
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install ISAPIFilterBinaries
+[11/06/2026 04:07:45] Install of component ISAPIFilterBinaries succeeded!
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:IsapiFilterModule -image:C:\WINDOWS\System32\inetsrv\filter.dll -lock:true
+[11/06/2026 04:07:45] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:IsapiFilterModule -image:%windir%\System32\inetsrv\filter.dll -lock:true" command in installation path.
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/isapiFilters
+[11/06/2026 04:07:45] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/isapiFilters" command in installation path.
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe clear config -section:system.webServer/isapiFilters
+[11/06/2026 04:07:45] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe clear config -section:system.webServer/isapiFilters" command in installation path.
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/asp
+[11/06/2026 04:07:45] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe reset config -section:system.webServer/asp" command in installation path.
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install ASP
+[11/06/2026 04:07:45] < WARNING! > Installation: Migration in progress. ASP will not be configured during migration.
+[11/06/2026 04:07:45] Install of component ASP succeeded!
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install ASPBinaries
+[11/06/2026 04:07:45] Install of component ASPBinaries succeeded!
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\SysWOW64\inetsrv\iissetup.exe" /launch_servicing C:\WINDOWS\SysWOW64\regsvr32.exe /s C:\WINDOWS\SysWOW64\inetsrv\asp.dll
+[11/06/2026 04:07:45] Launching command C:\WINDOWS\SysWOW64\regsvr32.exe, with params C:\WINDOWS\SysWOW64\regsvr32.exe /s C:\WINDOWS\SysWOW64\inetsrv\asp.dll
+[11/06/2026 04:07:45] LaunchCommand Succeeded
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch_servicing C:\WINDOWS\System32\regsvr32.exe /s C:\WINDOWS\System32\inetsrv\asp.dll
+[11/06/2026 04:07:45] Launching command C:\WINDOWS\System32\regsvr32.exe, with params C:\WINDOWS\System32\regsvr32.exe /s C:\WINDOWS\System32\inetsrv\asp.dll
+[11/06/2026 04:07:45] LaunchCommand Succeeded
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\SysWOW64\inetsrv\iissetup.exe" /launch_servicing C:\WINDOWS\SysWOW64\regsvr32.exe /s C:\WINDOWS\SysWOW64\inetsrv\asp.dll
+[11/06/2026 04:07:45] Launching command C:\WINDOWS\SysWOW64\regsvr32.exe, with params C:\WINDOWS\SysWOW64\regsvr32.exe /s C:\WINDOWS\SysWOW64\inetsrv\asp.dll
+[11/06/2026 04:07:45] LaunchCommand Succeeded
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch_servicing C:\WINDOWS\System32\regsvr32.exe /s C:\WINDOWS\System32\inetsrv\asp.dll
+[11/06/2026 04:07:45] Launching command C:\WINDOWS\System32\regsvr32.exe, with params C:\WINDOWS\System32\regsvr32.exe /s C:\WINDOWS\System32\inetsrv\asp.dll
+[11/06/2026 04:07:45] LaunchCommand Succeeded
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install ManagementConsole
+[11/06/2026 04:07:45] Install of component ManagementConsole succeeded!
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install PowerShellProvider
+[11/06/2026 04:07:45] Install of component PowerShellProvider succeeded!
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\aspnetca.exe" /install /basic 2.0.50727.0
+[11/06/2026 04:07:45] Installation success
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install NetFxEnvironment
+[11/06/2026 04:07:45] Install of component NetFxEnvironment succeeded!
+[11/06/2026 04:07:45] Success!
+[11/06/2026 04:07:45] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:45] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:45] "C:\WINDOWS\SysWOW64\inetsrv\aspnetca.exe" /install /basic 2.0.50727.0
+[11/06/2026 04:07:46] Installation success
+[11/06/2026 04:07:46] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:46] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:46] "C:\WINDOWS\System32\inetsrv\aspnetca.exe" /install /managedextensibility 2.0.50727.0
+[11/06/2026 04:07:46] Installation success
+[11/06/2026 04:07:46] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:46] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:46] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install NetFxExtensibility
+[11/06/2026 04:07:46] Install of component NetFxExtensibility succeeded!
+[11/06/2026 04:07:46] Success!
+[11/06/2026 04:07:46] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:46] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:46] "C:\WINDOWS\SysWOW64\inetsrv\aspnetca.exe" /install /managedextensibility 2.0.50727.0
+[11/06/2026 04:07:46] Installation success
+[11/06/2026 04:07:46] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:46] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:46] "C:\WINDOWS\System32\inetsrv\aspnetca.exe" /install /fullaspnet 2.0.50727.0
+[11/06/2026 04:07:46] Classic .NET AppPool App Pool already exists
+[11/06/2026 04:07:46] .NET v2.0 Classic App Pool already exists
+[11/06/2026 04:07:46] Installation success
+[11/06/2026 04:07:46] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:46] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:46] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install ASPNET
+[11/06/2026 04:07:46] Install of component ASPNET succeeded!
+[11/06/2026 04:07:46] Success!
+[11/06/2026 04:07:46] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:46] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:46] "C:\WINDOWS\SysWOW64\inetsrv\aspnetca.exe" /install /fullaspnet 2.0.50727.0
+[11/06/2026 04:07:46] Classic .NET AppPool App Pool already exists
+[11/06/2026 04:07:46] .NET v2.0 Classic App Pool already exists
+[11/06/2026 04:07:46] Installation success
+[11/06/2026 04:07:46] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:47] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:47] "C:\WINDOWS\SysWOW64\inetsrv\aspnetca.exe" /install /fullaspnet 4.0.30319.0
+[11/06/2026 04:07:47] .NET v4.5 Classic App Pool already exists
+[11/06/2026 04:07:47] Installation success
+[11/06/2026 04:07:47] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:47] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:47] "C:\WINDOWS\SysWOW64\inetsrv\aspnetca.exe" /install /managedextensibility 4.0.30319.0
+[11/06/2026 04:07:47] Installation success
+[11/06/2026 04:07:47] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:47] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:47] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install WASConfigurationAPI
+[11/06/2026 04:07:47] Install of component WASConfigurationAPI succeeded!
+[11/06/2026 04:07:47] Success!
+[11/06/2026 04:07:47] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:47] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:47] "C:\WINDOWS\System32\inetsrv\aspnetca.exe" /install /fullaspnet 4.0.30319.0
+[11/06/2026 04:07:47] .NET v4.5 Classic App Pool already exists
+[11/06/2026 04:07:47] Installation success
+[11/06/2026 04:07:47] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:47] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:47] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install ASPNET45
+[11/06/2026 04:07:47] Install of component ASPNET45 succeeded!
+[11/06/2026 04:07:47] Success!
+[11/06/2026 04:07:47] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:47] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:47] "C:\WINDOWS\System32\inetsrv\aspnetca.exe" /install_common
+[11/06/2026 04:07:47] Installation success
+[11/06/2026 04:07:47] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:47] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:47] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe unlock config -section:system.webServer/handlers
+[11/06/2026 04:07:47] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe unlock config -section:system.webServer/handlers" command in installation path.
+[11/06/2026 04:07:47] Success!
+[11/06/2026 04:07:47] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:47] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:47] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe unlock config -section:system.webServer/modules
+[11/06/2026 04:07:47] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe unlock config -section:system.webServer/modules" command in installation path.
+[11/06/2026 04:07:47] Success!
+[11/06/2026 04:07:47] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:48] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:48] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /launch C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:ConfigurationValidationModule -image:C:\WINDOWS\System32\inetsrv\validcfg.dll -lock:true
+[11/06/2026 04:07:48] Installation: Migration in progress. Ignoring "C:\WINDOWS\System32\inetsrv\appcmd.exe C:\WINDOWS\System32\inetsrv\appcmd.exe install module -name:ConfigurationValidationModule -image:%windir%\System32\inetsrv\validcfg.dll -lock:true" command in installation path.
+[11/06/2026 04:07:48] Success!
+[11/06/2026 04:07:48] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:48] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:48] "C:\WINDOWS\System32\inetsrv\aspnetca.exe" /install /managedextensibility 4.0.30319.0
+[11/06/2026 04:07:49] Installation success
+[11/06/2026 04:07:49] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:49] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:49] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /install NetFxExtensibility45
+[11/06/2026 04:07:49] Install of component NetFxExtensibility45 succeeded!
+[11/06/2026 04:07:49] Success!
+[11/06/2026 04:07:49] [ End of IIS 10.0 Component Based Setup ]
+[11/06/2026 04:07:49] [ ***** IIS 10.0 Component Based Setup ***** ]
+[11/06/2026 04:07:49] "C:\WINDOWS\System32\inetsrv\iissetup.exe" /firewall W3SVC
+[11/06/2026 04:07:49] Install firewall rules of component W3SVC succeeded!
+[11/06/2026 04:07:49] Success!
+[11/06/2026 04:07:49] [ End of IIS 10.0 Component Based Setup ]

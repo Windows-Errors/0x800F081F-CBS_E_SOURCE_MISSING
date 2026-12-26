@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana, text-to-speech, and Narrator for Indonesian (Indonesia)" displayName="Indonesian (Indonesia) text-to-speech" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-id-id-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="341" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تحويل النص إلى كلام باللغة الإندونيسية (إندونيسيا)" description="Cortana وتحويل النص إلى كلام والراوي للإندونيسية (إندونيسيا)" />
+      <string language="bg-BG" displayName="От текст към говор за индонезийски (Индонезия)" description="Cortana, от текст към говор и „Разказвач“ за индонезийски (Индонезия)" />
+      <string language="cs-CZ" displayName="Převod textu na řeč pro indonéštinu (Indonésie)" description="Cortana, převod textu na řeč a Předčítání pro indonéštinu (Indonésie)" />
+      <string language="da-DK" displayName="Indonesisk (Indonesien) tekst-til-tale" description="Cortana, tekst-til-tale og Oplæser til indonesisk (Indonesien)" />
+      <string language="de-DE" displayName="Indonesisch (Indonesien) Text-zu-Sprache" description="Cortana, Text-zu-Sprache und Sprachausgabe für Indonesisch (Indonesien)" />
+      <string language="el-GR" displayName="Ινδονησιακά (Ινδονησίας) κείμενο σε ομιλία" description="Cortana, κείμενο σε ομιλία και Αφηγητής για Ινδονησιακά (Ινδονησίας)" />
+      <string language="en-GB" displayName="Indonesian (Indonesia) text-to-speech" description="Cortana, text-to-speech and Narrator for Indonesian (Indonesia)" />
+      <string language="en-US" displayName="Indonesian (Indonesia) text-to-speech" description="Cortana, text-to-speech, and Narrator for Indonesian (Indonesia)" />
+      <string language="es-ES" displayName="Texto a voz en Indonesio (Indonesia)" description="Cortana, texto a voz y Narrador para indonesio (Indonesia)" />
+      <string language="es-MX" displayName="Texto a voz en indonesio (Indonesia)" description="Cortana, texto a voz y Narrador para indonesio (Indonesia)" />
+      <string language="et-EE" displayName="Indoneesia keele (Indoneesia) kõnesüntees" description="Cortana, kõnesüntees ja jutustaja indoneesia keele jaoks (Indoneesia)" />
+      <string language="fi-FI" displayName="Indonesian (Indonesia) teksti puheeksi" description="Cortana, teksti puheeksi ja Lukija indonesialle (Indonesia)" />
+      <string language="fr-CA" displayName="Conversion de texte par synthèse vocale en indonésien (Indonésie)" description="Cortana, conversion de texte par synthèse vocale et Narrateur en indonésien (Indonésie)" />
+      <string language="fr-FR" displayName="Conversion de texte par synthèse vocale de l’indonésien (Indonésie)" description="Cortana, conversion de texte par synthèse vocale et Narrateur pour l’indonésien (Indonésie)" />
+      <string language="he-IL" displayName="טקסט לדיבור - אינדונזית (אינדונזיה)" description="Cortana, טקסט לדיבור וקורא טקסטים עבור אינדונזית (אינדונזיה)" />
+      <string language="hr-HR" displayName="Pretvorba teksta u govor za indonezijski (Indonezija)" description="Cortana, pretvorba teksta u govor i pripovjedač za indonezijski (Indonezija)" />
+      <string language="hu-HU" displayName="Indonéz (Indonézia) szövegfelolvasás" description="Cortana, szövegfelolvasás és Narrátor (indonéziai) indonéz nyelven" />
+      <string language="it-IT" displayName="Sintesi vocale indonesiano (Indonesia)" description="Cortana, sintesi vocale e Assistente vocale per indonesiano (Indonesia)" />
+      <string language="ja-JP" displayName="インドネシア語 (インドネシア) の音声合成" description="インドネシア語 (インドネシア) の Cortana、音声合成、およびナレーター" />
+      <string language="ko-KR" displayName="인도네시아어(인도네시아) 텍스트 음성 변환" description="인도네시아어(인도네시아) Cortana, 텍스트 음성 변환 및 내레이터" />
+      <string language="lt-LT" displayName="Indoneziečių (Indonezija) tekstas į kalbą" description="„Cortana“, tekstas į kalbą ir diktorius indoneziečių kalbai (Indonezija)" />
+      <string language="lv-LV" displayName="Indonēziešu (Indonēzija) valodas teksta pārveidošana runā" description="Cortana, teksta-runas pārveidotājs un diktors indonēziešu valodai (Indonēzija)" />
+      <string language="nb-NO" displayName="Indonesisk (Indonesia) – tekst-til-tale" description="Cortana, tekst-til-tale og Skjermleser for indonesisk (Indonesia)" />
+      <string language="nl-NL" displayName="Indonesisch (Indonesië) tekst-naar-spraak" description="Cortana, tekst-naar-spraak en Verteller voor Indonesisch (Indonesië)" />
+      <string language="pl-PL" displayName="Zamiana tekstu na mowę dla języka indonezyjskiego (Indonezja)" description="Cortana, zamiana tekstu na mowę i Narrator dla języka indonezyjskiego (Indonezja)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Indonesian (Indonesia) text-to-speech]לף" description="‏‏أبع[Cortana, text-to-speech, and Narrator for Indonesian (Indonesia)]לף" />
+      <string language="qps-ploc" displayName="[LHxrn][Їлδòπ℮ŝīåŋ (İйđôñéśíā) τëхť-тø-ŝρзëĉћ !!! !!! !!]" description="[olfdk][Ċǿяţâⁿд, т℮жť-ţó-ŝρĕèćћ, άńď Ŋάѓгаτôя ƒõř Íйðöиёšíâń (Ìŋðöńзšīă) !!! !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Conversão de texto em fala em indonésio (Indonésia)" description="Cortana, conversão de texto em fala e Narrador para indonésio (Indonésia)" />
+      <string language="pt-PT" displayName="Conversão de texto em voz de indonésio (Indonésia)" description="Cortana, conversão de texto em voz e Narrador para Indonésio (Indonésia)" />
+      <string language="ro-RO" displayName="Text transformat în vorbire pentru indoneziană (Indonezia)" description="Cortana, text transformat în vorbire și Narator pentru indoneziană (Indonezia)" />
+      <string language="ru-RU" displayName="Преобразование текста в речь для индонезийского языка (Индонезия)" description="Кортана, преобразование текста в речь и экранный диктор для индонезийского языка (Индонезия)" />
+      <string language="sk-SK" displayName="Prevod textu na reč – indonézština (Indonézia)" description="Cortana, prevod textu na reč a Moderátor pre indonézštinu (Indonézia)" />
+      <string language="sl-SI" displayName="Pretvarjanje besedila v govor za indonezijščino (Indonezija)" description="Cortana, pretvarjanje besedila v govor in Pripovedovalec za indonezijščino (Indonezija)" />
+      <string language="sr-Latn-RS" displayName="Tekst u govor za indonežanski (Indonezija)" description="Cortana, tekst u govor i Narator za indonežanski (Indonezija)" />
+      <string language="sv-SE" displayName="Text till tal för indonesiska (Indonesien)" description="Cortana, text till tal och Skärmläsaren för indonesiska (Indonesien)" />
+      <string language="th-TH" displayName="การแปลงข้อความเป็นคำพูดภาษาอินโดนีเซีย (อินโดนีเซีย)" description="Cortana การแปลงข้อความเป็นคำพูด และโปรแกรมผู้บรรยายสำหรับภาษาอินโดนีเซีย (อินโดนีเซีย)" />
+      <string language="tr-TR" displayName="Endonezya dili (Endonezya) metin okuma" description="Endonezya dili (Endonezya) için Cortana, metin okuma ve Ekran Okuyucu" />
+      <string language="uk-UA" displayName="Синтез мовлення: індонезійська (Індонезія)" description="Cortana, синтез мовлення та Екранний диктор: індонезійська (Індонезія)" />
+      <string language="zh-CN" displayName="印度尼西亚语(印度尼西亚)文本到语音转换" description="印度尼西亚语(印度尼西亚) Cortana、文本到语音转换和讲述人" />
+      <string language="zh-TW" displayName="印尼文 (印尼) 文字轉換語音" description="適用於印尼文 (印尼) 的 Cortana、文字轉換語音與朗讀程式" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="id-id" />
+      </capability>
+    </declareCapability>
+    <update name="1304fe64f67b5440f2c9983daf0ca61a">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-id-id-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="0e6191f13b22fb5bd07100230d7fcfbb">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-id-id-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="8691912" />
+  </package>
+</assembly>

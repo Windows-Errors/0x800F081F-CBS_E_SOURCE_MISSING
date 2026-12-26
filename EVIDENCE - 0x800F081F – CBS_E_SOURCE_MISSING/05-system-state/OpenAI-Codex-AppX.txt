@@ -1,0 +1,26 @@
+﻿
+
+Name                   : OpenAI.Codex
+Publisher              : CN=50BDFD77-8903-4850-9FFE-6E8522F64D5B
+PublisherId            : 2p2nqsd0c76g0
+Architecture           : X64
+ResourceId             : 
+Version                : 26.1111.9664.0
+PackageFamilyName      : OpenAI.Codex_2p2nqsd0c76g0
+PackageFullName        : OpenAI.Codex_26.1111.9664.0_x64__2p2nqsd0c76g0
+InstallLocation        : C:\Program Files\WindowsApps\OpenAI.Codex_26.1111.9664.0_x64__2p2nqsd0c76g0
+IsFramework            : False
+PackageUserInformation : {S-1-5-21-136053933-1584102153-216078596-1001 [Owner]: Installed, 
+                         S-1-5-21-136053933-1584102153-216078596-500 [Administrator]: Staged}
+IsResourcePackage      : False
+IsBundle               : False
+IsDevelopmentMode      : False
+NonRemovable           : False
+Dependencies           : {}
+IsPartiallyStaged      : False
+SignatureKind          : Store
+Capabilities           : {internetClient, graphicsCaptureProgrammatic, graphicsCaptureWithoutBorder, runFullTrust...}
+Status                 : Ok
+
+
+

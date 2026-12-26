@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Bengali (India)" displayName="Bengali (India) handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-bn-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="184" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة البنغالية (الهند)" description="الكتابة باليد والقلم للغة البنغالية (الهند)" />
+      <string language="bg-BG" displayName="Ръкописен текст на бенгалски (Индия)" description="Ръкописен текст и перо за бенгалски (Индия)" />
+      <string language="cs-CZ" displayName="Bengálský (Indie) rukopis" description="Rukopis a pero pro bengálštinu (Indie)" />
+      <string language="da-DK" displayName="Bengalsk (Indien) håndskrift" description="Håndskrift og pen til bengi (Indien)" />
+      <string language="de-DE" displayName="Bengali-Handschrift (Indien)" description="Handschrift und Stift für Bengali (Indien)" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Μπενγκαλικών (Ινδίας)" description="Χειρόγραφο κείμενο και πένα για Μπενγκάλι (Ινδίας)" />
+      <string language="en-GB" displayName="Bengali (India) handwriting" description="Handwriting and pen for Bengali (India)" />
+      <string language="en-US" displayName="Bengali (India) handwriting" description="Handwriting and pen for Bengali (India)" />
+      <string language="es-ES" displayName="Escritura a mano en bengalí (India)" description="Escritura a mano y lápiz en bengalí (India)" />
+      <string language="es-MX" displayName="Escritura a mano en bengalí (India)" description="Escritura a mano y lápiz en bengalí (India)" />
+      <string language="et-EE" displayName="Käsitsikiri bengali (India) keeles" description="Käsitsikiri ja pliiats bengali (India) keele jaoks" />
+      <string language="fi-FI" displayName="Bengalin (Intia) käsinkirjoitus" description="Käsinkirjoitus ja kynä bengalille (Intia)" />
+      <string language="fr-CA" displayName="Écriture manuscrite en bengali (Inde)" description="Écriture manuscrite et stylet pour le bengali (Inde)" />
+      <string language="fr-FR" displayName="Écriture manuscrite en bengali (Inde)" description="Écriture manuscrite et stylet pour le bengali (Inde)" />
+      <string language="he-IL" displayName="כתב יד בבנגלית (הודו)" description="כתב יד ועט עבור בנגלית (הודו)" />
+      <string language="hr-HR" displayName="Bengalski rukopis (Indija)" description="Rukopis i olovka za bengalski (Indija)" />
+      <string language="hu-HU" displayName="Bengáli (India) kézírás-felismerés" description="Kézírás-felismerés és tollkezelés bengáli (India) nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale bengalese (India)" description="Scrittura manuale e penna per bengalese (India)" />
+      <string language="ja-JP" displayName="ベンガル語 (インド) の手書き" description="ベンガル語 (インド) の手書きとペン" />
+      <string language="ko-KR" displayName="벵골어(인도) 필기" description="벵골어(인도) 필기 및 펜" />
+      <string language="lt-LT" displayName="Rankraštis bengalų (Indija) kalba" description="Rankraštis ir liestukas bengalų (Indija) kalba" />
+      <string language="lv-LV" displayName="Rokraksts bengāļu (Indija) valodā" description="Rokraksts un pildspalva bengāļu valodā (Indija)" />
+      <string language="nb-NO" displayName="Bengali-håndskrift (India)" description="Håndskrift og penn for bengali (India)" />
+      <string language="nl-NL" displayName="Bengalees (India) handschrift" description="Handschrift en pen voor Bengalees (India)" />
+      <string language="pl-PL" displayName="Pismo ręczne w języku bengalskim (Indie)" description="Pismo ręczne i pióro dla języka bengalskiego (Indie)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Bengali (India) handwriting]לף" description="‏‏أبع[Handwriting and pen for Bengali (India)]לף" />
+      <string language="qps-ploc" displayName="[sGHCB][Βέňĝдĺΐ (Ίиðĭâ) ħåηďшѓîτïňğ !!! !!!]" description="[cPzuP][Нãиðẃřϊŧΐñġ åŉð φзⁿ ƒóя Ъ℮πġαļĩ (Íŋďĭå) !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Manuscrito Bengalês (Índia)" description="Manuscrito e caneta para Bengalês (Índia)" />
+      <string language="pt-PT" displayName="Escrita manual para bengali (Índia)" description="Escrita manual e caneta para bengali (Índia)" />
+      <string language="ro-RO" displayName="Scris de mână în Bengali (India)" description="Scris de mână și stilou pentru Bengali (India)" />
+      <string language="ru-RU" displayName="Рукописный ввод для бенгальского языка (Индия)" description="Рукописный и перо для бенгальского языка (Индия)" />
+      <string language="sk-SK" displayName="Písanie rukou – bengálčina (India)" description="Písanie rukou a perom pre bengálčinu (India)" />
+      <string language="sl-SI" displayName="Rokopis za bengalščino (Indija)" description="Rokopis in pero za bengalščino (Indija)" />
+      <string language="sr-Latn-RS" displayName="Bengalski (Indija) rukopis" description="Rukopis i olovka za bengalski jezik (Indija)" />
+      <string language="sv-SE" displayName="Handskrift för bengali (Indien)" description="Handskrift och penna för bengali (Indien)" />
+      <string language="th-TH" displayName="ลายมือภาษาเบงกาลี (อินเดีย)" description="ลายมือและปากกาสําหรับภาษาเบงกาลี (อินเดีย)" />
+      <string language="tr-TR" displayName="Bengalce (Hindistan) el yazısı" description="Bengalce (Hindistan) için el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: бенгалі (Індія)" description="Рукописний текст і перо: бенгалі (Індія)" />
+      <string language="zh-CN" displayName="孟加拉语(印度)手写" description="孟加拉语(印度)手写和触笔" />
+      <string language="zh-TW" displayName="孟加拉文 (印度) 手寫" description="適用於孟加拉文 (印度) 的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="bn-in" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="bn-in" />
+      </dependency>
+    </declareCapability>
+    <update name="4c66a911e4f16c6155f8aba322ef0277">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-bn-in-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="3827d0db03bfdadca72fa7891660c4a6">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-bn-in-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="5502725" />
+  </package>
+</assembly>

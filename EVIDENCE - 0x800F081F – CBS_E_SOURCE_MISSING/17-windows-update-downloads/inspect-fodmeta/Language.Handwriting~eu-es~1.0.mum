@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting [Beta] and pen for Basque" displayName="Basque handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-eu-es-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="199" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة الباسكية" description="الكتابة باليد [بيتا] والقلم للغة الباسكية" />
+      <string language="bg-BG" displayName="Ръкописен текст на баски" description="Ръкописен текст [бета-версия] и писалка за баски" />
+      <string language="cs-CZ" displayName="Rukopis v baskičtině" description="Funkce pro rukopis [Beta] a pero pro baskičtinu" />
+      <string language="da-DK" displayName="Baskisk håndskrift" description="Håndskrift [beta] og pen til baskisk" />
+      <string language="de-DE" displayName="Handschrift Baskisch" description="Handschrift [Beta] und Stift für Baskisch" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Βασκικών" description="Χειρόγραφο κείμενο [Beta] και πένα για Βασκικά" />
+      <string language="en-GB" displayName="Basque handwriting" description="Handwriting [Beta] and pen for Basque" />
+      <string language="en-US" displayName="Basque handwriting" description="Handwriting [Beta] and pen for Basque" />
+      <string language="es-ES" displayName="Escritura a mano en euskera" description="Escritura a mano [beta] y lápiz para euskera" />
+      <string language="es-MX" displayName="Escritura manual en euskera" description="Escritura manual [beta] y lápiz para euskera" />
+      <string language="et-EE" displayName="Käsitsikiri baski keeles" description="Käsitsikiri [beetaversioon] ja pliiats baski keele jaoks" />
+      <string language="fi-FI" displayName="Baskin käsinkirjoitus" description="Käsinkirjoitus [beetaversio] ja kynä baskille" />
+      <string language="fr-CA" displayName="Écriture manuscrite en basque" description="Écriture manuscrite [bêta] et stylet en basque" />
+      <string language="fr-FR" displayName="Écriture manuscrite Basque" description="Écriture manuscrite [Bêta] et stylet pour Basque" />
+      <string language="he-IL" displayName="כתב יד עבור בסקית" description="כתב יד [ביתא] ועט עבור בסקית" />
+      <string language="hr-HR" displayName="Rukopis za baskijski" description="Rukopis [beta-verzija] i olovka za baskijski" />
+      <string language="hu-HU" displayName="Baszk kézírás-felismerés" description="Kézírás-felismerés [bétaverzió] és tollkezelés baszk nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale basco" description="Scrittura manuale [Beta] e penna per basco" />
+      <string language="ja-JP" displayName="バスク語手書き入力" description="バスク語の手書き入力 [ベータ版] とペン" />
+      <string language="ko-KR" displayName="바스크어 필기" description="바스크어 필기 [베타] 및 펜" />
+      <string language="lt-LT" displayName="Baskų rankraštis" description="Baskų rankraštis [beta versija] ir liestukas" />
+      <string language="lv-LV" displayName="Basku valodas rokraksts" description="Rokraksts [Beta] un pildspalva basku valodai" />
+      <string language="nb-NO" displayName="Baskisk håndskrift" description="Håndskrift [Beta] og penn for baskisk" />
+      <string language="nl-NL" displayName="Handgeschreven tekst in het Baskisch" description="Handgeschreven tekst [Bèta] en pen voor het Baskisch" />
+      <string language="pl-PL" displayName="Pismo ręczne dla języka baskijskiego" description="Pismo ręczne [Beta] i pióro dla języka baskijskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Basque handwriting]לף" description="‏‏أبع[Handwriting [Beta] and pen for Basque]לף" />
+      <string language="qps-ploc" displayName="[2pnAG][Бáśqμέ ħăηðωґíŧϊńğ !!! ]" description="[raiMG][Ηªŋðшŕįŧїπĝ [Ъėţá] αпδ φёń ƒόѓ Бāşqüє !!! !!! !!]" />
+      <string language="pt-BR" displayName="Manuscrito em basco" description="Manuscrito [beta] e caneta para basco" />
+      <string language="pt-PT" displayName="Escrita manual em basco" description="Escrita manual [Beta] e com caneta para basco" />
+      <string language="ro-RO" displayName="Scriere de mână pentru bască" description="Scriere de mână [Beta] și stilou pentru bască" />
+      <string language="ru-RU" displayName="Рукописный ввод на баскском языке" description="Рукописный ввод (бета-версия) и ввод с помощью пера на баскском языке" />
+      <string language="sk-SK" displayName="Písanie rukou pre baskičtinu" description="Písanie rukou [Beta] a perom pre baskičtinu" />
+      <string language="sl-SI" displayName="Rokopis za baskovščino" description="Rokopis [beta] in pero za baskovščino" />
+      <string language="sr-Latn-RS" displayName="Rukopis za baskijski" description="Rukopis [Beta] i olovka za baskijski" />
+      <string language="sv-SE" displayName="Handskrift för baskiska" description="Handskrift [Beta] och penna för baskiska" />
+      <string language="th-TH" displayName="ลายมือบาสก์" description="ลายมือ [เบต้า] และปากกาสำหรับบาสก์" />
+      <string language="tr-TR" displayName="Bask dili el yazısı" description="Bask dili için el yazısı [Beta] ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: баскська" description="Рукописний текст (бета-версія) і перо: баскська" />
+      <string language="zh-CN" displayName="巴斯克语手写" description="巴斯克语的手写 [Beta] 和笔" />
+      <string language="zh-TW" displayName="巴斯克文手寫" description="適用於巴斯克文的手寫 [搶鮮版 (Beta)] 與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="eu-es" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="eu-es" />
+      </dependency>
+    </declareCapability>
+    <update name="86723326ce09895ac393d8560b533ddf">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-eu-es-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="1a00797d3d3f74ef7c4325cd6decef62">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-eu-es-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="5968495" />
+  </package>
+</assembly>

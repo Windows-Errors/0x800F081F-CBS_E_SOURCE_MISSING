@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Norwegian (Nynorsk)" displayName="Norwegian (Nynorsk) handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-nn-no-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="227" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة اليدوية باللغة النرويجية (Nynorsk)" description="الكتابة باليد والقلم للغة النرويجية (Nynorsk)" />
+      <string language="bg-BG" displayName="Норвежки ръкопис (Nynorsk)" description="Ръкопис и перо за норвежки (Nynorsk)" />
+      <string language="cs-CZ" displayName="Rukopis pro norštinu (Nynorsk)" description="Rukopis a pero pro norštinu (Nynorsk)" />
+      <string language="da-DK" displayName="Norsk (nynorsk) håndskrift" description="Håndskrift og pen til norsk (nynorsk)" />
+      <string language="de-DE" displayName="Handschrift Norwegisch (Nynorsk)" description="Handschrift und Stift Norwegisch (Nynorsk)" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο για Νορβηγικά (Nynorsk)" description="Χειρόγραφο κείμενο και πένα για Νορβηγικά (Nynorsk)" />
+      <string language="en-GB" displayName="Norwegian (Nynorsk) handwriting" description="Handwriting and pen for Norwegian (Nynorsk)" />
+      <string language="en-US" displayName="Norwegian (Nynorsk) handwriting" description="Handwriting and pen for Norwegian (Nynorsk)" />
+      <string language="es-ES" displayName="Escritura a mano de noruego (Nynorsk)" description="Lápiz y escritura a mano de noruego (Nynorsk)" />
+      <string language="es-MX" displayName="Escritura manual para noruego (Nynorsk)" description="Escritura manual y lápiz para noruego (Nynorsk)" />
+      <string language="et-EE" displayName="Käsitsikiri norra (nynorsk) keele jaoks" description="Käsitsikiri ja pliiats norra (nynorsk) keele jaoks" />
+      <string language="fi-FI" displayName="Norjan (nynorsk) käsinkirjoitus" description="Norjan (nynorsk) käsinkirjoitus ja kynä" />
+      <string language="fr-CA" displayName="Écriture manuscrite norvégienne (nynorsk)" description="Écriture manuscrite et stylet pour norvégien (nynorsk)" />
+      <string language="fr-FR" displayName="Écriture manuscrite norvégienne (Nynorsk)" description="Écriture manuscrite et stylet pour le norvégien (Nynorsk)" />
+      <string language="he-IL" displayName="כתב יד בנורווגית (Nynorsk)" description="כתב יד ועט עבור נורווגית (Nynorsk)" />
+      <string language="hr-HR" displayName="Norveški (Nynorsk) rukopis" description="Rukopis i olovka za norveški (Nynorsk)" />
+      <string language="hu-HU" displayName="Norvég (nynorsk) kézírás-felismerés" description="Kézírás-felismerés és tollkezelés norvég (nynorsk) nyelven" />
+      <string language="it-IT" displayName="Riconoscimento grafia norvegese (Nynorsk)" description="Riconoscimento grafia e penna per il norvegese (Nynorsk)" />
+      <string language="ja-JP" displayName="ノルウェー語 (ニーノシュク) 手書き入力" description="ノルウェー語 (ニーノシュク) の手書き入力とペン" />
+      <string language="ko-KR" displayName="노르웨이어(니노르스크) 필기" description="노르웨이어(니노르스크) 필기 및 펜" />
+      <string language="lt-LT" displayName="Norvegų (Nynorsk) rankraštis" description="Norvegų (Nynorsk) rankraštis ir liestukas" />
+      <string language="lv-LV" displayName="Norvēģu (jaunnorvēģu) valodas rokraksts" description="Rokraksts un pildspalva norvēģu (jaunnorvēģu) valodai" />
+      <string language="nb-NO" displayName="Norsk (nynorsk) håndskrift" description="Håndskrift og penn for norsk (nynorsk)" />
+      <string language="nl-NL" displayName="Noors (Nynorsk) handschrift" description="Handgeschreven tekst en pen voor Noors (Nynorsk)" />
+      <string language="pl-PL" displayName="Pismo ręczne dla języka norweskiego (Nynorsk)" description="Pismo ręczne i pióro dla języka norweskiego (Nynorsk)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Norwegian (Nynorsk) handwriting]לף" description="‏‏أبع[Handwriting and pen for Norwegian (Nynorsk)]לף" />
+      <string language="qps-ploc" displayName="[7BAwp][∏σѓẁêģìāņ (∏улθŗšķ) ђаπδшгĭťîπġ !!! !!! ]" description="[Q6V9f][Нåлδωѓíŧίйğ ąпð рėň ƒбя Ńσѓẁεġϊάл (Ņŷηόŗśķ) !!! !!! !!! ]" />
+      <string language="pt-BR" displayName="Manuscrito de norueguês (Nynorsk)" description="Manuscrito e caneta para norueguês (Nynorsk)" />
+      <string language="pt-PT" displayName="Escrita manual em norueguês (nynorsk)" description="Escrita manual e em caneta em norueguês (nynorsk)" />
+      <string language="ro-RO" displayName="Scriere de mână pentru norvegiană (Nynorsk)" description="Scriere de mână și stilou pentru norvegiană (Nynorsk)" />
+      <string language="ru-RU" displayName="Рукописный ввод на норвежском языке (нюнорск)" description="Рукописный ввод и ввод с помощью пера на норвежском языке (нюнорск)" />
+      <string language="sk-SK" displayName="Písanie rukou v nórčine (Nynorsk)" description="Písanie rukou a perom v nórčine (Nynorsk)" />
+      <string language="sl-SI" displayName="Rokopis za norveščino (ninorsk)" description="Rokopis in pero za norveščino (ninorsk)" />
+      <string language="sr-Latn-RS" displayName="Norveški (ninorsk): rukopis" description="Pisanje rukom i olovka za norveški (ninorsk)" />
+      <string language="sv-SE" displayName="Handskrift för norska (nynorsk)" description="Handskrift och penna för norska (nynorsk)" />
+      <string language="th-TH" displayName="ลายมือภาษานอร์เวย์ (Nynorsk)" description="ลายมือและปากกาสำหรับภาษานอร์เวย์ (Nynorsk)" />
+      <string language="tr-TR" displayName="Norveççe (Nynorsk) el yazısı" description="Norveççe (Nynorsk) için el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописне введення норвезькою мовою (нюношк)" description="Рукописне введення і перо: норвезька (нюношк)" />
+      <string language="zh-CN" displayName="挪威语(尼诺斯克语)手写体" description="挪威语(尼诺斯克语)手写体和手写笔" />
+      <string language="zh-TW" displayName="挪威文 (耐諾斯克) 手寫" description="適用於挪威文 (耐諾斯克) 的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="nn-no" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="nn-no" />
+      </dependency>
+    </declareCapability>
+    <update name="fc5dfe16bbe5b01bc992f6427b1dd472">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-nn-no-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="aad1a0c76028483f8e8914b150272500">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-nn-no-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="7561585" />
+  </package>
+</assembly>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting [Beta] and pen for Wolof" displayName="Wolof handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-wo-sn-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="257" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="كتابة اللغة الولوفية بخط اليد" description="الكتابة بخط اليد [Beta] والقلم للغة الولوفية" />
+      <string language="bg-BG" displayName="Ръкописен текст на волоф" description="Ръкописен текст [бета-версия] и въвеждане с перо за волоф" />
+      <string language="cs-CZ" displayName="Rukopis pro volofštinu" description="Funkce pro rukopis [Beta] a pero pro volofštinu" />
+      <string language="da-DK" displayName="Wolof håndskrift" description="Håndskrift [beta] og pen til wolof" />
+      <string language="de-DE" displayName="Handschrift Wolof" description="Handschrift [Beta] und Stift für Wolof" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Γουόλοφ" description="Χειρόγραφο κείμενο [Beta] και πένα για Γουόλοφ" />
+      <string language="en-GB" displayName="Wolof handwriting" description="Handwriting [Beta] and pen for Wolof" />
+      <string language="en-US" displayName="Wolof handwriting" description="Handwriting [Beta] and pen for Wolof" />
+      <string language="es-ES" displayName="Escritura a mano en wolof" description="Escritura a mano [beta] y lápiz para wolof" />
+      <string language="es-MX" displayName="Escritura manual en wolof" description="Escritura manual [beta] y lápiz para wolof" />
+      <string language="et-EE" displayName="Volofi keele käsitsikiri" description="Käsitsikiri [beetaversioon] ja pliiats volofi keele jaoks" />
+      <string language="fi-FI" displayName="Wolofin käsinkirjoitus" description="Wolofin käsinkirjoitus [Beta] ja kynä" />
+      <string language="fr-CA" displayName="Écriture manuscrite en wolof" description="Écriture manuscrite [bêta] et au stylet pour le wolof" />
+      <string language="fr-FR" displayName="Écriture manuscrite en wolof" description="Écriture manuscrite [bêta] et au stylet pour le wolof" />
+      <string language="he-IL" displayName="כתב יד בוולוף" description="כתב יד [ביתא] ועט עבור וולוף" />
+      <string language="hr-HR" displayName="Rukopis za volof" description="Rukopis [Beta] i olovka za volof" />
+      <string language="hu-HU" displayName="Wolof kézírás-felismerés" description="Kézírás-felismerés [bétaverzió] és tollkezelés volof nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale wolof" description="Scrittura manuale [Beta] e penna per wolof" />
+      <string language="ja-JP" displayName="ウォロフ語手書き入力" description="ウォロフ語の手書き入力 [ベータ] とペン" />
+      <string language="ko-KR" displayName="월라프어 필기" description="월라프어 필기 [베타] 및 펜" />
+      <string language="lt-LT" displayName="Volofų kalbos rankraštis" description="Rankraštis [Beta] ir rašiklis volofų kalba" />
+      <string language="lv-LV" displayName="Rakstīšana ar roku volofu valodā" description="Rakstīšana ar roku [Beta] un pildspalvu volofu valodā" />
+      <string language="nb-NO" displayName="Wolof håndskrift" description="Håndskrift [beta] og penn for wolof" />
+      <string language="nl-NL" displayName="Handgeschreven tekst in het Wolof" description="Handgeschreven tekst [bèta] en pen voor het Wolof" />
+      <string language="pl-PL" displayName="Pismo ręczne dla języka wolof" description="Pismo ręczne [Beta] i pióro dla języka wolof" />
+      <string language="qps-plocm" displayName="‏‏أبع[Wolof handwriting]לף" description="‏‏أبع[Handwriting [Beta] and pen for Wolof]לף" />
+      <string language="qps-ploc" displayName="[Upj6S][Ẃŏļòƒ ĥàлδẅŗîŧΐńĝ !!! ]" description="[dT7xe][Ĥåńďщŕíтϊиġ [ßëŧâ] āŉď ρëή ƒòґ Щοľŏƒ !!! !!! !!]" />
+      <string language="pt-BR" displayName="Manuscrito em uólofe" description="Manuscrito [beta] e caneta para uólofe" />
+      <string language="pt-PT" displayName="Escrita manual em wolof" description="Escrita manual [Beta] e com caneta para wolof" />
+      <string language="ro-RO" displayName="Scriere de mână pentru wolof" description="Scriere de mână [Beta] și stilou pentru wolof" />
+      <string language="ru-RU" displayName="Рукописный ввод: волоф" description="Рукописный ввод (бета-версия) и ввод с помощью пера на языке волоф" />
+      <string language="sk-SK" displayName="Písanie rukou vo wolof" description="Písanie rukou [Beta] a perom pre wolof" />
+      <string language="sl-SI" displayName="Rokopis v volofu" description="Rokopis [beta] in pero za volof" />
+      <string language="sr-Latn-RS" displayName="Rukopis za volof" description="Rukopis [Beta] i olovka za volof" />
+      <string language="sv-SE" displayName="Handskrift för wolof" description="Handskrift [Beta] och penna för wolof" />
+      <string language="th-TH" displayName="ลายมือภาษาโวลอฟ" description="ลายมือ [รุ่นเบต้า] และปากกาสำหรับภาษาโวลอฟ" />
+      <string language="tr-TR" displayName="Volof dili el yazısı" description="Volof dili için el yazısı [Beta] ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: волоф" description="Рукописний текст та перо [Beta]: волоф" />
+      <string language="zh-CN" displayName="沃洛夫语手写" description="沃洛夫语手写 [Beta] 和手写笔" />
+      <string language="zh-TW" displayName="沃洛夫文手寫" description="適用於沃洛夫文的手寫 [搶鮮版] [Beta] 與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="wo-sn" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="wo-sn" />
+      </dependency>
+    </declareCapability>
+    <update name="86226caa268c0323777d76123af274f0">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-wo-sn-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="36293cc8a38db1da3923e59a80e9e7ec">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-wo-sn-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="5572540" />
+  </package>
+</assembly>

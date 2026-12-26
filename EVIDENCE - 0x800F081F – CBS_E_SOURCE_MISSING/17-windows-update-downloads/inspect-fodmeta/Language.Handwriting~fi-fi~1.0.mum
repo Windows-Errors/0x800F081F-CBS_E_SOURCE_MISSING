@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Finnish" displayName="Finnish handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-fi-fi-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="200" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة الفنلندية" description="الكتابة باليد والقلم للغة الفنلندية" />
+      <string language="bg-BG" displayName="Ръкопис на фински език" description="Ръкопис и перо за фински език" />
+      <string language="cs-CZ" displayName="Rukopis pro finštinu" description="Rukopis a pero pro finštinu" />
+      <string language="da-DK" displayName="Finsk håndskrift" description="Håndskrift og pen til finsk" />
+      <string language="de-DE" displayName="Handschrift Finnisch" description="Handschrift und Stift für Finnisch" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Φινλανδικών" description="Χειρόγραφο κείμενο και πένα για Φινλανδικά" />
+      <string language="en-GB" displayName="Finnish handwriting" description="Handwriting and pen for Finnish" />
+      <string language="en-US" displayName="Finnish handwriting" description="Handwriting and pen for Finnish" />
+      <string language="es-ES" displayName="Escritura a mano en finés" description="Escritura a mano y a lápiz en finés" />
+      <string language="es-MX" displayName="Escritura manual en finlandés" description="Escritura manual y lápiz para finlandés" />
+      <string language="et-EE" displayName="Käsitsikiri soome keeles" description="Käsitsikiri ja pliiats soome keele jaoks" />
+      <string language="fi-FI" displayName="Suomen käsinkirjoitus" description="Käsinkirjoitus ja kynä suomelle" />
+      <string language="fr-CA" displayName="Écriture manuscrite pour le finnois" description="Écriture manuscrite et stylet pour le finnois" />
+      <string language="fr-FR" displayName="Écriture manuscrite en finnois" description="Écriture manuscrite et stylet pour le finnois" />
+      <string language="he-IL" displayName="כתב יד עבור פינית" description="כתב יד ועט עבור פינית" />
+      <string language="hr-HR" displayName="Finski rukopis" description="Rukopis i olovka za finski" />
+      <string language="hu-HU" displayName="Finn kézírás-felismerés" description="Kézírás-felismerés és tollkezelés finn nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale finlandese" description="Scrittura manuale e penna per finlandese" />
+      <string language="ja-JP" displayName="フィンランド語の手書き" description="フィンランド語の手書きとペン" />
+      <string language="ko-KR" displayName="핀란드어 필기" description="핀란드어 필기 및 펜" />
+      <string language="lt-LT" displayName="Suomių rankraštis" description="Suomių rankraštis ir liestukas" />
+      <string language="lv-LV" displayName="Somu valodas rokraksts" description="Rokraksts un pildspalva somu valodai" />
+      <string language="nb-NO" displayName="Finsk håndskrift" description="Håndskrift og penn for finsk" />
+      <string language="nl-NL" displayName="Handgeschreven tekst in het Fins" description="Handgeschreven tekst en pen voor Fins" />
+      <string language="pl-PL" displayName="Pismo ręczne dla języka fińskiego" description="Pismo ręczne i pióro dla języka fińskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Finnish handwriting]לף" description="‏‏أبع[Handwriting and pen for Finnish]לף" />
+      <string language="qps-ploc" displayName="[BNNtY][₣íŋñìşĥ ђâńďώяιτĭńĝ !!! !]" description="[tbBbw][Нąήδщѓįťїйĝ ǻňď рėň ƒőѓ ₣ιŋŋίśћ !!! !!! ]" />
+      <string language="pt-BR" displayName="Manuscrito Finlandês" description="Manuscrito e caneta para Finlandês" />
+      <string language="pt-PT" displayName="Escrita manual em finlandês" description="Escrita manual e caneta para finlandês" />
+      <string language="ro-RO" displayName="Scriere de mână pentru finlandeză" description="Scriere de mână și stilou pentru finlandeză" />
+      <string language="ru-RU" displayName="Рукописный ввод для финского языка" description="Рукописный ввод и перо для финского языка" />
+      <string language="sk-SK" displayName="Písanie rukou – fínčina" description="Písanie rukou a perom pre fínčinu" />
+      <string language="sl-SI" displayName="Rokopis za finščino" description="Rokopis in pero za finščino" />
+      <string language="sr-Latn-RS" displayName="Pisanje rukom za finski" description="Pisanje rukom i olovka za finski" />
+      <string language="sv-SE" displayName="Handskrift för finska" description="Handskrift och penna för finska" />
+      <string language="th-TH" displayName="ลายมือภาษาฟินแลนด์" description="ลายมือและปากกาสำหรับฟินแลนด์" />
+      <string language="tr-TR" displayName="Fince el yazısı" description="Fince el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: фінська" description="Рукописний текст і перо: фінська" />
+      <string language="zh-CN" displayName="芬兰语手写" description="芬兰语的手写和笔" />
+      <string language="zh-TW" displayName="芬蘭文手寫" description="適用於芬蘭文的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="fi-fi" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="fi-fi" />
+      </dependency>
+    </declareCapability>
+    <update name="54c6e2a84029ba10e6e4622909d24eef">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-fi-fi-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="21bf940729ceb27376065f97ad28e6a4">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-fi-fi-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="6379476" />
+  </package>
+</assembly>

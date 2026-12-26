@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10.0.26100.1746.ge_release_flt_upr.260723-0253 | MSFT BUFFET DATABASE</title>
+    <meta name="description" content="Build: 10.0.26100.1746.ge_release_flt_upr.260723-0253; Source type: Public release; Build time: 2026-07-23 02:53:00">
+    
+    <!-- Переключение темы без задержки / "мигания" при загрузке -->
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme) {
+                document.documentElement.setAttribute('data-theme', savedTheme);
+            } else {
+                const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+                document.documentElement.setAttribute('data-theme', prefersLight ? 'light' : 'dark');
+            }
+        })();
+    </script>
+    
+    <!-- Open Graph & Twitter Card -->
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="10.0.26100.1746.ge_release_flt_upr.260723-0253 | MSFT BUFFET DATABASE">
+    <meta property="og:description" content="Build: 10.0.26100.1746.ge_release_flt_upr.260723-0253; Source type: Public release; Build time: 2026-07-23 02:53:00">
+    <meta property="og:url" content="https://msbuilds.rg-adguard.net/BuildInfo/145cac7d-fd4c-460a-b69e-41c40ce96a76">
+    <meta property="og:type" content="website">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="10.0.26100.1746.ge_release_flt_upr.260723-0253 | MSFT BUFFET DATABASE">
+    <meta name="twitter:description" content="Build: 10.0.26100.1746.ge_release_flt_upr.260723-0253; Source type: Public release; Build time: 2026-07-23 02:53:00">
+    <meta name="twitter:site" content="@msbuilds">
+
+            <meta property="og:image" content="https://msbuilds.rg-adguard.net/poster/145cac7d-fd4c-460a-b69e-41c40ce96a76">
+        <meta property="og:image:secure_url" content="https://msbuilds.rg-adguard.net/poster/145cac7d-fd4c-460a-b69e-41c40ce96a76">
+        <meta name="twitter:image" content="https://msbuilds.rg-adguard.net/poster/145cac7d-fd4c-460a-b69e-41c40ce96a76">
+    
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    
+    <link rel="stylesheet" href="../css/all.css" crossorigin="anonymous">
+    
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
+
+    <!-- Google AdSense & Analytics -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7426844697713322" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4NV8S8MYD2"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-4NV8S8MYD2');
+    </script>
+
+    <style>
+        /* Переменные Тёмной темы (по умолчанию) */
+        :root, html[data-theme="dark"] {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --card-hover: #334155;
+            --header-bg: rgba(30, 41, 59, 0.85);
+            --border-color: #334155;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --accent-color: #38bdf8;
+            --accent-hover: #0284c7;
+            --font-main: 'Inter', system-ui, -apple-system, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+            --radius: 8px;
+            --transition: all 0.2s ease-in-out;
+            --shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+            --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Мягкая (приглушенная) Светлая тема */
+        html[data-theme="light"] {
+            --bg-color: #e2e8f0;            /* Приглушённый серо-голубой фон */
+            --card-bg: #f8fafc;            /* Мягкие светло-серые карточки */
+            --card-hover: #ffffff;          /* Белый акцент при наведении */
+            --header-bg: rgba(248, 250, 252, 0.9);
+            --border-color: #cbd5e1;        /* Спокойный цвет рамок */
+            --text-primary: #1e293b;        /* Тёмно-серый шрифт для комфортного чтения */
+            --text-secondary: #64748b;      /* Читаемый второстепенный текст */
+            --accent-color: #0284c7;        /* Насыщенный синий акцент */
+            --accent-hover: #0369a1;
+            --shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+            --card-shadow: 0 2px 5px rgba(15, 23, 42, 0.05);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-main);
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.5;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            -webkit-font-smoothing: antialiased;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        /* Header Styles */
+        .site-header {
+            background-color: var(--header-bg);
+            backdrop-filter: blur(12px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+
+        .header-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0.85rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .brand-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            transition: var(--transition);
+        }
+
+        .brand-title:hover {
+            opacity: 0.9;
+        }
+
+        .brand-title i {
+            color: var(--accent-color);
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 1.25rem;
+            flex-grow: 1;
+            justify-content: flex-end;
+            flex-wrap: wrap;
+        }
+
+        /* Search Box & Dropdown */
+        .search-box {
+            position: relative;
+            max-width: 320px;
+            width: 100%;
+        }
+
+        .search-box input.who {
+            width: 100%;
+            padding: 0.55rem 1rem 0.55rem 2.4rem;
+            background-color: var(--bg-color);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            color: var(--text-primary);
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+
+        .search-box input.who:focus {
+            outline: none;
+            border-color: var(--accent-color);
+            box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+        }
+
+        .search-box::before {
+            content: "\f002";
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            position: absolute;
+            left: 0.85rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            pointer-events: none;
+        }
+
+        ul.search_result {
+            position: absolute;
+            top: calc(100% + 0.5rem);
+            right: 0;
+            width: 100%;
+            z-index: 1000;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            list-style: none;
+            overflow: hidden;
+        }
+
+        ul.search_result li a {
+            display: block;
+            padding: 0.6rem 1rem;
+            color: var(--text-primary);
+            text-decoration: none;
+            font-size: 0.875rem;
+            border-bottom: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+
+        ul.search_result li:last-child a {
+            border-bottom: none;
+        }
+
+        ul.search_result li a:hover {
+            background-color: var(--card-hover);
+            color: var(--accent-color);
+        }
+
+        /* Navigation */
+        .nav-menu ul {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            list-style: none;
+        }
+
+        .nav-menu a, .theme-toggle-btn {
+            color: var(--text-secondary);
+            text-decoration: none;
+            padding: 0.5rem 0.85rem;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: none;
+            border: none;
+            cursor: pointer;
+        }
+
+        .nav-menu a:hover, .theme-toggle-btn:hover {
+            color: var(--text-primary);
+            background-color: var(--card-hover);
+        }
+
+        /* Выпадающий блок сортировки */
+        #sort_open {
+            position: absolute;
+            top: calc(100% + 0.5rem);
+            left: 50%;
+            transform: translateX(-50%);
+            width: calc(100% - 3rem);
+            max-width: 1400px;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            padding: 1.5rem;
+            box-shadow: var(--shadow);
+            z-index: 1000;
+            backdrop-filter: blur(12px);
+        }
+
+        #sort_open:empty {
+            display: none !important;
+        }
+
+        #sort_open form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        #sort_open .row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.25rem;
+        }
+
+        #sort_open .col-4 {
+            width: 100%;
+        }
+
+        #sort_open .block {
+            background-color: var(--bg-color);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            box-shadow: none;
+        }
+
+        #sort_open .block-header {
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-secondary);
+            text-align: left;
+        }
+
+        #sort_open select {
+            width: 100% !important;
+            padding: 0.6rem 0.85rem;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            color: var(--text-primary);
+            font-size: 0.9rem;
+            font-family: var(--font-main);
+            outline: none;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        #sort_open select:focus,
+        #sort_open select:hover {
+            border-color: var(--accent-color);
+        }
+
+        #sort_open select option {
+            background-color: var(--card-bg);
+            color: var(--text-primary);
+        }
+
+        #sort_open input[type="submit"] {
+            align-self: center;
+            background-color: var(--accent-color);
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 0.95rem;
+            border: none;
+            border-radius: var(--radius);
+            padding: 0.65rem 2rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        #sort_open input[type="submit"]:hover {
+            background-color: var(--accent-hover);
+            color: #fff;
+            transform: translateY(-1px);
+        }
+
+        #sort_open center {
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* Main Container */
+        .main-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+            width: 100%;
+            flex-grow: 1;
+        }
+
+        /* Grid Styles for Content Area */
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.25rem;
+            align-items: flex-start;
+        }
+
+        .col-12 {
+            flex: 0 0 100%;
+            width: 100%;
+        }
+
+        .col-3 {
+            flex: 0 0 calc(25% - 0.9375rem);
+            max-width: calc(25% - 0.9375rem);
+            width: 100%;
+        }
+
+        @media (max-width: 1024px) {
+            .col-3 {
+                flex: 0 0 calc(50% - 0.625rem);
+                max-width: calc(50% - 0.625rem);
+            }
+        }
+
+        @media (max-width: 640px) {
+            .col-3 {
+                flex: 0 0 100%;
+                max-width: 100%;
+            }
+        }
+
+        /* Card Styles for Build Items */
+        .block {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            padding: 1.25rem;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            box-shadow: var(--card-shadow);
+            transition: var(--transition);
+            color: var(--text-primary);
+        }
+
+        .block:hover {
+            background-color: var(--card-hover);
+            border-color: var(--accent-color);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+
+        .block-header {
+            font-size: 1.1rem;
+            font-weight: 600;
+            font-family: var(--font-mono);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-primary);
+        }
+
+        .block-header a {
+            color: var(--accent-color);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .block-header a:hover {
+            color: var(--accent-hover);
+            text-decoration: underline;
+        }
+
+        .block-header i {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .block-body {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        .block-body strong, 
+        .block-body b, 
+        .block-body span {
+            color: var(--text-primary);
+        }
+
+        .block-body i {
+            width: 18px;
+            color: var(--accent-color);
+        }
+
+        /* Pagination (.page) */
+        .page {
+            margin: 1.5rem 0 0.5rem;
+            display: flex;
+            justify-content: center;
+        }
+
+        .page ul {
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            list-style: none;
+        }
+
+        .page li a, 
+        .page li span {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 38px;
+            height: 38px;
+            padding: 0 0.5rem;
+            border-radius: var(--radius);
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: var(--transition);
+            box-shadow: var(--card-shadow);
+        }
+
+        .page li span {
+            background-color: var(--accent-color);
+            border-color: var(--accent-color);
+            color: #ffffff;
+            font-weight: 700;
+        }
+
+        .page li a:hover {
+            background-color: var(--card-hover);
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+        }
+
+        /* Footer */
+        .site-footer {
+            border-top: 1px solid var(--border-color);
+            background-color: var(--card-bg);
+            padding: 1.5rem 0;
+            margin-top: auto;
+            transition: var(--transition);
+        }
+
+        .footer-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+
+        .footer-left a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+
+        .footer-left a:hover {
+            text-decoration: underline;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            list-style: none;
+        }
+
+        .social-links a {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            color: var(--accent-color);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="/" class="brand-title">
+                <i class="fa-solid fa-database" aria-hidden="true"></i> 
+                <span>MSFT BUFFET DATABASE</span>
+            </a>
+
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" name="referal" placeholder="Search..." value="" class="who" autocomplete="off" aria-label="Search builds">
+                    <ul class="search_result" style="display: none;"></ul>
+                </div>
+
+                <nav class="nav-menu" aria-label="Main Navigation">
+                    <ul>
+                        <li>
+                            <a href="#" class="sort" aria-expanded="false">
+                                <i class="fa-solid fa-arrow-down-wide-short" aria-hidden="true"></i> Sort
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/about">About</a>
+                        </li>
+                        <li>
+                            <!-- Кнопка переключения темы -->
+                            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme" title="Toggle Theme">
+                                <i class="fa-solid fa-moon" id="theme-icon"></i>
+                            </button>
+                        </li>
+                                                    <li><a href="/login"><i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i> Login</a></li>
+                                            </ul>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Выпадающая панель сортировки -->
+        <div id="sort_open"></div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-container">
+        <section id="content">
+                    <style>
+            .info-card {
+                max-width: 1000px;
+                margin: 0 auto;
+                padding: 1.5rem;
+                background-color: var(--card-bg, #1e293b);
+                border: 1px solid var(--border-color, #334155);
+                border-radius: var(--radius, 8px);
+                box-shadow: var(--shadow, 0 8px 20px rgba(0, 0, 0, 0.15));
+            }
+
+            .info-header {
+                text-align: center;
+                margin-bottom: 1rem;
+            }
+
+            .info-header h2 {
+                font-size: 1.5rem;
+                font-weight: 700;
+                color: var(--text-primary, #f8fafc);
+                word-break: break-all;
+            }
+
+            .info-divider {
+                border: 0;
+                height: 1px;
+                background: var(--border-color, #334155);
+                margin: 1rem 0 1.5rem 0;
+            }
+
+            /* Двухколоночная сетка */
+            .info-body-grid {
+                display: flex;
+                gap: 2rem;
+                align-items: flex-start;
+            }
+
+            .info-table-container {
+                flex: 1;
+                min-width: 0;
+            }
+
+            .info-image-container {
+                flex: 0 0 auto;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .info-table {
+                width: 100%;
+                border-collapse: collapse;
+            }
+
+            .info-table tr {
+                border-bottom: 1px solid var(--border-color, #334155);
+            }
+
+            .info-table tr:last-child {
+                border-bottom: none;
+            }
+
+            .info-table td {
+                padding: 0.75rem 0.5rem;
+                vertical-align: middle;
+            }
+
+            .info-label {
+                width: 35%;
+                font-weight: 600;
+                color: var(--text-secondary, #94a3b8);
+            }
+
+            .info-value {
+                width: 65%;
+                color: var(--text-primary, #f8fafc);
+            }
+
+            /* Превью картинки */
+            .info-image-link {
+                display: inline-block;
+                text-decoration: none;
+                border-radius: var(--radius, 6px);
+                overflow: hidden;
+                transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+            }
+
+            .info-image-link:hover {
+                transform: scale(1.02);
+                opacity: 0.95;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            }
+
+            .info-preview-img {
+                display: block;
+                max-width: 280px;
+                width: 100%;
+                height: auto;
+                border-radius: var(--radius, 6px);
+                cursor: pointer;
+            }
+
+            /* Стили для всплывающего модального окна (Modal) */
+            .img-modal {
+                display: none;
+                position: fixed;
+                z-index: 9999;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background-color: rgba(0, 0, 0, 0.85);
+                backdrop-filter: blur(4px);
+                align-items: center;
+                justify-content: center;
+                padding: 1.5rem;
+                box-sizing: border-box;
+                opacity: 0;
+                transition: opacity 0.25s ease;
+            }
+
+            .img-modal.active {
+                display: flex;
+                opacity: 1;
+            }
+
+            .img-modal-content {
+                max-width: 90vw;
+                max-height: 90vh;
+                object-fit: contain;
+                border-radius: var(--radius, 8px);
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+                transform: scale(0.95);
+                transition: transform 0.25s ease;
+            }
+
+            .img-modal.active .img-modal-content {
+                transform: scale(1);
+            }
+
+            .img-modal-close {
+                position: absolute;
+                top: 1.25rem;
+                right: 1.5rem;
+                color: #ffffff;
+                font-size: 2.2rem;
+                font-weight: 300;
+                cursor: pointer;
+                line-height: 1;
+                user-select: none;
+                transition: color 0.15s ease;
+            }
+
+            .img-modal-close:hover {
+                color: #ef4444;
+            }
+
+            .disqus-container {
+                margin-top: 2rem;
+            }
+
+            /* Адаптивность для мобильных устройств */
+            @media (max-width: 768px) {
+                .info-body-grid {
+                    flex-direction: column;
+                    align-items: center;
+                }
+                .info-table-container {
+                    width: 100%;
+                }
+                .info-image-container {
+                    width: 100%;
+                    margin-top: 1rem;
+                }
+                .info-preview-img {
+                    max-width: 100%;
+                }
+            }
+
+            @media (max-width: 480px) {
+                .info-table td {
+                    display: block;
+                    width: 100%;
+                }
+                .info-label {
+                    padding-bottom: 0.25rem;
+                }
+                .info-value {
+                    padding-top: 0;
+                    margin-bottom: 0.5rem;
+                }
+            }
+        </style>
+
+        <div class="info-card">
+            <div class="info-header">
+                <h2>10.0.26100.1746.ge_release_flt_upr.260723-0253</h2>
+                <hr class="info-divider">
+            </div>
+
+            <div class="info-body-grid">
+                <!-- Левая колонка: Таблица со сведениями -->
+                <div class="info-table-container">
+                    <table class="info-table">
+                        <tbody>
+                            <tr>
+                                <td class="info-label">Major version</td>
+                                <td class="info-value">10</td>
+                            </tr>
+                            <tr>
+                                <td class="info-label">Minor version</td>
+                                <td class="info-value">0</td>
+                            </tr>
+                            <tr>
+                                <td class="info-label">Build number</td>
+                                <td class="info-value">26100</td>
+                            </tr>
+                            <tr>
+                                <td class="info-label">Build revision</td>
+                                <td class="info-value">1746</td>
+                            </tr>
+                            <tr>
+                                <td class="info-label">Lab string</td>
+                                <td class="info-value">ge_release_flt_upr</td>
+                            </tr>
+                            <tr>
+                                <td class="info-label">Build time</td>
+                                <td class="info-value">2026-07-23 02:53:00</td>
+                            </tr>
+                            <tr>
+                                <td class="info-label">Family</td>
+                                <td class="info-value">24H2 [Germanium]</td>
+                            </tr>
+                            <tr>
+                                <td class="info-label">Source type</td>
+                                <td class="info-value">Public release</td>
+                            </tr>
+                                                        <tr>
+                                <td class="info-label">Source details</td>
+                                <td class="info-value">Windows Update</td>
+                            </tr>
+                                                                                </tbody>
+                    </table>
+                </div>
+
+                <!-- Правая колонка: Уменьшенная кликабельная картинка с вызовом modal -->
+                <div class="info-image-container">
+                    <a href="https://msbuilds.rg-adguard.net/poster/145cac7d-fd4c-460a-b69e-41c40ce96a76" class="info-image-link" id="openImageModal" title="Открыть в полном размере">
+                        <img src="https://msbuilds.rg-adguard.net/poster/145cac7d-fd4c-460a-b69e-41c40ce96a76" alt="Build badge" class="info-preview-img" />
+                    </a>
+                </div>
+            </div>
+
+            <div class="disqus-container">
+                <div id="disqus_thread"></div>
+            </div>
+        </div>
+
+        <!-- Модальное окно просмотра в полном размере -->
+        <div class="img-modal" id="imageModal" aria-hidden="true">
+            <span class="img-modal-close" id="closeImageModal">&times;</span>
+            <img class="img-modal-content" id="fullImage" src="" alt="Full size preview" />
+        </div>
+                </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <p>
+                    Copyright &copy; 2013-2026 MSFT BUFFET DATABASE 
+                    <a href="https://msbuilds.rg-adguard.net">https://msbuilds.rg-adguard.net</a> | 
+                    Old BuildFeed <a href="https://buildfeed.net" target="_blank" rel="noopener noreferrer">https://buildfeed.net</a>
+                </p>
+            </div>
+            <div class="footer-right">
+                <ul class="social-links">
+                    <li><a href="https://twitter.com/msbuilds" target="_blank" rel="noopener noreferrer" title="Twitter" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a></li>
+                    <li><a href="https://t.me/msbuilds" target="_blank" rel="noopener noreferrer" title="Telegram" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a></li>
+                    <li><a href="https://vk.com/msbuilds" target="_blank" rel="noopener noreferrer" title="VK" aria-label="VK"><i class="fa-brands fa-vk"></i></a></li>
+                    <li><a href="/rss" title="RSS" aria-label="RSS"><i class="fa-solid fa-rss"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+    <script src="../js/search_get.js" defer></script>
+    <script src="../js/sort.js" defer></script>
+    <script src="simplebox/simplebox_util.js" defer></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const toggleBtn = document.getElementById('theme-toggle');
+            const themeIcon = document.getElementById('theme-icon');
+
+            function updateIcon(theme) {
+                if (theme === 'light') {
+                    themeIcon.className = 'fa-solid fa-sun';
+                } else {
+                    themeIcon.className = 'fa-solid fa-moon';
+                }
+            }
+
+            const currentTheme = document.documentElement.getAttribute('data-theme') || 'dark';
+            updateIcon(currentTheme);
+
+            toggleBtn?.addEventListener('click', function() {
+                const activeTheme = document.documentElement.getAttribute('data-theme');
+                const newTheme = activeTheme === 'light' ? 'dark' : 'light';
+
+                document.documentElement.setAttribute('data-theme', newTheme);
+                localStorage.setItem('theme', newTheme);
+                updateIcon(newTheme);
+            });
+
+            const els = document.querySelectorAll('a[rel=simplebox]');
+            if (els.length > 0 && typeof Box !== 'undefined') {
+                Box.getStyles('simplebox_css', 'simplebox/simplebox.css');
+                Box.getScripts('simplebox_js', 'simplebox/simplebox.js', function() {
+                    if (typeof simplebox !== 'undefined') {
+                        simplebox.init();
+                        els.forEach(function(el) { simplebox.start(el); });
+                        simplebox.start('a[rel=simplebox_group]');
+                    }
+                });
+            }
+        });
+    </script>
+    <script>
+(function() {
+    // Инициализация Disqus
+    var d = document, s = d.createElement('script');
+    s.src = 'https://msbuilds.disqus.com/embed.js';
+    s.setAttribute('data-timestamp', +new Date());
+    (d.head || d.body).appendChild(s);
+
+    // Обработка всплывающего модального окна картинки
+    const modal = document.getElementById('imageModal');
+    const openBtn = document.getElementById('openImageModal');
+    const closeBtn = document.getElementById('closeImageModal');
+    const fullImg = document.getElementById('fullImage');
+
+    if (openBtn && modal && fullImg) {
+        openBtn.addEventListener('click', function(e) {
+            // Перехватываем клик LMB без зажатых модификаторов (Ctrl/Cmd), иначе открывается в новой вкладке
+            if (!e.ctrlKey && !e.metaKey && !e.shiftKey && e.button === 0) {
+                e.preventDefault();
+                fullImg.src = this.href;
+                modal.classList.add('active');
+                modal.setAttribute('aria-hidden', 'false');
+                document.body.style.overflow = 'hidden';
+            }
+        });
+
+        const closeModal = function() {
+            modal.classList.remove('active');
+            modal.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+        };
+
+        if (closeBtn) {
+            closeBtn.addEventListener('click', closeModal);
+        }
+
+        modal.addEventListener('click', function(e) {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && modal.classList.contains('active')) {
+                closeModal();
+            }
+        });
+    }
+})();
+</script>
+<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>    <script type="text/javascript">
+var _tmr = window._tmr || (window._tmr = []);
+_tmr.push({id: "2550699", type: "pageView", start: (new Date()).getTime()});
+(function (d, w, id) {
+ if (d.getElementById(id)) return;
+ var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
+ ts.src = (d.location.protocol == "https:" ? "https:" : "http:") + "//top-fwz1.mail.ru/js/code.js";
+ var f = function () {var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);};
+ if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, false); } else { f(); }
+})(document, window, "topmailru-code");
+</script><noscript><div style="position:absolute;left:-10000px;">
+<img src="//top-fwz1.mail.ru/counter?id=2550699;js=na" style="border:0;" height="1" width="1" alt="Рейтинг@Mail.ru" />
+</div></noscript>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-5673155074567935",
+    enable_page_level_ads: true
+  });
+</script>
+<script type="text/javascript">
+    (function (d, w, c) {
+        (w[c] = w[c] || []).push(function() {
+            try {
+                w.yaCounter33969180 = new Ya.Metrika2({
+                    id:33969180,
+                    clickmap:true,
+                    trackLinks:true,
+                    accurateTrackBounce:true,
+                    webvisor:true,
+                    trackHash:true
+                });
+            } catch(e) { }
+        });
+
+        var n = d.getElementsByTagName("script")[0],
+            s = d.createElement("script"),
+            f = function () { n.parentNode.insertBefore(s, n); };
+        s.type = "text/javascript";
+        s.async = true;
+        s.src = "https://mc.yandex.ru/metrika/tag.js";
+
+        if (w.opera == "[object Opera]") {
+            d.addEventListener("DOMContentLoaded", f, false);
+        } else { f(); }
+    })(document, window, "yandex_metrika_callbacks2");
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/33969180" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<script type="text/javascript">
+var _top100q = _top100q || [];
+_top100q.push(['setAccount', '3148524']);
+_top100q.push(['trackPageviewByLogo', document.getElementById('Rambler-counter')]);
+
+(function(){
+ var pa = document.createElement("script"); 
+ pa.type = "text/javascript"; 
+ pa.async = true;
+ pa.src = ("https:" == document.location.protocol ? "https:" : "http:") + "//st.top100.ru/top100/top100.js";
+ var s = document.getElementsByTagName("script")[0]; 
+ s.parentNode.insertBefore(pa, s);
+})();
+</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"ed2924b011204d5191434536ed866322","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

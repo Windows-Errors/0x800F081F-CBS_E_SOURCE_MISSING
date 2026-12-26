@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling for Pashto (Afghanistan)" displayName="Pashto (Afghanistan) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-ps-af-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="115" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة بلغة الباشتو (أفغانستان)" description="التدقيق الإملائي بلغة الباشتو (أفغانستان)" />
+      <string language="bg-BG" displayName="Въвеждане на пашто (Афганистан)" description="Правописна проверка за пашто (Афганистан)" />
+      <string language="cs-CZ" displayName="Psaní v paštštině (Afghánistán)" description="Kontrola pravopisu pro paštštinu (Afghánistán)" />
+      <string language="da-DK" displayName="Indtastning på pashto (Afghanistan)" description="Stavekontrol for pashto (Afghanistan)" />
+      <string language="de-DE" displayName="Eingabe Pashtu (Afghanistan)" description="Rechtschreibprüfung für Pashtu (Afghanistan)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Πάστο (Αφγανιστάν)" description="Ορθογραφία για Πάστο (Αφγανιστάν)" />
+      <string language="en-GB" displayName="Pashto (Afghanistan) typing" description="Spelling for Pashto (Afghanistan)" />
+      <string language="en-US" displayName="Pashto (Afghanistan) typing" description="Spelling for Pashto (Afghanistan)" />
+      <string language="es-ES" displayName="Escritura en pashto (Afganistán)" description="Ortografía para pashto (Afganistán)" />
+      <string language="es-MX" displayName="Escritura en pashto (Afganistán)" description="Ortografía para pashto (Afganistán)" />
+      <string language="et-EE" displayName="Tippimine pašto (Afganistan) keeles" description="Õigekirjakontroll pašto (Afganistan) keele jaoks" />
+      <string language="fi-FI" displayName="Paštun (Afganistan) kirjoittaminen" description="Paštu (Afganistan) oikeinkirjoitus" />
+      <string language="fr-CA" displayName="Saisie en pachto (Afghanistan)" description="Orthographe du pachto (Afghanistan)" />
+      <string language="fr-FR" displayName="Saisie Pachtou (Afghanistan)" description="Orthographe pour Pachtou (Afghanistan)" />
+      <string language="he-IL" displayName="הקלדה לפאשטו (אפגניסטן)" description="איות עבור פאשטו (אפגניסטן)" />
+      <string language="hr-HR" displayName="Tipkanje na paštunskom (Afganistan)" description="Provjera pravopisa za paštunski (Afganistan)" />
+      <string language="hu-HU" displayName="Pasto (Afganisztán) gépelés" description="Helyesírás-ellenőrzés pasto (Afganisztán) nyelven" />
+      <string language="it-IT" displayName="Digitazione pashto (Afghanistan)" description="Controllo ortografia per pashto (Afghanistan)" />
+      <string language="ja-JP" displayName="パシュトゥー語 (アフガニスタン) 入力" description="パシュトゥー語 (アフガニスタン) のスペル チェック" />
+      <string language="ko-KR" displayName="파슈토어(아프가니스탄) 입력" description="파슈토어(아프가니스탄) 맞춤법" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra puštūnų (Afganistanas) kalba" description="Rašyba puštūnų (Afganistanas) kalba" />
+      <string language="lv-LV" displayName="Puštu (Afganistāna) mašīnrakstīšana" description="Puštu (Afganistāna) pareizrakstības pārbaude" />
+      <string language="nb-NO" displayName="Pashto (Afghanistan) inntasting" description="Stavekontroll for pashto (Afghanistan)" />
+      <string language="nl-NL" displayName="Pasjtoe (Afghanistan) typen" description="Spelling voor Pasjtoe (Afghanistan)" />
+      <string language="pl-PL" displayName="Pisanie w języku paszto (Afganistan)" description="Pisownia dla języka paszto (Afganistan)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Pashto (Afghanistan) typing]לף" description="‏‏أبع[Spelling for Pashto (Afghanistan)]לף" />
+      <string language="qps-ploc" displayName="[8A64O][Ρàѕħτο (Âƒğнапϊŝţªń) ŧÿφĭńģ !!! !!!]" description="[jPgg1][Ŝрéļļϊлġ ƒοѓ Ρâŝнťσ (Ąƒĝђáήίśŧªŋ) !!! !!! !]" />
+      <string language="pt-BR" displayName="Digitação em pachto (Afeganistão)" description="Ortografia para pachto (Afeganistão)" />
+      <string language="pt-PT" displayName="Escrita em pastó (República Islâmica do Afeganistão)" description="Ortografia para pastó (República Islâmica do Afeganistão)" />
+      <string language="ro-RO" displayName="Tastare pentru pashto (Afghanistan)" description="Ortografie pentru pashto (Afghanistan)" />
+      <string language="ru-RU" displayName="Ввод на языке пушту (Афганистан)" description="Проверка орфографии для языка пушту (Афганистан)" />
+      <string language="sk-SK" displayName="Písanie v paštčine (Afganistan)" description="Kontrola pravopisu pre paštčinu (Afganistan)" />
+      <string language="sl-SI" displayName="Vnašanje v paštunščini (Afganistan)" description="Črkovanje za paštunščino (Afganistan)" />
+      <string language="sr-Latn-RS" displayName="Kucanje za pašto (Avganistan)" description="Pravopis za pašto (Avganistan)" />
+      <string language="sv-SE" displayName="Skriva på pashto (Afghanistan)" description="Stavning för pashto (Afghanistan)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาพัชโต (อัฟกานิสถาน)" description="การสะกดภาษาพัชโต (อัฟกานิสถาน)" />
+      <string language="tr-TR" displayName="Peştuca (Afganistan) yazı" description="Peştuca (Afganistan) için yazım denetimi" />
+      <string language="uk-UA" displayName="Введення тексту: пушту (Афганістан)" description="Перевірка орфографії: пушту (Афганістан)" />
+      <string language="zh-CN" displayName="普什图语(阿富汗)输入法" description="普什图语(阿富汗)拼写" />
+      <string language="zh-TW" displayName="普什圖文 (阿富汗) 輸入" description="適用於普什圖文 (阿富汗) 的拼字檢查" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="ps-af" />
+      </capability>
+    </declareCapability>
+    <update name="131caaf3038ab184169d74f7a03f98b2">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-ps-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="3322832" />
+  </package>
+</assembly>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling and document searching for Catalan" displayName="Catalan typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-ca-es-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="44" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الكتلانية" description="التدقيق الإملائي والبحث في المستند للكاتالونية" />
+      <string language="bg-BG" displayName="Въвеждане на каталонски език" description="Правописна проверка и търсене в документи за каталунски език" />
+      <string language="cs-CZ" displayName="Psaní v katalánštině" description="Kontrola pravopisu a hledání v dokumentech pro katalánštinu" />
+      <string language="da-DK" displayName="Catalansk indtastning" description="Stavekontrol og dokumentsøgning til katalansk" />
+      <string language="de-DE" displayName="Eingabe Katalanisch" description="Rechtschreibprüfung und Dokumentsuche für Katalanisch" />
+      <string language="el-GR" displayName="Πληκτρολόγηση Καταλανικών" description="Ορθογραφία και αναζήτηση εγγράφων για Καταλανικά" />
+      <string language="en-GB" displayName="Catalan typing" description="Spelling and document searching for Catalan" />
+      <string language="en-US" displayName="Catalan typing" description="Spelling and document searching for Catalan" />
+      <string language="es-ES" displayName="Escritura en catalán" description="Ortografía y búsqueda de documentos para catalán" />
+      <string language="es-MX" displayName="Escritura en catalán" description="Ortografía y búsqueda de documentos para catalán" />
+      <string language="et-EE" displayName="Tippimine katalaani keeles" description="Õigekirjakontroll ja dokumentidest otsimine katalaani keele jaoks" />
+      <string language="fi-FI" displayName="Katalaanin kirjoitus" description="Oikeinkirjoitus ja asiakirjahaku katalaanille" />
+      <string language="fr-CA" displayName="Saisie en catalan" description="Orthographe et recherche de document pour le catalan" />
+      <string language="fr-FR" displayName="Frappe en catalan" description="Vérification d'orthographe et recherche de documents en catalan" />
+      <string language="he-IL" displayName="הקלדה עבור קטלונית" description="איות וחיפוש מסמכים לקטלונית" />
+      <string language="hr-HR" displayName="Tipkanje na katalonskom" description="Provjera pravopisa i pretraživanje dokumenata za katalonski" />
+      <string language="hu-HU" displayName="Katalán gépelés" description="Helyesírás-ellenőrzés és keresés a dokumentumokban katalán nyelven" />
+      <string language="it-IT" displayName="Digitazione catalano" description="Controllo ortografia e ricerca di documenti per catalano" />
+      <string language="ja-JP" displayName="カタルニア語入力" description="カタルニア語のスペル チェックとドキュメント検索" />
+      <string language="ko-KR" displayName="카탈로니아어 입력" description="카탈로니아어 맞춤법 및 문서 검색" />
+      <string language="lt-LT" displayName="Spausdinimas katalonų kalba" description="Rašyba ir dokumento ieška katalonų kalba" />
+      <string language="lv-LV" displayName="Katalāņu valoda, rakstīšana" description="Pareizrakstība un dokumentu meklēšana katalāņu valodai" />
+      <string language="nb-NO" displayName="Katalansk innskriving" description="Stavekontroll og dokumentsøk for katalansk" />
+      <string language="nl-NL" displayName="Getypte tekst in het Catalaans" description="Spelling en documenten doorzoeken voor Catalaans" />
+      <string language="pl-PL" displayName="Pisanie w języku katalońskim" description="Pisownia i przeszukiwanie dokumentów dla języka katalońskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Catalan typing]לף" description="‏‏أبع[Spelling and document searching for Catalan]לף" />
+      <string language="qps-ploc" displayName="[G7Yc4][€ªταłãп ŧўφїņğ !!!]" description="[PELmF][Śρέĺŀìπģ åлđ đôćųmęⁿτ śεåřĉĥïⁿĝ ƒøř Ĉаťáℓāп !!! !!! !!! ]" />
+      <string language="pt-BR" displayName="Digitação em catalão" description="Ortografia e pesquisa de documento para catalão" />
+      <string language="pt-PT" displayName="Escrita em catalão" description="Ortografia e pesquisa de documentos para Catalão" />
+      <string language="ro-RO" displayName="Tastare pentru catalană" description="Ortografie și căutare în documente pentru catalană" />
+      <string language="ru-RU" displayName="Ввод с клавиатуры для каталанского языка" description="Проверка орфографии и поиск в документе для каталанского языка" />
+      <string language="sk-SK" displayName="Písanie – katalánčina" description="Kontrola pravopisu a vyhľadávanie v dokumentoch pre katalánčinu" />
+      <string language="sl-SI" displayName="Tipkanje za katalonščino" description="Črkovanje in iskanje po dokumentu za katalonščino" />
+      <string language="sr-Latn-RS" displayName="Kucanje za katalonski" description="Pravopis i pretraživanje dokumenata za katalonski" />
+      <string language="sv-SE" displayName="Skriva på katalanska" description="Stavning och dokumentsökning för katalanska" />
+      <string language="th-TH" displayName="พิมพ์คาตาลัน" description="การสะกดและการค้นหาเอกสารคาตาลัน" />
+      <string language="tr-TR" displayName="Katalanca yazma" description="Katalanca için yazım denetimi ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту: каталанська" description="Перевірка правопису та пошук у документі: каталонська" />
+      <string language="zh-CN" displayName="加泰罗尼亚语键入" description="加泰罗尼亚语拼写和文档搜索" />
+      <string language="zh-TW" displayName="卡達隆尼亞文輸入" description="適用於卡達隆尼亞文的拼字檢查與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="ca-es" />
+      </capability>
+    </declareCapability>
+    <update name="e9cd7585ce7f7cfe47ec9d224cc46474">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-ca-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="c0c10a1eb9dc9a59e77ccd675e6ff1b0">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-Common-bg-ca-hr-is-etc-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="cb6d05488a0a39a60d3cd4eb454d3b6f">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Hyphenation-Dictionaries-ca-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="b827a21ff0326dddacbdcbb91796faf4">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-ca-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="d48272822438be96b45202c6d4fbf610">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-ca-es-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="15745248" />
+  </package>
+</assembly>

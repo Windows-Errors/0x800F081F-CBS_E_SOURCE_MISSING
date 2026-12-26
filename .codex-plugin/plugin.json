@@ -1,0 +1,6 @@
+{
+  "name": "windows-update-recovery",
+  "version": "0.1.0",
+  "description": "Evidence-led Windows Update diagnosis and recovery guidance with package identity matching and post-reboot verification.",
+  "skills": "./skills/"
+}

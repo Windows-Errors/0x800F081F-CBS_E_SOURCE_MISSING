@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling, text prediction, and document searching for Dutch" displayName="Dutch typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-nl-nl-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="108" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الهولندية" description="التدقيق الإملائي وتوقع النص والبحث في المستند للهولندية" />
+      <string language="bg-BG" displayName="Въвеждане на нидерландски език" description="Правописна проверка, предсказване на текст и търсене в документи за нидерландски език" />
+      <string language="cs-CZ" displayName="Psaní v holandštině" description="Kontrola pravopisu, prediktivní vkládání textu a hledání v dokumentech pro holandštinu" />
+      <string language="da-DK" displayName="Nederlandsk indtastning" description="Stavekontrol, tekstfuldførelse og dokumentsøgning til nederlandsk" />
+      <string language="de-DE" displayName="Eingabe Niederländisch" description="Rechtschreibprüfung, Textvorhersage und Dokumentsuche für Niederländisch" />
+      <string language="el-GR" displayName="Πληκτρολόγηση Ολλανδικών" description="Ορθογραφία, πρόβλεψη κειμένου και αναζήτηση εγγράφων για Ολλανδικά" />
+      <string language="en-GB" displayName="Dutch typing" description="Spelling, text prediction and document searching for Dutch" />
+      <string language="en-US" displayName="Dutch typing" description="Spelling, text prediction, and document searching for Dutch" />
+      <string language="es-ES" displayName="Escritura en neerlandés" description="Ortografía, predicción de texto y búsqueda de documentos para neerlandés" />
+      <string language="es-MX" displayName="Escritura en holandés" description="Ortografía, predicción de texto y búsqueda de documentos para neerlandés" />
+      <string language="et-EE" displayName="Tippimine hollandi keeles" description="Õigekirjakontroll, tekstiennustus ja dokumentidest otsimine hollandi keele jaoks" />
+      <string language="fi-FI" displayName="Hollannin kirjoitus" description="Oikeinkirjoitus, ennakoiva tekstinsyöttö ja asiakirjahaku hollannille" />
+      <string language="fr-CA" displayName="Saisie en néerlandais" description="Orthographe, accélérateur de saisie et recherche de document pour le néerlandais" />
+      <string language="fr-FR" displayName="Frappe en néerlandais" description="Vérification d'orthographe, accélérateur de saisie et recherche de documents en néerlandais" />
+      <string language="he-IL" displayName="הקלדה עבור הולנדית" description="איות, חיזוי טקסט וחיפוש מסמכים להולנדית" />
+      <string language="hr-HR" displayName="Tipkanje na nizozemskom" description="Provjera pravopisa, predviđanje teksta i pretraživanje dokumenata za nizozemski" />
+      <string language="hu-HU" displayName="Holland gépelés" description="Helyesírás-ellenőrzés, prediktív szövegbevitel és keresés a dokumentumokban (hongkongi) kínai nyelven" />
+      <string language="it-IT" displayName="Digitazione olandese" description="Controllo ortografia. completamento del testo e ricerca di documenti per olandese" />
+      <string language="ja-JP" displayName="オランダ語入力" description="オランダ語のスペル チェック、予測入力、およびドキュメント検索" />
+      <string language="ko-KR" displayName="네덜란드어 입력" description="네덜란드어 맞춤법, 텍스트 자동 완성 및 문서 검색" />
+      <string language="lt-LT" displayName="Olandų rašymas klaviatūra" description="Rašyba, teksto numatymas ir dokumento ieška olandų kalba" />
+      <string language="lv-LV" displayName="Holandiešu valoda, rakstīšana" description="Pareizrakstība, teksta paredzēšana un dokumentu meklēšana holandiešu valodā" />
+      <string language="nb-NO" displayName="Nederlandsk innskriving" description="Stavekontroll, tekstforutsigelse og dokumentsøk for nederlandsk" />
+      <string language="nl-NL" displayName="Nederlands typen" description="Spelling, tekstvoorspelling en documenten doorzoeken voor Nederlands" />
+      <string language="pl-PL" displayName="Pisanie w języku holenderskim" description="Pisownia, podpowiadanie tekstu i przeszukiwanie dokumentów dla języka holenderskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Dutch typing]לף" description="‏‏أبع[Spelling, text prediction, and document searching for Dutch]לף" />
+      <string language="qps-ploc" displayName="[C1cxm][Đųτĉн ťγφįпĝ !!!]" description="[kofD9][Şрзℓľϊňġ, ţèхť ρгεðіčŧіби, āπδ ďο¢ùмэŋţ ѕęàгсћΐŋğ ƒōѓ Ďūτςħ !!! !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Digitação em holandês" description="Ortografia, previsão de texto e pesquisa de documento para holandês" />
+      <string language="pt-PT" displayName="Escrita em neerlandês" description="Ortografia, predição de texto e pesquisa de documentos para Neerlandês" />
+      <string language="ro-RO" displayName="Tastare pentru olandeză" description="Ortografie, predicție text și căutare în documente pentru olandeză" />
+      <string language="ru-RU" displayName="Ввод с клавиатуры для нидерландского языка" description="Проверка орфографии, прогнозирование текста и поиск в документе для нидерландского языка" />
+      <string language="sk-SK" displayName="Písanie – holandčina" description="Kontrola pravopisu, dokončovanie textu a vyhľadávanie v dokumentoch pre holandčinu" />
+      <string language="sl-SI" displayName="Tipkanje za nizozemščino" description="Črkovanje, predvidevanje besedila in iskanje po dokumentu za nizozemščino" />
+      <string language="sr-Latn-RS" displayName="Kucanje za holandski" description="Pravopis, predviđanje teksta i pretraživanje dokumenata za holandski" />
+      <string language="sv-SE" displayName="Skriva på nederländska" description="Stavning, textförutsägelse och dokumentsökning för nederländska" />
+      <string language="th-TH" displayName="พิมพ์ภาษาดัตช์" description="การสะกด, การคาดเดาข้อความ และการค้นหาเอกสารดัตช์" />
+      <string language="tr-TR" displayName="Felemenkçe yazma" description="Felemenkçe için yazım denetimi, metin tahmini ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту: нідерландська" description="Перевірка правопису, завбачливий ввід тексту та пошук у документі: нідерландська" />
+      <string language="zh-CN" displayName="荷兰语键入" description="荷兰语拼写、文本预测和文档搜索" />
+      <string language="zh-TW" displayName="荷蘭文輸入" description="適用於荷蘭文的拼字檢查、文字預測與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="nl-nl" />
+      </capability>
+    </declareCapability>
+    <update name="01ed2e32d9b9ea2a90d4b3c811fd739d">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-nl-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="2f94826a3e13bff0b28d032f4d5877c6">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Hyphenation-Dictionaries-nl-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="7c09b59bf9c7cf9382b669f77a8e7317">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-nl-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="0935c65a853fc444d4e2233866a579ba">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-TextPrediction-Dictionaries-nl-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="abd227c3bea8a8c4dd1d806a6b70a5c0">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-nl-nl-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="22645329" />
+  </package>
+</assembly>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Filipino" displayName="Filipino handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-fil-ph-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="201" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة الفليبينية" description="الكتابة باليد والقلم للغة الفلبينية" />
+      <string language="bg-BG" displayName="Ръкописен текст на филипински" description="Ръкописен текст и перо за филипински" />
+      <string language="cs-CZ" displayName="Filipínský rukopis" description="Rukopis a pero pro filipínštinu" />
+      <string language="da-DK" displayName="Filippinsk håndskrift" description="Håndskrift og pen til filippinsk" />
+      <string language="de-DE" displayName="Philippinische Handschrift" description="Handschrift und Stift für Filipino" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Φιλιππινικών" description="Χειρόγραφο κείμενο και πένα για Φιλιππινικά" />
+      <string language="en-GB" displayName="Filipino handwriting" description="Handwriting and pen for Filipino" />
+      <string language="en-US" displayName="Filipino handwriting" description="Handwriting and pen for Filipino" />
+      <string language="es-ES" displayName="Escritura a mano de filipino" description="Escritura a mano y a lápiz en filipino" />
+      <string language="es-MX" displayName="Escritura a mano de filipino" description="Escritura a mano y a lápiz en filipino" />
+      <string language="et-EE" displayName="Käsitsikiri filipiini keeles" description="Käsitsikiri ja pliiats filipiini keele jaoks" />
+      <string language="fi-FI" displayName="Filipinon käsinkirjoitus" description="Käsinkirjoitus ja kynä filipinolle" />
+      <string language="fr-CA" displayName="Écriture manuscrite en filipino" description="Écriture manuscrite et stylet pour le filipino" />
+      <string language="fr-FR" displayName="Écriture manuscrite en filipino" description="Écriture manuscrite et stylet pour le filipino" />
+      <string language="he-IL" displayName="כתב יד בפיליפינית" description="כתב יד ועט עבור פיליפינית" />
+      <string language="hr-HR" displayName="Filipinski rukopis" description="Rukopis i olovka za filipinski" />
+      <string language="hu-HU" displayName="Filippínó kézírás-felismerés" description="Kézírás-felismerés és tollkezelés filippínó nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale filippina" description="Scrittura manuale e penna per filippino" />
+      <string language="ja-JP" displayName="フィリピン人の手書き" description="フィリピン人のための手書きとペン" />
+      <string language="ko-KR" displayName="필리핀어 필기" description="필리핀어 필기 및 펜" />
+      <string language="lt-LT" displayName="Rankraštis filipiniečių kalba" description="Rankraštis ir liestukas filipiniečių kalba" />
+      <string language="lv-LV" displayName="Rokraksts filipīniešu valodā" description="Rokraksts un pildspalva filipīniešu valodā" />
+      <string language="nb-NO" displayName="Filippinsk håndskrift" description="Håndskrift og penn for filippinsk" />
+      <string language="nl-NL" displayName="Filipijns handschrift" description="Handschrift en pen voor Filipijns" />
+      <string language="pl-PL" displayName="Pismo ręczne w języku filipińskim" description="Pismo ręczne i pióro dla języka filipińskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Filipino handwriting]לף" description="‏‏أبع[Handwriting and pen for Filipino]לף" />
+      <string language="qps-ploc" displayName="[0dmL3][₣íℓΐρілŏ нáŉđώŕîτίηģ !!! !]" description="[8TCTG][Ηãŉδщяïŧϊиġ ăпð ρĕņ ƒőг ₣ìℓįφίйо !!! !!! !]" />
+      <string language="pt-BR" displayName="Manuscrito Filipino" description="Manuscrito e caneta para Filipino" />
+      <string language="pt-PT" displayName="Escrita manual para filipino" description="Escrita manual e caneta para filipino" />
+      <string language="ro-RO" displayName="Scris de mână în filipineză" description="Scris de mână și stilou pentru filipineză" />
+      <string language="ru-RU" displayName="Рукописный ввод для филиппинского языка" description="Рукописный ввод и перо для филиппинского языка" />
+      <string language="sk-SK" displayName="Písanie rukou – filipínčina" description="Písanie rukou a perom pre filipínčinu" />
+      <string language="sl-SI" displayName="Rokopis za filipinščino" description="Rokopis in pero za filipinščino" />
+      <string language="sr-Latn-RS" displayName="Filipinski rukopis" description="Rukopis i olovka za filipinski jezik" />
+      <string language="sv-SE" displayName="Handskrift för filippinska" description="Handskrift och penna för filippinska" />
+      <string language="th-TH" displayName="ลายมือภาษาฟิลิปปินส์" description="ลายมือและปากกาสําหรับภาษาฟิลิปปินส์" />
+      <string language="tr-TR" displayName="Filipince el yazısı" description="Filipince için el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: філіппінська" description="Рукописний текст і перо: філіппінська" />
+      <string language="zh-CN" displayName="菲律宾语手写" description="菲律宾语手写和触笔" />
+      <string language="zh-TW" displayName="菲律賓文手寫" description="適用於菲律賓文的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="fil-ph" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="fil-ph" />
+      </dependency>
+    </declareCapability>
+    <update name="03e01392b906941ce6ccf3f8b8142153">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-fil-ph-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="3592b525631b222a1c777eae3edaa26c">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-fil-ph-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="6011917" />
+  </package>
+</assembly>

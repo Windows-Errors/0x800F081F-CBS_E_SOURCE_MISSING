@@ -1,0 +1,23 @@
+﻿2026-11-18 23:21:41, Info                         [ReAgentc.exe] ------------------------------------------------------
+2026-11-18 23:21:41, Info                         [ReAgentc.exe] -----Executing command line: "C:\WINDOWS\system32\ReAgentc.exe" /info-----
+2026-11-18 23:21:41, Info                         [ReAgentc.exe] ------------------------------------------------------
+2026-11-18 23:21:41, Info                         [ReAgentc.exe] Enter WinReGetConfig
+2026-11-18 23:21:41, Info                         [ReAgentc.exe] Parameters: configWinDir: NULL
+2026-11-18 23:21:41, Info                         [ReAgentc.exe] WinRE config file path: C:\WINDOWS\system32\Recovery\ReAgent.xml
+2026-11-18 23:21:41, Info                         [ReAgentc.exe] Update enhanced config info is enabled.
+2026-11-18 23:21:41, Info                         [ReAgentc.exe] WinRE is installed
+2026-11-18 23:21:41, Info                         [ReAgentc.exe] WinRE is installed at: \\?\GLOBALROOT\device\harddisk1\partition4\Recovery\WindowsRE
+2026-11-18 23:21:41, Info                         [ReAgentc.exe] System is WimBoot: FALSE
+2026-11-18 23:21:41, Info                         [ReAgentc.exe] WinRE image validated
+2026-11-18 23:21:41, Info                         [ReAgentc.exe] Exit WinReGetConfig return value: 1, last error: 0x2
+2026-11-18 23:21:41, Info                         [ReAgentc.exe] Enter WinReGetWimVersion
+2026-11-18 23:21:41, Info                         [ReAgentc.exe] WIM file: \\?\GLOBALROOT\device\harddisk1\partition4\Recovery\WindowsRE\winre.wim
+2026-11-18 23:21:41, Info                  DISM   Initialized Panther logging at C:\WINDOWS\Logs\DISM\dism.log
+2026-11-18 23:21:41, Info                  DISM   DISM Provider Store: PID=49692 TID=9820 Found and Initialized the DISM Logger. - CDISMProviderStore::Internal_InitializeLogger
+2026-11-18 23:21:41, Info                  DISM   DISM Manager: PID=49692 TID=9820 Successfully created the local image session and provider store. - CDISMManager::CreateLocalImageSession
+2026-11-18 23:21:41, Info                  DISM   DISM Imaging Provider: PID=49692 TID=9820 WIM image specified - CGenericImagingManager::GetImageInfoCollection
+2026-11-18 23:21:41, Info                         [ReAgentc.exe] WIM Version: 10.0.26100.9767
+2026-11-18 23:21:41, Info                         [ReAgentc.exe] Exit WinReGetWimVersion return value: 1, last error: 0x0
+2026-11-18 23:21:41, Info                         [ReAgentc.exe] ------------------------------------------------------
+2026-11-18 23:21:41, Info                         [ReAgentc.exe] -----Exiting command line: "C:\WINDOWS\system32\ReAgentc.exe" /info, Error: 0-----
+2026-11-18 23:21:41, Info                         [ReAgentc.exe] ------------------------------------------------------

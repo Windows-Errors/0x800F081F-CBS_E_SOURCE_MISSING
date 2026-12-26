@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling and document searching for Lithuanian" displayName="Lithuanian typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-lt-lt-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="95" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الليتوانية" description="التدقيق الإملائي والبحث في المستند لليتوانية" />
+      <string language="bg-BG" displayName="Въвеждане на литовски" description="Правописна проверка и търсене в документи за литовски език" />
+      <string language="cs-CZ" displayName="Psaní v litevštině" description="Kontrola pravopisu a hledání v dokumentech pro litevštinu" />
+      <string language="da-DK" displayName="Indtastning på litauisk" description="Stavekontrol og dokumentsøgning til litauisk" />
+      <string language="de-DE" displayName="Eingabe Litauisch" description="Rechtschreibprüfung und Dokumentsuche für Litauisch" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Λιθουανικά" description="Ορθογραφία και αναζήτηση εγγράφων για Λιθουανικά" />
+      <string language="en-GB" displayName="Lithuanian typing" description="Spelling and document searching for Lithuanian" />
+      <string language="en-US" displayName="Lithuanian typing" description="Spelling and document searching for Lithuanian" />
+      <string language="es-ES" displayName="Escritura de lituano" description="Ortografía y búsqueda de documentos para lituano" />
+      <string language="es-MX" displayName="Escritura en lituano" description="Ortografía y búsqueda de documentos para lituano" />
+      <string language="et-EE" displayName="Tippimine leedu keeles" description="Õigekirjakontroll ja dokumentidest otsimine leedu keele jaoks" />
+      <string language="fi-FI" displayName="Liettuan kirjoittaminen" description="Oikeinkirjoitus ja asiakirjahaku liettualle" />
+      <string language="fr-CA" displayName="Écriture lituanienne" description="Orthographe et recherche de document pour le lituanien" />
+      <string language="fr-FR" displayName="Saisie en lituanien" description="Vérification d'orthographe et recherche de documents en lituanien" />
+      <string language="he-IL" displayName="הקלדה בליטאית" description="איות וחיפוש מסמכים לליטאית" />
+      <string language="hr-HR" displayName="Litavski - tipkanje" description="Provjera pravopisa i pretraživanje dokumenata za litavski" />
+      <string language="hu-HU" displayName="Litván gépelés" description="Helyesírás-ellenőrzés és keresés a dokumentumokban litván nyelven" />
+      <string language="it-IT" displayName="Digitazione lituano" description="Controllo ortografia e ricerca di documenti per lituano" />
+      <string language="ja-JP" displayName="リトアニア語入力" description="リトアニア語のスペル チェックとドキュメント検索" />
+      <string language="ko-KR" displayName="리투아니아어 입력" description="리투아니아어 맞춤법 및 문서 검색" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra lietuvių kalba" description="Rašyba ir dokumento ieška lietuvių kalba" />
+      <string language="lv-LV" displayName="Lietuviešu valodas mašīnrakstīšana" description="Pareizrakstība un dokumentu meklēšana lietuviešu valodai" />
+      <string language="nb-NO" displayName="Litauisk inntasting" description="Stavekontroll og dokumentsøk for litauisk" />
+      <string language="nl-NL" displayName="Litouws typen" description="Spelling en documenten doorzoeken voor Litouws" />
+      <string language="pl-PL" displayName="Pisanie w języku litewskim" description="Pisownia i przeszukiwanie dokumentów dla języka litewskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Lithuanian typing]לף" description="‏‏أبع[Spelling and document searching for Lithuanian]לף" />
+      <string language="qps-ploc" displayName="[K5UJO][Ľїţђџªňіâņ тỳφϊñġ !!! ]" description="[fSKev][Ŝφëłľιπġ áиđ ďθ¢űмëñť ѕзáŗςћįņĝ ƒοя Ŀĭţћůáήїаη !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Digitação de lituano" description="Ortografia e pesquisa de documento para lituano" />
+      <string language="pt-PT" displayName="Escrita em lituano" description="Ortografia e pesquisa de documentos para Lituano" />
+      <string language="ro-RO" displayName="Tastare pentru lituaniană" description="Ortografie și căutare în documente pentru lituaniană" />
+      <string language="ru-RU" displayName="Ввод на литовском языке" description="Проверка орфографии и поиск в документе для литовского языка" />
+      <string language="sk-SK" displayName="Písanie v litovčine" description="Kontrola pravopisu a vyhľadávanie v dokumentoch pre litovčinu" />
+      <string language="sl-SI" displayName="Vnašanje v litovščini" description="Črkovanje in iskanje po dokumentu za litovščino" />
+      <string language="sr-Latn-RS" displayName="Litvanski: kucanje" description="Pravopis i pretraživanje dokumenata za litvanski" />
+      <string language="sv-SE" displayName="Skriva på litauiska" description="Stavning och dokumentsökning för litauiska" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาลิทัวเนีย" description="การสะกดและการค้นหาเอกสารลิทัวเนีย" />
+      <string language="tr-TR" displayName="Litvanca yazı" description="Litvanca için yazım denetimi ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту литовською мовою" description="Перевірка правопису та пошук у документі: литовська" />
+      <string language="zh-CN" displayName="立陶宛语输入法" description="立陶宛语拼写和文档搜索" />
+      <string language="zh-TW" displayName="立陶宛文輸入" description="適用於立陶宛文的拼字檢查與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="lt-lt" />
+      </capability>
+    </declareCapability>
+    <update name="c0c10a1eb9dc9a59e77ccd675e6ff1b0">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-Common-bg-ca-hr-is-etc-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="5b19d02025e74d0d6dae05bf3ae719da">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-lt-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="49b2c39fbc39955c4e05c40835639e01">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-lt-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="30b7e2f4ff3aef568d3525ba52f79e53">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-lt-lt-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="21364265" />
+  </package>
+</assembly>

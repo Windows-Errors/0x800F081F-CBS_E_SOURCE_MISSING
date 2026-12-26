@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling and document searching for Malayalam" displayName="Malayalam typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-ml-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="99" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="‏‏باللغة الماليالامية" description="التدقيق الإملائي والبحث في المستند باللغة المالايالامية" />
+      <string language="bg-BG" displayName="Въвеждане на малаялам" description="Правописна проверка и търсене на документ за малаяламски" />
+      <string language="cs-CZ" displayName="Psaní v malajalámštině" description="Kontrola pravopisu a hledání v dokumentech pro malajálamštinu" />
+      <string language="da-DK" displayName="Indtastning på malayalam" description="Stavekontrol og dokumentsøgning til malayalam" />
+      <string language="de-DE" displayName="Eingabe Malayalam" description="Rechtschreibprüfung und Dokumentsuche für Malayalam" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Μαλαγιαλαμικά" description="Ορθογραφία και αναζήτηση εγγράφου για Μαλαγιαλαμικά" />
+      <string language="en-GB" displayName="Malayalam typing" description="Spelling and document searching for Malayalam" />
+      <string language="en-US" displayName="Malayalam typing" description="Spelling and document searching for Malayalam" />
+      <string language="es-ES" displayName="Escritura de malayalam" description="Ortografía y búsqueda de documentos en malayalam" />
+      <string language="es-MX" displayName="Escritura en malayalam" description="Ortografía y búsqueda de documentos en malayalam" />
+      <string language="et-EE" displayName="Tippimine malajalami keeles" description="Õigekirjakontroll ja dokumentidest otsimine malajalami keele jaoks" />
+      <string language="fi-FI" displayName="Malajalamin kirjoittaminen" description="Malajalamin oikeinkirjoitus ja asiakirjahaku" />
+      <string language="fr-CA" displayName="Écriture du malayalam" description="Orthographe et recherche de document en malayalam" />
+      <string language="fr-FR" displayName="Saisie en malayalam" description="Orthographe et recherche de document pour Malayalam" />
+      <string language="he-IL" displayName="הקלדה במליאלאם" description="איות וחיפוש מסמכים למליאלאם" />
+      <string language="hr-HR" displayName="Malajalamski - tipkanje" description="Provjera pravopisa i pretraživanje dokumenata za Malayalam" />
+      <string language="hu-HU" displayName="Malajálam gépelés" description="Helyesírás-ellenőrzés és keresés a dokumentumokban malajálam nyelven" />
+      <string language="it-IT" displayName="Digitazione malayalam" description="Controllo ortografia e ricerca di documenti per malayalam" />
+      <string language="ja-JP" displayName="マラヤーラム語入力" description="マラヤーラム語のスペル チェックとドキュメント検索" />
+      <string language="ko-KR" displayName="말라얄람어 입력" description="말라얄람어 맞춤법 및 문서 검색" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra malajalių kalba" description="Rašyba ir dokumento ieška malajalių kalba" />
+      <string language="lv-LV" displayName="Malajalu valodas mašīnrakstīšana" description="Pareizrakstība un dokumentu meklēšana malajalu valodai" />
+      <string language="nb-NO" displayName="Malayalam inntasting" description="Stavekontroll og dokumentsøk for Malayalam" />
+      <string language="nl-NL" displayName="Malayalam typen" description="Spelling en documenten doorzoeken voor Malayalam" />
+      <string language="pl-PL" displayName="Pisanie w języku malajalam" description="Pisownia i przeszukiwanie dokumentów dla języka malajalam" />
+      <string language="qps-plocm" displayName="‏‏أبع[Malayalam typing]לף" description="‏‏أبع[Spelling and document searching for Malayalam]לף" />
+      <string language="qps-ploc" displayName="[gIgIx][Μаŀąўǻłαm ŧýрΐиğ !!! ]" description="[mWjHN][Şрêĺŀїлģ ãήδ δǿċųm℮πŧ šèāŕçнįπĝ ƒσř Μáłǻỳáŀǻм !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Digitação de malaiala" description="Ortografia e pesquisa em documento para malaiala" />
+      <string language="pt-PT" displayName="Escrita em malaiala" description="Ortografia e pesquisa de documentos para malayalam" />
+      <string language="ro-RO" displayName="Tastare pentru Malayalam" description="Ortografie și căutare în documente pentru malayalam" />
+      <string language="ru-RU" displayName="Ввод на языке малаялам" description="Проверка орфографии и поиск в документе для языка малаялам" />
+      <string language="sk-SK" displayName="Písanie v malajálamčine" description="Kontrola pravopisu a vyhľadávanie v dokumentoch pre malajálamčinu" />
+      <string language="sl-SI" displayName="Vnašanje v malajalščini" description="Črkovanje in iskanje po dokumentu za malajalščino" />
+      <string language="sr-Latn-RS" displayName="Malajalam: kucanje" description="Pravopis i pretraživanje dokumenata za malajalam" />
+      <string language="sv-SE" displayName="Skriva på malayalam" description="Stavning och dokumentsökning för malayalam" />
+      <string language="th-TH" displayName="การพิมพ์ภาษามะละยาลัม" description="การสะกดและการค้นหาเอกสารภาษามะละยาลัม" />
+      <string language="tr-TR" displayName="Malayalam dili yazısı" description="Malayalam dili için yazım denetimi ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту мовою малаялам" description="Перевірка орфографії та пошук у документах: малаялам" />
+      <string language="zh-CN" displayName="马拉雅拉姆语输入法" description="马拉雅拉姆语拼写和文档搜索" />
+      <string language="zh-TW" displayName="馬來亞拉姆文輸入" description="適用於馬來亞拉姆文的拼字檢查與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="ml-in" />
+      </capability>
+    </declareCapability>
+    <update name="32d462ee05be438f1027203371a8dd62">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-TextInput-ml-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="8346673d060c1c7f1b6e1fd730f1d69a">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-Common-bn-gu-kn-ml-etc-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="f0c76e2d6f0ded942d1ee05c0209f03d">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-ml-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="544e977fdc2da849b16beae618fbd78d">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-ml-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="72d92cef235b3fbc1f1dd1c3fab57f30">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-ml-in-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="23526657" />
+  </package>
+</assembly>

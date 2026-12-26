@@ -1,0 +1,13 @@
+﻿2026-11-06 04:09:22, Error      [0x064183] IBSLIB OSRollbackService::CCheckpoint::MoveOrCopyDirectory: ObliterateOrMoveDirectoryTree(E:\$WINDOWS.~BT\Sources\Panther) failed.[gle=0x00000005]
+2026-11-06 04:10:03, Error                 SP     Failed to merge telemetry file: . hr = 0X80070057
+2026-11-06 04:12:39, Error                 MOUPG  CSetupHost::ExecuteDiagnosticAnalysis(1912): Result = 0x800705B4
+2026-11-06 04:12:39, Error      [0x0803b6] MIG        Can't retrieve group information for user NT SERVICE\McmSvc. NetUserGetLocalGroups failed 0x000008AD
+2026-11-06 04:12:39, Error      [0x0803b6] MIG        Can't retrieve group information for user NT SERVICE\IntelTelemetryAgent. NetUserGetLocalGroups failed 0x000008AD
+2026-11-06 04:12:39, Error      [0x0803b6] MIG        Can't retrieve group information for user IIS APPPOOL\Classic .NET AppPool. NetUserGetLocalGroups failed 0x000008AD
+2026-11-06 04:12:39, Error      [0x0803b6] MIG        Can't retrieve group information for user IIS APPPOOL\.NET v4.5. NetUserGetLocalGroups failed 0x000008AD
+2026-11-06 04:12:39, Error      [0x0803b6] MIG        Can't retrieve group information for user IIS APPPOOL\DefaultAppPool. NetUserGetLocalGroups failed 0x000008AD
+2026-11-06 04:12:39, Error      [0x0803b6] MIG        Can't retrieve group information for user IIS APPPOOL\.NET v2.0. NetUserGetLocalGroups failed 0x000008AD
+2026-11-06 04:12:39, Error      [0x0803b6] MIG        Can't retrieve group information for user IIS APPPOOL\.NET v4.5 Classic. NetUserGetLocalGroups failed 0x000008AD
+2026-11-06 04:12:39, Error      [0x0803b6] MIG        Can't retrieve group information for user IIS APPPOOL\.NET v2.0 Classic. NetUserGetLocalGroups failed 0x000008AD
+2026-11-06 04:13:17, Error                 SP     Failed to merge telemetry file: . hr = 0X80070057
+2026-11-06 04:13:17, Error                        Service DiagTrack is not available

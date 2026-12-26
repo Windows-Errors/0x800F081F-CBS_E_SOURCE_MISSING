@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Setswana" displayName="Setswana handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-tn-za-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="252" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة الستسوانا" description="الكتابة باليد والقلم للغة الستسوانا" />
+      <string language="bg-BG" displayName="Ръкописен текст на тсуана" description="Ръкописен текст и писалка за тсуана" />
+      <string language="cs-CZ" displayName="Rukopis v čvanštině" description="Funkce pro rukopis [Beta] a pero pro čvanštinu" />
+      <string language="da-DK" displayName="Setswana håndskrift" description="Håndskrift og pen til setswana" />
+      <string language="de-DE" displayName="Handschrift Setswana" description="Handschrift und Stift für Setswana" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Σετσουάνα" description="Χειρόγραφο κείμενο και πένα για Σετσουάνα" />
+      <string language="en-GB" displayName="Setswana handwriting" description="Handwriting and pen for Setswana" />
+      <string language="en-US" displayName="Setswana handwriting" description="Handwriting and pen for Setswana" />
+      <string language="es-ES" displayName="Escritura a mano en setsuana" description="Escritura a mano y lápiz para setsuana" />
+      <string language="es-MX" displayName="Escritura manual en setsuana" description="Escritura manual y lápiz para setsuana" />
+      <string language="et-EE" displayName="Käsitsikiri tsvana keeles" description="Käsitsikiri ja pliiats tsvana keele jaoks" />
+      <string language="fi-FI" displayName="Tswanan käsinkirjoitus" description="Käsinkirjoitus ja kynä tswanalle" />
+      <string language="fr-CA" displayName="Écriture manuscrite en setswana" description="Écriture manuscrite et stylet en setswana" />
+      <string language="fr-FR" displayName="Écriture manuscrite Setswana" description="Écriture manuscrite et stylet pour Setswana" />
+      <string language="he-IL" displayName="כתב יד עבור סצוואנה" description="כתב יד ועט עבור סצוואנה" />
+      <string language="hr-HR" displayName="Rukopis za setswana" description="Rukopis [beta-verzija] i olovka za setswana" />
+      <string language="hu-HU" displayName="Setswana kézírás-felismerés" description="Kézírás-felismerés és tollkezelés setswana nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale seTswana" description="Scrittura manuale e penna per seTswana" />
+      <string language="ja-JP" displayName="セツワナ語手書き入力" description="セツワナ語の手書き入力とペン" />
+      <string language="ko-KR" displayName="세츠와나어 필기" description="세츠와나어 필기 및 펜" />
+      <string language="lt-LT" displayName="Tsvanų rankraštis" description="Tsvanų rankraštis ir liestukas" />
+      <string language="lv-LV" displayName="Setsvāna valodas rokraksts" description="Rokraksts un pildspalva setsvāna valodai" />
+      <string language="nb-NO" displayName="Setswana håndskrift" description="Håndskrift og penn for setswana" />
+      <string language="nl-NL" displayName="Handgeschreven tekst in het Setswana" description="Handgeschreven tekst en pen voor het Setswana" />
+      <string language="pl-PL" displayName="Pismo ręczne dla języka setswana" description="Pismo ręczne i pióro dla języka setswana" />
+      <string language="qps-plocm" displayName="‏‏أبع[Setswana handwriting]לף" description="‏‏أبع[Handwriting and pen for Setswana]לף" />
+      <string language="qps-ploc" displayName="[q4llZ][Ŝзŧšẁâŋå нáňðшѓìτĭⁿğ !!! !]" description="[rdvEj][Ηâπðшѓîŧїиġ àпď φéņ ƒòŕ Śэţšẃāлå !!! !!! !]" />
+      <string language="pt-BR" displayName="Manuscrito em setsuana" description="Manuscrito e caneta para setsuana" />
+      <string language="pt-PT" displayName="Escrita manual em setswana" description="Escrita manual e com caneta para setswana" />
+      <string language="ro-RO" displayName="Scriere de mână pentru setswana" description="Scrierii de mână și stilou pentru setswana" />
+      <string language="ru-RU" displayName="Рукописный ввод на языке тсвана" description="Рукописный ввод и ввод с помощью пера на языке тсвана" />
+      <string language="sk-SK" displayName="Písanie rukou pre tswančinu" description="Písanie rukou a perom pre tswančinu" />
+      <string language="sl-SI" displayName="Rokopis za tsvano" description="Rokopis in pero za tsvano" />
+      <string language="sr-Latn-RS" displayName="Rukopis za secvana" description="Rukopis i olovka za secvana" />
+      <string language="sv-SE" displayName="Handskrift för tswana" description="Handskrift och penna för tswana" />
+      <string language="th-TH" displayName="ลายมือเซซวานา" description="ลายมือและปากกาสำหรับคินยาร์วานดาเซซวานา" />
+      <string language="tr-TR" displayName="Setsvana dili el yazısı" description="Setsvana dili için el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: сетсвана" description="Рукописний текст і перо: сетсвана" />
+      <string language="zh-CN" displayName="茨瓦纳语手写" description="茨瓦纳语的手写和笔" />
+      <string language="zh-TW" displayName="塞茲瓦納文手寫" description="適用於塞茲瓦納文的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="tn-za" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="tn-za" />
+      </dependency>
+    </declareCapability>
+    <update name="50b79cc35dc663311c28f1402413d263">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-tn-za-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="974c6468d567c2c3478582753872e07e">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-tn-za-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="6107491" />
+  </package>
+</assembly>

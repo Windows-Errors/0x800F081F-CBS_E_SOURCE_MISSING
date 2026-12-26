@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling and document searching for Bulgarian" displayName="Bulgarian typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-bg-bg-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="39" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة البلغارية" description="التدقيق الإملائي والبحث في المستند للبلغارية" />
+      <string language="bg-BG" displayName="Въвеждане на български" description="Правописна проверка и търсене в документи за български език" />
+      <string language="cs-CZ" displayName="Psaní v bulharštině" description="Kontrola pravopisu a hledání v dokumentech pro bulharštinu" />
+      <string language="da-DK" displayName="Indtastning på bulgarsk" description="Stavekontrol og dokumentsøgning til bulgarsk" />
+      <string language="de-DE" displayName="Eingabe Bulgarisch" description="Rechtschreibprüfung und Dokumentsuche für Bulgarisch" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Βουλγαρικά" description="Ορθογραφία και αναζήτηση εγγράφων για Βουλγαρικά" />
+      <string language="en-GB" displayName="Bulgarian typing" description="Spelling and document searching for Bulgarian" />
+      <string language="en-US" displayName="Bulgarian typing" description="Spelling and document searching for Bulgarian" />
+      <string language="es-ES" displayName="Escritura de búlgaro" description="Ortografía y búsqueda de documentos para búlgaro" />
+      <string language="es-MX" displayName="Escritura en búlgaro" description="Ortografía y búsqueda de documentos para búlgaro" />
+      <string language="et-EE" displayName="Tippimine bulgaaria keeles" description="Õigekirjakontroll ja dokumentidest otsimine bulgaaria keele jaoks" />
+      <string language="fi-FI" displayName="Bulgarian kirjoittaminen" description="Oikeinkirjoitus ja asiakirjahaku bulgarialle" />
+      <string language="fr-CA" displayName="Écriture bulgare" description="Orthographe et recherche de document pour le bulgare" />
+      <string language="fr-FR" displayName="Saisie en bulgare" description="Vérification d'orthographe et recherche de documents en bulgare" />
+      <string language="he-IL" displayName="הקלדה בבולגרית" description="איות וחיפוש מסמכים לבולגרית" />
+      <string language="hr-HR" displayName="Bugarski - tipkanje" description="Provjera pravopisa i pretraživanje dokumenata za bugarski" />
+      <string language="hu-HU" displayName="Bolgár gépelés" description="Helyesírás-ellenőrzés és keresés a dokumentumokban bolgár nyelven" />
+      <string language="it-IT" displayName="Digitazione bulgaro" description="Controllo ortografia e ricerca di documenti per bulgaro" />
+      <string language="ja-JP" displayName="ブルガリア語入力" description="ブルガリア語のスペル チェックとドキュメント検索" />
+      <string language="ko-KR" displayName="불가리아어 입력" description="불가리아어 맞춤법 및 문서 검색" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra bulgarų kalba" description="Rašyba ir dokumento ieška bulgarų kalba" />
+      <string language="lv-LV" displayName="Bulgāru valodas mašīnrakstīšana" description="Pareizrakstība un dokumentu meklēšana bulgāru valodai" />
+      <string language="nb-NO" displayName="Bulgarsk inntasting" description="Stavekontroll og dokumentsøk for bulgarsk" />
+      <string language="nl-NL" displayName="Bulgaars typen" description="Spelling en documenten doorzoeken voor Bulgaars" />
+      <string language="pl-PL" displayName="Pisanie w języku bułgarskim" description="Pisownia i przeszukiwanie dokumentów dla języka bułgarskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Bulgarian typing]לף" description="‏‏أبع[Spelling and document searching for Bulgarian]לף" />
+      <string language="qps-ploc" displayName="[KAejc][βύĺğαřīªй ťýρΐηğ !!! ]" description="[CHjoT][Šρėŀŀíñĝ αлδ đοćµмзňŧ šëаŕčђîиġ ƒőѓ Βΰľĝăřīäⁿ !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Digitação de búlgaro" description="Ortografia e pesquisa de documento para búlgaro" />
+      <string language="pt-PT" displayName="Escrita em búlgaro" description="Ortografia e pesquisa de documentos para Búlgaro" />
+      <string language="ro-RO" displayName="Tastare pentru bulgară" description="Ortografie și căutare în documente pentru bulgară" />
+      <string language="ru-RU" displayName="Ввод на болгарском языке" description="Проверка орфографии и поиск в документе для болгарского языка" />
+      <string language="sk-SK" displayName="Písanie v bulharčine" description="Kontrola pravopisu a vyhľadávanie v dokumentoch pre bulharčinu" />
+      <string language="sl-SI" displayName="Vnašanje v bolgarščini" description="Črkovanje in iskanje po dokumentu za bolgarščino" />
+      <string language="sr-Latn-RS" displayName="Bugarski: kucanje" description="Pravopis i pretraživanje dokumenata za bugarski" />
+      <string language="sv-SE" displayName="Skriva på bulgariska" description="Stavning och dokumentsökning för bulgariska" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาบัลแกเรีย" description="การสะกดและการค้นหาเอกสารบัลแกเรีย" />
+      <string language="tr-TR" displayName="Bulgarca yazı" description="Bulgarca için yazım denetimi ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту болгарською мовою" description="Перевірка правопису та пошук у документі: болгарська" />
+      <string language="zh-CN" displayName="保加利亚语输入法" description="保加利亚语拼写和文档搜索" />
+      <string language="zh-TW" displayName="保加利亞文輸入" description="適用於保加利亞文的拼字檢查與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="bg-bg" />
+      </capability>
+    </declareCapability>
+    <update name="e2b02760d1bd0f88e97eee6009f04b6f">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-bg-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="c0c10a1eb9dc9a59e77ccd675e6ff1b0">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-Common-bg-ca-hr-is-etc-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="108c583598721c1e0ff164405eda9192">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-bg-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="077b104f2a9a23e9141a3778a7a4feea">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-bg-bg-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="16501991" />
+  </package>
+</assembly>

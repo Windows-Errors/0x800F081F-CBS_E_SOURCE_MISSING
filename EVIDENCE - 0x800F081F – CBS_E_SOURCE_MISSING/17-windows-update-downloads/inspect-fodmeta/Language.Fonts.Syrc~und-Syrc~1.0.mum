@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Additional font: Estrangelo Edessa" displayName="Syriac Supplemental Fonts" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Syrc-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="175" />
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="خطوط ‏‏اللغة السيريلية التكميلية" description="خط إضافي: Estrangelo Edessa" />
+      <string language="bg-BG" displayName="Допълнителни шрифтове за сирийски" description="Допълнителен шрифт: Estrangelo Edessa" />
+      <string language="cs-CZ" displayName="Syrština – dodatečná písma" description="Další písmo: Estrangelo Edessa" />
+      <string language="da-DK" displayName="Supplerende skrifttyper til syrisk" description="Ekstra skrifttype: Estrangelo Edessa" />
+      <string language="de-DE" displayName="Zusätzliche Schriftarten für Syrisch" description="Zusätzliche Schriftart: Estrangelo Edessa" />
+      <string language="el-GR" displayName="Συμπληρωματικές γραμματοσειρές για Συριακά" description="Πρόσθετη γραμματοσειρά: Estrangelo Edessa" />
+      <string language="en-GB" displayName="Syriac Supplemental Fonts" description="Additional font: Estrangelo Edessa" />
+      <string language="en-US" displayName="Syriac Supplemental Fonts" description="Additional font: Estrangelo Edessa" />
+      <string language="es-ES" displayName="Fuentes complementarias de siríaco" description="Fuente adicional: Estrangelo Edessa" />
+      <string language="es-MX" displayName="Fuentes complementarias de Siríaco" description="Fuente adicional: Estrangelo Edessa" />
+      <string language="et-EE" displayName="Lisafondid süüria keele jaoks" description="Lisafondid: Estrangelo Edessa" />
+      <string language="fi-FI" displayName="Syyrian lisäfontit" description="Lisäfontti: Estrangelo Edessa" />
+      <string language="fr-CA" displayName="Polices supplémentaires du syriaque" description="Police supplémentaire: Estrangelo Edessa" />
+      <string language="fr-FR" displayName="Polices supplémentaires Syriaque" description="Police supplémentaire : Estrangelo Edessa" />
+      <string language="he-IL" displayName="גופנים נוספים בסורית" description="גופן נוסף: Estrangelo Edessa" />
+      <string language="hr-HR" displayName="Dodatni fontovi za sirijski" description="Dodatni font: Estrangelo Edessa" />
+      <string language="hu-HU" displayName="Szír kiegészítő betűtípusok" description="További betűtípus: Estrangelo Edessa" />
+      <string language="it-IT" displayName="Tipi di carattere supplementari siriaco" description="Tipo di carattere aggiuntivo: Estrangelo Edessa" />
+      <string language="ja-JP" displayName="シリア語追加フォント" description="追加フォント: Estrangelo Edessa" />
+      <string language="ko-KR" displayName="시리아어 추가 글꼴" description="추가 글꼴: Estrangelo Edessa" />
+      <string language="lt-LT" displayName="Sirų papildomi šriftai" description="Papildomas šriftas: „Estrangelo Edessa“" />
+      <string language="lv-LV" displayName="Sīriešu valodas papildinošie fonti" description="Papildu fonts: Estrangelo Edessa" />
+      <string language="nb-NO" displayName="Syriske tilleggsskrifter" description="Tilleggsskrift: Estrangelo Edessa" />
+      <string language="nl-NL" displayName="Aanvullende lettertypen voor Syrisch" description="Aanvullend lettertype: Estrangelo Edessa" />
+      <string language="pl-PL" displayName="Syryjski — czcionki dodatkowe" description="Dodatkowa czcionka: Estrangelo Edessa" />
+      <string language="qps-plocm" displayName="‏‏أبع[Syriac Supplemental Fonts]לף" description="‏‏أبع[Additional font: Estrangelo Edessa]לף" />
+      <string language="qps-ploc" displayName="[KZPWQ][Ŝўřїªč Śύφφľεmęńťàľ ₣блтŝ !!! !!!]" description="[Z1OVj][Ãďđĩţίθήáľ ƒοиţ: Ęѕťгαпġέŀо Зđэѕŝâ !!! !!! !]" />
+      <string language="pt-BR" displayName="Fontes Complementares de Siríaco" description="Fonte adicional: Estrangelo Edessa" />
+      <string language="pt-PT" displayName="Tipos de Letra Suplementares para Siríaco" description="Tipo de letra adicional: Estrangelo Edessa" />
+      <string language="ro-RO" displayName="Fonturi suplimentare pentru siriacă" description="Font suplimentar: Estrangelo Edessa" />
+      <string language="ru-RU" displayName="Дополнительные шрифты для сирийского языка" description="Дополнительный шрифт: Estrangelo Edessa" />
+      <string language="sk-SK" displayName="Doplnkové sýrske písma" description="Ďalšie písmo: Estrangelo Edessa" />
+      <string language="sl-SI" displayName="Dodatne pisave za sirščino" description="Dodatna pisava: Estrangelo Edessa" />
+      <string language="sr-Latn-RS" displayName="Dodatni fontovi za sirijački" description="Dodatni font: Estrangelo Edessa" />
+      <string language="sv-SE" displayName="Tilläggsteckensnitt för syriska" description="Ytterligare teckensnitt: Estrangelo Edessa" />
+      <string language="th-TH" displayName="แบบอักษรเสริมเซียรีแอค" description="แบบอักษรเพิ่มเติม: Estrangelo Edessa" />
+      <string language="tr-TR" displayName="Süryanice Tamamlayıcı Yazı Tipleri" description="Ek yazı tipi: Estrangelo Edessa" />
+      <string language="uk-UA" displayName="Додаткові шрифти для сірійської мови" description="Додатковий шрифт: Estrangelo Edessa" />
+      <string language="zh-CN" displayName="叙利亚语补充字体" description="附加字体: Estrangelo Edessa" />
+      <string language="zh-TW" displayName="敘利亞文增補字型" description="其他字型: Estrangelo Edessa" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Fonts.Syrc" version="1.0" language="und-Syrc" />
+      </capability>
+    </declareCapability>
+    <update name="882747fbc252daaf2ba2acb8105cb679">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Syrc-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="113091" />
+  </package>
+</assembly>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana, text-to-speech, and Narrator for Finnish (Finland)" displayName="Finnish (Finland) text-to-speech" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-fi-fi-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="333" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تحويل النص إلى كلام باللغة الفنلندية (فنلندا)" description="Cortana وتحويل النص إلى كلام والراوي للغة الفنلندية (فنلندا)" />
+      <string language="bg-BG" displayName="Функция „от текст към говор“ за фински (Финландия)" description="Cortana, функция „от текст към говор“ и „Разказвач“ за фински (Финландия)" />
+      <string language="cs-CZ" displayName="Převod textu na řeč pro finštinu (Finsko)" description="Cortana, převod textu na řeč a Předčítání pro finštinu (Finsko)" />
+      <string language="da-DK" displayName="Finsk (Finland) tekst-til-tale" description="Cortana, tekst-til-tale og Oplæser til finsk (Finland)" />
+      <string language="de-DE" displayName="Finnisch (Finnland) Text-zu-Sprache" description="Cortana, Text-zu-Sprache und Sprachausgabe für Finnisch (Finnland)" />
+      <string language="el-GR" displayName="Μετατροπή κειμένου σε ομιλία για Φινλανδικά (Φινλανδίας)" description="Cortana, μετατροπή κειμένου σε ομιλία και Αφηγητής για Φινλανδικά (Φινλανδίας)" />
+      <string language="en-GB" displayName="Finnish (Finland) text-to-speech" description="Cortana, text-to-speech and Narrator for Finnish (Finland)" />
+      <string language="en-US" displayName="Finnish (Finland) text-to-speech" description="Cortana, text-to-speech, and Narrator for Finnish (Finland)" />
+      <string language="es-ES" displayName="Texto a voz en finlandés (Finlandia)" description="Cortana, texto a voz y Narrador para finlandés (Finlandia)" />
+      <string language="es-MX" displayName="Texto a voz en finés (Finlandia)" description="Cortana, texto a voz y Narrador para finés (Finlandia)" />
+      <string language="et-EE" displayName="Soome (Soome) keele kõnesüntees" description="Cortana, kõnesüntees ja jutustaja soome (Soome) keele jaoks" />
+      <string language="fi-FI" displayName="Suomen (Suomi) teksti puheeksi" description="Cortana, teksti puheeksi ja Lukija suomelle (Suomi)" />
+      <string language="fr-CA" displayName="Conversion de texte par synthèse vocale en finnois (Finlande)" description="Cortana, conversion de texte par synthèse vocale et Narrateur en finnois (Finlande)" />
+      <string language="fr-FR" displayName="Conversion de texte par synthèse vocale pour le finnois (Finlande)" description="Cortana, conversion de texte par synthèse vocale et Narrateur pour le finnois (Finlande)" />
+      <string language="he-IL" displayName="טקסט לדיבור לפינית (פינלנד)" description="Cortana, טקסט לדיבור וקורא טקסטים לפינית (פינלנד)" />
+      <string language="hr-HR" displayName="Finski (Finska) tekst u govor" description="Cortana, tekst u govor i Pripovjedač za finski (Finska)" />
+      <string language="hu-HU" displayName="Finn (Finnország) szövegfelolvasás" description="Cortana, szövegfelolvasás és Narrátor finn (Finnország) nyelven" />
+      <string language="it-IT" displayName="Sintesi vocale finlandese (Finlandia)" description="Cortana, sintesi vocale e Assistente vocale per finlandese (Finlandia)" />
+      <string language="ja-JP" displayName="フィンランド語 (フィンランド) の音声合成" description="フィンランド語 (フィンランド) の Cortana、音声合成、ナレーター" />
+      <string language="ko-KR" displayName="핀란드어(핀란드) 텍스트 음성 변환" description="핀란드어(핀란드) Cortana, 텍스트 음성 변환 및 내레이터" />
+      <string language="lt-LT" displayName="Suomių k. (Suomija) modulis „tekstas į kalbą“" description="„Cortana“, „tekstas į kalbą“ ir diktorius suomių kalbai (Suomija)" />
+      <string language="lv-LV" displayName="Somu valodas (Somija) teksta pārveidošana runā" description="Cortana, teksta pārveidošana runā un Diktors somu valodai (Somija)" />
+      <string language="nb-NO" displayName="Finsk (Finland) – tekst-til-tale" description="Cortana, tekst-til-tale og Skjermleser for finsk (Finland)" />
+      <string language="nl-NL" displayName="Fins (Finland), tekst-naar-spraak" description="Cortana, tekst-naar-spraak en Verteller voor Fins (Finland)" />
+      <string language="pl-PL" displayName="Zamiana tekstu na mowę dla języka fińskiego (Finlandia)" description="Cortana, zamiana tekstu na mowę i Narrator dla języka fińskiego (Finlandia)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Finnish (Finland) text-to-speech]לף" description="‏‏أبع[Cortana, text-to-speech, and Narrator for Finnish (Finland)]לף" />
+      <string language="qps-ploc" displayName="[QPVTD][₣ΐйиîšħ (₣íηŀαŋð) τěжŧ-ťŏ-śρęēčћ !!! !!! !]" description="[Iyzf0][Çøřţάηд, ţĕхť-тō-śρ℮еċĥ, àŉð ∏ãгřǻŧôŕ ƒǿř ₣їииìšĥ (₣ϊŋĺáŋð) !!! !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Conversão de texto em fala em finlandês (Finlândia)" description="Cortana, conversão de texto em fala e Narrador para finlandês (Finlândia)" />
+      <string language="pt-PT" displayName="Conversão de texto em voz para finlandês (Finlândia)" description="Cortana, conversão de texto em voz e Narrador para finlandês (Finlândia)" />
+      <string language="ro-RO" displayName="Text transformat în vorbire pentru finlandeză (Finlanda)" description="Cortana, text transformat în vorbire și Narator pentru finlandeză (Finlanda)" />
+      <string language="ru-RU" displayName="Преобразование текста в речь для финского языка (Финляндия)" description="Кортана, преобразование текста в речь и экранный диктор для финского языка (Финляндия)" />
+      <string language="sk-SK" displayName="Prevod textu na reč – fínčina (Fínsko)" description="Cortana, prevod textu na reč a Moderátor pre fínčinu (Fínsko)" />
+      <string language="sl-SI" displayName="Pretvarjanje besedila v govor za finščino (Finska)" description="Cortana, pretvarjanje besedila v govor in Pripovedovalec za finščino (Finska)" />
+      <string language="sr-Latn-RS" displayName="finski (Finska) – tekst u govor" description="Cortana, tekst u govor i Narator za finski (Finska)" />
+      <string language="sv-SE" displayName="Text till tal för finska (Finland)" description="Cortana, text till tal och Skärmläsaren för finska (Finland)" />
+      <string language="th-TH" displayName="การแปลงข้อความเป็นคำพูดภาษาฟินแลนด์ (ฟินแลนด์)" description="Cortana, การแปลงข้อความเป็นคำพูด และโปรแกรมผู้บรรยายสำหรับภาษาฟินแลนด์ (ฟินแลนด์)" />
+      <string language="tr-TR" displayName="Fince (Finlandiya) metin okuma" description="Fince (Finlandiya) için Cortana, metin okuma ve Ekran Okuyucusu" />
+      <string language="uk-UA" displayName="Синтез мовлення: фінська мова (Фінляндія)" description="Cortana, синтез мовлення та Екранний диктор: фінська мова (Фінляндія)" />
+      <string language="zh-CN" displayName="芬兰语(芬兰)文本到语音转换" description="芬兰语(芬兰)的 Cortana、文本到语音转换和讲述人" />
+      <string language="zh-TW" displayName="芬蘭文 (芬蘭) 文字轉換語音" description="適用於芬蘭文 (芬蘭) 的 Cortana、文字轉換語音與朗讀程式" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="fi-fi" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="fi-fi" />
+      </dependency>
+    </declareCapability>
+    <update name="c3f9ce841a87b9c042024ad3f6f42acf">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-fi-fi-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="8128569f562439f562b68a617f07cd2e">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-fi-fi-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="17317342" />
+  </package>
+</assembly>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana and speech recognition for English (AU)" displayName="English (AU) speech recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-en-au-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="300" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <parent buildCompare="GE" revisionCompare="GE">
+      <assemblyIdentity name="Microsoft-Windows-Foundation-Package" version="10.0.10500.0" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+    </parent>
+    <parent buildCompare="GE" revisionCompare="GE">
+      <assemblyIdentity name="Microsoft-Windows-ServerCore-Package" version="10.0.10500.0" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+    </parent>
+    <localizedStrings>
+      <string language="ar-SA" displayName="التعرف على الكلام باللغة الإنجليزية (أستراليا)" description="Cortana والتعرف على الكلام باللغة الإنجليزية (أستراليا)" />
+      <string language="bg-BG" displayName="Разпознаване на говор за английски език (AU)" description="Cortana и разпознаване на говор за английски език (AU)" />
+      <string language="cs-CZ" displayName="Rozpoznávání řeči pro angličtinu (Austrálie)" description="Cortana a rozpoznávání řeči pro angličtinu (Austrálie)" />
+      <string language="da-DK" displayName="Engelsk (Australien) talegenkendelse" description="Cortana og talegenkendelse til engelsk (Australien)" />
+      <string language="de-DE" displayName="Spracherkennung Englisch (AUS)" description="Cortana und Spracherkennung für Englisch (AUS)" />
+      <string language="el-GR" displayName="Αναγνώριση ομιλίας Αγγλικών (Αυστραλίας)" description="Cortana και αναγνώριση ομιλίας για Αγγλικά (Αυστραλίας)" />
+      <string language="en-GB" displayName="English (AU) speech recognition" description="Cortana and speech recognition for English (AU)" />
+      <string language="en-US" displayName="English (AU) speech recognition" description="Cortana and speech recognition for English (AU)" />
+      <string language="es-ES" displayName="Reconocimiento de voz en inglés (AU)" description="Cortana y reconocimiento de voz para inglés (AU)" />
+      <string language="es-MX" displayName="Reconocimiento de voz en inglés (Australia)" description="Cortana y reconocimiento de voz para inglés (Australia)" />
+      <string language="et-EE" displayName="Inglise keele (AU) kõnetuvastus" description="Cortana ja kõnetuvastus inglise keele jaoks (AU)" />
+      <string language="fi-FI" displayName="Englannin (AU) puheentunnistus" description="Cortana ja puheentunnistus englannille (AU)" />
+      <string language="fr-CA" displayName="Reconnaissance vocale de l'anglais (AU)" description="Cortana et la reconnaissance vocale de l’anglais (AU)" />
+      <string language="fr-FR" displayName="Reconnaissance vocale en anglais (AU)" description="Cortana et reconnaissance vocale en anglais (AU)" />
+      <string language="he-IL" displayName="זיהוי דיבור באנגלית (אוסטרליה)" description="Cortana וזיהוי דיבור באנגלית (אוסטרליה)" />
+      <string language="hr-HR" displayName="Prepoznavanje govora za engleski (Australija)" description="Cortana i prepoznavanje govora za engleski (Australija)" />
+      <string language="hu-HU" displayName="Angol (Ausztrália) beszédfelismerés" description="Cortana és beszédfelismerés (ausztráliai) angol nyelven" />
+      <string language="it-IT" displayName="Riconoscimento vocale inglese (AU)" description="Cortana e riconoscimento vocale per inglese (AU)" />
+      <string language="ja-JP" displayName="英語 (オーストラリア) の音声認識" description="英語 (オーストラリア) の Cortana と音声認識" />
+      <string language="ko-KR" displayName="영어(오스트레일리아) 음성 인식" description="영어(오스트레일리아) Cortana 및 음성 인식" />
+      <string language="lt-LT" displayName="Anglų (AU) kalbos atpažinimas" description="„Cortana“ ir kalbos atpažinimas anglų k. (AU)" />
+      <string language="lv-LV" displayName="Angļu (AU) valodas runas atpazīšana" description="Cortana un runas atpazīšana angļu valodai (AU)" />
+      <string language="nb-NO" displayName="Engelsk talegjenkjenning (AU)" description="Cortana og talegjenkjenning for engelsk (AU)" />
+      <string language="nl-NL" displayName="Engelse (AU) spraakherkenning" description="Cortana en spraakherkenning voor Engels (AU)" />
+      <string language="pl-PL" displayName="Rozpoznawanie mowy dla języka angielskiego (Australia)" description="Cortana i rozpoznawanie mowy dla języka angielskiego (Australia)" />
+      <string language="qps-plocm" displayName="‏‏أبع[English (AU) speech recognition]לף" description="‏‏أبع[Cortana and speech recognition for English (AU)]לף" />
+      <string language="qps-ploc" displayName="[ANLcz][Ęñģℓΐŝħ (ÁŲ) şре℮çн ŕ℮čôğńїτïǿи !!! !!! ]" description="[MyL7G][€ôŗтåπã ąńđ ѕρ℮ёčħ řэçǿģŋĭтīōл ƒбѓ Êńĝℓīśђ (ДÙ) !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Reconhecimento de fala em inglês (AU)" description="Cortana e reconhecimento de fala para inglês (AU)" />
+      <string language="pt-PT" displayName="Reconhecimento de voz para inglês (AU)" description="Cortana e reconhecimento de voz para inglês (AU)" />
+      <string language="ro-RO" displayName="Recunoașterea vorbirii pentru engleză (AU)" description="Cortana și recunoașterea vorbirii pentru engleză (AU)" />
+      <string language="ru-RU" displayName="Распознавание речи для английского языка (Австралия)" description="Кортана и распознавание речи для английского языка (Австралия)" />
+      <string language="sk-SK" displayName="Rozpoznávanie reči - angličtina (Austrália)" description="Cortana a rozpoznávanie reči pre angličtinu (Austrália)" />
+      <string language="sl-SI" displayName="Prepoznavanje govora za angleščino (AU)" description="Cortana in prepoznavanje govora za angleščino (AU)" />
+      <string language="sr-Latn-RS" displayName="Prepoznavanje govora za engleski (Australija)" description="Cortana i prepoznavanje govora za engleski (Australija)" />
+      <string language="sv-SE" displayName="Taligenkänning för engelska (Australien)" description="Cortana och taligenkänning för engelska (Australien)" />
+      <string language="th-TH" displayName="การรู้จำเสียงภาษาอังกฤษ (ออสเตรเลีย)" description="Cortana และการรู้จำเสียงสำหรับภาษาอังกฤษ (ออสเตรเลีย)" />
+      <string language="tr-TR" displayName="İngilizce (Avustralya) konuşma tanıma" description="İngilizce (Avustralya) için Cortana ve konuşma tanıma" />
+      <string language="uk-UA" displayName="Розпізнавання мовлення: англійська мова (Австралія)" description="Cortana та розпізнавання мовлення: англійська мова (Австралія)" />
+      <string language="zh-CN" displayName="英语(澳大利亚)语音识别" description="英语(澳大利亚) Cortana 和语音识别" />
+      <string language="zh-TW" displayName="英文 (澳大利亞) 語音辨識" description="適用於英文 (澳大利亞) 的 Cortana 與語音辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Speech" version="1.0" language="en-au" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="en-au" />
+      </dependency>
+    </declareCapability>
+    <update name="bebea2ffedf7e278c4a75c89d5de50b0">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-en-au-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="ed6d6e8b03b7cd76635eb7d2a0758eb9">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-en-au-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="7661751" />
+  </package>
+</assembly>

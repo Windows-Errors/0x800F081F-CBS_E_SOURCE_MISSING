@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling for Persian" displayName="Persian typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-fa-ir-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="61" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الفارسية" description="التدقيق الإملائي باللغة الفارسية" />
+      <string language="bg-BG" displayName="Въвеждане на персийски" description="Правописна проверка за персийски" />
+      <string language="cs-CZ" displayName="Psaní v perštině" description="Kontrola pravopisu pro perštinu" />
+      <string language="da-DK" displayName="Indtastning på persisk" description="Stavning for persisk" />
+      <string language="de-DE" displayName="Eingabe Persisch" description="Rechtschreibprüfung für Persisch" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Περσικά" description="Ορθογραφία για Περσικά" />
+      <string language="en-GB" displayName="Persian typing" description="Spelling for Persian" />
+      <string language="en-US" displayName="Persian typing" description="Spelling for Persian" />
+      <string language="es-ES" displayName="Escritura en persa" description="Ortografía para persa" />
+      <string language="es-MX" displayName="Escritura en persa" description="Ortografía para persa" />
+      <string language="et-EE" displayName="Tippimine pärsia keeles" description="Õigekirjakontroll pärsia keele jaoks" />
+      <string language="fi-FI" displayName="Persian kirjoittaminen" description="Persian oikeinkirjoitus" />
+      <string language="fr-CA" displayName="Saisie en persan" description="Orthographe du persan" />
+      <string language="fr-FR" displayName="Saisie Perse" description="Orthographe pour Perse" />
+      <string language="he-IL" displayName="הקלדה לפרסית" description="איות עבור פרסית" />
+      <string language="hr-HR" displayName="Tipkanje na perzijskom" description="Provjera pravopisa za perzijski" />
+      <string language="hu-HU" displayName="Perzsa gépelés" description="Helyesírás-ellenőrzés perzsa nyelven" />
+      <string language="it-IT" displayName="Digitazione persiano" description="Controllo ortografia per persiano" />
+      <string language="ja-JP" displayName="ペルシャ語入力" description="ペルシャ語のスペル チェック" />
+      <string language="ko-KR" displayName="이란어 입력" description="이란어 맞춤법" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra persų kalba" description="Rašyba persų kalba" />
+      <string language="lv-LV" displayName="Persiešu valodas mašīnrakstīšana" description="Persiešu valodas pareizrakstības pārbaude" />
+      <string language="nb-NO" displayName="Persisk inntasting" description="Stavekontroll for persisk" />
+      <string language="nl-NL" displayName="Perzisch typen" description="Spelling voor Perzisch" />
+      <string language="pl-PL" displayName="Pisanie w języku perskim" description="Pisownia dla języka perskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Persian typing]לף" description="‏‏أبع[Spelling for Persian]לף" />
+      <string language="qps-ploc" displayName="[UGEMs][Рэřśϊάň ţýρįŋĝ !!!]" description="[VbGCg][Šρέŀľîπġ ƒοŕ Ρ℮ŕśΐãй !!! !]" />
+      <string language="pt-BR" displayName="Digitação em persa" description="Ortografia para persa" />
+      <string language="pt-PT" displayName="Escrita em persa" description="Ortografia para persa" />
+      <string language="ro-RO" displayName="Tastare pentru persană" description="Ortografie pentru persană" />
+      <string language="ru-RU" displayName="Ввод на персидском языке" description="Проверка орфографии для персидского языка" />
+      <string language="sk-SK" displayName="Písanie v perzštine" description="Kontrola pravopisu pre perzštinu" />
+      <string language="sl-SI" displayName="Vnašanje v perzijščini" description="Črkovanje za perzijščino" />
+      <string language="sr-Latn-RS" displayName="Kucanje za persijski" description="Pravopis za persijski" />
+      <string language="sv-SE" displayName="Skriva på persiska" description="Stavning för persiska" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาเปอร์เซีย" description="การสะกดภาษาเปอร์เซีย" />
+      <string language="tr-TR" displayName="Farsça yazı" description="Farsça için yazım denetimi" />
+      <string language="uk-UA" displayName="Введення тексту: перська" description="Перевірка орфографії: перська" />
+      <string language="zh-CN" displayName="波斯语输入法" description="波斯语拼写" />
+      <string language="zh-TW" displayName="波斯文輸入" description="適用於波斯文的拼字檢查" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="fa-ir" />
+      </capability>
+    </declareCapability>
+    <update name="a25aefbf5af1430bfad8cd266bc46753">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-fa-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="11557623" />
+  </package>
+</assembly>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Portuguese (European)" displayName="Portuguese (European) handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-pt-pt-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="232" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة اليدوية باللغة البرتغالية (الأوروبية)" description="الكتابة باليد والقلم للغة البرتغالية (الأوروبية)" />
+      <string language="bg-BG" displayName="Ръкопис за португалски (европейски)" description="Ръкопис и перо за португалски (европейски)" />
+      <string language="cs-CZ" displayName="Rukopis pro portugalštinu (Evropa)" description="Rukopis a pero pro portugalštinu (Evropa)" />
+      <string language="da-DK" displayName="Portugisisk (europæisk) håndskrift" description="Håndskrift og pen til portugisisk (europæisk)" />
+      <string language="de-DE" displayName="Handschrift Portugiesisch (Europäisch)" description="Handschrift und Stift für Portugiesisch (Europäisch)" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο για Πορτογαλικά (Ευρώπης)" description="Χειρόγραφο κείμενο και πένα για Πορτογαλικά (Ευρώπης)" />
+      <string language="en-GB" displayName="Portuguese (European) handwriting" description="Handwriting and pen for Portuguese (European)" />
+      <string language="en-US" displayName="Portuguese (European) handwriting" description="Handwriting and pen for Portuguese (European)" />
+      <string language="es-ES" displayName="Escritura a mano de portugués (europeo)" description="Lápiz y escritura a mano de portugués (europeo)" />
+      <string language="es-MX" displayName="Escritura manual para portugués (europeo)" description="Escritura manual y lápiz para portugués (europeo)" />
+      <string language="et-EE" displayName="Käsitsikiri portugali (Euroopa) keele jaoks" description="Käsitsikiri ja pliiats portugali (Euroopa) keele jaoks" />
+      <string language="fi-FI" displayName="Portugalin (eurooppalainen) käsinkirjoitus" description="Portugalin (eurooppalainen) käsinkirjoitus ja kynä" />
+      <string language="fr-CA" displayName="Écriture manuscrite portugaise (Europe)" description="Écriture manuscrite et stylet pour le portugais (européen)" />
+      <string language="fr-FR" displayName="Écriture manuscrite en portugais (Européen)" description="Écriture manuscrite et stylet pour le portugais (Européen)" />
+      <string language="he-IL" displayName="כתב יד בפורטוגזית (אירופאית)" description="כתב יד ועט עבור פורטוגזית (אירופאית)" />
+      <string language="hr-HR" displayName="Portugalski (europski) rukopis" description="Rukopis i olovka za portugalski (europski)" />
+      <string language="hu-HU" displayName="Portugál (európai) kézírás-felismerés" description="Kézírás-felismerés és tollkezelés (európai) portugál nyelven" />
+      <string language="it-IT" displayName="Riconoscimento grafia portoghese (europeo)" description="Riconoscimento grafia e penna per il portoghese (europeo)" />
+      <string language="ja-JP" displayName="ポルトガル語 (ヨーロッパ) 手書き入力" description="ポルトガル語 (ヨーロッパ) の手書き入力とペン" />
+      <string language="ko-KR" displayName="포르투갈어(유럽) 필기" description="포르투갈어(유럽) 필기 및 펜" />
+      <string language="lt-LT" displayName="Portugalų (Europa) rankraštis" description="Portugalų (Europa) rankraštis ir liestukas" />
+      <string language="lv-LV" displayName="Portugāļu (Eiropas) valodas rokraksts" description="Rokraksts un pildspalva portugāļu (Eiropas) valodai" />
+      <string language="nb-NO" displayName="Portugisisk (Europa) håndskrift" description="Håndskrift og penn for portugisisk (Europa)" />
+      <string language="nl-NL" displayName="Portugees (Europees) handschrift" description="Handgeschreven tekst en pen voor Portugees (Europees)" />
+      <string language="pl-PL" displayName="Pismo ręczne dla języka portugalskiego (Europa)" description="Pismo ręczne i pióro dla języka portugalskiego (Europa)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Portuguese (European) handwriting]לף" description="‏‏أبع[Handwriting and pen for Portuguese (European)]לף" />
+      <string language="qps-ploc" displayName="[D3U6g][Ρоŕŧџĝùëśė (Éµгбρěдл) ћайđωяіťïŋĝ !!! !!! !]" description="[Eq17F][Ħάиδẃŕϊţїŉġ åπď ρēŉ ƒöř Ρθřŧцĝűεşё (Еύŗбрεªй) !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Manuscrito de português (europeu)" description="Manuscrito e caneta para português (europeu)" />
+      <string language="pt-PT" displayName="Escrita manual em português (europeu)" description="Escrita manual e em caneta para português (europeu)" />
+      <string language="ro-RO" displayName="Scriere de mână pentru portugheză (europeană)" description="Scriere de mână și stilou pentru portugheză (europeană)" />
+      <string language="ru-RU" displayName="Рукописный ввод на португальском языке (Европа)" description="Рукописный ввод и ввод с помощью пера на португальском языке (Европа)" />
+      <string language="sk-SK" displayName="Písanie rukou v portugalčine (Európa)" description="Písanie rukou a perom v portugalčine (Európa)" />
+      <string language="sl-SI" displayName="Rokopis za portugalščino (Evropa)" description="Rokopis in pero za portugalščino (Evropa)" />
+      <string language="sr-Latn-RS" displayName="Portugalski (evropski): rukopis" description="Pisanje rukom i olovka za portugalski (evropski)" />
+      <string language="sv-SE" displayName="Handskrift för portugisiska (europeisk)" description="Handskrift och penna för portugisiska (europeisk)" />
+      <string language="th-TH" displayName="ลายมือภาษาโปรตุเกส (ยุโรป)" description="ลายมือและปากกาสำหรับภาษาโปรตุเกส (ยุโรป)" />
+      <string language="tr-TR" displayName="Portekizce (Avrupa) el yazısı" description="Portekizce (Avrupa) için el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописне введення португальською мовою (європейський варіант)" description="Рукописний текст і перо: португальська (європейський варіант)" />
+      <string language="zh-CN" displayName="葡萄牙语(欧洲)手写体" description="葡萄牙语(欧洲)手写体和手写笔" />
+      <string language="zh-TW" displayName="葡萄牙文 (歐洲) 手寫" description="適用於葡萄牙文 (歐洲) 的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="pt-pt" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="pt-pt" />
+      </dependency>
+    </declareCapability>
+    <update name="0dd6939d1b08738d1867c7d0fd0dc20c">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-pt-pt-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="2ab5a3e4226d3a7598be578850572856">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-pt-pt-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="6229348" />
+  </package>
+</assembly>

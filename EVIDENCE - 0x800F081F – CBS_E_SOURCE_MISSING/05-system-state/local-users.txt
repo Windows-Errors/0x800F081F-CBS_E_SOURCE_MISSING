@@ -1,0 +1,170 @@
+﻿
+
+AccountExpires         : 
+Description            : Built-in account for administering the computer/domain
+Enabled                : True
+FullName               : 
+PasswordChangeableDate : 
+PasswordExpires        : 
+UserMayChangePassword  : True
+PasswordRequired       : True
+PasswordLastSet        : 4/16/2026 9:57:54 PM
+LastLogon              : 10/17/2026 7:15:45 AM
+Name                   : Administrator
+SID                    : S-1-5-21-136053933-1584102153-216078596-500
+PrincipalSource        : Local
+ObjectClass            : User
+
+AccountExpires         : 
+Description            : Account used for running the ASP.NET worker process (aspnet_wp.exe)
+Enabled                : True
+FullName               : ASP.NET Machine Account
+PasswordChangeableDate : 4/17/2026 2:12:19 AM
+PasswordExpires        : 
+UserMayChangePassword  : False
+PasswordRequired       : False
+PasswordLastSet        : 4/17/2026 2:12:19 AM
+LastLogon              : 
+Name                   : ASPNET
+SID                    : S-1-5-21-136053933-1584102153-216078596-1004
+PrincipalSource        : Local
+ObjectClass            : User
+
+AccountExpires         : 
+Description            : 
+Enabled                : True
+FullName               : CodexSandboxOffline
+PasswordChangeableDate : 5/2/2026 8:20:25 PM
+PasswordExpires        : 
+UserMayChangePassword  : True
+PasswordRequired       : True
+PasswordLastSet        : 5/2/2026 8:20:25 PM
+LastLogon              : 10/8/2026 1:09:50 AM
+Name                   : CodexSandboxOffline
+SID                    : S-1-5-21-136053933-1584102153-216078596-1007
+PrincipalSource        : Local
+ObjectClass            : User
+
+AccountExpires         : 
+Description            : 
+Enabled                : True
+FullName               : CodexSandboxOnline
+PasswordChangeableDate : 5/2/2026 8:20:25 PM
+PasswordExpires        : 
+UserMayChangePassword  : True
+PasswordRequired       : True
+PasswordLastSet        : 5/2/2026 8:20:25 PM
+LastLogon              : 
+Name                   : CodexSandboxOnline
+SID                    : S-1-5-21-136053933-1584102153-216078596-1008
+PrincipalSource        : Local
+ObjectClass            : User
+
+AccountExpires         : 
+Description            : 
+Enabled                : True
+FullName               : 
+PasswordChangeableDate : 
+PasswordExpires        : 
+UserMayChangePassword  : True
+PasswordRequired       : False
+PasswordLastSet        : 4/24/2026 10:10:32 PM
+LastLogon              : 10/27/2026 8:12:28 AM
+Name                   : DavidAdmin
+SID                    : S-1-5-21-136053933-1584102153-216078596-1005
+PrincipalSource        : Local
+ObjectClass            : User
+
+AccountExpires         : 
+Description            : A user account managed by the system.
+Enabled                : True
+FullName               : 
+PasswordChangeableDate : 
+PasswordExpires        : 
+UserMayChangePassword  : False
+PasswordRequired       : False
+PasswordLastSet        : 4/16/2026 11:18:23 PM
+LastLogon              : 
+Name                   : DefaultAccount
+SID                    : S-1-5-21-136053933-1584102153-216078596-503
+PrincipalSource        : Local
+ObjectClass            : User
+
+AccountExpires         : 
+Description            : 
+Enabled                : True
+FullName               : DevToolsUser
+PasswordChangeableDate : 4/16/2026 9:47:39 PM
+PasswordExpires        : 
+UserMayChangePassword  : False
+PasswordRequired       : True
+PasswordLastSet        : 4/16/2026 9:47:39 PM
+LastLogon              : 10/9/2026 6:55:41 AM
+Name                   : DevToolsUser
+SID                    : S-1-5-21-136053933-1584102153-216078596-1003
+PrincipalSource        : Local
+ObjectClass            : User
+
+AccountExpires         : 
+Description            : Built-in account for guest access to the computer/domain
+Enabled                : False
+FullName               : 
+PasswordChangeableDate : 
+PasswordExpires        : 
+UserMayChangePassword  : False
+PasswordRequired       : False
+PasswordLastSet        : 
+LastLogon              : 
+Name                   : Guest
+SID                    : S-1-5-21-136053933-1584102153-216078596-501
+PrincipalSource        : Local
+ObjectClass            : User
+
+AccountExpires         : 
+Description            : 
+Enabled                : True
+FullName               : David Dennison
+PasswordChangeableDate : 4/24/2026 9:41:48 PM
+PasswordExpires        : 
+UserMayChangePassword  : True
+PasswordRequired       : False
+PasswordLastSet        : 4/24/2026 9:41:48 PM
+LastLogon              : 11/18/2026 4:49:52 PM
+Name                   : Owner
+SID                    : S-1-5-21-136053933-1584102153-216078596-1001
+PrincipalSource        : Local
+ObjectClass            : User
+
+AccountExpires         : 
+Description            : A user account managed and used by the system for Windows Defender Application Guard 
+                         scenarios.
+Enabled                : False
+FullName               : 
+PasswordChangeableDate : 3/31/2026 1:21:40 PM
+PasswordExpires        : 
+UserMayChangePassword  : False
+PasswordRequired       : True
+PasswordLastSet        : 3/31/2026 1:21:40 PM
+LastLogon              : 
+Name                   : WDAGUtilityAccount
+SID                    : S-1-5-21-136053933-1584102153-216078596-504
+PrincipalSource        : Local
+ObjectClass            : User
+
+AccountExpires         : 
+Description            : 
+Enabled                : True
+FullName               : 
+PasswordChangeableDate : 10/22/2026 11:44:06 PM
+PasswordExpires        : 
+UserMayChangePassword  : False
+PasswordRequired       : False
+PasswordLastSet        : 10/22/2026 11:44:06 PM
+LastLogon              : 10/22/2026 11:45:12 PM
+Name                   : X6-K6
+SID                    : S-1-5-21-136053933-1584102153-216078596-1013
+PrincipalSource        : Local
+ObjectClass            : User
+
+
+

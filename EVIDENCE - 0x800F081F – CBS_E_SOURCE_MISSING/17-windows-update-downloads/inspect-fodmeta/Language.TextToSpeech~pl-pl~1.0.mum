@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana, text-to-speech, and Narrator for Polish" displayName="Polish text-to-speech" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-pl-pl-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="349" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تحويل النص إلى كلام باللغة البولندية" description="Cortana وتحويل النص إلى كلام والراوي للبولندية" />
+      <string language="bg-BG" displayName="От текст към говор на полски език" description="Cortana, от текст към говор и разказвач за полски език" />
+      <string language="cs-CZ" displayName="Převod textu na řeč pro polštinu" description="Cortana, převod textu na řeč a Předčítání pro polštinu" />
+      <string language="da-DK" displayName="Polsk tekst-til-tale" description="Cortana, tekst-til-tale og Oplæser til polsk" />
+      <string language="de-DE" displayName="Text-zu-Sprache Polnisch" description="Cortana, Text-zu-Sprache und Sprachausgabe für Polnisch" />
+      <string language="el-GR" displayName="Μετατροπή πολωνικού κειμένου σε ομιλία" description="Cortana, μετατροπή κειμένου σε ομιλία και Αφηγητής για Πολωνικά" />
+      <string language="en-GB" displayName="Polish text-to-speech" description="Cortana, text-to-speech and Narrator for Polish" />
+      <string language="en-US" displayName="Polish text-to-speech" description="Cortana, text-to-speech, and Narrator for Polish" />
+      <string language="es-ES" displayName="Texto a voz en polaco" description="Cortana, texto a voz y Narrador para polaco" />
+      <string language="es-MX" displayName="Texto a voz en polaco" description="Cortana, texto a voz y Narrador para polaco" />
+      <string language="et-EE" displayName="Poola keele kõnesüntees" description="Cortana, kõnesüntees ja jutustaja poola keele jaoks" />
+      <string language="fi-FI" displayName="Puolan teksti puheeksi" description="Cortana, teksti puheeksi ja Lukija puolalle" />
+      <string language="fr-CA" displayName="Synthèse vocale en polonais" description="Cortana, synthèse vocale et Narrateur en polonais" />
+      <string language="fr-FR" displayName="Conversion de texte par synthèse vocale en polonais" description="Cortana, conversion de texte par synthèse vocale et Narrateur en polonais" />
+      <string language="he-IL" displayName="טקסט לדיבור עבור פולנית" description="Cortana, טקסט לדיבור וקורא טקסטים לפולנית" />
+      <string language="hr-HR" displayName="Pretvorba teksta u govor za poljski" description="Cortana, pretvorba teksta u govor i Pripovjedač za poljski" />
+      <string language="hu-HU" displayName="Lengyel szövegfelolvasás" description="Cortana, szövegfelolvasás és Narrátor lengyel nyelven" />
+      <string language="it-IT" displayName="Sintesi vocale polacco" description="Cortana, sintesi vocale e Assistente vocale per polacco" />
+      <string language="ja-JP" displayName="ポーランド語の音声合成" description="ポーランド語の Cortana、音声合成、およびナレーター" />
+      <string language="ko-KR" displayName="폴란드어 텍스트 음성 변환" description="폴란드어 Cortana, 텍스트 음성 변환 및 내레이터" />
+      <string language="lt-LT" displayName="Lenkų k. modulis „tekstas į kalbą“" description="„Cortana“, „tekstas į kalbą“ ir diktorius lenkų kalbai" />
+      <string language="lv-LV" displayName="Poļu valodas teksta pārveidošana runā" description="Cortana, teksta pārveidošana runā un diktors poļu valodai" />
+      <string language="nb-NO" displayName="Polsk tekst-til-tale" description="Cortana, tekst-til-tale og Skjermleser for polsk" />
+      <string language="nl-NL" displayName="Tekst-naar-spraak voor Pools" description="Cortana, tekst-naar-spraak en Verteller voor Pools" />
+      <string language="pl-PL" displayName="Zamiana tekstu na mowę dla języka polskiego" description="Cortana, zamiana tekstu na mowę i Narrator dla języka polskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Polish text-to-speech]לף" description="‏‏أبع[Cortana, text-to-speech, and Narrator for Polish]לף" />
+      <string language="qps-ploc" displayName="[IWSfD][Ρŏľįśћ ţз×τ-ŧο-ŝφёĕčħ !!! !]" description="[80BEy][Ċǿřτäŋä, тзхŧ-ŧò-śрεеςĥ, āňδ Пǻягατôя ƒőг Рθłϊŝĥ !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Conversão de texto em fala em polonês" description="Cortana, conversão de texto em fala e Narrador para polonês" />
+      <string language="pt-PT" displayName="Conversão de texto em voz em polaco" description="Cortana, conversão de texto em voz e Narrador para Polaco" />
+      <string language="ro-RO" displayName="Text transformat în vorbire pentru poloneză" description="Cortana, text transformat în vorbire și Narator pentru poloneză" />
+      <string language="ru-RU" displayName="Преобразование текста в речь для польского языка" description="Кортана, преобразование текста в речь и экранный диктор для польского языка" />
+      <string language="sk-SK" displayName="Prevod textu na reč pre poľštinu" description="Cortana, prevod textu na reč a Moderátor pre poľštinu" />
+      <string language="sl-SI" displayName="Pretvarjanje besedila v govor za poljščino" description="Cortana, pretvarjanje besedila v govor in Pripovedovalec za poljščino" />
+      <string language="sr-Latn-RS" displayName="Tekst u govor za poljski" description="Cortana, tekst u govor i Narator za poljski" />
+      <string language="sv-SE" displayName="Text till tal för polska" description="Cortana, text till tal och Skärmläsaren för polska" />
+      <string language="th-TH" displayName="แปลงข้อความเป็นคำพูดภาษาโปแลนด์" description="Cortana, แปลงข้อความเป็นคำพูด และผู้บรรยายสำหรับภาษาโปแลนด์" />
+      <string language="tr-TR" displayName="Lehçe metin okuma" description="Lehçe için Cortana, metin okuma ve Ekran okuyucusu" />
+      <string language="uk-UA" displayName="Синтез мовлення: польська" description="Cortana, синтез мовлення та екранний диктор: польська" />
+      <string language="zh-CN" displayName="波兰语的文本到语音转换" description="波兰语 Cortana、文本到语音转换和讲述人" />
+      <string language="zh-TW" displayName="波蘭文文字轉換語音" description="適用於波蘭文的 Cortana、文字轉換語音與朗讀程式" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="pl-pl" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="pl-pl" />
+      </dependency>
+    </declareCapability>
+    <update name="6af56edba1c1a2ca860f0b59f9765cd8">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-pl-pl-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="2ae6dfc9b799a3706a8e837e93edae1c">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-pl-pl-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="18865001" />
+  </package>
+</assembly>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana, text-to-speech, and Narrator for Hebrew (Israel)" displayName="Hebrew (Israel) text-to-speech" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-he-il-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="337" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تحويل النص إلى كلام باللغة العبرية (إسرائيل)" description="Cortana وتحويل النص إلى كلام والراوي للعبرية (إسرائيل)" />
+      <string language="bg-BG" displayName="От текст към говор на иврит (Израел)" description="Cortana, от текст към говор и „Разказвач“ за иврит (Израел)" />
+      <string language="cs-CZ" displayName="Převod textu na řeč pro hebrejštinu (Izrael)" description="Cortana, převod textu na řeč a Předčítání pro hebrejštinu (Izrael)" />
+      <string language="da-DK" displayName="Hebraisk (Israel) tekst-til-tale" description="Cortana, tekst-til-tale og Oplæser til hebraisk (Israel)" />
+      <string language="de-DE" displayName="Hebräisch (Israel) Text-zu-Sprache" description="Cortana, Text-zu-Sprache und Sprachausgabe für Hebräisch (Israel)" />
+      <string language="el-GR" displayName="Εβραϊκά (Ισραήλ) κείμενο σε ομιλία" description="Cortana, κείμενο σε ομιλία και Αφηγητής για Εβραϊκά (Ισραήλ)" />
+      <string language="en-GB" displayName="Hebrew (Israel) text-to-speech" description="Cortana, text-to-speech, and Narrator for Hebrew (Israel)" />
+      <string language="en-US" displayName="Hebrew (Israel) text-to-speech" description="Cortana, text-to-speech, and Narrator for Hebrew (Israel)" />
+      <string language="es-ES" displayName="Texto a voz en hebreo (Israel)" description="Cortana, texto a voz y Narrador para hebreo (Israel)" />
+      <string language="es-MX" displayName="Texto a voz en hebreo (Israel)" description="Cortana, texto a voz y Narrador para hebreo (Israel)" />
+      <string language="et-EE" displayName="Heebrea keele (Iisrael) kõnesüntees" description="Cortana, kõnesüntees ja jutustaja heebrea keele jaoks (Iisrael)" />
+      <string language="fi-FI" displayName="Heprean (Israel) teksti puheeksi" description="Cortana, teksti puheeksi ja Lukija heprealle (Israel)" />
+      <string language="fr-CA" displayName="Conversion de texte par synthèse vocale en hébreu (Israël)" description="Cortana, conversion de texte par synthèse vocale et Narrateur en hébreu (Israël)" />
+      <string language="fr-FR" displayName="Conversion de texte par synthèse vocale de l’hébreu (Israël)" description="Cortana, conversion de texte par synthèse vocale et Narrateur pour l’hébreu (Israël)" />
+      <string language="he-IL" displayName="טקסט לדיבור - עברית (ישראל)" description="Cortana, טקסט לדיבור וקורא טקסטים עבור עברית (ישראל)" />
+      <string language="hr-HR" displayName="Tekst u govor za hebrejski (Izrael)" description="Cortana, tekst u govor i Pripovjedač za hebrejski (Izrael)" />
+      <string language="hu-HU" displayName="Héber (Izrael) szövegfelolvasás" description="Cortana, szövegfelolvasás és Narrátor (izraeli) héber nyelven" />
+      <string language="it-IT" displayName="Sintesi vocale ebraico (Israele)" description="Cortana, sintesi vocale e Assistente vocale per ebraico (Israele)" />
+      <string language="ja-JP" displayName="ヘブライ語 (イスラエル) の音声合成" description="ヘブライ語 (イスラエル) の Cortana、音声合成、およびナレーター" />
+      <string language="ko-KR" displayName="히브리어(이스라엘) 텍스트 음성 변환" description="히브리어(이스라엘) Cortana, 텍스트 음성 변환 및 내레이터" />
+      <string language="lt-LT" displayName="Hebrajų (Izraelis) tekstas į kalbą" description="„Cortana“, tekstas į kalbą ir diktorius hebrajų kalbai (Izraelis)" />
+      <string language="lv-LV" displayName="Ivrita (Izraēla) teksta pārveidošana runā" description="Cortana, teksta-runas pārveidotājs un l​īdzeklis Diktors ivritam (Izraēla)" />
+      <string language="nb-NO" displayName="Hebraisk (Israel) – tekst-til-tale" description="Cortana, tekst-til-tale og Skjermleser for hebraisk (Israel)" />
+      <string language="nl-NL" displayName="Hebreeuws (Israël) tekst-naar-spraak" description="Cortana, tekst-naar-spraak en Verteller voor Hebreeuws (Israël)" />
+      <string language="pl-PL" displayName="Zamiana tekstu na mowę dla języka hebrajskiego (Izrael)" description="Cortana, zamiana tekstu na mowę i Narrator dla języka hebrajskiego (Izrael)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Hebrew (Israel) text-to-speech]לף" description="‏‏أبع[Cortana, text-to-speech, and Narrator for Hebrew (Israel)]לף" />
+      <string language="qps-ploc" displayName="[bORmx][Ħèъѓėŵ (Ĩŝŕάеľ) ţëжŧ-τǿ-ŝρěз¢ħ !!! !!! ]" description="[LnlTg][Ćøѓŧäиä, ťĕ×ť-ŧó-ŝрęέčћ, ąŋδ Ñâяґăтóŗ ƒŏř Ήęвяёŵ (Їŝяá℮ℓ) !!! !!! !!! !!! ]" />
+      <string language="pt-BR" displayName="Conversão de texto em fala em hebraico (Israel)" description="Cortana, conversão de texto em fala e Narrador para hebraico (Israel)" />
+      <string language="pt-PT" displayName="Conversão de texto em voz de hebraico (Israel)" description="Cortana, conversão de texto em voz e Narrador para Hebraico (Israel)" />
+      <string language="ro-RO" displayName="Text transformat în vorbire pentru ebraică (Israel)" description="Cortana, text transformat în vorbire și Narator pentru ebraică (Israel)" />
+      <string language="ru-RU" displayName="Преобразование текста в речь: иврит (Израиль)" description="Кортана, преобразование текста в речь и экранный диктор: иврит (Израиль)" />
+      <string language="sk-SK" displayName="Prevod textu na reč – hebrejčina (Izrael)" description="Cortana, prevod textu na reč a Moderátor pre hebrejčinu (Izrael)" />
+      <string language="sl-SI" displayName="Pretvorba besedila v govor za hebrejščino (Izrael)" description="Cortana, pretvorba besedila v govor in Pripovedovalec za hebrejščino (Izrael)" />
+      <string language="sr-Latn-RS" displayName="Tekst u govor za hebrejski (Izrael)" description="Cortana, tekst u govor i Narator za hebrejski (Izrael)" />
+      <string language="sv-SE" displayName="Text till tal för hebreiska (Israel)" description="Cortana, text till tal och Skärmläsaren för hebreiska (Israel)" />
+      <string language="th-TH" displayName="การแปลงข้อความเป็นคำพูดภาษาฮิบรู (อิสราเอล)" description="Cortana, การแปลงข้อความเป็นคำพูด และโปรแกรมผู้บรรยายสำหรับภาษาฮิบรู (อิสราเอล)" />
+      <string language="tr-TR" displayName="İbranice (İsrail) metinden konuşmaya" description="İbranice (İsrail) için Cortana, metinden konuşma ve Ekran Okuyucu" />
+      <string language="uk-UA" displayName="Синтез мовлення: іврит (Ізраїль)" description="Cortana, синтез мовлення та Екранний диктор: іврит (Ізраїль)" />
+      <string language="zh-CN" displayName="希伯来语(以色列)文本到语音转换" description="希伯来语(以色列) Cortana、文本到语音转换和讲述人" />
+      <string language="zh-TW" displayName="希伯來文 (以色列) 文字轉換語音" description="適用於希伯來文 (以色列) 的 Cortana、文字轉換語音與朗讀程式" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="he-il" />
+      </capability>
+    </declareCapability>
+    <update name="80ea2215fb2311612484de0c3bb89f57">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-he-il-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="5b77d8be86835427805d3536294c6611">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-he-il-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="48439796" />
+  </package>
+</assembly>

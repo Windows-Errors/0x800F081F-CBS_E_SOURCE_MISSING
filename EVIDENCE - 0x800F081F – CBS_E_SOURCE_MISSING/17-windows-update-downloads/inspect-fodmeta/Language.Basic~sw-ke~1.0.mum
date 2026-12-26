@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling for Kiswahili (Kenya)" displayName="Kiswahili (Kenya) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-sw-ke-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="134" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة بلغة كيسواحيلي (كينيا)" description="التدقيق الإملائي للسواحيلية (كينيا)" />
+      <string language="bg-BG" displayName="Въвеждане на кисуахили (Кения)" description="Правописна проверка за кисуахили (Кения)" />
+      <string language="cs-CZ" displayName="Psaní ve svahilštině (Keňa)" description="Kontrola pravopisu pro svahilštinu (Keňa)" />
+      <string language="da-DK" displayName="Indtastning på kiswahili (Kenya)" description="Stavekontrol til kiswahili (Kenya)" />
+      <string language="de-DE" displayName="Eingabe Kisuaheli (Kenia)" description="Rechtschreibprüfung für Kisuaheli (Kenia)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Κισουαχίλι (Κένυας)" description="Ορθογραφία για Κισουαχίλι (Κένυας)" />
+      <string language="en-GB" displayName="Kiswahili (Kenya) typing" description="Spelling for Kiswahili (Kenya)" />
+      <string language="en-US" displayName="Kiswahili (Kenya) typing" description="Spelling for Kiswahili (Kenya)" />
+      <string language="es-ES" displayName="Escritura de suajili (Kenia)" description="Ortografía para suajili (Kenia)" />
+      <string language="es-MX" displayName="Escritura en suajili (Kenia)" description="Ortografía para suajili (Kenia)" />
+      <string language="et-EE" displayName="Tippimine suahiili (Kenya) keeles" description="Õigekirjakontroll suahiili keele jaoks (Kenya)" />
+      <string language="fi-FI" displayName="Swahilin (Kenia) kirjoittaminen" description="Oikeinkirjoitus swahilille (Kenia)" />
+      <string language="fr-CA" displayName="Écriture du swahili (Kenya)" description="Orthographe pour le swahili (Kenya)" />
+      <string language="fr-FR" displayName="Saisie en swahili (Kenya)" description="Vérification d'orthographe en kiswahili (Kenya)" />
+      <string language="he-IL" displayName="הקלדה בקיסוואהילי (קניה)" description="איות לקיסוואהילי (קניה)" />
+      <string language="hr-HR" displayName="Kisvahili (Kenija) - tipkanje" description="Provjera pravopisa za svahili (Kenija)" />
+      <string language="hu-HU" displayName="Szuahéli (kenyai) gépelés" description="Helyesírás-ellenőrzés (kenyai) szuahéli nyelven" />
+      <string language="it-IT" displayName="Digitazione kiswahili (Kenya)" description="Controllo ortografia per kiswahili (Kenya)" />
+      <string language="ja-JP" displayName="スワヒリ語 (ケニア) 入力" description="スワヒリ語 (ケニア) のスペル チェック" />
+      <string language="ko-KR" displayName="스와힐리어(케냐) 입력" description="스와힐리어(케냐) 맞춤법" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra kisvahilių (Kenija) kalba" description="Rašyba kisvahilių kalba (Kenija)" />
+      <string language="lv-LV" displayName="Svahili (Kenija) valodas mašīnrakstīšana" description="Pareizrakstība svahili valodai (Kenija)" />
+      <string language="nb-NO" displayName="Swahili (Kenya) inntasting" description="Stavekontroll for swahili (Kenya)" />
+      <string language="nl-NL" displayName="Kiswahili (Kenia) typen" description="Spelling voor Kiswahili (Kenia)" />
+      <string language="pl-PL" displayName="Pisanie w języku kiswahili (Kenia)" description="Pisownia dla języka kiswahili (Kenia)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Kiswahili (Kenya) typing]לף" description="‏‏أبع[Spelling for Kiswahili (Kenya)]לף" />
+      <string language="qps-ploc" displayName="[Nd4ru][Кίŝщâћїℓĩ (Κεñỳа) ţŷρîπĝ !!! !!]" description="[K0JCh][Śреĺℓιηģ ƒóг Ķīśŵàћіļї (Ќéлŷą) !!! !!! ]" />
+      <string language="pt-BR" displayName="Digitação de quissuaíle (Quênia)" description="Ortografia para quissuaíle (Quênia)" />
+      <string language="pt-PT" displayName="Escrita em kiswahili (Quénia)" description="Ortografia para Kiswahili (Quénia)" />
+      <string language="ro-RO" displayName="Tastare pentru kiswahili (Kenya)" description="Ortografie pentru kiswahili (Kenya)" />
+      <string language="ru-RU" displayName="Ввод на языке суахили (Кения)" description="Проверка орфографии для языка суахили (Кения)" />
+      <string language="sk-SK" displayName="Písanie vo swahilčine (Keňa)" description="Kontrola pravopisu pre swahilčinu (Keňa)" />
+      <string language="sl-SI" displayName="Vnašanje v svahiliju (Kenija)" description="Črkovanje za svahili (Kenija)" />
+      <string language="sr-Latn-RS" displayName="Kisvahili (Kenija): kucanje" description="Pravopis za svahili (Kenija)" />
+      <string language="sv-SE" displayName="Skriva på swahili (Kenya)" description="Stavning för swahili (Kenya)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาคิสวาฮิลี (เคนยา)" description="การสะกดสำหรับภาษากีสวาฮีลี (เคนยา)" />
+      <string language="tr-TR" displayName="Svahili dili (Kenya) yazısı" description="Svahili dili (Kenya) için yazım denetimi" />
+      <string language="uk-UA" displayName="Введення тексту мовою суахілі (Кенія)" description="Перевірка правопису: суахілі (Кенія)" />
+      <string language="zh-CN" displayName="斯瓦希里语(肯尼亚)输入法" description="斯瓦希里语(肯尼亚)拼写" />
+      <string language="zh-TW" displayName="史瓦希里文 (肯亞) 輸入" description="適用於史瓦希里文 (肯亞) 的拼字檢查" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="sw-ke" />
+      </capability>
+    </declareCapability>
+    <update name="0aaf0996a31abdf5bc823591df7afe15">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-sw-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="8699837" />
+  </package>
+</assembly>

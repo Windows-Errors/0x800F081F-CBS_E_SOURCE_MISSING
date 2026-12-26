@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Optical character recognition for Portuguese (Brazil)" displayName="Portuguese (Brazil) optical character recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-pt-br-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="285" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تعرّف بصري على الحروف البرتغالية (البرازيل)" description="تعرّف بصري على الحروف البرتغالية (البرازيل)" />
+      <string language="bg-BG" displayName="Оптично разпознаване на знаци за португалски (Бразилия)" description="Оптично разпознаване на знаци за португалски (Бразилия)" />
+      <string language="cs-CZ" displayName="Technologie OCR pro portugalštinu (Brazílie)" description="Optické rozpoznávání znaků pro portugalštinu (Brazílie)" />
+      <string language="da-DK" displayName="Portugisisk (Brasilien) optisk tegngenkendelse" description="Optisk tegngenkendelse for portugisisk (Brasilien)" />
+      <string language="de-DE" displayName="Portugiesisch (Brasilien) optische Zeichenerkennung" description="Optische Zeichenerkennung für Portugiesisch (Brasilien)" />
+      <string language="el-GR" displayName="Οπτική αναγνώριση χαρακτήρων Πορτογαλικών (Βραζιλίας)" description="Οπτική αναγνώριση χαρακτήρων για Πορτογαλικά (Βραζιλίας)" />
+      <string language="en-GB" displayName="Portuguese (Brazil) optical character recognition" description="Optical character recognition for Portuguese (Brazil)" />
+      <string language="en-US" displayName="Portuguese (Brazil) optical character recognition" description="Optical character recognition for Portuguese (Brazil)" />
+      <string language="es-ES" displayName="Reconocimiento óptico de caracteres del portugués (Brasil)" description="Reconocimiento óptico de caracteres para portugués (Brasil)" />
+      <string language="es-MX" displayName="Reconocimiento óptico de caracteres en portugués (Brasil)" description="Reconocimiento óptico de caracteres para portugués (Brasil)" />
+      <string language="et-EE" displayName="Portugali keele (Brasiilia) optiline märgituvastus" description="Optiline märgituvastus portugali keele jaoks (Brasiilia)" />
+      <string language="fi-FI" displayName="Portugalin (Brasilia) optinen merkkien tunnistus" description="Portugalin (Brasilia) optinen merkkien tunnistus" />
+      <string language="fr-CA" displayName="Reconnaissance optique des caractères portugais (Brésil)" description="Reconnaissance optique de caractères pour le portugais (Brésil)" />
+      <string language="fr-FR" displayName="Reconnaissance optique des caractères portugais (Brésil)" description="Reconnaissance optique de caractères pour le portugais (Brésil)" />
+      <string language="he-IL" displayName="זיהוי אופטי של תווים פורטוגזיים (ברזילאיים)" description="זיהוי תווים אופטי בפורטוגזית (ברזילאיים)" />
+      <string language="hr-HR" displayName="Optičko prepoznavanje znakova na portugalskom (Brazil)" description="Optičko prepoznavanje znakova za portugalski (Brazil)" />
+      <string language="hu-HU" displayName="Portugál (Brazília) optikai karakterfelismerés" description="Optikai karakterfelismerés (brazíliai) portugál nyelven" />
+      <string language="it-IT" displayName="Portoghese (Brasile), riconoscimento ottico dei caratteri" description="Riconoscimento ottico dei caratteri per portoghese (Brasile)" />
+      <string language="ja-JP" displayName="ポルトガル語 (ブラジル) の光学式文字認識" description="ポルトガル語 (ブラジル) の光学式文字認識" />
+      <string language="ko-KR" displayName="포르투갈어(브라질) 광학 인식" description="포르투갈어(브라질) 광학 인식" />
+      <string language="lt-LT" displayName="Portugalų (Brazilija) kalbos optinis ženklų atpažinimas" description="Portugalų (Brazilija) kalbos optinis ženklų atpažinimas" />
+      <string language="lv-LV" displayName="Portugāļu (Brazīlija) valodas optiskā rakstzīmju pazīšana" description="Optiskā rakstzīmju pazīšana portugāļu (Brazīlija) valodai" />
+      <string language="nb-NO" displayName="Portugisisk (Brasil), optisk tegngjenkjenning" description="Optisk tegngjenkjenning for portugisisk (Brasil)" />
+      <string language="nl-NL" displayName="Portugees (Brazilië), optische tekenherkenning" description="Optische tekenherkenning voor Portugees (Brazilië)" />
+      <string language="pl-PL" displayName="Optyczne rozpoznawanie znaków w języku portugalskim (Brazylia)" description="Optyczne rozpoznawanie znaków dla języka portugalskiego (Brazylia)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Portuguese (Brazil) optical character recognition]לף" description="‏‏أبع[Optical character recognition for Portuguese (Brazil)]לף" />
+      <string language="qps-ploc" displayName="[sF151][Рόяťύġũ℮ŝě (Ьřǻżìŀ) οрťіçαľ ċħąѓаçťёŗ řĕçõġйïтîοη !!! !!! !!! !!]" description="[W2WJ1][Οφţĩçåℓ ćĥâгªčťєř ŗëĉσĝňίтĩōň ƒőґ Ρσѓťυğûēŝě (βŕăžįľ) !!! !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Reconhecimento óptico de caracteres em português (Brasil)" description="Reconhecimento óptico de caracteres para português (Brasil)" />
+      <string language="pt-PT" displayName="Reconhecimento ótico de carateres para português (Brasil)" description="Reconhecimento ótico de carateres para português (Brasil)" />
+      <string language="ro-RO" displayName="Recunoașterea optică a caracterelor pentru portugheză (Brazilia)" description="Recunoașterea optică a caracterelor pentru portugheză (Brazilia)" />
+      <string language="ru-RU" displayName="Распознавание текста для португальского языка (Бразилия)" description="Распознавание текста для португальского языка (Бразилия)" />
+      <string language="sk-SK" displayName="Optické rozpoznávanie znakov OCR pre portugalčinu (Brazília)" description="Optické rozpoznávanie znakov OCR pre portugalčinu (Brazília)" />
+      <string language="sl-SI" displayName="Optično prepoznavanje znakov za portugalščino (Brazilija)" description="Optično prepoznavanje znakov za portugalščino (Brazilija)" />
+      <string language="sr-Latn-RS" displayName="portugalski (Brazil) – optičko prepoznavanje znakova" description="Optičko prepoznavanje znakova za portugalski (Brazil)" />
+      <string language="sv-SE" displayName="Optisk teckenläsning för portugisiska (Brasilien)" description="Optisk teckenläsning för portugisiska (Brasilien)" />
+      <string language="th-TH" displayName="การรู้จำอักขระด้วยแสงสำหรับภาษาโปรตุเกส (บราซิล)" description="การรู้จำอักขระด้วยแสงสำหรับภาษาโปรตุเกส (บราซิล)" />
+      <string language="tr-TR" displayName="Portekizce (Brezilya) optik karakter tanıma" description="Portekizce (Brezilya) için optik karakter tanıma" />
+      <string language="uk-UA" displayName="Оптичне розпізнавання символів: портуґальська мова (Бразілія)" description="Оптичне розпізнавання символів для портуґальської мови (Бразілія)" />
+      <string language="zh-CN" displayName="葡萄牙语(巴西)光学字符识别" description="葡萄牙语(巴西)光学字符识别" />
+      <string language="zh-TW" displayName="葡萄牙文 (巴西) 光學字元辨識" description="適用於葡萄牙文 (巴西) 的光學字元辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.OCR" version="1.0" language="pt-br" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="pt-br" />
+      </dependency>
+    </declareCapability>
+    <update name="592b7b20792e2233217e3eefa91fc21c">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-pt-br-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="258725" />
+  </package>
+</assembly>

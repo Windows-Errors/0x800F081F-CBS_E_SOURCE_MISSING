@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana, text-to-speech, and Narrator for Thai (Thailand)" displayName="Thai (Thailand) text-to-speech" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-th-th-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="358" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تحويل النص إلى كلام باللغة التايلاندية (تايلاند)" description="Cortana وتحويل النص إلى كلام والراوي للتايلاندية (تايلاند)" />
+      <string language="bg-BG" displayName="От текст към говор за тайландски (Тайланд)" description="Cortana, от текст към говор и „Разказвач“ за тайландски (Тайланд)" />
+      <string language="cs-CZ" displayName="Převod textu na řeč pro thajštinu (Thajsko)" description="Cortana, převod textu na řeč a Předčítání pro thajštinu (Thajsko)" />
+      <string language="da-DK" displayName="Thai (Thailand) tekst-til-tale" description="Cortana, tekst-til-tale og Oplæser til thai (Thailand)" />
+      <string language="de-DE" displayName="Thailändisch (Thailand) Text-zu-Sprache" description="Cortana, Text-zu-Sprache und Sprachausgabe für Thailändisch (Thailand)" />
+      <string language="el-GR" displayName="Ταϊλανδικά (Ταϊλάνδης) κείμενο σε ομιλία" description="Cortana, κείμενο σε ομιλία και Αφηγητής για Ταϊλανδικά (Ταϊλάνδης)" />
+      <string language="en-GB" displayName="Thai (Thailand) text-to-speech" description="Cortana, text-to-speech and Narrator for Thai (Thailand)" />
+      <string language="en-US" displayName="Thai (Thailand) text-to-speech" description="Cortana, text-to-speech, and Narrator for Thai (Thailand)" />
+      <string language="es-ES" displayName="Texto a voz en tailandés (Tailandia)" description="Cortana, texto a voz y Narrador para tailandés (Tailandia)" />
+      <string language="es-MX" displayName="Texto a voz en tailandés (Tailandia)" description="Cortana, texto a voz y Narrador para tailandés (Tailandia)" />
+      <string language="et-EE" displayName="Tai keele (Tai) kõnesüntees" description="Cortana, kõnesüntees ja jutustaja tai keele jaoks (Tai)" />
+      <string language="fi-FI" displayName="Thain (Thaimaa) teksti puheeksi" description="Cortana, teksti puheeksi ja Lukija thaille (Thaimaa)" />
+      <string language="fr-CA" displayName="Conversion de texte par synthèse vocale en thaï (Thaïlande)" description="Cortana, conversion de texte par synthèse vocale et Narrateur en thaï (Thaïlande)" />
+      <string language="fr-FR" displayName="Conversion de texte par synthèse vocale du thaï (Thaïlande)" description="Cortana, conversion de texte par synthèse vocale et Narrateur pour le thaï (Thaïlande)" />
+      <string language="he-IL" displayName="טקסט לדיבור - תאילנדית (תאילנד)" description="Cortana, טקסט לדיבור וקורא טקסטים עבור תאילנדית (תאילנד)" />
+      <string language="hr-HR" displayName="Pretvorba teksta u govor za tajlandski (Tajland)" description="Cortana, pretvorba teksta u govor i pripovjedač za tajlandski (Tajland)" />
+      <string language="hu-HU" displayName="Thai (Thaiföld) szövegfelolvasás" description="Cortana, szövegfelolvasás és Narrátor (thaiföldi) thai nyelven" />
+      <string language="it-IT" displayName="Sintesi vocale thai (Thailandia)" description="Cortana, sintesi vocale e Assistente vocale per thai (Thailandia)" />
+      <string language="ja-JP" displayName="タイ語 (タイ) の音声合成" description="タイ語 (タイ) の Cortana、音声合成、およびナレーター" />
+      <string language="ko-KR" displayName="태국어(태국) 텍스트 음성 변환" description="태국어(태국) Cortana, 텍스트 음성 변환 및 내레이터" />
+      <string language="lt-LT" displayName="Tajų (Tailandas) „tekstas į kalbą“" description="„Cortana“, tekstas į kalbą ir diktorius tajų kalbai (Tailandas)" />
+      <string language="lv-LV" displayName="Taju (Taizeme) valodas teksta pārveidošana runā" description="Cortana, teksta-runas pārveidotājs un diktors taju valodai (Taizeme)" />
+      <string language="nb-NO" displayName="Thai (Thailand) – tekst-til-tale" description="Cortana, tekst-til-tale og Skjermleser for thai (Thailand)" />
+      <string language="nl-NL" displayName="Thai (Thailand) tekst-naar-spraak" description="Cortana, tekst-naar-spraak en Verteller voor Thai (Thailand)" />
+      <string language="pl-PL" displayName="Zamiana tekstu na mowę dla języka tajskiego (Tajlandia)" description="Cortana, zamiana tekstu na mowę i Narrator dla języka tajskiego (Tajlandia)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Thai (Thailand) text-to-speech]לף" description="‏‏أبع[Cortana, text-to-speech, and Narrator for Thai (Thailand)]לף" />
+      <string language="qps-ploc" displayName="[tiicV][Ŧћąі (Ţħâĩŀàŉδ) ť℮жτ-ŧо-şρĕĕсђ !!! !!! ]" description="[Pworl][Ċōѓτάпâ, τ℮хť-тõ-şφэĕĉћ, āńď Ñªřŕатóѓ ƒóř Τħǻϊ (Ŧнâїĺдňđ) !!! !!! !!! !!! ]" />
+      <string language="pt-BR" displayName="Conversão de texto em fala em tailandês (Tailândia)" description="Cortana, conversão de texto em fala e Narrador para tailandês (Tailândia)" />
+      <string language="pt-PT" displayName="Conversão de texto em voz de tailandês (Tailândia)" description="Cortana, conversão de texto em voz e Narrador para Tailandês (Tailândia)" />
+      <string language="ro-RO" displayName="Text transformat în vorbire pentru thai (Thailanda)" description="Cortana, text transformat în vorbire și Narator pentru thai (Thailanda)" />
+      <string language="ru-RU" displayName="Преобразование текста в речь для тайского языка (Таиланд)" description="Кортана, преобразование текста в речь и экранный диктор для тайского языка (Таиланд)" />
+      <string language="sk-SK" displayName="Prevod textu na reč – thajčina (Thajsko)" description="Cortana, prevod textu na reč a Moderátor pre thajčinu (Thajsko)" />
+      <string language="sl-SI" displayName="Pretvarjanje besedila v govor za tajščino (Tajska)" description="Cortana, pretvarjanje besedila v govor in Pripovedovalec za tajščino (Tajska)" />
+      <string language="sr-Latn-RS" displayName="Tekst u govor za tajski (Tajland)" description="Cortana, tekst u govor i Narator za tajski (Tajland)" />
+      <string language="sv-SE" displayName="Text till tal för thailändska (Thailand)" description="Cortana, text till tal och Skärmläsaren för thailändska (Thailand)" />
+      <string language="th-TH" displayName="การแปลงข้อความเป็นคำพูดภาษาไทย (ไทย)" description="Cortana การแปลงข้อความเป็นคำพูด และผู้บรรยายสำหรับภาษาไทย (ไทย)" />
+      <string language="tr-TR" displayName="Tay dili (Tayland) metin okuma" description="Tay dili (Tayland) için Cortana, metin okuma ve Ekran Okuyucu" />
+      <string language="uk-UA" displayName="Синтез мовлення: тайська (Таїланд)" description="Cortana, синтез мовлення та Екранний диктор: тайська (Таїланд)" />
+      <string language="zh-CN" displayName="泰语(泰国)文本到语音转换" description="泰语(泰国) Cortana、文本到语音转换和讲述人 " />
+      <string language="zh-TW" displayName="泰文 (泰國) 文字轉換語音" description="適用於泰文 (泰國) 的 Cortana、文字轉換語音與朗讀程式" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="th-th" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="th-th" />
+      </dependency>
+    </declareCapability>
+    <update name="81c1e4d3b78143cd4563093d23af664a">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-th-th-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="18b358c88b86fe4677ac4254dc4a62e1">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-th-th-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="6700556" />
+  </package>
+</assembly>

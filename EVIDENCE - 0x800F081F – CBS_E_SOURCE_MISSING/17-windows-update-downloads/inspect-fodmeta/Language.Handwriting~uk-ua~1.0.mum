@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Ukrainian" displayName="Ukrainian handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-uk-ua-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="254" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة الأوكرانية" description="الكتابة باليد والقلم للغة الأوكرانية" />
+      <string language="bg-BG" displayName="Ръкописен текст на украински" description="Ръкописен текст и перо за украински" />
+      <string language="cs-CZ" displayName="Ukrajinský rukopis" description="Rukopis a pero pro ukrajinštinu" />
+      <string language="da-DK" displayName="Ukrainsk håndskrift" description="Håndskrift og pen til ukrainsk" />
+      <string language="de-DE" displayName="Ukrainische Handschrift" description="Handschrift und Stift für Ukrainisch" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Ουκρανικών" description="Χειρόγραφο κείμενο και πένα για Ουκρανικά" />
+      <string language="en-GB" displayName="Ukrainian handwriting" description="Handwriting and pen for Ukrainian" />
+      <string language="en-US" displayName="Ukrainian handwriting" description="Handwriting and pen for Ukrainian" />
+      <string language="es-ES" displayName="Escritura a mano en ucraniano" description="Escritura a mano y a lápiz en ucraniano" />
+      <string language="es-MX" displayName="Escritura a mano en ucraniano" description="Escritura a mano y a lápiz en ucraniano" />
+      <string language="et-EE" displayName="Käsitsikiri ukraina keeles" description="Käsitsikiri ja pliiats ukraina keele jaoks" />
+      <string language="fi-FI" displayName="Ukrainan käsinkirjoitus" description="Käsinkirjoitus ja kynä ukrainalle" />
+      <string language="fr-CA" displayName="Écriture manuscrite en ukrainien" description="Écriture manuscrite et stylet pour l’ukrainien" />
+      <string language="fr-FR" displayName="Écriture manuscrite en ukrainien" description="Écriture manuscrite et stylet pour l’ukrainien" />
+      <string language="he-IL" displayName="כתב יד באוקראינית" description="כתב יד ועט עבור אוקראינית" />
+      <string language="hr-HR" displayName="Ukrajinski rukopis" description="Rukopis i olovka za ukrajinski" />
+      <string language="hu-HU" displayName="Ukrán kézírás-felismerés" description="Kézírás-felismerés és tollkezelés ukrán nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale ucraina" description="Scrittura manuale e penna per ucraino" />
+      <string language="ja-JP" displayName="ウクライナ語の手書き" description="ウクライナ語の手書きとペン" />
+      <string language="ko-KR" displayName="우크라이나어 필기" description="우크라이나어 필기 및 펜" />
+      <string language="lt-LT" displayName="Rankraštis ukrainiečių kalba" description="Rankraštis ir liestukas ukrainiečių kalba" />
+      <string language="lv-LV" displayName="Rokraksts ukraiņu valodā" description="Rokraksts un pildspalva ukraiņu valodā" />
+      <string language="nb-NO" displayName="Ukrainsk håndskrift" description="Håndskrift og penn for ukrainsk" />
+      <string language="nl-NL" displayName="Oekraïens handschrift" description="Handschrift en pen voor Oekraïens" />
+      <string language="pl-PL" displayName="Pismo ręczne w języku ukraińskim" description="Pismo ręczne i pióro dla języka ukraińskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Ukrainian handwriting]לף" description="‏‏أبع[Handwriting and pen for Ukrainian]לף" />
+      <string language="qps-ploc" displayName="[f2VnM][Ųќřäîňīǻп ћåŉďẁґīţϊňġ !!! !]" description="[lxOv4][Нαŉðẃřΐţìńğ ªñδ φèň ƒόř Ûќřǻīñìáŋ !!! !!! !]" />
+      <string language="pt-BR" displayName="Manuscrito Ucraniano" description="Manuscrito e caneta para Ucraniano" />
+      <string language="pt-PT" displayName="Escrita manual para ucraniano" description="Escrita manual e caneta para ucraniano" />
+      <string language="ro-RO" displayName="Scris de mână în ucraineană" description="Scris de mână și stilou pentru ucraineană" />
+      <string language="ru-RU" displayName="Рукописный ввод для украинского языка" description="Рукописный ввод и перо для украинского языка" />
+      <string language="sk-SK" displayName="Písanie rukou – ukrajinčina" description="Písanie rukou a perom pre ukrajinčinu" />
+      <string language="sl-SI" displayName="Rokopis za ukrajinščino" description="Rokopis in pero za ukrajinščino" />
+      <string language="sr-Latn-RS" displayName="Ukrajinski rukopis" description="Rukopis i olovka za ukrajinski jezik" />
+      <string language="sv-SE" displayName="Handskrift för ukrainska" description="Handskrift och penna för ukrainska" />
+      <string language="th-TH" displayName="ลายมือภาษายูเครน" description="ลายมือและปากกาสําหรับภาษายูเครน" />
+      <string language="tr-TR" displayName="Ukrayna el yazısı" description="Ukraynaca için el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: українська" description="Рукописний текст і перо: українська" />
+      <string language="zh-CN" displayName="乌克兰语手写" description="乌克兰语手写和触笔" />
+      <string language="zh-TW" displayName="烏克蘭文手寫" description="適用於烏克蘭文的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="uk-ua" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="uk-ua" />
+      </dependency>
+    </declareCapability>
+    <update name="ca0ea1b0d7c141e9fe11fe853a32c4ec">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-uk-ua-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="df4c4a0fe03a38032417ee4b79a35d8d">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-uk-ua-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="6355049" />
+  </package>
+</assembly>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Provides services and tools to diagnose Windows Virtual Networks." displayName="Network Virtualization Diagnostics" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-NanoServer-NetworkVirtualizationDiagnostics-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="403" />
+    </mum2:customInformation>
+    <parent buildCompare="GE" revisionCompare="GE">
+      <assemblyIdentity name="Microsoft-NanoServer-Edition-Only-Package" version="10.0.0.0" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+    </parent>
+    <parent buildCompare="GE" revisionCompare="GE">
+      <assemblyIdentity name="Microsoft-Windows-EditionPack-Server-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+    </parent>
+    <localizedStrings>
+      <string language="en-US" displayName="Network Virtualization Diagnostics" description="Provides services and tools to diagnose Windows Virtual Networks." />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="NanoServer.NetworkVirtualizationDiagnostics" version="1.0" />
+      </capability>
+    </declareCapability>
+    <update name="8af5334e76c52e864dc35ecec6115e9f">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Network-Virtualization-Diagnostics-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="145919" />
+  </package>
+</assembly>

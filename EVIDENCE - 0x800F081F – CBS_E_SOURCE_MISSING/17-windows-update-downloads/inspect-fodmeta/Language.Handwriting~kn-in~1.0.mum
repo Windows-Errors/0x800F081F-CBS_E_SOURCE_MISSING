@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Kannada" displayName="Kannada handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-kn-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="216" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة الكانادية" description="الكتابة باليد والقلم للغة الكانادية" />
+      <string language="bg-BG" displayName="Ръкописен текст на каннада" description="Ръкописен текст и перо за каннада" />
+      <string language="cs-CZ" displayName="Rukopis pro kannadštinu" description="Rukopis a pero pro kannadštinu" />
+      <string language="da-DK" displayName="Kannada håndskrift" description="Håndskrift og pen til kannada" />
+      <string language="de-DE" displayName="Kannada-Handschrift" description="Handschrift und Stift für Kannada" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Καναντών" description="Χειρόγραφο κείμενο και πένα για Κανάντα" />
+      <string language="en-GB" displayName="Kannada handwriting" description="Handwriting and pen for Kannada" />
+      <string language="en-US" displayName="Kannada handwriting" description="Handwriting and pen for Kannada" />
+      <string language="es-ES" displayName="Escritura a mano en canarés" description="Escritura a mano y a lápiz en canarés" />
+      <string language="es-MX" displayName="Escritura a mano en canarés" description="Escritura a mano y a lápiz en canarés" />
+      <string language="et-EE" displayName="Käsitsikiri kannada keeles" description="Käsitsikiri ja pliiats kannada keele jaoks" />
+      <string language="fi-FI" displayName="Kannadan käsinkirjoitus" description="Käsinkirjoitus ja kynä kannadalle" />
+      <string language="fr-CA" displayName="Écriture manuscrite en kannada" description="Écriture manuscrite et stylet pour le kannada" />
+      <string language="fr-FR" displayName="Écriture manuscrite en kannada" description="Écriture manuscrite et stylet pour le kannada" />
+      <string language="he-IL" displayName="כתב יד קנאדה" description="כתב יד ועט עבור קנאדה" />
+      <string language="hr-HR" displayName="Karnatački rukopis" description="Rukopis i olovka za karnatački" />
+      <string language="hu-HU" displayName="Kannada kézírás-felismerés" description="Kézírás-felismerés és tollkezelés kannada nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale kannada" description="Scrittura manuale e penna per lingua kannada" />
+      <string language="ja-JP" displayName="カンナダ語手書き" description="カンナダ語の手書きとペン" />
+      <string language="ko-KR" displayName="칸나다어 필기" description="칸나다어 필기 및 펜" />
+      <string language="lt-LT" displayName="Rankraštis kanadų kalba" description="Rankraštis ir liestukas kanadų kalba" />
+      <string language="lv-LV" displayName="Rokraksts kannaru valodā" description="Rokraksts un pildspalva kannaru valodā" />
+      <string language="nb-NO" displayName="Kannada håndskrift" description="Håndskrift og penn for kannada" />
+      <string language="nl-NL" displayName="Kannada handschrift" description="Handschrift en pen voor Kannada" />
+      <string language="pl-PL" displayName="Pismo ręczne w języku Kannada" description="Pismo ręczne i pióro dla języka Kannada" />
+      <string language="qps-plocm" displayName="‏‏أبع[Kannada handwriting]לף" description="‏‏أبع[Handwriting and pen for Kannada]לף" />
+      <string language="qps-ploc" displayName="[m5mRZ][Ķªŉŉǻδά ĥăńđẁгįŧіňġ !!! !]" description="[0oLeK][Нάňđẁѓϊτίпġ àŉđ φĕñ ƒог Ќдⁿⁿąδá !!! !!! ]" />
+      <string language="pt-BR" displayName="Manuscrito Canarim" description="Manuscrito e caneta para Canarim" />
+      <string language="pt-PT" displayName="Escrita manual para canarim" description="Escrita manual e caneta para canarim" />
+      <string language="ro-RO" displayName="Scris de mână în kannada" description="Scris de mână și stilou pentru kannada" />
+      <string language="ru-RU" displayName="Рукописный ввод для языка каннада" description="Рукописный ввод и перо для языка каннада" />
+      <string language="sk-SK" displayName="Písanie rukou – kannadčina" description="Písanie rukou a perom pre kannadčina" />
+      <string language="sl-SI" displayName="Rokopis za kanareščino" description="Rokopis in pero za kanareščino" />
+      <string language="sr-Latn-RS" displayName="Kanada rukopis" description="Rukopis i olovka za kanada jezik" />
+      <string language="sv-SE" displayName="Handskrift för kannadaeiska" description="Handskrift och penna för kannadaeiska" />
+      <string language="th-TH" displayName="ลายมือภาษากันนาดา" description="ลายมือและปากกาสําหรับภาษากันนาดา" />
+      <string language="tr-TR" displayName="Kannada dili el yazısı" description="Kannada dili için el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: каннада" description="Рукописний текст і перо: каннада" />
+      <string language="zh-CN" displayName="卡纳达语手写" description="卡纳达语手写和触笔" />
+      <string language="zh-TW" displayName="坎那達文手寫" description="適用於坎那達文的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="kn-in" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="kn-in" />
+      </dependency>
+    </declareCapability>
+    <update name="b0ab0c9fd3ed898e4e23b0a8de66a1c6">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-kn-in-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="deda79a914460e46388581ae7a836c9a">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-kn-in-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="5709689" />
+  </package>
+</assembly>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling for Konkani (India)" displayName="Konkani (India) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-kok-deva-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="91" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الكونكانية (الهند)" description="التدقيق الإملائي باللغة الكونكانية (الهند)" />
+      <string language="bg-BG" displayName="Въвеждане на конкани (Индия)" description="Правописна проверка за конкани (Индия)" />
+      <string language="cs-CZ" displayName="Psaní v konkanštině (Indie)" description="Kontrola pravopisu pro konkanštině (Indie)" />
+      <string language="da-DK" displayName="Indtastning på konkani (Indien)" description="Stavning for konkani (Indien)" />
+      <string language="de-DE" displayName="Eingabe Konkani (Indien)" description="Rechtschreibprüfung für Konkani (Indien)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Κονκανικά (Ινδίας)" description="Ορθογραφία για Κονκανικά (Ινδίας)" />
+      <string language="en-GB" displayName="Konkani (India) typing" description="Spelling for Konkani (India)" />
+      <string language="en-US" displayName="Konkani (India) typing" description="Spelling for Konkani (India)" />
+      <string language="es-ES" displayName="Escritura en konkani (India)" description="Ortografía para konkani (India)" />
+      <string language="es-MX" displayName="Escritura en konkani (India)" description="Ortografía para konkani (India)" />
+      <string language="et-EE" displayName="Tippimine konkani (India) keeles" description="Õigekirjakontroll konkani (India) keele jaoks" />
+      <string language="fi-FI" displayName="Konkanin (Intia) kirjoittaminen" description="Konkanin (Intia) oikeinkirjoitus" />
+      <string language="fr-CA" displayName="Saisie en konkani (Inde)" description="Orthographe du konkani (Inde)" />
+      <string language="fr-FR" displayName="Saisie Konkani (Inde)" description="Orthographe pour Konkani (Inde)" />
+      <string language="he-IL" displayName="הקלדה בקונקאני (הודו)" description="איות עבור קונקאני (הודו)" />
+      <string language="hr-HR" displayName="Tipkanje na konkanskom (Indija)" description="Provjera pravopisa za konkanski (Indija)" />
+      <string language="hu-HU" displayName="Kónkáni (India) gépelés" description="Helyesírás-ellenőrzés kónkáni (India) nyelven" />
+      <string language="it-IT" displayName="Digitazione konkani (India)" description="Controllo ortografia per konkani (India)" />
+      <string language="ja-JP" displayName="コーンクニー語 (インド) 入力" description="コーンクニー語 (インド) のスペル チェック" />
+      <string language="ko-KR" displayName="콘칸어(인도) 입력" description="콘칸어(인도) 맞춤법" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra konkani (Indija) kalba" description="Rašyba konkani (Indija) kalba" />
+      <string language="lv-LV" displayName="Konkanu valodas (Indija) mašīnrakstīšana" description="Konkanu valodas (Indija) pareizrakstības pārbaude" />
+      <string language="nb-NO" displayName="Konkani (India) inntasting" description="Stavekontroll for konkani (India)" />
+      <string language="nl-NL" displayName="Konkani (India) typen" description="Spelling voor Konkani (India)" />
+      <string language="pl-PL" displayName="Pisanie w języku konkani (Indie)" description="Pisownia dla języka konkani (Indie)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Konkani (India) typing]לף" description="‏‏أبع[Spelling for Konkani (India)]לף" />
+      <string language="qps-ploc" displayName="[jTd5F][Ќŏπкάηī (Îńδіā) ţŷφìňģ !!! !!]" description="[9JFjn][Ѕρèłŀïņġ ƒőѓ Ќθŉķάńï (Íлđìā) !!! !!!]" />
+      <string language="pt-BR" displayName="Digitação em concani (Índia)" description="Ortografia para concani (Índia)" />
+      <string language="pt-PT" displayName="Escrita em concani (Índia)" description="Ortografia para concani (Índia)" />
+      <string language="ro-RO" displayName="Tastare pentru konkani (India)" description="Ortografie pentru konkani (India)" />
+      <string language="ru-RU" displayName="Ввод на языке конкани (Индия)" description="Проверка орфографии для языка конкани (Индия)" />
+      <string language="sk-SK" displayName="Písanie v konkánčine (India)" description="Kontrola pravopisu pre konkánčinu (India)" />
+      <string language="sl-SI" displayName="Vnašanje v konkanščini (Indija)" description="Črkovanje za konkanščino (Indija)" />
+      <string language="sr-Latn-RS" displayName="Kucanje za konkani (Indija)" description="Pravopis za konkani (Indija)" />
+      <string language="sv-SE" displayName="Skriva på konkani (Indien)" description="Stavning för konkani (Indien)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษากอนกานี (อินเดีย)" description="การสะกดภาษากอนกานี (อินเดีย)" />
+      <string language="tr-TR" displayName="Konkani dili (Hindistan) yazısı" description="Konkani dili (Hindistan) için yazım denetimi" />
+      <string language="uk-UA" displayName="Введення тексту: конкані (Індія)" description="Перевірка орфографії: конкані (Індія)" />
+      <string language="zh-CN" displayName="孔卡尼语(印度)输入法" description="孔卡尼语(印度)拼写" />
+      <string language="zh-TW" displayName="貢根文 (印度) 輸入" description="適用於貢根文 (印度) 的拼字檢查" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="kok-deva-in" />
+      </capability>
+    </declareCapability>
+    <update name="78310951bfb2010257df471533afee88">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-kok-deva-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="1663730" />
+  </package>
+</assembly>

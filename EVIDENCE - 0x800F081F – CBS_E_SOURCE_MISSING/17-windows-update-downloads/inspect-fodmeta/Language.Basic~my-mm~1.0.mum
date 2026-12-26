@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Basic typing for Burmese" displayName="Burmese typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-my-mm-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="105" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة بالبورمية" description="الكتابة الأساسية للبورمية" />
+      <string language="bg-BG" displayName="Въвеждане на бирмански" description="Основно въвеждане на бирмански" />
+      <string language="cs-CZ" displayName="Psaní v barmštině" description="Základní psaní pro barmštinu" />
+      <string language="da-DK" displayName="Burmesisk indtastning" description="Grundlæggende indtastning af burmesisk" />
+      <string language="de-DE" displayName="Birmanisch-Eingabe" description="Allgemeine Eingabe für Birmanisch" />
+      <string language="el-GR" displayName="Πληκτρολόγηση σε Βιρμανική γλώσσα" description="Βασική πληκτρολόγηση σε Βιρμανική γλώσσα" />
+      <string language="en-GB" displayName="Burmese typing" description="Basic typing for Burmese" />
+      <string language="en-US" displayName="Burmese typing" description="Basic typing for Burmese" />
+      <string language="es-ES" displayName="Escribir para birmano" description="Escritura básica para birmano" />
+      <string language="es-MX" displayName="Escritura en birmano" description="Escritura básica para birmano" />
+      <string language="et-EE" displayName="Tippimine birma keeles" description="Lihtne tippimine birma keeles" />
+      <string language="fi-FI" displayName="Burman kirjoittaminen" description="Burman tavallinen kirjoittaminen" />
+      <string language="fr-CA" displayName="Saisie en Birman" description="Saisie de base en Birman" />
+      <string language="fr-FR" displayName="Frappe en birman" description="Frappe de base en birman" />
+      <string language="he-IL" displayName="הקלדה בבורמזית" description="הקלדה בסיסית עבור בורמזית" />
+      <string language="hr-HR" displayName="Upisivanje na burmanskom" description="Osnovno upisivanje za burmanski" />
+      <string language="hu-HU" displayName="Burmai gépelés" description="Egyszerű burmai gépelés" />
+      <string language="it-IT" displayName="Digitazione in birmano" description="Digitazione di base per birmano" />
+      <string language="ja-JP" displayName="ミャンマー語の入力" description="ミャンマー語の基本入力" />
+      <string language="ko-KR" displayName="버마어 입력" description="버마어에 대한 기본 입력" />
+      <string language="lt-LT" displayName="Rašymas birmiečių kalba" description="Paprastasis rašymas birmiečių kalba" />
+      <string language="lv-LV" displayName="Birmiešu rakstīšana" description="Birmiešu pamata rakstīšana" />
+      <string language="nb-NO" displayName="Skriving på burmesisk" description="Grunnleggende skriving for burmesisk" />
+      <string language="nl-NL" displayName="Burmees typen" description="Eenvoudig typen voor Burmees" />
+      <string language="pl-PL" displayName="Pisanie w języku birmańskim" description="Pisanie podstawowe dla języka birmańskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Burmese typing]לף" description="‏‏أبع[Basic typing for Burmese]לף" />
+      <string language="qps-ploc" displayName="[WT0rN][ßΰѓмėşз ŧýφĩⁿĝ !!!]" description="[emS4F][Бàŝīç ţÿφіήġ ƒǿŕ Ьűгmєѕе !!! !!]" />
+      <string language="pt-BR" displayName="Digitando em Birmanês" description="Digitação básica em Birmanês" />
+      <string language="pt-PT" displayName="Escrita em Birmanês" description="Escrita básica em Birmanês" />
+      <string language="ro-RO" displayName="Tastare birmană" description="Tastarea de bază pentru birmană" />
+      <string language="ru-RU" displayName="Ввод на бирманском" description="Базовый ввод на бирманском" />
+      <string language="sk-SK" displayName="Písanie v barmčine" description="Základné písanie pre barmčinu" />
+      <string language="sl-SI" displayName="Vnašanje v burmanščini" description="Osnovno vnašanje za burmanščino" />
+      <string language="sr-Latn-RS" displayName="Kucanje za burmanski" description="Osnovno kucanje za burmanski" />
+      <string language="sv-SE" displayName="Burmesisk inmatning" description="Grundläggande inmatning för burmesiska" />
+      <string language="th-TH" displayName="การพิมพ์พม่า" description="การพิมพ์พื้นฐานสำหรับพม่า" />
+      <string language="tr-TR" displayName="Birman dilinde yazım" description="Birman dili için temel yazım" />
+      <string language="uk-UA" displayName="Введення тексту: бірманська" description="Основне введення тексту бірманською мовою" />
+      <string language="zh-CN" displayName="缅甸语输入法" description="缅甸语基本输入法" />
+      <string language="zh-TW" displayName="緬甸文輸入" description="高棉文的基本輸入" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="my-mm" />
+      </capability>
+    </declareCapability>
+    <update name="81c897cd6ac8b39d7f6455ac4e3c2b80">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-my-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="1011782" />
+  </package>
+</assembly>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana, text-to-speech, and Narrator for Chinese (Hong Kong SAR)" displayName="Chinese (Hong Kong SAR) text-to-speech" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-zh-hk-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="362" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تحويل النص إلى كلام باللغة الصينية (المنطقة الإدارية الخاصة في هونج كونج)" description="Cortana، تحويل النص إلى كلام والراوي للصينية (هونغ كونغ .S. A. R)" />
+      <string language="bg-BG" displayName="От текст към говор на китайски език (Хонконг, САР)" description="Cortana, функция „от текст към говор“ и „Разказвач“ за китайски език (Хонконг, САР)" />
+      <string language="cs-CZ" displayName="Převod textu na řeč pro čínštinu (Hongkong – zvláštní administrativní oblast)" description="Cortana, převod textu na řeč a Předčítání pro čínštinu (Hongkong – zvláštní administrativní oblast)" />
+      <string language="da-DK" displayName="Kinesisk (SAR Hongkong) tekst-til-tale" description="Cortana, tekst-til-tale og Oplæser til kinesisk (SAR Hongkong)" />
+      <string language="de-DE" displayName="Text-zu-Sprache Chinesisch (Hongkong SAR)" description="Cortana, Text-zu-Sprache und Sprachausgabe für Chinesisch (Hongkong SAR)" />
+      <string language="el-GR" displayName="Μετατροπή κειμένου σε ομιλία στα κινέζικα (Χονγκ Κονγκ ΕΔΠ)" description="Cortana, μετατροπή κειμένου σε ομιλία και Αφηγητής για Κινεζικά (Χονγκ Κονγκ ΕΔΠ)" />
+      <string language="en-GB" displayName="Chinese (Hong Kong SAR) text-to-speech" description="Cortana, text-to-speech and Narrator for Chinese (Hong Kong SAR)" />
+      <string language="en-US" displayName="Chinese (Hong Kong SAR) text-to-speech" description="Cortana, text-to-speech, and Narrator for Chinese (Hong Kong SAR)" />
+      <string language="es-ES" displayName="Texto a voz en chino (RAE de Hong Kong)" description="Cortana, texto a voz y narrador para chino (RAE de Hong Kong)" />
+      <string language="es-MX" displayName="Texto a voz en chino (RAE de Hong Kong)" description="Cortana, texto a voz y Narrador para chino (RAE de Hong Kong)" />
+      <string language="et-EE" displayName="Hiina keele (Hongkong) kõnesüntees" description="Cortana, kõnesüntees ja jutustaja hiina keele jaoks (Hongkongi EHP)" />
+      <string language="fi-FI" displayName="Kiinan (Hongkong, erityishallintoalue) teksti puheeksi" description="Cortana, teksti puheeksi ja Lukija kiinalle (Hongkong, erityishallintoalue)" />
+      <string language="fr-CA" displayName="Synthèse vocale pour le chinois (Hong Kong RAS)" description="Cortana, synthèse vocale et Narrateur en chinois (Hong Kong RAS)" />
+      <string language="fr-FR" displayName="Conversion de texte par synthèse vocale en chinois (Hong Kong R.A.S.)" description="Cortana, conversion de texte par synthèse vocale et Narrateur en chinois (Hong Kong R.A.S.)" />
+      <string language="he-IL" displayName="טקסט לדיבור עבור סינית (הונג קונג SAR)" description="Cortana, טקסט לדיבור וקורא הטקסטים לסינית (הונג קונג SAR)" />
+      <string language="hr-HR" displayName="Tekst u govor na kineskom (Posebno upravno područje Hong Kong)" description="Cortana, tekst u govor i pripovjedač za kineski (Posebno upravno područje Hong Kong)" />
+      <string language="hu-HU" displayName="Kínai (Hongkong KKT) szövegfelolvasás" description="Cortana, szövegfelolvasás és Narrátor (hongkongi) kínai nyelven" />
+      <string language="it-IT" displayName="Sintesi vocale cinese (RAS di Hong Kong)" description="Cortana, sintesi vocale e Assistente vocale per cinese (RAS di Hong Kong)" />
+      <string language="ja-JP" displayName="中国語 (香港特別行政区) の音声合成" description="中国語 (香港特別行政区) の Cortana、音声合成、およびナレーター" />
+      <string language="ko-KR" displayName="중국어(홍콩 특별 행정구) 텍스트 음성 변환" description="중국어(홍콩 특별 행정구) Cortana, 텍스트 음성 변환 및 내레이터" />
+      <string language="lt-LT" displayName="Kinų (YAKR Honkongas) k. modulis „tekstas į kalbą“" description="„Cortana“, tekstas į kalbą ir diktorius kinų kalbai (YAKR Honkongas)" />
+      <string language="lv-LV" displayName="Ķīniešu (īpašais administratīvais reģions Honkonga) valodas teksta pārveidošana runā" description="Cortana, teksta-runas pārveidotājs un diktors ķīniešu valodai (īpašais administratīvais reģions Honkonga)" />
+      <string language="nb-NO" displayName="Tekst-til-tale for kinesisk (Hongkong SAR)" description="Cortana, tekst-til-tale og Skjermleser for kinesisk (Hongkong SAR)" />
+      <string language="nl-NL" displayName="Tekst naar spraak voor Chinees (Hongkong SAR)" description="Cortana, tekst-naar-spraak en Verteller voor Chinees (Hongkong SAR)" />
+      <string language="pl-PL" displayName="Zamiana tekstu na mowę dla języka chińskiego (SRA Hongkong)" description="Cortana, zamiana tekstu na mowę i Narrator dla języka chińskiego (SRA Hongkong)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Chinese (Hong Kong SAR) text-to-speech]לף" description="‏‏أبع[Cortana, text-to-speech, and Narrator for Chinese (Hong Kong SAR)]לף" />
+      <string language="qps-ploc" displayName="[ugEzS][Ćĥìή℮ѕě (Нōпģ Ķθиġ ŠΛЃ) ţěхτ-ťő-ŝρєėсн !!! !!! !!]" description="[4Ki67][Сőѓţáŉά, ťé×т-ťб-şрěēсђ, ąņð Йářяαŧóř ƒóř €нĩη℮šе (Ħοηĝ Ќбňģ ЅΛŘ) !!! !!! !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Conversão de texto em fala em chinês (RAE de Hong Kong)" description="Cortana, conversão de texto em fala e Narrador para chinês (RAE de Hong Kong)" />
+      <string language="pt-PT" displayName="Conversão de texto em voz em chinês (RAE de Hong Kong)" description="Cortana, conversão de texto em voz e Narrador para Chinês (RAE de Hong Kong)" />
+      <string language="ro-RO" displayName="Text transformat în vorbire pentru chineză (RAS Hong Kong)" description="Cortana, text transformat în vorbire și Narator pentru chineză (RAS Hong Kong)" />
+      <string language="ru-RU" displayName="Преобразование текста в речь для китайского языка (Гонконг, САР)" description="Кортана, преобразование текста в речь и экранный диктор для китайского языка (Гонконг (САР))" />
+      <string language="sk-SK" displayName="Prevod textu na reč – čínština (Hongkong, OAO)" description="Cortana, prevod textu na reč a Moderátor pre čínštinu (Hongkong, OAO)" />
+      <string language="sl-SI" displayName="Pretvarjanje besedila v govor za kitajščino (Hongkong SAR)" description="Cortana, pretvarjanje besedila v govor in Pripovedovalec za kitajščino (Hongkong SAR)" />
+      <string language="sr-Latn-RS" displayName="Tekst u govor za kineski (Hongkong SAO)" description="Cortana, tekst u govor i Narator za kineski (SAO Hongkong)" />
+      <string language="sv-SE" displayName="Text till tal för kinesiska (Hongkong SAR)" description="Cortana, text till tal och Skärmläsaren för kinesiska (Hongkong SAR)" />
+      <string language="th-TH" displayName="การแปลงข้อความเป็นคำพูดภาษาจีน (ฮ่องกง SAR)" description="Cortana, แปลงข้อความเป็นคำพูด และผู้บรรยายจีน (ฮ่องกง SAR)" />
+      <string language="tr-TR" displayName="Çince (Hong Kong ÖİB) metin okuma" description="Çince (Hong Kong ÖİB) için Cortana, metin okuma ve Ekran Okuyucu" />
+      <string language="uk-UA" displayName="Синтез мовлення: китайська (ОАР Гонконг)" description="Cortana, синтез мовлення та екранний диктор: китайська (ОАР Гонконг)" />
+      <string language="zh-CN" displayName="繁体中文(香港特别行政区)的文本到语音" description="中文(香港特别行政区) Cortana、文本到语音转换和讲述人" />
+      <string language="zh-TW" displayName="中文 (香港特別行政區) 文字轉換語音" description="適用於中文 (香港特別行政區) 的 Cortana、文字轉換語音與朗讀程式" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="zh-hk" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="zh-hk" />
+      </dependency>
+    </declareCapability>
+    <update name="cf685e4e4150f8752fad09457dd7f048">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-zh-hk-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="ae93ade0d2719b922b0d306f91bc8ad0">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-zh-hk-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="22874018" />
+  </package>
+</assembly>

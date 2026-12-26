@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Croatian" displayName="Croatian handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-hr-hr-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="209" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة اليدوية باللغة الكرواتية" description="الكتابة باليد والقلم للغة الكرواتية" />
+      <string language="bg-BG" displayName="Ръкопис за хърватски" description="Ръкопис и перо за хърватски" />
+      <string language="cs-CZ" displayName="Psaní v chorvatštině" description="Rukopis a pero pro chorvatštinu" />
+      <string language="da-DK" displayName="Kroatisk håndskrift" description="Håndskrift og pen til kroatisk" />
+      <string language="de-DE" displayName="Handschrift Kroatisch" description="Handschrift und Stift für Kroatisch" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο για Κροατικά" description="Χειρόγραφο κείμενο και πένα για Κροατικά" />
+      <string language="en-GB" displayName="Croatian handwriting" description="Handwriting and pen for Croatian" />
+      <string language="en-US" displayName="Croatian handwriting" description="Handwriting and pen for Croatian" />
+      <string language="es-ES" displayName="Escritura a mano de croata" description="Lápiz y escritura a mano de croata" />
+      <string language="es-MX" displayName="Escritura manual para croata" description="Escritura manual y lápiz para croata" />
+      <string language="et-EE" displayName="Käsitsikiri horvaadi keele jaoks" description="Käsitsikiri ja pliiats horvaadi keele jaoks" />
+      <string language="fi-FI" displayName="Kroatian käsinkirjoitus" description="Kroatian käsinkirjoitus ja kynä" />
+      <string language="fr-CA" displayName="Écriture manuscrite croate" description="Écriture manuscrite et stylet pour le croate" />
+      <string language="fr-FR" displayName="Écriture manuscrite en croate" description="Écriture manuscrite et stylet pour le croate" />
+      <string language="he-IL" displayName="כתב יד בקרואטית" description="כתב יד ועט עבור קרואטית" />
+      <string language="hr-HR" displayName="Hrvatski rukopis" description="Rukopis i olovka za hrvatski" />
+      <string language="hu-HU" displayName="Horvát kézírás-felismerés" description="Kézírás-felismerés és tollkezelés horvát nyelven" />
+      <string language="it-IT" displayName="Riconoscimento grafia croato" description="Riconoscimento grafia e penna per il croato" />
+      <string language="ja-JP" displayName="クロアチア語手書き入力" description="クロアチア語の手書き入力とペン" />
+      <string language="ko-KR" displayName="크로아티아어 필기" description="크로아티아어 필기 및 펜" />
+      <string language="lt-LT" displayName="Kroatų rankraštis" description="Kroatų rankraštis ir liestukas" />
+      <string language="lv-LV" displayName="Horvātu valodas rokraksts" description="Rokraksts un pildspalva horvātu valodai" />
+      <string language="nb-NO" displayName="Kroatisk håndskrift" description="Håndskrift og penn for kroatisk" />
+      <string language="nl-NL" displayName="Kroatisch handschrift" description="Handgeschreven tekst en pen voor Kroatisch" />
+      <string language="pl-PL" displayName="Pismo ręczne dla języka chorwackiego" description="Pismo ręczne i pióro dla języka chorwackiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Croatian handwriting]לף" description="‏‏أبع[Handwriting and pen for Croatian]לף" />
+      <string language="qps-ploc" displayName="[HGD9v][€гòǻτїǻń ĥăŋðщѓΐťìńğ !!! !]" description="[45tFR][Нǻηđώґĩţĩпğ αпð ρĕл ƒθŕ Сяøáŧīαπ !!! !!! !]" />
+      <string language="pt-BR" displayName="Manuscrito de croata" description="Manuscrito e caneta para croata" />
+      <string language="pt-PT" displayName="Escrita manual em croata" description="Escrita manual e em caneta para croata" />
+      <string language="ro-RO" displayName="Scriere de mână pentru croată" description="Scriere de mână și stilou pentru croată" />
+      <string language="ru-RU" displayName="Рукописный ввод на хорватском языке" description="Рукописный ввод и ввод с помощью пера на хорватском языке" />
+      <string language="sk-SK" displayName="Písanie rukou v chorvátčine" description="Písanie rukou a perom v chorvátčine" />
+      <string language="sl-SI" displayName="Rokopis za hrvaščino" description="Rokopis in pero za hrvaščino" />
+      <string language="sr-Latn-RS" displayName="Hrvatski: rukopis" description="Pisanje rukom i olovka za hrvatski" />
+      <string language="sv-SE" displayName="Handskrift för kroatiska" description="Handskrift och penna för kroatiska" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาโครเอเชีย" description="ลายมือและปากกาสำหรับภาษาโครเอเชีย" />
+      <string language="tr-TR" displayName="Hırvatça el yazısı" description="Hırvatça için el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописне введення хорватською мовою" description="Рукописний текст і перо: хорватська" />
+      <string language="zh-CN" displayName="克罗地亚语手写体" description="克罗地亚语手写体和手写笔" />
+      <string language="zh-TW" displayName="克羅埃西亞文手寫" description="適用於克羅埃西亞文的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="hr-hr" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="hr-hr" />
+      </dependency>
+    </declareCapability>
+    <update name="91415ecd73c9761609a10231c3a71185">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-hr-hr-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="07da1ab63fda89b7d939254ddc0002ae">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-hr-hr-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="6002750" />
+  </package>
+</assembly>

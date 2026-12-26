@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Additional font: Euphemia" displayName="Canadian Aboriginal Syllabics Supplemental Fonts" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Cans-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="157" />
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الخطوط التكميلية للمقاطع اللفظية الكندية الشاذة" description="‏‏خط إضافي: Euphemia" />
+      <string language="bg-BG" displayName="Допълнителни шрифтове за канадска сричкова писменост" description="Допълнителен шрифт: Euphemia" />
+      <string language="cs-CZ" displayName="Slabičné písmo kanadských domorodců – dodatečná písma" description="Další písmo: Euphemia" />
+      <string language="da-DK" displayName="Supplerende skrifttyper til canadisk eskimoiske stavemåder" description="Ekstra skrifttype: Euphemia" />
+      <string language="de-DE" displayName="Zusätzliche Schriftarten für Silbenzeichen kanadischer Ureinwohner" description="Zusätzliche Schriftart: Euphemia" />
+      <string language="el-GR" displayName="Συμπληρωματικές γραμματοσειρές για συλλαβική γραφή ιθαγενών Καναδά" description="Πρόσθετη γραμματοσειρά: Euphemia" />
+      <string language="en-GB" displayName="Canadian Aboriginal Syllabics Supplemental Fonts" description="Additional font: Euphemia" />
+      <string language="en-US" displayName="Canadian Aboriginal Syllabics Supplemental Fonts" description="Additional font: Euphemia" />
+      <string language="es-ES" displayName="Fuentes complementarias de silabario aborigen canadiense" description="Fuente adicional: Euphemia" />
+      <string language="es-MX" displayName="Fuentes complementarias canadienses aborigen silábico" description="Fuente adicional: Euphemia" />
+      <string language="et-EE" displayName="Lisafondid Kanada põliselanike silpkirja jaoks" description="Lisafont: Euphemia" />
+      <string language="fi-FI" displayName="Kanadan alkuperäiskielten tavukirjoituksen lisäfontit" description="Lisäfontti: Euphemia" />
+      <string language="fr-CA" displayName="Polices supplémentaires des syllabaires autochtones canadiens" description="Police supplémentaire : Euphemia" />
+      <string language="fr-FR" displayName="Polices supplémentaires syllabaires autochtones canadiens" description="Police supplémentaire : Euphemia" />
+      <string language="he-IL" displayName="גופנים נוספים בשפות קנדיות קדמוניות" description="גופן נוסף: Euphemia" />
+      <string language="hr-HR" displayName="Dodatni fontovi za kanadski urođenički slog" description="Dodatni font: Euphemia" />
+      <string language="hu-HU" displayName="Kanadai őslakos szótagoló írás kiegészítő betűtípusai" description="További betűtípus: Euphemia" />
+      <string language="it-IT" displayName="Tipi di carattere supplementari sillabico canadese autoctono" description="Tipo di carattere aggiuntivo: Euphemia" />
+      <string language="ja-JP" displayName="カナダ先住民音節追加フォント" description="追加フォント: Euphemia" />
+      <string language="ko-KR" displayName="캐나다 토착어 추가 글꼴" description="추가 글꼴: Euphemia" />
+      <string language="lt-LT" displayName="Kanados aborigenų skiemenų papildomi šriftai" description="Papildomas šriftas: „Euphemia“" />
+      <string language="lv-LV" displayName="Kanādas pirmiedzīvotāju sillabiskās rakstības papildinošie fonti" description="Papildu fonts: Euphemia" />
+      <string language="nb-NO" displayName="Kanadisk innfødt, stavelsesbaserte tilleggsskrifter" description="Tilleggsskrift: Euphemia" />
+      <string language="nl-NL" displayName="Aanvullende lettertypen voor Canadees inheems lettergreepschrift" description="Aanvullend lettertype: Euphemia" />
+      <string language="pl-PL" displayName="Sylabariusz rdzennych mieszkańców Kanady — czcionki dodatkowe" description="Dodatkowa czcionka: Euphemia" />
+      <string language="qps-plocm" displayName="‏‏أبع[Canadian Aboriginal Syllabics Supplemental Fonts]לף" description="‏‏أبع[Additional font: Euphemia]לף" />
+      <string language="qps-ploc" displayName="[WdCFi][Čåⁿǻδїäŋ Αъόřìģїńăł Şуŀļдьīςŝ Ŝΰφрℓємεηтăℓ ₣öηŧŝ !!! !!! !!! !]" description="[mA3Lv][∆đδіτíθήäľ ƒŏήт: Ĕµρĥëмїά !!! !!!]" />
+      <string language="pt-BR" displayName="Fontes Complementares de Sílabas Aborígines Canadenses" description="Fonte adicional: Euphemia" />
+      <string language="pt-PT" displayName="Tipos de Letra Suplementares para Silabário Aborígene Canadiano" description="Tipo de letra adicional: Euphemia" />
+      <string language="ro-RO" displayName="Fonturi suplimentare pentru alfabetul silabic aborigen canadian" description="Font suplimentar: Euphemia" />
+      <string language="ru-RU" displayName="Дополнительные шрифты для канадского слогового письма " description="Дополнительный шрифт: Euphemia" />
+      <string language="sk-SK" displayName="Doplnkové slabikové písma kanadských domorodcov" description="Ďalšie písmo: Euphemia" />
+      <string language="sl-SI" displayName="Dodatne pisave za zlogovno pisavo kanadskih domorodcev" description="Dodatna pisava: Euphemia" />
+      <string language="sr-Latn-RS" displayName="Dodatni fontovi za kanadsko slogovno pismo" description="Dodatni font: Euphemia" />
+      <string language="sv-SE" displayName="Tilläggsteckensnitt för kanadensisk stavelseskrift" description="Ytterligare teckensnitt: Euphemia" />
+      <string language="th-TH" displayName="แบบอักษรเสริม Canadian Aboriginal Syllabics" description="แบบอักษรเพิ่มเติม: Euphemia" />
+      <string language="tr-TR" displayName="Kanada Yerlileri Hece Yazısı Tamamlayıcı Yazı Tipleri" description="Ek yazı tipi: Euphemia" />
+      <string language="uk-UA" displayName="Додаткові шрифти для канадського складового письма" description="Додатковий шрифт: Euphemia" />
+      <string language="zh-CN" displayName="加拿大土著语言符号补充字体" description="附加字体: Euphemia" />
+      <string language="zh-TW" displayName="加拿大原住民統一語音節增補字型" description="其他字型: Euphemia" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Fonts.Cans" version="1.0" language="und-Cans" />
+      </capability>
+    </declareCapability>
+    <update name="bb1aa70c3bf187e99f38b00044be2b49">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Cans-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="172954" />
+  </package>
+</assembly>

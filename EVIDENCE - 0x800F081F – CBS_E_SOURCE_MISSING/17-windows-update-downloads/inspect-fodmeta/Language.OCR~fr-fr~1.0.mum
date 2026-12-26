@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Optical character recognition for French (France)" displayName="French (France) optical character recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-fr-fr-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="276" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تعرّف بصري على الحروف الفرنسية (فرنسا)" description="تعرّف بصري على الحروف الفرنسية (فرنسا)" />
+      <string language="bg-BG" displayName="Оптично разпознаване на знаци за френски (Франция)" description="Оптично разпознаване на знаци за френски (Франция)" />
+      <string language="cs-CZ" displayName="Technologie OCR pro francouzštinu (Francie)" description="Optické rozpoznávání znaků pro francouzštinu (Francie)" />
+      <string language="da-DK" displayName="Fransk (Frankrig) optisk tegngenkendelse" description="Optisk tegngenkendelse for fransk (Frankrig)" />
+      <string language="de-DE" displayName="Französisch (Frankreich) optische Zeichenerkennung" description="Optische Zeichenerkennung für Französisch (Frankreich)" />
+      <string language="el-GR" displayName="Οπτική αναγνώριση χαρακτήρων Γαλλικών (Γαλλίας)" description="Οπτική αναγνώριση χαρακτήρων για Γαλλικά (Γαλλίας)" />
+      <string language="en-GB" displayName="French (France) optical character recognition" description="Optical character recognition for French (France)" />
+      <string language="en-US" displayName="French (France) optical character recognition" description="Optical character recognition for French (France)" />
+      <string language="es-ES" displayName="Reconocimiento óptico de caracteres del francés (Francia)" description="Reconocimiento óptico de caracteres para francés (Francia)" />
+      <string language="es-MX" displayName="Reconocimiento óptico de caracteres en francés (Francia)" description="Reconocimiento óptico de caracteres para francés (Francia)" />
+      <string language="et-EE" displayName="Prantsuse keele (Prantsusmaa) optiline märgituvastus" description="Optiline märgituvastus prantsuse keele jaoks (Prantsusmaa)" />
+      <string language="fi-FI" displayName="Ranskan (Ranska) optinen merkkien tunnistus" description="Ranskan (Ranska) optinen merkkien tunnistus" />
+      <string language="fr-CA" displayName="Reconnaissance optique des caractères français (France)" description="Reconnaissance optique de caractères pour le français (France)" />
+      <string language="fr-FR" displayName="Reconnaissance optique des caractères français (France)" description="Reconnaissance optique de caractères pour le français (France)" />
+      <string language="he-IL" displayName="זיהוי אופטי של תווים צרפתיים (צרפת)" description="זיהוי תווים אופטי בצרפתית (צרפת)" />
+      <string language="hr-HR" displayName="Optičko prepoznavanje znakova na francuskom (Francuska)" description="Optičko prepoznavanje znakova za francuski (Francuska)" />
+      <string language="hu-HU" displayName="Francia (Franciaország) optikai karakterfelismerés" description="Optikai karakterfelismerés (franciaországi) francia nyelven" />
+      <string language="it-IT" displayName="Francese (Francia), riconoscimento ottico dei caratteri" description="Riconoscimento ottico dei caratteri per francese (Francia)" />
+      <string language="ja-JP" displayName="フランス語 (フランス) の光学式文字認識" description="フランス語 (フランス) の光学式文字認識" />
+      <string language="ko-KR" displayName="프랑스어(프랑스) 광학 인식" description="프랑스어(프랑스) 광학 인식" />
+      <string language="lt-LT" displayName="Prancūzų (Prancūzija) kalbos optinis ženklų atpažinimas" description="Prancūzų (Prancūzija) kalbos optinis ženklų atpažinimas" />
+      <string language="lv-LV" displayName="Franču (Francija) valodas optiskā rakstzīmju pazīšana" description="Optiskā rakstzīmju pazīšana franču (Francija) valodai" />
+      <string language="nb-NO" displayName="Fransk (Frankrike), optisk tegngjenkjenning" description="Optisk tegngjenkjenning for fransk (Frankrike)" />
+      <string language="nl-NL" displayName="Frans (Frankrijk), optische tekenherkenning" description="Optische tekenherkenning voor Frans (Frankrijk)" />
+      <string language="pl-PL" displayName="Optyczne rozpoznawanie znaków w języku francuskim (Francja)" description="Optyczne rozpoznawanie znaków dla języka francuskiego (Francja)" />
+      <string language="qps-plocm" displayName="‏‏أبع[French (France) optical character recognition]לף" description="‏‏أبع[Optical character recognition for French (France)]לף" />
+      <string language="qps-ploc" displayName="[tE5RC][₣яêňčн (₣řàň¢ĕ) ǿрŧіćąľ čħаřâċťєŗ ґзçбĝňїţìби !!! !!! !!! !]" description="[KuNxE][Ŏρтīčάĺ ĉħǻгдĉτéŕ ѓέςôğņîτîοи ƒóř ₣гĕń¢ĥ (₣ѓâήċè) !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Reconhecimento óptico de caracteres em francês (França)" description="Reconhecimento óptico de caracteres para francês (França)" />
+      <string language="pt-PT" displayName="Reconhecimento ótico de carateres para francês (França)" description="Reconhecimento ótico de carateres para francês (França)" />
+      <string language="ro-RO" displayName="Recunoașterea optică a caracterelor pentru franceză (Franța)" description="Recunoașterea optică a caracterelor pentru franceză (Franța)" />
+      <string language="ru-RU" displayName="Распознавание текста для французского языка (Франция)" description="Распознавание текста для французского языка (Франция)" />
+      <string language="sk-SK" displayName="Optické rozpoznávanie znakov OCR pre francúzštinu (Francúzsko)" description="Optické rozpoznávanie znakov OCR pre francúzštinu (Francúzsko)" />
+      <string language="sl-SI" displayName="Optično prepoznavanje znakov za francoščino (Francija)" description="Optično prepoznavanje znakov za francoščino (Francija)" />
+      <string language="sr-Latn-RS" displayName="francuski (Francuska) – optičko prepoznavanje znakova" description="Optičko prepoznavanje znakova za francuski (Francuska)" />
+      <string language="sv-SE" displayName="Optisk teckenläsning för franska (Frankrike)" description="Optisk teckenläsning för franska (Frankrike)" />
+      <string language="th-TH" displayName="การรู้จำอักขระด้วยแสงสำหรับภาษาฝรั่งเศส (ฝรั่งเศส)" description="การรู้จำอักขระด้วยแสงสำหรับภาษาฝรั่งเศส (ฝรั่งเศส)" />
+      <string language="tr-TR" displayName="Fransızca (Fransa) optik karakter tanıma" description="Fransızca (Fransa) için optik karakter tanıma" />
+      <string language="uk-UA" displayName="Оптичне розпізнавання символів: французька мова (Франція)" description="Оптичне розпізнавання символів для французької мови (Франція)" />
+      <string language="zh-CN" displayName="法语(法国)光学字符识别" description="法语(法国)光学字符识别" />
+      <string language="zh-TW" displayName="法文 (法國) 光學字元辨識" description="適用於法文 (法國) 的光學字元辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.OCR" version="1.0" language="fr-fr" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="fr-fr" />
+      </dependency>
+    </declareCapability>
+    <update name="5b1bccd507d68885b7ae1fe761f0897b">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-fr-fr-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="212552" />
+  </package>
+</assembly>

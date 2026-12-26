@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" displayName="Pan-European Supplemental Fonts" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-PanEuropeanSupplementalFonts-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="173" />
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="خطوط تكميلية أوروبية" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="bg-BG" displayName="Допълнителни шрифтове за паневропейски" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="cs-CZ" displayName="Doplňková písma pro evropské jazyky" description="Další písma: Arial Nova, Georgia pro, Gill Sans Nova, Neue Haas grotesk, Rockwell Nova, Verdana pro" />
+      <string language="da-DK" displayName="Supplerende skrifttyper til paneuropæiske sprog" description="Ekstra skrifttyper: Arial Nova, Georgia Pro, Gill sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="de-DE" displayName="Paneuropäische zusätzliche Schriftarten" description="Zusätzliche Schriftarten: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="el-GR" displayName="Πανευρωπαϊκές συμπληρωματικές γραμματοσειρές" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="en-GB" displayName="Pan-European Supplemental Fonts" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="en-US" displayName="Pan-European Supplemental Fonts" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="es-ES" displayName="Fuentes paneuropeas complementarias" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="es-MX" displayName="Fuentes complementarias paneuropeas" description="Fuentes adicionales: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="et-EE" displayName="Üle-Euroopalised lisafondid" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="fi-FI" displayName="Yleiseurooppalaiset lisäfontit" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="fr-CA" displayName="Polices supplémentaires paneuropéennes" description="Polices supplémentaires: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="fr-FR" displayName="Polices paneuropéennes supplémentaires" description="Polices supplémentaires : Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="he-IL" displayName="גופנים משלימים פאן-אירופאיים" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="hr-HR" displayName="Paneuropski dodatni fontovi" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="hu-HU" displayName="Páneurópai kiegészítő betűtípusok" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="it-IT" displayName="Tipi di carattere aggiuntivi paneuropei" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="ja-JP" displayName="ヨーロッパ各国語追加フォント" description="追加フォント: Arial Nova、Georgia Pro、Gill Sans Nova、Neue Haas Grotesk、Rockwell Nova、Verdana Pro" />
+      <string language="ko-KR" displayName="전 유럽어 추가 글꼴" description="추가 글꼴: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="lt-LT" displayName="Europos papildomi šriftai" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="lv-LV" displayName="Paneiropas valodu papildu fonti" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="nb-NO" displayName="Paneuropeiske tilleggsskrifter" description="Tilleggsskrifter: Arial Nova, Georgia Pro, Gill sans Nova, Neue Haas grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="nl-NL" displayName="Pan-Europese aanvullende lettertypen" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="pl-PL" displayName="Europejskie czcionki dodatkowe" description="Dodatkowe czcionki: Arial nowa, Georgia Pro, Gill Sans nowa, Neue Haas Grotesk, Rockwell nowa, Verdana Pro" />
+      <string language="qps-plocm" displayName="‏‏أبع[Pan-European Supplemental Fonts]לף" description="‏‏أبع[Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro]לף" />
+      <string language="qps-ploc" displayName="[WzNu4][Рâñ-Ěϋřöρεαň Šůφрľ℮мĕиŧãĺ ₣θйţš !!! !!! ]" description="[IdUL1][Ãδðìтįόňàł ƒοπťş: Âŗįāł Лǿνā, Ğзŏѓĝιā Рřö, Ĝιŀł Šдπš Ŋóνǻ, Йëϋэ Ĥäăŝ Ĝяоτεśķ, Ŗσĉĸẁĕĺĺ Пőνă, Vέřδåиä Рŗõ !!! !!! !!! !!! !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Fontes Suplementares em Pan-europeu" description="Fontes adicionais: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="pt-PT" displayName="Tipos de Letra Suplementares Pan-Europeus" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="ro-RO" displayName="Fonturi suplimentare paneuropene" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="ru-RU" displayName="Общеевропейские дополнительные шрифты" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="sk-SK" displayName="Doplnkové paneurópske písma" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="sl-SI" displayName="Dodatne pan-evropske pisave" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="sr-Latn-RS" displayName="Dodatni fontovi za pisma panevropskih jezika" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="sv-SE" displayName="Paneuropeiska tilläggsteckensnitt" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="th-TH" displayName="แบบอักษรเพิ่มเติมของ Pan-European" description="แบบอักษรเพิ่มเติม: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="tr-TR" displayName="Pan Avrupa İlave Yazı Tipleri" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="uk-UA" displayName="Загальноєвропейські додаткові шрифти" description="Additional fonts: Arial Nova, Georgia Pro, Gill Sans Nova, Neue Haas Grotesk, Rockwell Nova, Verdana Pro" />
+      <string language="zh-CN" displayName="泛欧语系补充字体" description="附加字体: Arial Nova、Georgia Pro、Gill Sans Nova、Neue Haas Grotesk、Rockwell Nova、Verdana Pro" />
+      <string language="zh-TW" displayName="泛歐補充字型" description="其他字型: Arial Nova、Georgia Pro、Gill Sans Nova、Neue Haas Grotesk、Rockwell Nova、Verdana Pro" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Fonts.PanEuropeanSupplementalFonts" version="1.0" />
+      </capability>
+    </declareCapability>
+    <update name="562db8d9eb12efbc1152ae30be1c88dd">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-PanEuropeanSupplementalFonts-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="14449168" />
+  </package>
+</assembly>

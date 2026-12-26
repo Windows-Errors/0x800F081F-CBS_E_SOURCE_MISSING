@@ -1,0 +1,26 @@
+﻿2026-10-11 19:06:20, Info                         [SystemSettingsAdminFlows.exe] Enter WinReSetRecoveryAction
+2026-10-11 19:06:20, Info                         [SystemSettingsAdminFlows.exe] Parameters: Operation: 23, OperationParam:  -ScanOS, Permanent: FALSE, ConfigWinDir: NULL
+2026-10-11 19:06:20, Info                         [SystemSettingsAdminFlows.exe] WinRE config file path: C:\WINDOWS\system32\Recovery\ReAgent.xml
+2026-10-11 19:06:20, Info                         [SystemSettingsAdminFlows.exe] Update enhanced config info is enabled.
+2026-10-11 19:06:20, Info                         [SystemSettingsAdminFlows.exe] WinRE is installed
+2026-10-11 19:06:20, Info                         [SystemSettingsAdminFlows.exe] WinRE is installed at: \\?\GLOBALROOT\device\harddisk1\partition4\Recovery\WindowsRE
+2026-10-11 19:06:20, Info                         [SystemSettingsAdminFlows.exe] System is WimBoot: FALSE
+2026-10-11 19:06:20, Info                         [SystemSettingsAdminFlows.exe] WinRE image validated
+2026-10-11 19:06:20, Info                         [SystemSettingsAdminFlows.exe] Update enhanced config info is enabled.
+2026-10-11 19:06:20, Info                         [SystemSettingsAdminFlows.exe] WinRE is installed
+2026-10-11 19:06:20, Info                         [SystemSettingsAdminFlows.exe] Exit WinReSetRecoveryAction return value: 1, last error: 0x0
+2026-10-11 19:06:20, Info                         [SystemSettingsAdminFlows.exe] Enter WinReQueueRecoveryBoot
+2026-10-11 19:06:20, Info                         [SystemSettingsAdminFlows.exe] WinRE config file path: C:\WINDOWS\system32\Recovery\ReAgent.xml
+2026-10-11 19:06:20, Info                         [SystemSettingsAdminFlows.exe] Update enhanced config info is enabled.
+2026-10-11 19:06:20, Info                         [SystemSettingsAdminFlows.exe] WinRE is installed
+2026-10-11 19:06:20, Info                         [SystemSettingsAdminFlows.exe] WinRE is installed at: \\?\GLOBALROOT\device\harddisk1\partition4\Recovery\WindowsRE
+2026-10-11 19:06:20, Info                         [SystemSettingsAdminFlows.exe] System is WimBoot: FALSE
+2026-10-11 19:06:20, Info                         [SystemSettingsAdminFlows.exe] WinRE image validated
+2026-10-11 19:06:21, Info                         [SystemSettingsAdminFlows.exe] Exit WinReQueueRecoveryBoot return value: 1, last error: 0x0
+2026-10-11 19:12:18, Info                         [RelPost.exe] Enter WinReGetLogDirPath
+2026-10-11 19:12:18, Info                         [RelPost.exe] Update enhanced config info is enabled.
+2026-10-11 19:12:18, Info                         [RelPost.exe] WinRE is installed
+2026-10-11 19:12:18, Info                         [RelPost.exe] Exit WinReGetLogDirPath return error code: 0x0
+2026-10-11 19:12:18, Info                         [RelPost.exe] Enter WinReSetTriggerFile
+2026-10-11 19:12:18, Info                         [RelPost.exe] Parameters: DirName: \\?\GLOBALROOT\device\harddisk1\partition4\Recovery\Logs, fDelete: 1
+2026-10-11 19:12:18, Info                         [RelPost.exe] Exit WinReSetTriggerFile return error code: 0x0

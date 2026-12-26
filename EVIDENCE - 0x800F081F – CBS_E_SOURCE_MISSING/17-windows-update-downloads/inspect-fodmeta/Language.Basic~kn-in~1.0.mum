@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling and document searching for Kannada (India)" displayName="Kannada (India) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-kn-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="89" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الكانادية (الهند)" description="التدقيق الإملائي والبحث في المستند باللغة الكانادية (الهند)" />
+      <string language="bg-BG" displayName="Въвеждане на канада (Индия)" description="Правописна проверка и търсене на документ за канада (Индия)" />
+      <string language="cs-CZ" displayName="Psaní v kannadštině (Indie)" description="Kontrola pravopisu a hledání v dokumentech pro kannadštinu (Indie)" />
+      <string language="da-DK" displayName="Indtastning på kannada (Indien)" description="Stavekontrol og dokumentsøgning til kannada (Indien)" />
+      <string language="de-DE" displayName="Eingabe Kannada (Indien)" description="Rechtschreibprüfung und Dokumentsuche für Kannada (Indien)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Κανάντα (Ινδίας)" description="Ορθογραφία και αναζήτηση εγγράφου για Κανάντα (Ινδίας)" />
+      <string language="en-GB" displayName="Kannada (India) typing" description="Spelling and document searching for Kannada (India)" />
+      <string language="en-US" displayName="Kannada (India) typing" description="Spelling and document searching for Kannada (India)" />
+      <string language="es-ES" displayName="Escritura en kannada (India)" description="Ortografía y búsqueda de documentos en kannada (India)" />
+      <string language="es-MX" displayName="Escritura en kannada (India)" description="Ortografía y búsqueda de documentos en kannada (India)" />
+      <string language="et-EE" displayName="Tippimine kannada (India) keeles" description="Õigekirjakontroll ja dokumentidest otsimine kannada (India) keele jaoks" />
+      <string language="fi-FI" displayName="Kannadan (Intia) kirjoittaminen" description="Kannadan (Intia) oikeinkirjoitus ja asiakirjahaku" />
+      <string language="fr-CA" displayName="Saisie en kannada (Inde)" description="Orthographe et recherche de document en kannada (Inde)" />
+      <string language="fr-FR" displayName="Saisie Kannada (Inde)" description="Orthographe et recherche de document pour Kannada (Inde)" />
+      <string language="he-IL" displayName="הקלדה בקנאדה (הודו)" description="איות וחיפוש מסמכים לקנאדה (הודו)" />
+      <string language="hr-HR" displayName="Tipkanje na karnatčkom (Indija)" description="Provjera pravopisa i pretraživanje dokumenata za karnatčki (Indija)" />
+      <string language="hu-HU" displayName="Kannada (India) gépelés" description="Helyesírás-ellenőrzés és keresés a dokumentumokban kannada (India) nyelven" />
+      <string language="it-IT" displayName="Digitazione kannada (India)" description="Controllo ortografia e ricerca di documenti per kannada (India)" />
+      <string language="ja-JP" displayName="カンナダ語 (インド) 入力" description="カンナダ語 (インド) のスペル チェックとドキュメント検索" />
+      <string language="ko-KR" displayName="카나다어(인도) 입력" description="카나다어(인도) 맞춤법 및 문서 검색" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra kanadų (Indija) kalba" description="Rašyba ir dokumento ieška kanadų (Indija) kalba" />
+      <string language="lv-LV" displayName="Kannaru valodas (Indija) mašīnrakstīšana" description="Pareizrakstība un dokumentu meklēšana kannaru valodai (Indija)" />
+      <string language="nb-NO" displayName="Kannada (India) inntasting" description="Stavekontroll og dokumentsøk for Kannada (India)" />
+      <string language="nl-NL" displayName="Kannada (India) typen" description="Spelling en documenten doorzoeken voor Kannada (India)" />
+      <string language="pl-PL" displayName="Pisanie w języku kannada (Indie)" description="Pisownia i przeszukiwanie dokumentów dla języka kannada (Indie)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Kannada (India) typing]לף" description="‏‏أبع[Spelling and document searching for Kannada (India)]לף" />
+      <string language="qps-ploc" displayName="[dbpIN][Ќăñⁿâðд (Îńδîã) ţуφīñġ !!! !!]" description="[M7thT][Şρєłłίпğ àŋď ďθčμmėŉτ śёâгçђïňģ ƒбř Κäηлăðα (Іπδіª) !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Digitação em kannada (Índia)" description="Ortografia e pesquisa em documento para kannada (Índia)" />
+      <string language="pt-PT" displayName="Escrita em canarim (Índia)" description="Ortografia e pesquisa de documentos para canarim (Índia)" />
+      <string language="ro-RO" displayName="Tastare pentru kannada (India)" description="Ortografie și căutare în documente pentru kannada (India)" />
+      <string language="ru-RU" displayName="Ввод на языке каннада (Индия)" description="Проверка орфографии и поиск в документе для языка каннада (Индия)" />
+      <string language="sk-SK" displayName="Písanie v kannadčine (India)" description="Kontrola pravopisu a vyhľadávanie v dokumentoch pre kannadčinu (India)" />
+      <string language="sl-SI" displayName="Vnašanje v kanadi (Indija)" description="Črkovanje in iskanje po dokumentu za kanado (Indija)" />
+      <string language="sr-Latn-RS" displayName="Kanada (Indija): kucanje" description="Pravopis i pretraživanje dokumenata za jezik kanada (Indija)" />
+      <string language="sv-SE" displayName="Skriva på kannada (Indien)" description="Stavning och dokumentsökning för kannada (Indien)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษากันนาดา (อินเดีย)" description="การสะกดและการค้นหาเอกสารภาษากันนาดา (อินเดีย)" />
+      <string language="tr-TR" displayName="Kannada dili (Hindistan) yazısı" description="Kannada dili (Hindistan) için yazım denetimi ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту: каннада (Індія)" description="Перевірка орфографії та пошук у документах: каннада (Індія)" />
+      <string language="zh-CN" displayName="埃纳德语(印度)输入法" description="埃纳德语(印度)拼写和文档搜索" />
+      <string language="zh-TW" displayName="坎那達文 (印度) 輸入" description="適用於坎那達文 (印度) 的拼字檢查與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="kn-in" />
+      </capability>
+    </declareCapability>
+    <update name="61f3b236fea5cbdcabf21af718ccdb12">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-TextInput-kn-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="8346673d060c1c7f1b6e1fd730f1d69a">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-Common-bn-gu-kn-ml-etc-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="e9fa10fd5e901d3ba22bd5f50f601fb6">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-kn-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="ec2a044ff3d13e179a5985ecce850a67">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-kn-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="cbc40ac0a3d8a0bb83012c61ca0c448f">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-kn-in-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="17328977" />
+  </package>
+</assembly>

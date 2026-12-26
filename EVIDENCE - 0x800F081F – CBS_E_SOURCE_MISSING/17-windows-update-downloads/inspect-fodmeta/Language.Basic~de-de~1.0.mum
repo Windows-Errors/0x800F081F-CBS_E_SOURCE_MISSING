@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling, text prediction, and document searching for German" displayName="German typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-de-de-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="49" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الألمانية" description="التدقيق الإملائي وتوقع النص والبحث في المستند للألمانية" />
+      <string language="bg-BG" displayName="Въвеждане на немски език" description="Правописна проверка, предсказване на текст и търсене в документи за немски език" />
+      <string language="cs-CZ" displayName="Psaní v němčině" description="Kontrola pravopisu, prediktivní vkládání textu a hledání v dokumentech pro němčinu" />
+      <string language="da-DK" displayName="Tysk indtastning" description="Stavekontrol, tekstfuldførelse og dokumentsøgning til tysk" />
+      <string language="de-DE" displayName="Eingabe Deutsch" description="Rechtschreibprüfung, Textvorhersage und Dokumentsuche für Deutsch" />
+      <string language="el-GR" displayName="Πληκτρολόγηση Γερμανικών" description="Ορθογραφία, πρόβλεψη κειμένου και αναζήτηση εγγράφων για Γερμανικά" />
+      <string language="en-GB" displayName="German typing" description="Spelling, text prediction and document searching for German" />
+      <string language="en-US" displayName="German typing" description="Spelling, text prediction, and document searching for German" />
+      <string language="es-ES" displayName="Escritura en alemán" description="Ortografía, predicción de texto y búsqueda de documentos para alemán" />
+      <string language="es-MX" displayName="Escritura en alemán" description="Ortografía, predicción de texto y búsqueda de documentos para alemán" />
+      <string language="et-EE" displayName="Tippimine saksa keeles" description="Õigekirjakontroll, tekstiennustus ja dokumentidest otsimine saksa keele jaoks" />
+      <string language="fi-FI" displayName="Saksan kirjoitus" description="Oikeinkirjoitus, ennakoiva tekstinsyöttö ja asiakirjahaku saksalle" />
+      <string language="fr-CA" displayName="Saisie en allemand" description="Orthographe, accélérateur de saisie et recherche de document pour l'allemand" />
+      <string language="fr-FR" displayName="Frappe en allemand" description="Vérification d'orthographe, accélérateur de saisie et recherche de documents en allemand" />
+      <string language="he-IL" displayName="הקלדה עבור גרמנית" description="איות, חיזוי טקסט וחיפוש מסמכים לגרמנית" />
+      <string language="hr-HR" displayName="Tipkanje na njemačkom" description="Provjera pravopisa, predviđanje teksta i pretraživanje dokumenata za njemački" />
+      <string language="hu-HU" displayName="Német gépelés" description="Helyesírás-ellenőrzés, prediktív szövegbevitel és keresés a dokumentumokban német nyelven" />
+      <string language="it-IT" displayName="Digitazione tedesco" description="Controllo ortografia. completamento del testo e ricerca di documenti per tedesco" />
+      <string language="ja-JP" displayName="ドイツ語入力" description="ドイツ語のスペル チェック、予測入力、およびドキュメント検索" />
+      <string language="ko-KR" displayName="독일어 입력" description="독일어 맞춤법, 텍스트 자동 완성 및 문서 검색" />
+      <string language="lt-LT" displayName="Vokiečių rašymas klaviatūra" description="Rašyba, teksto numatymas ir dokumento ieška vokiečių kalba" />
+      <string language="lv-LV" displayName="Vācu valoda, rakstīšana" description="Pareizrakstība, teksta paredzēšana un dokumentu meklēšana vācu valodai" />
+      <string language="nb-NO" displayName="Tysk innskriving" description="Stavekontroll, tekstforutsigelse og dokumentsøk for tysk" />
+      <string language="nl-NL" displayName="Duits typen" description="Spelling, tekstvoorspelling en documenten doorzoeken voor Duits" />
+      <string language="pl-PL" displayName="Pisanie w języku niemieckim" description="Pisownia, podpowiadanie tekstu i przeszukiwanie dokumentów dla języka niemieckiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[German typing]לף" description="‏‏أبع[Spelling, text prediction, and document searching for German]לף" />
+      <string language="qps-ploc" displayName="[gVS4w][Ğėřmãή ţуρîлĝ !!!]" description="[U0Y2B][Śрёļļíňģ, ţē×τ ρŕэđїсŧïοπ, âŋđ đōçūмεήŧ ѕéªřснιñğ ƒõř Ğêŗмăñ !!! !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Digitação em alemão" description="Ortografia, previsão de texto e pesquisa de documento para alemão" />
+      <string language="pt-PT" displayName="Escrita em alemão" description="Ortografia, predição de texto e pesquisa de documentos para Alemão" />
+      <string language="ro-RO" displayName="Tastare pentru germană" description="Ortografie, predicție text și căutare în documente pentru germană" />
+      <string language="ru-RU" displayName="Ввод с клавиатуры для немецкого языка" description="Проверка орфографии, прогнозирование текста и поиск в документе для немецкого языка" />
+      <string language="sk-SK" displayName="Písanie – nemčina" description="Kontrola pravopisu, dokončovanie textu a vyhľadávanie v dokumentoch pre nemčinu" />
+      <string language="sl-SI" displayName="Tipkanje za nemščino" description="Črkovanje, predvidevanje besedila in iskanje po dokumentu za nemščino" />
+      <string language="sr-Latn-RS" displayName="Kucanje za nemački" description="Pravopis, predviđanje teksta i pretraživanje dokumenata za nemački" />
+      <string language="sv-SE" displayName="Skriva på tyska" description="Stavning, textförutsägelse och dokumentsökning för tyska" />
+      <string language="th-TH" displayName="ภาษาเยอรมันที่พิมพ์" description="การสะกด การคาดเดาข้อความ และการค้นหาเอกสารเยอรมัน" />
+      <string language="tr-TR" displayName="Almanca yazma" description="Almanca için yazım denetimi, metin tahmini ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту: німецька" description="Перевірка правопису, завбачливий ввід тексту та пошук у документі: німецька" />
+      <string language="zh-CN" displayName="德语键入" description="德语拼写、文本预测和文档搜索" />
+      <string language="zh-TW" displayName="德文輸入" description="適用於德文的拼字檢查、文字預測與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="de-de" />
+      </capability>
+    </declareCapability>
+    <update name="94061e86c47ca763f4ea53a13d494310">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-de-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="1568b2bcd392ba6b5dfaa5ac04daf9ce">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-de-legacy-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="5f1026e3c3c87ec4c2cb1be08f96ae08">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Hyphenation-Dictionaries-de-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="f559c08378964ef42fee99e67b2c1b86">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-de-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="462f3f3bf3f3bb71fd1abca2e966811a">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-TextPrediction-Dictionaries-de-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="677e945c33ccffb3640a89838016e658">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-de-de-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="46553728" />
+  </package>
+</assembly>

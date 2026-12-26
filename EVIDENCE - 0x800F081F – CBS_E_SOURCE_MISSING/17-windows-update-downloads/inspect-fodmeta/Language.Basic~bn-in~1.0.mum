@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling and document searching for Bangla (India)" displayName="Bangla (India) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-bn-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="41" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة بلغة البنغلا (الهند)" description="التدقيق الإملائي والبحث في المستند باللغة البنغالية (الهند)" />
+      <string language="bg-BG" displayName="Въвеждане на бангла (Индия)" description="Правописна проверка и търсене на документ за бангла (Индия)" />
+      <string language="cs-CZ" displayName="Psaní v bengálštině (Indie)" description="Kontrola pravopisu a hledání v dokumentech pro bengálštinu (Indie)" />
+      <string language="da-DK" displayName="Indtastning på bangla (Indien)" description="Stavekontrol og dokumentsøgning til bangla (Indien)" />
+      <string language="de-DE" displayName="Eingabe Bangla (Indien)" description="Rechtschreibprüfung und Dokumentsuche für Bangla (Indien)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Βεγγαλικά (Ινδίας)" description="Ορθογραφία και αναζήτηση εγγράφου για Βεγγαλικά (Ινδίας)" />
+      <string language="en-GB" displayName="Bangla (India) typing" description="Spelling and document searching for Bangla (India)" />
+      <string language="en-US" displayName="Bangla (India) typing" description="Spelling and document searching for Bangla (India)" />
+      <string language="es-ES" displayName="Escritura de bangla (India)" description="Ortografía y búsqueda de documentos en bangla (Bangladesh)" />
+      <string language="es-MX" displayName="Escritura en bangla (India)" description="Ortografía y búsqueda de documentos en bangla (Bangladesh)" />
+      <string language="et-EE" displayName="Tippimine bengali (India) keeles" description="Õigekirjakontroll ja dokumentidest otsimine bengali (India) keele jaoks" />
+      <string language="fi-FI" displayName="Banglan (Intia) kirjoittaminen" description="Banglan (Intia) oikeinkirjoitus ja asiakirjahaku" />
+      <string language="fr-CA" displayName="Écriture bengalie (Inde)" description="Orthographe et recherche de document en bengali (Inde)" />
+      <string language="fr-FR" displayName="Saisie en bangla (Inde)" description="Orthographe et recherche de document pour Bangla (Inde)" />
+      <string language="he-IL" displayName="הקלדה בבנגלית (הודו)" description="איות וחיפוש מסמכים לבנגלית (הודו)" />
+      <string language="hr-HR" displayName="Bengalski (Indija) - tipkanje" description="Provjera pravopisa i pretraživanje dokumenata za bengalski (Indija)" />
+      <string language="hu-HU" displayName="Bangla (indiai) gépelés" description="Helyesírás-ellenőrzés és keresés a dokumentumokban bangla (India) nyelven" />
+      <string language="it-IT" displayName="Digitazione bengalese (India)" description="Controllo ortografia e ricerca di documenti per bengalese (India)" />
+      <string language="ja-JP" displayName="バングラ語 (インド) 入力" description="バングラ語 (インド) のスペル チェックとドキュメント検索" />
+      <string language="ko-KR" displayName="벵골어(인도) 입력" description="벵골어(인도) 맞춤법 및 문서 검색" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra bengalų (Indija) kalba" description="Rašyba ir dokumento ieška bengalų (Indija) kalba" />
+      <string language="lv-LV" displayName="Bengāļu (Indija) valodas mašīnrakstīšana" description="Pareizrakstība un dokumentu meklēšana bengāļu valodai (Indija)" />
+      <string language="nb-NO" displayName="Bangla (India) inntasting" description="Stavekontroll og dokumentsøk for Bengali (India)" />
+      <string language="nl-NL" displayName="Bengalees (India) typen" description="Spelling en documenten doorzoeken voor Bengalees (India)" />
+      <string language="pl-PL" displayName="Pisanie w języku bengalskim (Indie)" description="Pisownia i przeszukiwanie dokumentów dla języka bengalskiego (Indie)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Bangla (India) typing]לף" description="‏‏أبع[Spelling and document searching for Bangla (India)]לף" />
+      <string language="qps-ploc" displayName="[0IaHd][Бåņģļà (Ìлđΐª) ťỳφіŉĝ !!! !]" description="[3smHP][Ŝφèℓŀїŉģ âиδ δőçũmęŉŧ şэдřςђĩйğ ƒόŗ ßάńġļα (Іπđїα) !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Digitação de bangla (Índia)" description="Ortografia e pesquisa em documento para bangla (Índia)" />
+      <string language="pt-PT" displayName="Escrita em bangla (Índia)" description="Ortografia e pesquisa de documentos para bangla (Índia)" />
+      <string language="ro-RO" displayName="Tastare pentru bangla (India)" description="Ortografie și căutare în documente pentru bangla (India)" />
+      <string language="ru-RU" displayName="Ввод на бенгальском языке (Индия)" description="Проверка орфографии и поиск в документе для бенгальского языка (Индия)" />
+      <string language="sk-SK" displayName="Písanie v bengálčine (India)" description="Kontrola pravopisu a vyhľadávanie v dokumentoch pre bengálčinu (India)" />
+      <string language="sl-SI" displayName="Vnašanje v bangladeščini (Indija)" description="Črkovanje in iskanje po dokumentu za bangladeščino (Indija)" />
+      <string language="sr-Latn-RS" displayName="Bangla (Indija): kucanje" description="Pravopis i pretraživanje dokumenata za jezik bangla (Indija)" />
+      <string language="sv-SE" displayName="Skriva på bangla (Indien)" description="Stavning och dokumentsökning för bangla (Indien)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาบังกลา (อินเดีย)" description="การสะกดและการค้นหาเอกสารภาษาบังคลา (อินเดีย)" />
+      <string language="tr-TR" displayName="Bangla (Hindistan) yazısı" description="Bangla (Hindistan) için yazım denetimi ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту мовою бангла (Індія)" description="Перевірка орфографії та пошук у документах: банґла (Індія)" />
+      <string language="zh-CN" displayName="孟加拉语(印度)输入法" description="孟加拉语(印度)拼写和文档搜索" />
+      <string language="zh-TW" displayName="孟加拉文 (印度) 輸入" description="適用於孟加拉文 (印度) 的拼字檢查與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="bn-in" />
+      </capability>
+    </declareCapability>
+    <update name="64e123df0e3e95d7ac265c38c05b02c6">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-TextInput-bn-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="6e1cfff218863cd3b7548ec4ca36ac57">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-bn-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="8346673d060c1c7f1b6e1fd730f1d69a">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-Common-bn-gu-kn-ml-etc-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="60a6508bcc8b74e135e8f2286173df20">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-bn-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="e7264eaf80fcc3478473ba6dfdd867f8">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-bn-in-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="17540157" />
+  </package>
+</assembly>

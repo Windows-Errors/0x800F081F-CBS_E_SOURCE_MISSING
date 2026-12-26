@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting [Beta] and pen for Luxembourgish" displayName="Luxembourgish handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-lb-lu-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="218" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة اللكسمبورجية" description="الكتابة باليد [بيتا] والقلم للغة اللكسمبورجية" />
+      <string language="bg-BG" displayName="Ръкописен текст на люксембургски" description="Ръкописен текст [бета-версия] и писалка за люксембургски" />
+      <string language="cs-CZ" displayName="Rukopis v lucemburštině" description="Funkce pro rukopis [Beta] a pero pro lucemburštinu" />
+      <string language="da-DK" displayName="Luxembourgsk håndskrift" description="Håndskrift [beta] og pen til luxembourgsk" />
+      <string language="de-DE" displayName="Handschrift Luxemburgisch" description="Handschrift [Beta] und Stift für Luxemburgisch" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Λουξεμβουργιανών" description="Χειρόγραφο κείμενο [Beta] και πένα για Λουξεμβουργιανά" />
+      <string language="en-GB" displayName="Luxembourgish handwriting" description="Handwriting [Beta] and pen for Luxembourgish" />
+      <string language="en-US" displayName="Luxembourgish handwriting" description="Handwriting [Beta] and pen for Luxembourgish" />
+      <string language="es-ES" displayName="Escritura a mano en luxemburgués" description="Escritura a mano [beta] y lápiz para luxemburgués" />
+      <string language="es-MX" displayName="Escritura manual en luxemburgués" description="Escritura manual [beta] y lápiz para luxemburgués" />
+      <string language="et-EE" displayName="Käsitsikiri letseburgi keeles" description="Käsitsikiri [beetaversioon] ja pliiats letseburgi keele jaoks" />
+      <string language="fi-FI" displayName="Luxemburgin käsinkirjoitus" description="Käsinkirjoitus [beetaversio] ja kynä luxemburgille" />
+      <string language="fr-CA" displayName="Écriture manuscrite en luxembourgeois" description="Écriture manuscrite [bêta] et stylet en luxembourgeois" />
+      <string language="fr-FR" displayName="Écriture manuscrite Luxembourgeois" description="Écriture manuscrite [Bêta] et stylet pour Luxembourgeois" />
+      <string language="he-IL" displayName="כתב יד עבור לוקסמבורגית" description="כתב יד [ביתא] ועט עבור לוקסמבורגית" />
+      <string language="hr-HR" displayName="Rukopis za luksemburški" description="Rukopis [beta-verzija] i olovka za luksemburški" />
+      <string language="hu-HU" displayName="Luxemburgi kézírás-felismerés" description="Kézírás-felismerés [bétaverzió] és tollkezelés luxemburgi nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale lussemburghese" description="Scrittura manuale [Beta] e penna per lussemburghese" />
+      <string language="ja-JP" displayName="ルクセンブルク語手書き入力" description="ルクセンブルク語の手書き入力 [ベータ版] とペン" />
+      <string language="ko-KR" displayName="룩셈부르크어 필기" description="룩셈부르크어 필기 [베타] 및 펜" />
+      <string language="lt-LT" displayName="Liuksemburgiečių rankraštis" description="Liuksemburgiečių rankraštis [beta versija] ir liestukas" />
+      <string language="lv-LV" displayName="Luksemburgiešu valodas rokraksts" description="Rokraksts [Beta] un pildspalva luksemburgiešu valodai" />
+      <string language="nb-NO" displayName="Luxemburgsk håndskrift" description="Håndskrift [Beta] og penn for luxemburgsk" />
+      <string language="nl-NL" displayName="Handgeschreven tekst in het Luxemburgs" description="Handgeschreven tekst [Bèta] en pen voor het Luxemburgs" />
+      <string language="pl-PL" displayName="Pismo ręczne dla języka luksemburskiego" description="Pismo ręczne [Beta] i pióro dla języka luksemburskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Luxembourgish handwriting]לף" description="‏‏أبع[Handwriting [Beta] and pen for Luxembourgish]לף" />
+      <string language="qps-ploc" displayName="[09l7B][Ŀû×ëмьôџгģїšн ħåηďшґíťΐńġ !!! !!!]" description="[u3o4c][Ĥàñďщґίŧìиĝ [Бетà] ăňδ φēή ƒθѓ Ĺυж℮мъöųѓġîšн !!! !!! !!! ]" />
+      <string language="pt-BR" displayName="Manuscrito em luxemburguês" description="Manuscrito [beta] e caneta para luxemburguês" />
+      <string language="pt-PT" displayName="Escrita manual em luxemburguês" description="Escrita manual [Beta] e com caneta para luxemburguês" />
+      <string language="ro-RO" displayName="Scriere de mână pentru luxemburgheză" description="Scriere de mână [Beta] și stilou pentru luxemburgheză" />
+      <string language="ru-RU" displayName="Рукописный ввод на люксембургском языке" description="Рукописный ввод (бета-версия) и ввод с помощью пера на люксембургском языке" />
+      <string language="sk-SK" displayName="Písanie rukou pre luxemburčinu" description="Písanie rukou [Beta] a perom pre luxemburčinu" />
+      <string language="sl-SI" displayName="Rokopis za luksemburščino" description="Rokopis [beta] in pero za luksemburščino" />
+      <string language="sr-Latn-RS" displayName="Rukopis za luksemburški" description="Rukopis [Beta] i olovka za luksemburški" />
+      <string language="sv-SE" displayName="Handskrift för luxemburgiska" description="Handskrift [Beta] och penna för luxemburgiska" />
+      <string language="th-TH" displayName="ลายมือลักเซมเบิร์ก" description="ลายมือ [เบต้า] และปากกาสำหรับลักเซมเบิร์ก" />
+      <string language="tr-TR" displayName="Lüksemburg dili el yazısı" description="Lüksemburg dili için el yazısı [Beta] ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: люксембурзька" description="Рукописний текст (бета-версія) і перо: люксембурзька" />
+      <string language="zh-CN" displayName="卢森堡语手写" description="卢森堡语的手写 [Beta] 和笔" />
+      <string language="zh-TW" displayName="盧森堡文手寫" description="適用於盧森堡文的手寫 [搶鮮版 (Beta)] 與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="lb-lu" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="lb-lu" />
+      </dependency>
+    </declareCapability>
+    <update name="c85f18ab70cf18b34a104272efa984dd">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-lb-lu-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="b0e8b5509201c7a3daecd33a436f49fc">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-lb-lu-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="7630381" />
+  </package>
+</assembly>

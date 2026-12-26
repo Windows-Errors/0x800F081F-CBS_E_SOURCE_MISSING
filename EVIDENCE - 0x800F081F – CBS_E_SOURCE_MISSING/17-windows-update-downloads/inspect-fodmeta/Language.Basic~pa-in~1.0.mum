@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling and document searching for Punjabi (India)" displayName="Punjabi (India) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-pa-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="113" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة بلغة البنجابي (الهندية)" description="التدقيق الإملائي والبحث في المستند باللغة البنجابية (الهند)" />
+      <string language="bg-BG" displayName="Въвеждане на пунджаби (Индия)" description="Правописна проверка и търсене на документ за пунджаби (Индия)" />
+      <string language="cs-CZ" displayName="Psaní v paňdžábštině (Indie)" description="Kontrola pravopisu a hledání v dokumentech pro paňdžábštinu (Indie)" />
+      <string language="da-DK" displayName="Indtastning på punjabi (Indien)" description="Stavekontrol og dokumentsøgning til punjabi (Indien)" />
+      <string language="de-DE" displayName="Eingabe Punjabi (Indien)" description="Rechtschreibprüfung und Dokumentsuche für Punjabi (Indien)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Παντζαπικά (Ινδίας)" description="Ορθογραφία και αναζήτηση εγγράφου για Παντζαπικά (Ινδίας)" />
+      <string language="en-GB" displayName="Punjabi (India) typing" description="Spelling and document searching for Punjabi (India)" />
+      <string language="en-US" displayName="Punjabi (India) typing" description="Spelling and document searching for Punjabi (India)" />
+      <string language="es-ES" displayName="Escritura de punyabí (India)" description="Ortografía y búsqueda de documentos en punyabí (India)" />
+      <string language="es-MX" displayName="Escritura en punyabí (India)" description="Ortografía y búsqueda de documentos en punyabí (India)" />
+      <string language="et-EE" displayName="Tippimine pandžabi (India) keeles" description="Õigekirjakontroll ja dokumentidest otsimine pandžabi (India) keele jaoks" />
+      <string language="fi-FI" displayName="Pandžabin (Intia) kirjoittaminen" description="Punjabin (Intia) oikeinkirjoitus ja asiakirjahaku" />
+      <string language="fr-CA" displayName="Écriture du pendjabi (Inde)" description="Orthographe et recherche de document en panjabi (Inde)" />
+      <string language="fr-FR" displayName="Saisie en pendjabi (Inde)" description="Orthographe et recherche de document pour Pendjabi (Inde)" />
+      <string language="he-IL" displayName="הקלדה בפונג'אבית (הודו)" description="איות וחיפוש מסמכים לפונג'אבית (הודו)" />
+      <string language="hr-HR" displayName="Pandžapski (Indija) - tipkanje" description="Provjera pravopisa i pretraživanje dokumenata za pandžapski (Indija)" />
+      <string language="hu-HU" displayName="Pandzsábi (indiai) gépelés" description="Helyesírás-ellenőrzés és keresés a dokumentumokban pandzsábi (India) nyelven" />
+      <string language="it-IT" displayName="Digitazione punjabi (India)" description="Controllo ortografia e ricerca di documenti per punjabi (India)" />
+      <string language="ja-JP" displayName="パンジャブ語 (インド) 入力" description="パンジャーブ語 (インド) のスペル チェックとドキュメント検索" />
+      <string language="ko-KR" displayName="펀잡어(인도) 입력" description="펀잡어(인도) 맞춤법 및 문서 검색" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra pendžabų (Indija) kalba" description="Rašyba ir dokumento ieška pendžabų (Indija) kalba" />
+      <string language="lv-LV" displayName="Pendžabu (Indija) valodas mašīnrakstīšana" description="Pareizrakstība un dokumentu meklēšana pandžabu valodai (Indija)" />
+      <string language="nb-NO" displayName="Punjabi (India) inntasting" description="Stavekontroll og dokumentsøk for Punjabi (India)" />
+      <string language="nl-NL" displayName="Punjabi (India) typen" description="Spelling en documenten doorzoeken voor Punjabi (India)" />
+      <string language="pl-PL" displayName="Pisanie w języku pendżabskim (Indie)" description="Pisownia i przeszukiwanie dokumentów dla języka pendżabskiego (Indie)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Punjabi (India) typing]לף" description="‏‏أبع[Spelling and document searching for Punjabi (India)]לף" />
+      <string language="qps-ploc" displayName="[h0hio][Рúňјăьι (Īŉďίà) тўφĭŉĝ !!! !!]" description="[0EEzB][Ѕрεℓłїņģ ǻņδ đθςµмęņτ ѕĕăŗĉћįņģ ƒóѓ Рϋŋĵáъί (Īŉðϊα) !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Digitação de punjabi (Índia)" description="Ortografia e pesquisa em documento para punjabi (Índia)" />
+      <string language="pt-PT" displayName="Escrita em punjabi (Índia)" description="Ortografia e pesquisa de documentos para punjabi (Índia)" />
+      <string language="ro-RO" displayName="Tastare pentru punjabă (India)" description="Ortografie și căutare în documente pentru punjabă (India)" />
+      <string language="ru-RU" displayName="Ввод на языке панджаби (Индия)" description="Проверка орфографии и поиск в документе для языка панджаби (Индия)" />
+      <string language="sk-SK" displayName="Písanie v pandžábčine (India)" description="Kontrola pravopisu a vyhľadávanie v dokumentoch pre pandžábčinu (India)" />
+      <string language="sl-SI" displayName="Vnašanje v pandžabščini (Indija)" description="Črkovanje in iskanje po dokumentu za pandžabščino (Indija)" />
+      <string language="sr-Latn-RS" displayName="Pendžapski (Indija): kucanje" description="Pravopis i pretraživanje dokumenata za pendžapski (Indija)" />
+      <string language="sv-SE" displayName="Skriva på punjabi (Indien)" description="Stavning och dokumentsökning för punjabi (Indien)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาปัญจาบ (อินเดีย) " description="การสะกดและการค้นหาเอกสารภาษาปัญจาบ (อินเดีย)" />
+      <string language="tr-TR" displayName="Pencap dili (Hindistan) yazısı" description="Pencap dili (Hindistan) için yazım denetimi ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту мовою панджабі (Індія)" description="Перевірка орфографії та пошук у документах: панджабі (Індія)" />
+      <string language="zh-CN" displayName="旁遮普语(印度)输入法" description="旁遮普语(印度)拼写和文档搜索" />
+      <string language="zh-TW" displayName="旁遮普文 (印度) 輸入" description="適用於旁遮普文 (印度) 的拼字檢查與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="pa-in" />
+      </capability>
+    </declareCapability>
+    <update name="b72030e335a292e015edd4d1f3d84fa8">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-TextInput-pa-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="8346673d060c1c7f1b6e1fd730f1d69a">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-Common-bn-gu-kn-ml-etc-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="6d5c017769a2ba52d92066e8bda13055">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-pa-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="efd76527ae52c2d827c63f4881f37d8e">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-pa-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="91db1bc263fe4b32fc79ce7ab3a568f7">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-pa-in-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="15308133" />
+  </package>
+</assembly>

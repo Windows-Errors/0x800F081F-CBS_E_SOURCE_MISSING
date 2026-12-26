@@ -1,0 +1,582 @@
+﻿
+
+AppDataRoaming                   : Win32_FolderRedirectionHealth
+Contacts                         : Win32_FolderRedirectionHealth
+Desktop                          : Win32_FolderRedirectionHealth
+Documents                        : Win32_FolderRedirectionHealth
+Downloads                        : Win32_FolderRedirectionHealth
+Favorites                        : Win32_FolderRedirectionHealth
+HealthStatus                     : 3
+LastAttemptedProfileDownloadTime : 
+LastAttemptedProfileUploadTime   : 
+LastBackgroundRegistryUploadTime : 
+LastDownloadTime                 : 
+LastUploadTime                   : 
+LastUseTime                      : 10/27/2026 12:28:01 AM
+Links                            : Win32_FolderRedirectionHealth
+Loaded                           : False
+LocalPath                        : C:\Users\.NET v2.0
+Music                            : Win32_FolderRedirectionHealth
+Pictures                         : Win32_FolderRedirectionHealth
+RefCount                         : 
+RoamingConfigured                : False
+RoamingPath                      : 
+RoamingPreference                : 
+SavedGames                       : Win32_FolderRedirectionHealth
+Searches                         : Win32_FolderRedirectionHealth
+SID                              : S-1-5-82-3682073875-1643277370-2842298652-3532359455-2406259117
+Special                          : False
+StartMenu                        : Win32_FolderRedirectionHealth
+Status                           : 0
+Videos                           : Win32_FolderRedirectionHealth
+PSComputerName                   : 
+CimClass                         : root/cimv2:Win32_UserProfile
+CimInstanceProperties            : {AppDataRoaming, Contacts, Desktop, Documents...}
+CimSystemProperties              : Microsoft.Management.Infrastructure.CimSystemProperties
+
+AppDataRoaming                   : Win32_FolderRedirectionHealth
+Contacts                         : Win32_FolderRedirectionHealth
+Desktop                          : Win32_FolderRedirectionHealth
+Documents                        : Win32_FolderRedirectionHealth
+Downloads                        : Win32_FolderRedirectionHealth
+Favorites                        : Win32_FolderRedirectionHealth
+HealthStatus                     : 3
+LastAttemptedProfileDownloadTime : 
+LastAttemptedProfileUploadTime   : 
+LastBackgroundRegistryUploadTime : 
+LastDownloadTime                 : 
+LastUploadTime                   : 
+LastUseTime                      : 10/27/2026 12:28:00 AM
+Links                            : Win32_FolderRedirectionHealth
+Loaded                           : False
+LocalPath                        : C:\Users\.NET v2.0 Classic
+Music                            : Win32_FolderRedirectionHealth
+Pictures                         : Win32_FolderRedirectionHealth
+RefCount                         : 
+RoamingConfigured                : False
+RoamingPath                      : 
+RoamingPreference                : 
+SavedGames                       : Win32_FolderRedirectionHealth
+Searches                         : Win32_FolderRedirectionHealth
+SID                              : S-1-5-82-4068219030-1673637257-3279585211-533386110-4122969689
+Special                          : False
+StartMenu                        : Win32_FolderRedirectionHealth
+Status                           : 0
+Videos                           : Win32_FolderRedirectionHealth
+PSComputerName                   : 
+CimClass                         : root/cimv2:Win32_UserProfile
+CimInstanceProperties            : {AppDataRoaming, Contacts, Desktop, Documents...}
+CimSystemProperties              : Microsoft.Management.Infrastructure.CimSystemProperties
+
+AppDataRoaming                   : Win32_FolderRedirectionHealth
+Contacts                         : Win32_FolderRedirectionHealth
+Desktop                          : Win32_FolderRedirectionHealth
+Documents                        : Win32_FolderRedirectionHealth
+Downloads                        : Win32_FolderRedirectionHealth
+Favorites                        : Win32_FolderRedirectionHealth
+HealthStatus                     : 3
+LastAttemptedProfileDownloadTime : 
+LastAttemptedProfileUploadTime   : 
+LastBackgroundRegistryUploadTime : 
+LastDownloadTime                 : 
+LastUploadTime                   : 
+LastUseTime                      : 10/7/2026 11:23:28 PM
+Links                            : Win32_FolderRedirectionHealth
+Loaded                           : False
+LocalPath                        : C:\Users\.NET v4.5
+Music                            : Win32_FolderRedirectionHealth
+Pictures                         : Win32_FolderRedirectionHealth
+RefCount                         : 
+RoamingConfigured                : False
+RoamingPath                      : 
+RoamingPreference                : 
+SavedGames                       : Win32_FolderRedirectionHealth
+Searches                         : Win32_FolderRedirectionHealth
+SID                              : S-1-5-82-271721585-897601226-2024613209-625570482-296978595
+Special                          : False
+StartMenu                        : Win32_FolderRedirectionHealth
+Status                           : 0
+Videos                           : Win32_FolderRedirectionHealth
+PSComputerName                   : 
+CimClass                         : root/cimv2:Win32_UserProfile
+CimInstanceProperties            : {AppDataRoaming, Contacts, Desktop, Documents...}
+CimSystemProperties              : Microsoft.Management.Infrastructure.CimSystemProperties
+
+AppDataRoaming                   : Win32_FolderRedirectionHealth
+Contacts                         : Win32_FolderRedirectionHealth
+Desktop                          : Win32_FolderRedirectionHealth
+Documents                        : Win32_FolderRedirectionHealth
+Downloads                        : Win32_FolderRedirectionHealth
+Favorites                        : Win32_FolderRedirectionHealth
+HealthStatus                     : 3
+LastAttemptedProfileDownloadTime : 
+LastAttemptedProfileUploadTime   : 
+LastBackgroundRegistryUploadTime : 
+LastDownloadTime                 : 
+LastUploadTime                   : 
+LastUseTime                      : 10/7/2026 11:23:28 PM
+Links                            : Win32_FolderRedirectionHealth
+Loaded                           : False
+LocalPath                        : C:\Users\.NET v4.5 Classic
+Music                            : Win32_FolderRedirectionHealth
+Pictures                         : Win32_FolderRedirectionHealth
+RefCount                         : 
+RoamingConfigured                : False
+RoamingPath                      : 
+RoamingPreference                : 
+SavedGames                       : Win32_FolderRedirectionHealth
+Searches                         : Win32_FolderRedirectionHealth
+SID                              : S-1-5-82-3876422241-1344743610-1729199087-774402673-2621913236
+Special                          : False
+StartMenu                        : Win32_FolderRedirectionHealth
+Status                           : 0
+Videos                           : Win32_FolderRedirectionHealth
+PSComputerName                   : 
+CimClass                         : root/cimv2:Win32_UserProfile
+CimInstanceProperties            : {AppDataRoaming, Contacts, Desktop, Documents...}
+CimSystemProperties              : Microsoft.Management.Infrastructure.CimSystemProperties
+
+AppDataRoaming                   : Win32_FolderRedirectionHealth
+Contacts                         : Win32_FolderRedirectionHealth
+Desktop                          : Win32_FolderRedirectionHealth
+Documents                        : Win32_FolderRedirectionHealth
+Downloads                        : Win32_FolderRedirectionHealth
+Favorites                        : Win32_FolderRedirectionHealth
+HealthStatus                     : 3
+LastAttemptedProfileDownloadTime : 
+LastAttemptedProfileUploadTime   : 
+LastBackgroundRegistryUploadTime : 
+LastDownloadTime                 : 
+LastUploadTime                   : 
+LastUseTime                      : 10/24/2026 12:03:00 PM
+Links                            : Win32_FolderRedirectionHealth
+Loaded                           : False
+LocalPath                        : C:\Users\Administrator
+Music                            : Win32_FolderRedirectionHealth
+Pictures                         : Win32_FolderRedirectionHealth
+RefCount                         : 
+RoamingConfigured                : False
+RoamingPath                      : 
+RoamingPreference                : 
+SavedGames                       : Win32_FolderRedirectionHealth
+Searches                         : Win32_FolderRedirectionHealth
+SID                              : S-1-5-21-136053933-1584102153-216078596-500
+Special                          : False
+StartMenu                        : Win32_FolderRedirectionHealth
+Status                           : 0
+Videos                           : Win32_FolderRedirectionHealth
+PSComputerName                   : 
+CimClass                         : root/cimv2:Win32_UserProfile
+CimInstanceProperties            : {AppDataRoaming, Contacts, Desktop, Documents...}
+CimSystemProperties              : Microsoft.Management.Infrastructure.CimSystemProperties
+
+AppDataRoaming                   : Win32_FolderRedirectionHealth
+Contacts                         : Win32_FolderRedirectionHealth
+Desktop                          : Win32_FolderRedirectionHealth
+Documents                        : Win32_FolderRedirectionHealth
+Downloads                        : Win32_FolderRedirectionHealth
+Favorites                        : Win32_FolderRedirectionHealth
+HealthStatus                     : 3
+LastAttemptedProfileDownloadTime : 
+LastAttemptedProfileUploadTime   : 
+LastBackgroundRegistryUploadTime : 
+LastDownloadTime                 : 
+LastUploadTime                   : 
+LastUseTime                      : 10/27/2026 12:28:00 AM
+Links                            : Win32_FolderRedirectionHealth
+Loaded                           : False
+LocalPath                        : C:\Users\Classic .NET AppPool
+Music                            : Win32_FolderRedirectionHealth
+Pictures                         : Win32_FolderRedirectionHealth
+RefCount                         : 
+RoamingConfigured                : False
+RoamingPath                      : 
+RoamingPreference                : 
+SavedGames                       : Win32_FolderRedirectionHealth
+Searches                         : Win32_FolderRedirectionHealth
+SID                              : S-1-5-82-1036420768-1044797643-1061213386-2937092688-4282445334
+Special                          : False
+StartMenu                        : Win32_FolderRedirectionHealth
+Status                           : 0
+Videos                           : Win32_FolderRedirectionHealth
+PSComputerName                   : 
+CimClass                         : root/cimv2:Win32_UserProfile
+CimInstanceProperties            : {AppDataRoaming, Contacts, Desktop, Documents...}
+CimSystemProperties              : Microsoft.Management.Infrastructure.CimSystemProperties
+
+AppDataRoaming                   : Win32_FolderRedirectionHealth
+Contacts                         : Win32_FolderRedirectionHealth
+Desktop                          : Win32_FolderRedirectionHealth
+Documents                        : Win32_FolderRedirectionHealth
+Downloads                        : Win32_FolderRedirectionHealth
+Favorites                        : Win32_FolderRedirectionHealth
+HealthStatus                     : 3
+LastAttemptedProfileDownloadTime : 
+LastAttemptedProfileUploadTime   : 
+LastBackgroundRegistryUploadTime : 
+LastDownloadTime                 : 
+LastUploadTime                   : 
+LastUseTime                      : 10/24/2026 12:03:00 PM
+Links                            : Win32_FolderRedirectionHealth
+Loaded                           : False
+LocalPath                        : C:\Users\CodexSandboxOffline
+Music                            : Win32_FolderRedirectionHealth
+Pictures                         : Win32_FolderRedirectionHealth
+RefCount                         : 
+RoamingConfigured                : False
+RoamingPath                      : 
+RoamingPreference                : 
+SavedGames                       : Win32_FolderRedirectionHealth
+Searches                         : Win32_FolderRedirectionHealth
+SID                              : S-1-5-21-136053933-1584102153-216078596-1007
+Special                          : False
+StartMenu                        : Win32_FolderRedirectionHealth
+Status                           : 0
+Videos                           : Win32_FolderRedirectionHealth
+PSComputerName                   : 
+CimClass                         : root/cimv2:Win32_UserProfile
+CimInstanceProperties            : {AppDataRoaming, Contacts, Desktop, Documents...}
+CimSystemProperties              : Microsoft.Management.Infrastructure.CimSystemProperties
+
+AppDataRoaming                   : Win32_FolderRedirectionHealth
+Contacts                         : Win32_FolderRedirectionHealth
+Desktop                          : Win32_FolderRedirectionHealth
+Documents                        : Win32_FolderRedirectionHealth
+Downloads                        : Win32_FolderRedirectionHealth
+Favorites                        : Win32_FolderRedirectionHealth
+HealthStatus                     : 3
+LastAttemptedProfileDownloadTime : 
+LastAttemptedProfileUploadTime   : 
+LastBackgroundRegistryUploadTime : 
+LastDownloadTime                 : 
+LastUploadTime                   : 
+LastUseTime                      : 10/27/2026 8:13:06 AM
+Links                            : Win32_FolderRedirectionHealth
+Loaded                           : False
+LocalPath                        : C:\Users\DavidAdmin
+Music                            : Win32_FolderRedirectionHealth
+Pictures                         : Win32_FolderRedirectionHealth
+RefCount                         : 
+RoamingConfigured                : False
+RoamingPath                      : 
+RoamingPreference                : 
+SavedGames                       : Win32_FolderRedirectionHealth
+Searches                         : Win32_FolderRedirectionHealth
+SID                              : S-1-5-21-136053933-1584102153-216078596-1005
+Special                          : False
+StartMenu                        : Win32_FolderRedirectionHealth
+Status                           : 0
+Videos                           : Win32_FolderRedirectionHealth
+PSComputerName                   : 
+CimClass                         : root/cimv2:Win32_UserProfile
+CimInstanceProperties            : {AppDataRoaming, Contacts, Desktop, Documents...}
+CimSystemProperties              : Microsoft.Management.Infrastructure.CimSystemProperties
+
+AppDataRoaming                   : Win32_FolderRedirectionHealth
+Contacts                         : Win32_FolderRedirectionHealth
+Desktop                          : Win32_FolderRedirectionHealth
+Documents                        : Win32_FolderRedirectionHealth
+Downloads                        : Win32_FolderRedirectionHealth
+Favorites                        : Win32_FolderRedirectionHealth
+HealthStatus                     : 3
+LastAttemptedProfileDownloadTime : 
+LastAttemptedProfileUploadTime   : 
+LastBackgroundRegistryUploadTime : 
+LastDownloadTime                 : 
+LastUploadTime                   : 
+LastUseTime                      : 11/18/2026 12:32:57 PM
+Links                            : Win32_FolderRedirectionHealth
+Loaded                           : False
+LocalPath                        : C:\Users\DefaultAppPool
+Music                            : Win32_FolderRedirectionHealth
+Pictures                         : Win32_FolderRedirectionHealth
+RefCount                         : 
+RoamingConfigured                : False
+RoamingPath                      : 
+RoamingPreference                : 
+SavedGames                       : Win32_FolderRedirectionHealth
+Searches                         : Win32_FolderRedirectionHealth
+SID                              : S-1-5-82-3006700770-424185619-1745488364-794895919-4004696415
+Special                          : False
+StartMenu                        : Win32_FolderRedirectionHealth
+Status                           : 0
+Videos                           : Win32_FolderRedirectionHealth
+PSComputerName                   : 
+CimClass                         : root/cimv2:Win32_UserProfile
+CimInstanceProperties            : {AppDataRoaming, Contacts, Desktop, Documents...}
+CimSystemProperties              : Microsoft.Management.Infrastructure.CimSystemProperties
+
+AppDataRoaming                   : Win32_FolderRedirectionHealth
+Contacts                         : Win32_FolderRedirectionHealth
+Desktop                          : Win32_FolderRedirectionHealth
+Documents                        : Win32_FolderRedirectionHealth
+Downloads                        : Win32_FolderRedirectionHealth
+Favorites                        : Win32_FolderRedirectionHealth
+HealthStatus                     : 3
+LastAttemptedProfileDownloadTime : 
+LastAttemptedProfileUploadTime   : 
+LastBackgroundRegistryUploadTime : 
+LastDownloadTime                 : 
+LastUploadTime                   : 
+LastUseTime                      : 10/24/2026 12:03:00 PM
+Links                            : Win32_FolderRedirectionHealth
+Loaded                           : False
+LocalPath                        : C:\Users\DevToolsUser
+Music                            : Win32_FolderRedirectionHealth
+Pictures                         : Win32_FolderRedirectionHealth
+RefCount                         : 
+RoamingConfigured                : False
+RoamingPath                      : 
+RoamingPreference                : 
+SavedGames                       : Win32_FolderRedirectionHealth
+Searches                         : Win32_FolderRedirectionHealth
+SID                              : S-1-5-21-136053933-1584102153-216078596-1003
+Special                          : False
+StartMenu                        : Win32_FolderRedirectionHealth
+Status                           : 0
+Videos                           : Win32_FolderRedirectionHealth
+PSComputerName                   : 
+CimClass                         : root/cimv2:Win32_UserProfile
+CimInstanceProperties            : {AppDataRoaming, Contacts, Desktop, Documents...}
+CimSystemProperties              : Microsoft.Management.Infrastructure.CimSystemProperties
+
+AppDataRoaming                   : Win32_FolderRedirectionHealth
+Contacts                         : Win32_FolderRedirectionHealth
+Desktop                          : Win32_FolderRedirectionHealth
+Documents                        : Win32_FolderRedirectionHealth
+Downloads                        : Win32_FolderRedirectionHealth
+Favorites                        : Win32_FolderRedirectionHealth
+HealthStatus                     : 3
+LastAttemptedProfileDownloadTime : 
+LastAttemptedProfileUploadTime   : 
+LastBackgroundRegistryUploadTime : 
+LastDownloadTime                 : 
+LastUploadTime                   : 
+LastUseTime                      : 11/19/2026 6:17:32 AM
+Links                            : Win32_FolderRedirectionHealth
+Loaded                           : True
+LocalPath                        : C:\Users\Owner
+Music                            : Win32_FolderRedirectionHealth
+Pictures                         : Win32_FolderRedirectionHealth
+RefCount                         : 
+RoamingConfigured                : False
+RoamingPath                      : 
+RoamingPreference                : 
+SavedGames                       : Win32_FolderRedirectionHealth
+Searches                         : Win32_FolderRedirectionHealth
+SID                              : S-1-5-21-136053933-1584102153-216078596-1001
+Special                          : False
+StartMenu                        : Win32_FolderRedirectionHealth
+Status                           : 0
+Videos                           : Win32_FolderRedirectionHealth
+PSComputerName                   : 
+CimClass                         : root/cimv2:Win32_UserProfile
+CimInstanceProperties            : {AppDataRoaming, Contacts, Desktop, Documents...}
+CimSystemProperties              : Microsoft.Management.Infrastructure.CimSystemProperties
+
+AppDataRoaming                   : Win32_FolderRedirectionHealth
+Contacts                         : Win32_FolderRedirectionHealth
+Desktop                          : Win32_FolderRedirectionHealth
+Documents                        : Win32_FolderRedirectionHealth
+Downloads                        : Win32_FolderRedirectionHealth
+Favorites                        : Win32_FolderRedirectionHealth
+HealthStatus                     : 3
+LastAttemptedProfileDownloadTime : 
+LastAttemptedProfileUploadTime   : 
+LastBackgroundRegistryUploadTime : 
+LastDownloadTime                 : 
+LastUploadTime                   : 
+LastUseTime                      : 10/24/2026 9:59:24 PM
+Links                            : Win32_FolderRedirectionHealth
+Loaded                           : False
+LocalPath                        : C:\Users\X6-K6
+Music                            : Win32_FolderRedirectionHealth
+Pictures                         : Win32_FolderRedirectionHealth
+RefCount                         : 
+RoamingConfigured                : False
+RoamingPath                      : 
+RoamingPreference                : 
+SavedGames                       : Win32_FolderRedirectionHealth
+Searches                         : Win32_FolderRedirectionHealth
+SID                              : S-1-5-21-136053933-1584102153-216078596-1013
+Special                          : False
+StartMenu                        : Win32_FolderRedirectionHealth
+Status                           : 16
+Videos                           : Win32_FolderRedirectionHealth
+PSComputerName                   : 
+CimClass                         : root/cimv2:Win32_UserProfile
+CimInstanceProperties            : {AppDataRoaming, Contacts, Desktop, Documents...}
+CimSystemProperties              : Microsoft.Management.Infrastructure.CimSystemProperties
+
+AppDataRoaming                   : Win32_FolderRedirectionHealth
+Contacts                         : Win32_FolderRedirectionHealth
+Desktop                          : Win32_FolderRedirectionHealth
+Documents                        : Win32_FolderRedirectionHealth
+Downloads                        : Win32_FolderRedirectionHealth
+Favorites                        : Win32_FolderRedirectionHealth
+HealthStatus                     : 3
+LastAttemptedProfileDownloadTime : 
+LastAttemptedProfileUploadTime   : 
+LastBackgroundRegistryUploadTime : 
+LastDownloadTime                 : 
+LastUploadTime                   : 
+LastUseTime                      : 11/19/2026 6:17:32 AM
+Links                            : Win32_FolderRedirectionHealth
+Loaded                           : True
+LocalPath                        : C:\WINDOWS\ServiceProfiles\IntelTelemetryAgent
+Music                            : Win32_FolderRedirectionHealth
+Pictures                         : Win32_FolderRedirectionHealth
+RefCount                         : 
+RoamingConfigured                : False
+RoamingPath                      : 
+RoamingPreference                : 
+SavedGames                       : Win32_FolderRedirectionHealth
+Searches                         : Win32_FolderRedirectionHealth
+SID                              : S-1-5-80-863171341-2975503981-1811344707-3769924460-3995132968
+Special                          : False
+StartMenu                        : Win32_FolderRedirectionHealth
+Status                           : 0
+Videos                           : Win32_FolderRedirectionHealth
+PSComputerName                   : 
+CimClass                         : root/cimv2:Win32_UserProfile
+CimInstanceProperties            : {AppDataRoaming, Contacts, Desktop, Documents...}
+CimSystemProperties              : Microsoft.Management.Infrastructure.CimSystemProperties
+
+AppDataRoaming                   : Win32_FolderRedirectionHealth
+Contacts                         : Win32_FolderRedirectionHealth
+Desktop                          : Win32_FolderRedirectionHealth
+Documents                        : Win32_FolderRedirectionHealth
+Downloads                        : Win32_FolderRedirectionHealth
+Favorites                        : Win32_FolderRedirectionHealth
+HealthStatus                     : 3
+LastAttemptedProfileDownloadTime : 
+LastAttemptedProfileUploadTime   : 
+LastBackgroundRegistryUploadTime : 
+LastDownloadTime                 : 
+LastUploadTime                   : 
+LastUseTime                      : 11/19/2026 6:17:32 AM
+Links                            : Win32_FolderRedirectionHealth
+Loaded                           : True
+LocalPath                        : C:\WINDOWS\ServiceProfiles\LocalService
+Music                            : Win32_FolderRedirectionHealth
+Pictures                         : Win32_FolderRedirectionHealth
+RefCount                         : 
+RoamingConfigured                : False
+RoamingPath                      : 
+RoamingPreference                : 
+SavedGames                       : Win32_FolderRedirectionHealth
+Searches                         : Win32_FolderRedirectionHealth
+SID                              : S-1-5-19
+Special                          : True
+StartMenu                        : Win32_FolderRedirectionHealth
+Status                           : 0
+Videos                           : Win32_FolderRedirectionHealth
+PSComputerName                   : 
+CimClass                         : root/cimv2:Win32_UserProfile
+CimInstanceProperties            : {AppDataRoaming, Contacts, Desktop, Documents...}
+CimSystemProperties              : Microsoft.Management.Infrastructure.CimSystemProperties
+
+AppDataRoaming                   : Win32_FolderRedirectionHealth
+Contacts                         : Win32_FolderRedirectionHealth
+Desktop                          : Win32_FolderRedirectionHealth
+Documents                        : Win32_FolderRedirectionHealth
+Downloads                        : Win32_FolderRedirectionHealth
+Favorites                        : Win32_FolderRedirectionHealth
+HealthStatus                     : 3
+LastAttemptedProfileDownloadTime : 
+LastAttemptedProfileUploadTime   : 
+LastBackgroundRegistryUploadTime : 
+LastDownloadTime                 : 
+LastUploadTime                   : 
+LastUseTime                      : 10/7/2026 11:23:28 PM
+Links                            : Win32_FolderRedirectionHealth
+Loaded                           : False
+LocalPath                        : C:\WINDOWS\ServiceProfiles\McmSvc
+Music                            : Win32_FolderRedirectionHealth
+Pictures                         : Win32_FolderRedirectionHealth
+RefCount                         : 
+RoamingConfigured                : False
+RoamingPath                      : 
+RoamingPreference                : 
+SavedGames                       : Win32_FolderRedirectionHealth
+Searches                         : Win32_FolderRedirectionHealth
+SID                              : S-1-5-80-1050781787-7300309-4211703609-49369207-2006124406
+Special                          : False
+StartMenu                        : Win32_FolderRedirectionHealth
+Status                           : 0
+Videos                           : Win32_FolderRedirectionHealth
+PSComputerName                   : 
+CimClass                         : root/cimv2:Win32_UserProfile
+CimInstanceProperties            : {AppDataRoaming, Contacts, Desktop, Documents...}
+CimSystemProperties              : Microsoft.Management.Infrastructure.CimSystemProperties
+
+AppDataRoaming                   : Win32_FolderRedirectionHealth
+Contacts                         : Win32_FolderRedirectionHealth
+Desktop                          : Win32_FolderRedirectionHealth
+Documents                        : Win32_FolderRedirectionHealth
+Downloads                        : Win32_FolderRedirectionHealth
+Favorites                        : Win32_FolderRedirectionHealth
+HealthStatus                     : 3
+LastAttemptedProfileDownloadTime : 
+LastAttemptedProfileUploadTime   : 
+LastBackgroundRegistryUploadTime : 
+LastDownloadTime                 : 
+LastUploadTime                   : 
+LastUseTime                      : 11/19/2026 6:17:32 AM
+Links                            : Win32_FolderRedirectionHealth
+Loaded                           : True
+LocalPath                        : C:\WINDOWS\ServiceProfiles\NetworkService
+Music                            : Win32_FolderRedirectionHealth
+Pictures                         : Win32_FolderRedirectionHealth
+RefCount                         : 
+RoamingConfigured                : False
+RoamingPath                      : 
+RoamingPreference                : 
+SavedGames                       : Win32_FolderRedirectionHealth
+Searches                         : Win32_FolderRedirectionHealth
+SID                              : S-1-5-20
+Special                          : True
+StartMenu                        : Win32_FolderRedirectionHealth
+Status                           : 0
+Videos                           : Win32_FolderRedirectionHealth
+PSComputerName                   : 
+CimClass                         : root/cimv2:Win32_UserProfile
+CimInstanceProperties            : {AppDataRoaming, Contacts, Desktop, Documents...}
+CimSystemProperties              : Microsoft.Management.Infrastructure.CimSystemProperties
+
+AppDataRoaming                   : Win32_FolderRedirectionHealth
+Contacts                         : Win32_FolderRedirectionHealth
+Desktop                          : Win32_FolderRedirectionHealth
+Documents                        : Win32_FolderRedirectionHealth
+Downloads                        : Win32_FolderRedirectionHealth
+Favorites                        : Win32_FolderRedirectionHealth
+HealthStatus                     : 3
+LastAttemptedProfileDownloadTime : 
+LastAttemptedProfileUploadTime   : 
+LastBackgroundRegistryUploadTime : 
+LastDownloadTime                 : 
+LastUploadTime                   : 
+LastUseTime                      : 11/19/2026 6:17:32 AM
+Links                            : Win32_FolderRedirectionHealth
+Loaded                           : True
+LocalPath                        : C:\WINDOWS\system32\config\systemprofile
+Music                            : Win32_FolderRedirectionHealth
+Pictures                         : Win32_FolderRedirectionHealth
+RefCount                         : 1
+RoamingConfigured                : False
+RoamingPath                      : 
+RoamingPreference                : 
+SavedGames                       : Win32_FolderRedirectionHealth
+Searches                         : Win32_FolderRedirectionHealth
+SID                              : S-1-5-18
+Special                          : True
+StartMenu                        : Win32_FolderRedirectionHealth
+Status                           : 0
+Videos                           : Win32_FolderRedirectionHealth
+PSComputerName                   : 
+CimClass                         : root/cimv2:Win32_UserProfile
+CimInstanceProperties            : {AppDataRoaming, Contacts, Desktop, Documents...}
+CimSystemProperties              : Microsoft.Management.Infrastructure.CimSystemProperties
+
+
+

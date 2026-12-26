@@ -1,0 +1,19 @@
+﻿
+Name                 FullName                      CreationTime           LastWriteTime         
+----                 --------                      ------------           -------------         
+.NET v2.0            C:\Users\.NET v2.0            10/27/2026 12:28:00 AM 10/27/2026 12:28:00 AM
+.NET v2.0 Classic    C:\Users\.NET v2.0 Classic    10/27/2026 12:28:00 AM 10/27/2026 12:28:00 AM
+.NET v4.5            C:\Users\.NET v4.5            9/1/2026 8:26:14 AM    9/21/2026 10:35:19 PM 
+.NET v4.5 Classic    C:\Users\.NET v4.5 Classic    9/1/2026 8:26:13 AM    9/21/2026 10:35:20 PM 
+Administrator        C:\Users\Administrator        9/1/2026 8:26:14 AM    10/21/2026 12:42:07 AM
+Classic .NET AppPool C:\Users\Classic .NET AppPool 10/27/2026 12:27:59 AM 10/27/2026 12:28:00 AM
+CodexSandboxOffline  C:\Users\CodexSandboxOffline  9/1/2026 8:26:14 AM    10/21/2026 12:42:07 AM
+DavidAdmin           C:\Users\DavidAdmin           10/27/2026 5:57:06 AM  10/27/2026 6:02:44 AM 
+DefaultAppPool       C:\Users\DefaultAppPool       9/1/2026 8:26:14 AM    9/21/2026 10:35:19 PM 
+DevToolsUser         C:\Users\DevToolsUser         9/1/2026 8:26:13 AM    10/21/2026 12:42:07 AM
+jmchen               C:\Users\jmchen               10/21/2026 1:06:37 PM  10/21/2026 1:06:37 PM 
+Owner                C:\Users\Owner                9/1/2026 8:26:13 AM    11/18/2026 4:00:51 PM 
+Public               C:\Users\Public               7/17/2026 5:16:22 AM   11/6/2026 4:09:15 AM  
+X6-K6                C:\Users\X6-K6                10/22/2026 11:44:06 PM 10/22/2026 11:44:06 PM
+
+

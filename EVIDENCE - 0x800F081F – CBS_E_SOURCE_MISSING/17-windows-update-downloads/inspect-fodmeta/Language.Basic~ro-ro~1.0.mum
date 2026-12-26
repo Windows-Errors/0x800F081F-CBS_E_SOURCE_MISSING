@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling and document searching for Romanian" displayName="Romanian typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-ro-ro-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="121" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الرومانية" description="التدقيق الإملائي والبحث في المستند للرومانية" />
+      <string language="bg-BG" displayName="Въвеждане на румънски" description="Правописна проверка и търсене в документи за румънски език" />
+      <string language="cs-CZ" displayName="Psaní v rumunštině" description="Kontrola pravopisu a hledání v dokumentech pro rumunštinu" />
+      <string language="da-DK" displayName="Indtastning på rumænsk" description="Stavekontrol og dokumentsøgning til rumænsk" />
+      <string language="de-DE" displayName="Eingabe Rumänisch" description="Rechtschreibprüfung und Dokumentsuche für Rumänisch" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Ρουμανικά" description="Ορθογραφία και αναζήτηση εγγράφων για Ρουμανικά" />
+      <string language="en-GB" displayName="Romanian typing" description="Spelling and document searching for Romanian" />
+      <string language="en-US" displayName="Romanian typing" description="Spelling and document searching for Romanian" />
+      <string language="es-ES" displayName="Escritura de rumano" description="Ortografía y búsqueda de documentos para rumano" />
+      <string language="es-MX" displayName="Escritura en rumano" description="Ortografía y búsqueda de documentos para rumano" />
+      <string language="et-EE" displayName="Tippimine rumeenia keeles" description="Õigekirjakontroll ja dokumentidest otsimine rumeenia keele jaoks" />
+      <string language="fi-FI" displayName="Romanian kirjoittaminen" description="Oikeinkirjoitus ja asiakirjahaku romanialle" />
+      <string language="fr-CA" displayName="Écriture roumaine" description="Orthographe et recherche de document pour le roumain" />
+      <string language="fr-FR" displayName="Saisie en roumain" description="Vérification d'orthographe et recherche de documents en roumain" />
+      <string language="he-IL" displayName="הקלדה ברומנית" description="איות וחיפוש מסמכים לרומנית" />
+      <string language="hr-HR" displayName="Rumunjski - tipkanje" description="Provjera pravopisa i pretraživanje dokumenata za rumunjski" />
+      <string language="hu-HU" displayName="Román gépelés" description="Helyesírás-ellenőrzés és keresés a dokumentumokban román nyelven" />
+      <string language="it-IT" displayName="Digitazione romeno" description="Controllo ortografia e ricerca di documenti per rumeno" />
+      <string language="ja-JP" displayName="ルーマニア語入力" description="ルーマニア語のスペル チェックとドキュメント検索" />
+      <string language="ko-KR" displayName="루마니아어 입력" description="루마니아어 맞춤법 및 문서 검색" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra rumunų kalba" description="Rašyba ir dokumento ieška rumunų kalba" />
+      <string language="lv-LV" displayName="Rumāņu valodas mašīnrakstīšana" description="Pareizrakstība un dokumentu meklēšana rumāņu valodai" />
+      <string language="nb-NO" displayName="Rumensk inntasting" description="Stavekontroll og dokumentsøk for rumensk" />
+      <string language="nl-NL" displayName="Roemeens typen" description="Spelling en documenten doorzoeken voor Roemeens" />
+      <string language="pl-PL" displayName="Pisanie w języku rumuńskim" description="Pisownia i przeszukiwanie dokumentów dla języka rumuńskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Romanian typing]לף" description="‏‏أبع[Spelling and document searching for Romanian]לף" />
+      <string language="qps-ploc" displayName="[swAys][Γόмäñĭāņ τýрίņĝ !!!]" description="[EKhbT][Śрęŀℓïήĝ áпď đбćùmêⁿť şëäґςћíⁿĝ ƒθг Ŕоmдиĭаŋ !!! !!! !!! ]" />
+      <string language="pt-BR" displayName="Digitação de romeno" description="Ortografia e pesquisa de documento para romeno" />
+      <string language="pt-PT" displayName="Escrita em romeno" description="Ortografia e pesquisa de documentos para Romeno" />
+      <string language="ro-RO" displayName="Tastare pentru română" description="Ortografie și căutare în documente pentru română" />
+      <string language="ru-RU" displayName="Ввод на румынском языке" description="Проверка орфографии и поиск в документе для румынского языка" />
+      <string language="sk-SK" displayName="Písanie v rumunčine" description="Kontrola pravopisu a vyhľadávanie v dokumentoch pre rumunčinu" />
+      <string language="sl-SI" displayName="Vnašanje v romunščini" description="Črkovanje in iskanje po dokumentu za romunščino" />
+      <string language="sr-Latn-RS" displayName="Rumunski: kucanje" description="Pravopis i pretraživanje dokumenata za rumunski" />
+      <string language="sv-SE" displayName="Skriva på rumänska" description="Stavning och dokumentsökning för rumänska" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาโรมาเนีย" description="การสะกดและการค้นหาเอกสารโรมาเนีย" />
+      <string language="tr-TR" displayName="Rumence yazı" description="Rumence için yazım denetimi ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту румунською мовою" description="Перевірка правопису та пошук у документі: румунська" />
+      <string language="zh-CN" displayName="罗马尼亚语输入法" description="罗马尼亚语拼写和文档搜索" />
+      <string language="zh-TW" displayName="羅馬尼亞文輸入" description="適用於羅馬尼亞文的拼字檢查與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="ro-ro" />
+      </capability>
+    </declareCapability>
+    <update name="c0c10a1eb9dc9a59e77ccd675e6ff1b0">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-Common-bg-ca-hr-is-etc-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="966f8425bde028d52cabf6e1b86d9789">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-ro-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="fb94bb9a944c6ccbe7b3436aae5b4937">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-ro-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="d6a8b46ecfb737325a653f5ce5296bee">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-ro-ro-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="17692749" />
+  </package>
+</assembly>

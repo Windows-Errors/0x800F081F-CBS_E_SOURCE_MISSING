@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Additional fonts: Kartika, Kartika Bold" displayName="Malayalam Supplemental Fonts" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Mlym-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="171" />
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="خطوط ‏‏Malayalam الإضافية" description="‏‏الخطوط الإضافية: Kartika, Kartika Bold" />
+      <string language="bg-BG" displayName="Допълнителни шрифтове за малаялам" description="Допълнителни шрифтове: Kartika, Kartika Bold" />
+      <string language="cs-CZ" displayName="Malajalámština – dodatečná písma" description="Další písma: Kartika, Kartika Bold" />
+      <string language="da-DK" displayName="Supplerende skrifttyper til malayalam" description="Ekstra skrifttyper: Kartika, Kartika Bold" />
+      <string language="de-DE" displayName="Zusätzliche Schriftarten für Malayalam" description="Zusätzliche Schriftarten: Kartika, Kartika Bold" />
+      <string language="el-GR" displayName="Συμπληρωματικές γραμματοσειρές για Μαλαγιαλαμικά" description="Πρόσθετες γραμματοσειρές: Kartika, Kartika Bold" />
+      <string language="en-GB" displayName="Malayalam Supplemental Fonts" description="Additional fonts: Kartika, Kartika Bold" />
+      <string language="en-US" displayName="Malayalam Supplemental Fonts" description="Additional fonts: Kartika, Kartika Bold" />
+      <string language="es-ES" displayName="Fuentes complementarias de malayalam" description="Fuentes adicionales: Kartika, Kartika Bold" />
+      <string language="es-MX" displayName="Fuentes complementarias de malayalam" description="Fuentes adicionales: Kartika, Kartika Bold" />
+      <string language="et-EE" displayName="Lisafondid malajalami keele jaoks" description="Lisafondid: Kartika, Kartika Bold" />
+      <string language="fi-FI" displayName="Malajalamin lisäfontit" description="Lisäfontit: Kartika, Kartika Bold" />
+      <string language="fr-CA" displayName="Polices supplémentaires du malayalam" description="Polices supplémentaires : Kartika, Kartika Bold" />
+      <string language="fr-FR" displayName="Polices supplémentaires Malayalam" description="Polices supplémentaires : Kartika, Kartika Bold" />
+      <string language="he-IL" displayName="גופנים נוספים במליאלאם" description="גופנים נוספים: Kartika, Kartika Bold" />
+      <string language="hr-HR" displayName="Dodatni fontovi za malajalamski" description="Dodatni fontovi: Kartika, Kartika Bold" />
+      <string language="hu-HU" displayName="Malajálam kiegészítő betűtípusok" description="További betűtípusok: Kartika, Kartika Bold" />
+      <string language="it-IT" displayName="Tipi di carattere supplementari malayalam" description="Tipi di carattere aggiuntivi: Kartika, Kartika Bold" />
+      <string language="ja-JP" displayName="マラヤーラム語追加フォント" description="追加フォント: Kartika, Kartika Bold" />
+      <string language="ko-KR" displayName="말라얄람어 추가 글꼴" description="추가 글꼴: Kartika, Kartika Bold" />
+      <string language="lt-LT" displayName="Malajalių papildomi šriftai" description="Papildomi šriftai: Kartika, Kartika Bold" />
+      <string language="lv-LV" displayName="Malajalu valodas papildinošie fonti" description="Papildu fonti: Kartika, Kartika Bold" />
+      <string language="nb-NO" displayName="Malayalam tilleggsskrifter" description="Tilleggsskrifter: Kartika, Kartika Bold" />
+      <string language="nl-NL" displayName="Aanvullende lettertypen voor Malayalam" description="Aanvullende lettertypen: Kartika, Kartika Bold" />
+      <string language="pl-PL" displayName="Malajalam — czcionki dodatkowe" description="Dodatkowe czcionki: Kartika, Kartika Bold" />
+      <string language="qps-plocm" displayName="‏‏أبع[Malayalam Supplemental Fonts]לף" description="‏‏أبع[Additional fonts: Kartika, Kartika Bold]לף" />
+      <string language="qps-ploc" displayName="[0mB7o][Μªłǻуãļāм Ŝùφрľěмėπţåĺ ₣ôňτŝ !!! !!!]" description="[uix6v][Λðđïţîöňăĺ ƒσлťѕ: Κāŗтîĸą, Κаřţιĸā Вθℓð !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Fontes Complementares de Malaiala" description="Fontes adicionais: Kartika, Kartika Bold" />
+      <string language="pt-PT" displayName="Tipos de Letra Suplementares para Malaiala" description="Tipos de letra adicionais: Kartika, Kartika Bold" />
+      <string language="ro-RO" displayName="Fonturi suplimentare pentru malayalam" description="Fonturi suplimentare: Kartika, Kartika Bold" />
+      <string language="ru-RU" displayName="Дополнительные шрифты для языка малаялам" description="Дополнительные шрифты: Kartika, Kartika Bold" />
+      <string language="sk-SK" displayName="Doplnkové malajálamske písma" description="Ďalšie písma: Kartika, Kartika Bold" />
+      <string language="sl-SI" displayName="Dodatne pisave za malajščino" description="Dodatni pisavi: Kartika, Kartika Bold" />
+      <string language="sr-Latn-RS" displayName="Dodatni fontovi za malajalam" description="Dodatni fontovi: Kartika, Kartika Bold" />
+      <string language="sv-SE" displayName="Tilläggsteckensnitt för malayalam" description="Ytterligare teckensnitt: Kartika, Kartika Bold" />
+      <string language="th-TH" displayName="แบบอักษรเสริมมะละยาลัม" description="แบบอักษรเพิ่มเติม: Kartika, Kartika Bold" />
+      <string language="tr-TR" displayName="Malayalam Dili Tamamlayıcı Yazı Tipleri" description="Ek yazı tipleri: Kartika, Kartika Bold" />
+      <string language="uk-UA" displayName="Додаткові шрифти для мови малаялам" description="Додаткові шрифти: Kartika, Kartika Bold" />
+      <string language="zh-CN" displayName="马拉雅拉姆语补充字体" description="附加字体: Kartika, Kartika Bold" />
+      <string language="zh-TW" displayName="馬來亞拉姆文增補字型" description="其他字型: Kartika, Kartika Bold" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Fonts.Mlym" version="1.0" language="und-Mlym" />
+      </capability>
+    </declareCapability>
+    <update name="c523e7ad3403994785be34a81f3a6d31">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Mlym-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="270149" />
+  </package>
+</assembly>

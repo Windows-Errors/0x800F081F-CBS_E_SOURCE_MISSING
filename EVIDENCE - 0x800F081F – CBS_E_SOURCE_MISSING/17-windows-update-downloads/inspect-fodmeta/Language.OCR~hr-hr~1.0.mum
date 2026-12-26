@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Optical character recognition for Croatian" displayName="Croatian optical character recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-hr-hr-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="277" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تعرّف بصري على الحروف الكرواتية" description="تعرّف بصري على الحروف الكرواتية" />
+      <string language="bg-BG" displayName="Оптично разпознаване на знаци за хърватски" description="Оптично разпознаване на знаци за хърватски" />
+      <string language="cs-CZ" displayName="Chorvatština optické rozpoznávání znaků" description="Optické rozpoznávání znaků pro chorvatštinu" />
+      <string language="da-DK" displayName="Kroatisk optisk tegngenkendelse" description="Optisk tegngenkendelse for kroatisk" />
+      <string language="de-DE" displayName="Optische Zeichenerkennung für Kroatisch" description="Optische Zeichenerkennung für Kroatisch" />
+      <string language="el-GR" displayName="Οπτική αναγνώριση χαρακτήρων Κροατικών" description="Οπτική αναγνώριση χαρακτήρων για Κροατικά" />
+      <string language="en-GB" displayName="Croatian optical character recognition" description="Optical character recognition for Croatian" />
+      <string language="en-US" displayName="Croatian optical character recognition" description="Optical character recognition for Croatian" />
+      <string language="es-ES" displayName="Reconocimiento óptico de caracteres del croata" description="Reconocimiento óptico de caracteres para croata" />
+      <string language="es-MX" displayName="Reconocimiento óptico de caracteres en croata" description="Reconocimiento óptico de caracteres para croata" />
+      <string language="et-EE" displayName="Horvaadi keele optiline märgituvastus" description="Optiline märgituvastus horvaadi keele jaoks" />
+      <string language="fi-FI" displayName="Kroatian optinen merkkien tunnistus" description="Kroatian optinen merkkien tunnistus" />
+      <string language="fr-CA" displayName="Reconnaissance optique des caractères croates" description="Reconnaissance optique de caractères pour le croate" />
+      <string language="fr-FR" displayName="Reconnaissance optique des caractères croates" description="Reconnaissance optique de caractères pour le croate" />
+      <string language="he-IL" displayName="זיהוי אופטי של תווים קרואטיים" description="זיהוי תווים אופטי בקרואטית" />
+      <string language="hr-HR" displayName="Optičko prepoznavanje znakova na hrvatskom" description="Optičko prepoznavanje znakova za hrvatski" />
+      <string language="hu-HU" displayName="Horvát optikai karakterfelismerés" description="Optikai karakterfelismerés horvát nyelven" />
+      <string language="it-IT" displayName="Croato, riconoscimento ottico dei caratteri" description="Riconoscimento ottico dei caratteri per croato" />
+      <string language="ja-JP" displayName="クロアチア語の光学式文字認識" description="クロアチア語の光学式文字認識" />
+      <string language="ko-KR" displayName="크로아티아어 광학 인식" description="크로아티아어 광학 인식" />
+      <string language="lt-LT" displayName="Kroatų kalbos optinis ženklų atpažinimas" description="Kroatų kalbos optinis ženklų atpažinimas" />
+      <string language="lv-LV" displayName="Horvātu valodas optiskā rakstzīmju pazīšana" description="Optiskā rakstzīmju pazīšana horvātu valodai" />
+      <string language="nb-NO" displayName="Kroatisk – optisk tegngjenkjenning" description="Optisk tegngjenkjenning for kroatisk" />
+      <string language="nl-NL" displayName="Kroatisch, optische tekenherkenning" description="Optische tekenherkenning voor Kroatisch" />
+      <string language="pl-PL" displayName="Optyczne rozpoznawanie znaków w języku chorwackim" description="Optyczne rozpoznawanie znaków dla języka chorwackiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Croatian optical character recognition]לף" description="‏‏أبع[Optical character recognition for Croatian]לף" />
+      <string language="qps-ploc" displayName="[tAD6d][Çřόāţîάπ ŏφţïċдļ çђаяāćŧеř ґēсøģиîţίôņ !!! !!! !!]" description="[eR48C][Òρтϊĉǻļ ¢ħаŕáсŧεг ґëčоġņĭтϊøπ ƒōŕ €ґŏãťϊдл !!! !!! !!! ]" />
+      <string language="pt-BR" displayName="Reconhecimento óptico de caracteres em croata" description="Reconhecimento óptico de caracteres para croata" />
+      <string language="pt-PT" displayName="Reconhecimento ótico de carateres para croata" description="Reconhecimento ótico de carateres para croata" />
+      <string language="ro-RO" displayName="Recunoașterea optică a caracterelor pentru croată" description="Recunoașterea optică a caracterelor pentru croată" />
+      <string language="ru-RU" displayName="Распознавание текста для хорватского языка" description="Распознавание текста для хорватского языка" />
+      <string language="sk-SK" displayName="Optické rozpoznávanie znakov OCR pre chorvátčinu" description="Optické rozpoznávanie znakov OCR pre chorvátčinu" />
+      <string language="sl-SI" displayName="Optično prepoznavanje znakov za hrvaščino" description="Optično prepoznavanje znakov za hrvaščino" />
+      <string language="sr-Latn-RS" displayName="hrvatski – optičko prepoznavanje znakova" description="Optičko prepoznavanje znakova za hrvatski" />
+      <string language="sv-SE" displayName="Optisk teckenläsning för kroatiska" description="Optisk teckenläsning för kroatiska" />
+      <string language="th-TH" displayName="การรู้จำอักขระด้วยแสงสำหรับภาษาโครเอเชีย" description="การรู้จำอักขระด้วยแสงสำหรับภาษาโครเอเชีย" />
+      <string language="tr-TR" displayName="Hırvatça optik karakter tanıma" description="Hırvatça için optik karakter tanıma" />
+      <string language="uk-UA" displayName="Оптичне розпізнавання символів: хорватська мова" description="Оптичне розпізнавання символів для хорватської мови" />
+      <string language="zh-CN" displayName="克罗地亚语光学字符识别" description="克罗地亚语光学字符识别" />
+      <string language="zh-TW" displayName="克羅埃西亞文光學字元辨識" description="適用於克羅埃西亞文的光學字元辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.OCR" version="1.0" language="hr-hr" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="hr-hr" />
+      </dependency>
+    </declareCapability>
+    <update name="20f83d774e99c38c16080eae689fa9eb">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-hr-hr-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="250866" />
+  </package>
+</assembly>

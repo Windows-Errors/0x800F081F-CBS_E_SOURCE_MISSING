@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Telugu" displayName="Telugu handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-te-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="249" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة التيلوجو" description="الكتابة باليد والقلم للغة التيلوجو" />
+      <string language="bg-BG" displayName="Ръкописен текст на телугу" description="Ръкописен текст и перо за телугу" />
+      <string language="cs-CZ" displayName="Telugský rukopis" description="Rukopis a pero pro telugština" />
+      <string language="da-DK" displayName="Telugu håndskrift" description="Håndskrift og pen til telugu" />
+      <string language="de-DE" displayName="Telugu-Handschrift" description="Handschrift und Stift für Telugu" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Τελουγκουικών" description="Χειρόγραφο κείμενο και πένα για Τελουγκουικά" />
+      <string language="en-GB" displayName="Telugu handwriting" description="Handwriting and pen for Telugu" />
+      <string language="en-US" displayName="Telugu handwriting" description="Handwriting and pen for Telugu" />
+      <string language="es-ES" displayName="Escritura a mano en telugu" description="Escritura a mano y a lápiz en telugu" />
+      <string language="es-MX" displayName="Escritura a mano en Telugu" description="Escritura a mano y a lápiz en Telugu" />
+      <string language="et-EE" displayName="Käsitsikiri telugu keeles" description="Käsitsikiri ja pliiats telugu keele jaoks" />
+      <string language="fi-FI" displayName="Telugun käsinkirjoitus" description="Käsinkirjoitus ja kynä telugulle" />
+      <string language="fr-CA" displayName="Écriture manuscrite en télougou" description="Écriture manuscrite et stylet pour le télougou" />
+      <string language="fr-FR" displayName="Écriture manuscrite en télougou" description="Écriture manuscrite et stylet pour le télougou" />
+      <string language="he-IL" displayName="כתב יד בטלוגו" description="כתב יד ועט עבור טלוגו" />
+      <string language="hr-HR" displayName="Teluški rukopis" description="Rukopis i olovka za teluški" />
+      <string language="hu-HU" displayName="Telugu kézírás-felismerés" description="Kézírás-felismerés és tollkezelés telugu nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale telugu" description="Scrittura manuale e penna per lingua telugu" />
+      <string language="ja-JP" displayName="テルグ語の手書き" description="テルグ語の手書きとペン" />
+      <string language="ko-KR" displayName="텔루구어 필기" description="텔루구어 필기 및 펜" />
+      <string language="lt-LT" displayName="Rankraštis telugų kalba" description="Rankraštis ir liestukas telugų kalba" />
+      <string language="lv-LV" displayName="Rokraksts telugu valodā" description="Rokraksts un pildspalva telugu valodā" />
+      <string language="nb-NO" displayName="Telugu-håndskrift" description="Håndskrift og penn for telugu" />
+      <string language="nl-NL" displayName="Telugu handschrift" description="Handschrift en pen voor Telugu" />
+      <string language="pl-PL" displayName="Pismo ręczne w języku Telugu" description="Pismo ręczne i pióro dla języka Telugu" />
+      <string language="qps-plocm" displayName="‏‏أبع[Telugu handwriting]לף" description="‏‏أبع[Handwriting and pen for Telugu]לף" />
+      <string language="qps-ploc" displayName="[geMQ3][Ţεļųĝŭ нåиđẅŕïтіŉğ !!! ]" description="[va9Vh][Ĥâⁿðωřīţіňġ дŉð рēń ƒŏŗ Ŧëℓџğϋ !!! !!! ]" />
+      <string language="pt-BR" displayName="Manuscrito Télugo" description="Manuscrito e caneta para Télugo" />
+      <string language="pt-PT" displayName="Escrita manual para télego" description="Escrita manual e caneta para télego" />
+      <string language="ro-RO" displayName="Scris de mână în telugu" description="Scris de mână și stilou pentru telugu" />
+      <string language="ru-RU" displayName="Рукописный ввод для языка телугу" description="Рукописный ввод и перо для языка телугу" />
+      <string language="sk-SK" displayName="Písanie rukou – telugčina" description="Písanie rukou a perom pre telugčinu" />
+      <string language="sl-SI" displayName="Rokopis za teluščino" description="Rokopis in pero za teluščino" />
+      <string language="sr-Latn-RS" displayName="Telugu rukopis" description="Rukopis i olovka za telugu jezik" />
+      <string language="sv-SE" displayName="Handskrift för telugu" description="Handskrift och penna för telugu" />
+      <string language="th-TH" displayName="ลายมือภาษาเตลูกู" description="ลายมือและปากกาสําหรับภาษาเตลูกู" />
+      <string language="tr-TR" displayName="Telugu dili el yazısı" description="Telugu dili için el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: телугу" description="Рукописний текст і перо: телугу" />
+      <string language="zh-CN" displayName="泰卢固语手写" description="泰卢固语手写和触笔" />
+      <string language="zh-TW" displayName="泰盧固文手寫" description="適用於泰盧固文的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="te-in" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="te-in" />
+      </dependency>
+    </declareCapability>
+    <update name="a9607b9f47e6431e3345c4f529ebc03c">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-te-in-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="91c26b1c8a7a27ecd9dc2773f6dd1a11">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-te-in-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="5794264" />
+  </package>
+</assembly>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling for Kazakh (Kazakhstan)" displayName="Kazakh (Kazakhstan) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-kk-kz-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="86" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة بالكازاخية (كازاخستان) " description="التدقيق الإملائي للكازاخية (كازاخستان)" />
+      <string language="bg-BG" displayName="Въвеждане на казахски (Казахстан)" description="Правопис за казахски (Казахстан)" />
+      <string language="cs-CZ" displayName="Psaní v kazaštině (Kazachstán)" description="Kontrola pravopisu pro kazaštinu (Kazachstán)" />
+      <string language="da-DK" displayName="Indtastning på kasakhisk (Kazakhstan)" description="Stavekontrol til kasakhisk (Kazakhstan)" />
+      <string language="de-DE" displayName="Eingabe Kasachisch (Kasachstan)" description="Rechtschreibprüfung für Kasachisch (Kasachstan)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση για Καζαχστανικά (Καζαχστάν)" description="Ορθογραφικός έλεγχος για Καζαχστανικά (Καζαχστάν)" />
+      <string language="en-GB" displayName="Kazakh (Kazakhstan) typing" description="Spelling for Kazakh (Kazakhstan)" />
+      <string language="en-US" displayName="Kazakh (Kazakhstan) typing" description="Spelling for Kazakh (Kazakhstan)" />
+      <string language="es-ES" displayName="Escritura kazaja (Kazajistán)" description="Ortografía del kazajo (Kazajistán)" />
+      <string language="es-MX" displayName="Escritura para kazajo (Kazajistán)" description="Ortografía para kazajo (Kazajistán)" />
+      <string language="et-EE" displayName="Tippimine kasahhi keeles (Kasahstan)" description="Õigekirjakontroll kasahhi keele jaoks (Kasahstan)" />
+      <string language="fi-FI" displayName="Kazakin (Kazakstan) kirjoittaminen" description="Kazakin (Kazakstan) oikeinkirjoitus" />
+      <string language="fr-CA" displayName="Dactylographie du kazakh (Kazakhstan) " description="Orthographe du kazakh (Kazakhstan)" />
+      <string language="fr-FR" displayName="Frappe en kazakh (Kazakhstan)" description="Vérification d'orthographe en kazakh (Kazakhstan)" />
+      <string language="he-IL" displayName="הקלדת קזחית (קזחסטן)" description="איות לקזחית (קזחסטן)" />
+      <string language="hr-HR" displayName="Unos teksta na kazaškom (Kazahstan)" description="Provjera pravopisa za kazaški (Kazahstan)" />
+      <string language="hu-HU" displayName="Kazah (Kazahsztán) gépelés" description="Helyesírás-ellenőrzés (kazahsztáni) kazah nyelven" />
+      <string language="it-IT" displayName="Digitazione kazaco (Kazakistan)" description="Controllo ortografia per kazaco (Kazakistan)" />
+      <string language="ja-JP" displayName="カザフ語 (カザフスタン) 入力" description="カザフ語 (カザフスタン) のスペル チェック" />
+      <string language="ko-KR" displayName="카자흐어(카자흐스탄) 입력" description="카자흐어(카자흐스탄) 맞춤법" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra kazachų (Kazachstanas) kalba" description="Rašyba kazachų (Kazachstanas) kalba" />
+      <string language="lv-LV" displayName="Kazahu (Kazahstāna) valodas mašīnrakstīšana" description="Kazahu (Kazahstāna) valodas pareizrakstība" />
+      <string language="nb-NO" displayName="Kasakhisk (Kasakhstan) inntasting" description="Stavekontroll for kasakhisk (Kasakhstan)" />
+      <string language="nl-NL" displayName="Kazachstaans (Kazachstan) typen" description="Spelling voor Kazachstaans (Kazachstan)" />
+      <string language="pl-PL" displayName="Pisanie w języku kazachskim (Kazachstan)" description="Pisownia dla języka kazachskiego (Kazachstan)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Kazakh (Kazakhstan) typing]לף" description="‏‏أبع[Spelling for Kazakh (Kazakhstan)]לף" />
+      <string language="qps-ploc" displayName="[lvE72][Ќàźåĸĥ (Ќаżāкĥśťąπ) ŧÿφїņĝ !!! !!!]" description="[9KreC][Ŝρęℓℓĩηĝ ƒόŗ Ķäżǻќћ (Κªžäĸħşťąň) !!! !!! !]" />
+      <string language="pt-BR" displayName="Digitação em cazaque (Cazaquistão)" description="Ortografia para cazaque (Cazaquistão)" />
+      <string language="pt-PT" displayName="Escrita para cazaquistanês (Cazaquistão)" description="Ortografia para cazaquistanês (Cazaquistão)" />
+      <string language="ro-RO" displayName="Tastare pentru kazahă (Kazahstan)" description="Ortografie pentru kazahă (Kazahstan)" />
+      <string language="ru-RU" displayName="Ввод текста на казахском (Казахстан)" description="Проверка орфографии для казахского (Казахстан)" />
+      <string language="sk-SK" displayName="Písanie – kazaština (Kazachstan)" description="Kontrola pravopisu pre kazaštinu (Kazachstan)" />
+      <string language="sl-SI" displayName="Vnašanje v kazaščini (Kazahstan)" description="Črkovanje za kazaščino (Kazahstan)" />
+      <string language="sr-Latn-RS" displayName="Kucanje za kazaški (Kazahstan)" description="Pravopis za kazaški (Kazahstan)" />
+      <string language="sv-SE" displayName="Skriva på kazakiska (Kazakstan)" description="Stavning för kazakiska (Kazakstan)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาคาซัคสถาน (คาซัคสถาน)" description="การสะกดสำหรับภาษาคาซัคสถาน (คาซัคสถาน)" />
+      <string language="tr-TR" displayName="Kazakça (Kazakistan) yazı" description="Kazakça (Kazakistan) yazım denetimi" />
+      <string language="uk-UA" displayName="Введення тексту казахською (Казахстан)" description="Перевірка орфографії для казахської (Казахстан)" />
+      <string language="zh-CN" displayName="哈萨克语(哈萨克斯坦)输入法" description="哈萨克语(哈萨克斯坦)拼写" />
+      <string language="zh-TW" displayName="哈薩克文 (哈薩克) 輸入" description="適用於哈薩克文 (哈薩克) 的拼字檢查" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="kk-kz" />
+      </capability>
+    </declareCapability>
+    <update name="cde8cf0beae3465c77e630dd03da36d6">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-kk-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="7523917" />
+  </package>
+</assembly>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Optical character recognition for Spanish (Mexico)" displayName="Spanish (Mexico) optical character recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-es-mx-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="273" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تعرّف بصري على الحروف الأسبانية (المكسيك)" description="تعرّف بصري على الحروف الأسبانية (المكسيك)" />
+      <string language="bg-BG" displayName="Оптично разпознаване на знаци за испански (Мексико)" description="Оптично разпознаване на знаци за испански (Мексико)" />
+      <string language="cs-CZ" displayName="Technologie OCR pro španělštinu (Mexiko)" description="Optické rozpoznávání znaků pro španělštinu (Mexiko)" />
+      <string language="da-DK" displayName="Spansk (Mexico) optisk tegngenkendelse" description="Optisk tegngenkendelse for spansk (Mexico)" />
+      <string language="de-DE" displayName="Spanisch (Mexiko) optische Zeichenerkennung" description="Optische Zeichenerkennung für Spanisch (Mexiko)" />
+      <string language="el-GR" displayName="Οπτική αναγνώριση χαρακτήρων Ισπανικών (Μεξικού)" description="Οπτική αναγνώριση χαρακτήρων για Ισπανικά (Μεξικού)" />
+      <string language="en-GB" displayName="Spanish (Mexico) optical character recognition" description="Optical character recognition for Spanish (Mexico)" />
+      <string language="en-US" displayName="Spanish (Mexico) optical character recognition" description="Optical character recognition for Spanish (Mexico)" />
+      <string language="es-ES" displayName="Reconocimiento óptico de caracteres del español (México)" description="Reconocimiento óptico de caracteres para español (México)" />
+      <string language="es-MX" displayName="Reconocimiento óptico de caracteres en Español (México)" description="Reconocimiento óptico de caracteres para español (México)" />
+      <string language="et-EE" displayName="Hispaania keele (Mehhiko) optiline märgituvastus" description="Optiline märgituvastus hispaania keele jaoks (Mehhiko)" />
+      <string language="fi-FI" displayName="Espanjan (Meksiko) optinen merkkien tunnistus" description="Espanjan (Meksiko) optinen merkkien tunnistus" />
+      <string language="fr-CA" displayName="Reconnaissance optique des caractères espagnols (Mexique)" description="Reconnaissance optique de caractères pour l'espagnol (Mexique)" />
+      <string language="fr-FR" displayName="Reconnaissance optique des caractères espagnols (Mexique)" description="Reconnaissance optique de caractères pour l’espagnol (Mexique)" />
+      <string language="he-IL" displayName="זיהוי אופטי של תווים ספרדיים (מקסיקו)" description="זיהוי תווים אופטי בספרדית (מקסיקו)" />
+      <string language="hr-HR" displayName="Optičko prepoznavanje znakova na španjolskom (Meksiko)" description="Optičko prepoznavanje znakova za španjolski (Meksiko)" />
+      <string language="hu-HU" displayName="Spanyol (Mexikó) optikai karakterfelismerés" description="Optikai karakterfelismerés (mexikói) spanyol nyelven" />
+      <string language="it-IT" displayName="Spagnolo (Messico), riconoscimento ottico dei caratteri" description="Riconoscimento ottico dei caratteri per spagnolo (Messico)" />
+      <string language="ja-JP" displayName="スペイン語 (メキシコ) の光学式文字認識" description="スペイン語 (メキシコ) の光学式文字認識" />
+      <string language="ko-KR" displayName="스페인어(멕시코) 광학 인식" description="스페인어(멕시코) 광학 인식" />
+      <string language="lt-LT" displayName="Ispanų (Meksika) kalbos optinis ženklų atpažinimas" description="Ispanų (Meksika) kalbos optinis ženklų atpažinimas" />
+      <string language="lv-LV" displayName="Spāņu (Meksika) valodas optiskā rakstzīmju pazīšana" description="Optiskā rakstzīmju pazīšana spāņu (Meksika) valodai" />
+      <string language="nb-NO" displayName="Spansk (Mexico), optisk tegngjenkjenning" description="Optisk tegngjenkjenning for spansk (Mexico)" />
+      <string language="nl-NL" displayName="Spaans (Mexico), optische tekenherkenning" description="Optische tekenherkenning voor Spaans (Mexico)" />
+      <string language="pl-PL" displayName="Optyczne rozpoznawanie znaków w języku hiszpańskim (Meksyk)" description="Optyczne rozpoznawanie znaków dla języka hiszpańskiego (Meksyk)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Spanish (Mexico) optical character recognition]לף" description="‏‏أبع[Optical character recognition for Spanish (Mexico)]לף" />
+      <string language="qps-ploc" displayName="[017pf][Šφãńĭšħ (Мє×įςő) θφţīċªļ ĉћâřâçτĕŗ řĕčōĝйϊţіσл !!! !!! !!! !]" description="[8nYMs][Орŧįĉаĺ ćħåřǻčτéř ŕэćöĝŋĩŧїǿη ƒǿŗ Śραŋĭѕĥ (М℮хíĉб) !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Reconhecimento óptico de caracteres em espanhol (México)" description="Reconhecimento óptico de caracteres para espanhol (México)" />
+      <string language="pt-PT" displayName="Reconhecimento ótico de carateres para espanhol (México)" description="Reconhecimento ótico de carateres para espanhol (México)" />
+      <string language="ro-RO" displayName="Recunoașterea optică a caracterelor pentru spaniolă (Mexic)" description="Recunoașterea optică a caracterelor pentru spaniolă (Mexic)" />
+      <string language="ru-RU" displayName="Распознавание текста для испанского языка (Мексика)" description="Распознавание текста для испанского языка (Мексика)" />
+      <string language="sk-SK" displayName="Optické rozpoznávanie znakov OCR pre španielčinu (Mexiko)" description="Optické rozpoznávanie znakov OCR pre španielčinu (Mexiko)" />
+      <string language="sl-SI" displayName="Optično prepoznavanje znakov za španščino (Mehika)" description="Optično prepoznavanje znakov za španščino (Mehika)" />
+      <string language="sr-Latn-RS" displayName="španski (Meksiko) – optičko prepoznavanje znakova" description="Optičko prepoznavanje znakova za španski (Meksiko)" />
+      <string language="sv-SE" displayName="Optisk teckenläsning för spanska (Mexiko)" description="Optisk teckenläsning för spanska (Mexiko)" />
+      <string language="th-TH" displayName="การรู้จำอักขระด้วยแสงสำหรับภาษาสเปน (เม็กซิโก)" description="การรู้จำอักขระด้วยแสงสำหรับภาษาสเปน (เม็กซิโก)" />
+      <string language="tr-TR" displayName="İspanyolca (Meksika) optik karakter tanıma" description="İspanyolca (Meksika) için optik karakter tanıma" />
+      <string language="uk-UA" displayName="Оптичне розпізнавання символів: іспанська мова (Мексика)" description="Оптичне розпізнавання символів для іспанської мови (Мексика)" />
+      <string language="zh-CN" displayName="西班牙语(墨西哥)光学字符识别" description="西班牙语(墨西哥)光学字符识别" />
+      <string language="zh-TW" displayName="西班牙文 (墨西哥) 光學字元辨識" description="適用於西班牙文 (墨西哥) 的光學字元辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.OCR" version="1.0" language="es-mx" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="es-mx" />
+      </dependency>
+    </declareCapability>
+    <update name="4979f914d9b0ffd898bc1b0dc974ad6d">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-es-mx-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="242718" />
+  </package>
+</assembly>

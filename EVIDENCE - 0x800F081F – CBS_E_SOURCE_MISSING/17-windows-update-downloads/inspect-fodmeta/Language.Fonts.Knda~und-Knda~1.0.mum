@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Additional fonts: Tunga, Tunga Bold" displayName="Kannada Supplemental Fonts" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Knda-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="168" />
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="خطوط ‏‏لغة كانادا التكميلية" description="‏‏خطوط إضافية: Tunga, Tunga Bold" />
+      <string language="bg-BG" displayName="Допълнителни шрифтове за каннада" description="Допълнителни шрифтове: Tunga, Tunga Bold" />
+      <string language="cs-CZ" displayName="Kannadština – dodatečná písma" description="Další písma: Tunga, Tunga Bold" />
+      <string language="da-DK" displayName="Supplerende skrifttyper til kannada" description="Ekstra skrifttyper: Tunga, Tunga Bold" />
+      <string language="de-DE" displayName="Zusätzliche Schriftarten für Kannada" description="Zusätzliche Schriftarten: Tunga, Tunga Bold" />
+      <string language="el-GR" displayName="Συμπληρωματικές γραμματοσειρές για Κανάντα" description="Πρόσθετες γραμματοσειρές: Tunga, Tunga Bold" />
+      <string language="en-GB" displayName="Kannada Supplemental Fonts" description="Additional fonts: Tunga, Tunga Bold" />
+      <string language="en-US" displayName="Kannada Supplemental Fonts" description="Additional fonts: Tunga, Tunga Bold" />
+      <string language="es-ES" displayName="Fuentes complementarias de kannada" description="Fuente adicional: Tunga, Tunga Bold" />
+      <string language="es-MX" displayName="Fuentes complementarias de kannada" description="Fuentes adicionales: Tunga, Tunga Bold" />
+      <string language="et-EE" displayName="Lisafondid kannada keele jaoks" description="Lisafondid: Tunga, Tunga Bold" />
+      <string language="fi-FI" displayName="Kannadan lisäfontit" description="Lisäfontit: Tunga, Tunga Bold" />
+      <string language="fr-CA" displayName="Polices supplémentaires du kannada" description="Polices supplémentaires : Tunga, Tunga Bold" />
+      <string language="fr-FR" displayName="Polices supplémentaires Kannada" description="Polices supplémentaires : Tunga, Tunga Bold" />
+      <string language="he-IL" displayName="גופנים נוספים בקנאדה" description="גופנים נוספים: Tunga, Tunga Bold" />
+      <string language="hr-HR" displayName="Dodatni font za karnatčki" description="Dodatni font: Tunga, Tunga Bold" />
+      <string language="hu-HU" displayName="Kannada kiegészítő betűtípusok" description="További betűtípusok: Tunga, Tunga Bold" />
+      <string language="it-IT" displayName="Tipi di carattere supplementari kannada" description="Tipi di carattere aggiuntivi: Tunga, Tunga Bold" />
+      <string language="ja-JP" displayName="カンナダ語追加フォント" description="追加フォント: Tunga, Tunga Bold" />
+      <string language="ko-KR" displayName="칸나다어 추가 글꼴" description="추가 글꼴: Tunga, Tunga Bold" />
+      <string language="lt-LT" displayName="Kanadų papildomi šriftai" description="Papildomi šriftai: Tunga, Tunga Bold" />
+      <string language="lv-LV" displayName="Kannaru valodas papildinošie fonti" description="Papildu fonti: Tunga, Tunga Bold" />
+      <string language="nb-NO" displayName="Kannada tilleggsskrifter" description="Tilleggsskrifter: Tunga, Tunga Bold" />
+      <string language="nl-NL" displayName="Aanvullende lettertypen voor Kannada" description="Aanvullende lettertypen: Tunga, Tunga Bold" />
+      <string language="pl-PL" displayName="Kannada — czcionki dodatkowe" description="Dodatkowe czcionki: Tunga, Tunga Bold" />
+      <string language="qps-plocm" displayName="‏‏أبع[Kannada Supplemental Fonts]לף" description="‏‏أبع[Additional fonts: Tunga, Tunga Bold]לף" />
+      <string language="qps-ploc" displayName="[nSIju][Κаņŉâďá Ŝυρрľĕmэпţаļ ₣ôηţš !!! !!!]" description="[BNPuC][Дďðιтīόņáĺ ƒóņťŝ: Ťűⁿğά, Ŧūŋġд ßοŀđ !!! !!! !]" />
+      <string language="pt-BR" displayName="Fontes Complementares de Kannada" description="Fontes adicionais: Tunga, Tunga Bold" />
+      <string language="pt-PT" displayName="Tipos de Letra Suplementares para Canarim" description="Tipos de letra adicionais: Tunga, Tunga Bold" />
+      <string language="ro-RO" displayName="Fonturi suplimentare pentru kannada" description="Fonturi suplimentare: Tunga, Tunga Bold" />
+      <string language="ru-RU" displayName="Дополнительные шрифты для языка каннада" description="Дополнительные шрифты: Tunga, Tunga Bold" />
+      <string language="sk-SK" displayName="Doplnkové kannadské písma" description="Ďalšie písma: Tunga, Tunga Bold" />
+      <string language="sl-SI" displayName="Dodatne pisave za kanado" description="Dodatni pisavi: Tunga, Tunga Bold" />
+      <string language="sr-Latn-RS" displayName="Dodatni fontovi za jezik kanada" description="Dodatni fontovi: Tunga, Tunga Bold" />
+      <string language="sv-SE" displayName="Tilläggsteckensnitt för kanaresiska" description="Ytterligare teckensnitt: Tunga, Tunga Bold" />
+      <string language="th-TH" displayName="แบบอักษรเสริมกัณณาท" description="แบบอักษรเพิ่มเติม: Tunga, Tunga Bold" />
+      <string language="tr-TR" displayName="Kannada Dili Tamamlayıcı Yazı Tipleri" description="Ek yazı tipleri: Tunga, Tunga Bold" />
+      <string language="uk-UA" displayName="Додаткові шрифти для мови каннада" description="Додаткові шрифти: Tunga, Tunga Bold" />
+      <string language="zh-CN" displayName="埃纳德语补充字体" description="附加字体: Tunga, Tunga Bold" />
+      <string language="zh-TW" displayName="坎那達文增補字型" description="其他字型: Tunga, Tunga Bold" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Fonts.Knda" version="1.0" language="und-Knda" />
+      </capability>
+    </declareCapability>
+    <update name="bf455673adc3869aab57a7463619eb71">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Knda-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="370552" />
+  </package>
+</assembly>

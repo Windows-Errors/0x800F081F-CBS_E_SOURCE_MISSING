@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling for Uzbek (Latin, Uzbekistan)" displayName="Uzbek (Latin, Uzbekistan) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-uz-latn-uz-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="146" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الأوزبكية (اللاتينية، أوزباكستان)" description="التدقيق الإملائي باللغة الأوزبكية (اللاتينية، أوزباكستان)" />
+      <string language="bg-BG" displayName="Въвеждане на узбекски (на латиница, Узбекистан)" description="Правописна проверка за узбекски (на латиница, Узбекистан)" />
+      <string language="cs-CZ" displayName="Psaní v uzbečtině (latinka, Uzbekistán)" description="Kontrola pravopisu pro uzbečtinu (latinka, Uzbekistán)" />
+      <string language="da-DK" displayName="Indtastning på usbekisk (latinsk alfabet, Usbekistan)" description="Stavekontrol for usbekisk (latinsk alfabet, Usbekistan)" />
+      <string language="de-DE" displayName="Eingabe Usbekisch (lateinisch, Usbekistan)" description="Rechtschreibprüfung für Usbekisch (lateinisch, Usbekistan)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Ουζμπεκικά (Λατινικά, Ουζμπεκιστάν)" description="Ορθογραφία για Ουζμπεκικά (Λατινικά, Ουζμπεκιστάν)" />
+      <string language="en-GB" displayName="Uzbek (Latin, Uzbekistan) typing" description="Spelling for Uzbek (Latin, Uzbekistan)" />
+      <string language="en-US" displayName="Uzbek (Latin, Uzbekistan) typing" description="Spelling for Uzbek (Latin, Uzbekistan)" />
+      <string language="es-ES" displayName="Escritura en uzbeko (latín, Uzbekistán)" description="Ortografía para uzbeko (latín, Uzbekistán)" />
+      <string language="es-MX" displayName="Escritura en uzbeko (latín, Uzbekistán)" description="Ortografía para uzbeko (latín, Uzbekistán)" />
+      <string language="et-EE" displayName="Tippimine usbeki (ladina tähestik, Usbekistan) keeles" description="Õigekirjakontroll usbeki (ladina tähestik, Usbekistan) keele jaoks" />
+      <string language="fi-FI" displayName="Uzbekin (latinalainen, Uzbekistan) kirjoittaminen" description="Uzbekin (latinalainen, Uzbekistan) oikeinkirjoitus" />
+      <string language="fr-CA" displayName="Saisie en ouzbek (latin, Ouzbékistan)" description="Orthographe de l'ouzbek (latin, Ouzbékistan)" />
+      <string language="fr-FR" displayName="Saisie Ouzbek (Latin, Ouzbékistan)" description="Orthographe pour Ouzbek (Latin, Ouzbékistan)" />
+      <string language="he-IL" displayName="הקלדה לאוזבקית (לטינית, אוזבקיסטן)" description="איות עבור אוזבקית (לטינית, אוזבקיסטן)" />
+      <string language="hr-HR" displayName="Tipkanje na uzbečkom (latinica, Uzbekistan)" description="Provjera pravopisa za uzbečki (latinica, Uzbekistan)" />
+      <string language="hu-HU" displayName="Özbeg (latin betűs, Üzbegisztán) gépelés" description="Helyesírás-ellenőrzés özbeg (latin betűs, Üzbegisztán) nyelven" />
+      <string language="it-IT" displayName="Digitazione uzbeco (alfabeto latino, Uzbekistan)" description="Controllo ortografia per uzbeco (alfabeto latino, Uzbekistan)" />
+      <string language="ja-JP" displayName="ウズベク語 (ラテン、ウズベキスタン) 入力" description="ウズベク語 (ラテン、ウズベキスタン) のスペル チェック" />
+      <string language="ko-KR" displayName="우즈베크어(라틴 문자, 우즈베키스탄) 입력" description="우즈베크어(라틴 문자, 우즈베키스탄) 맞춤법" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra uzbekų (lotynų, Uzbekistanas) kalba" description="Rašyba uzbekų (lotynų, Uzbekistanas) kalba" />
+      <string language="lv-LV" displayName="Uzbeku (latīņu alfabēts, Uzbekistāna) mašīnrakstīšana" description="Uzbeku (latīņu alfabēts, Uzbekistāna) pareizrakstības pārbaude" />
+      <string language="nb-NO" displayName="Usbekisk (latinsk, Usbekistan) inntasting" description="Stavekontroll for usbekisk (latinsk, Usbekistan)" />
+      <string language="nl-NL" displayName="Oezbeeks (Latijns, Oezbekistan) typen" description="Spelling voor Oezbeeks (Latijns, Oezbekistan)" />
+      <string language="pl-PL" displayName="Pisanie w języku uzbeckim (łaciński, Uzbekistan)" description="Pisownia dla języka uzbeckiego (łaciński, Uzbekistan)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Uzbek (Latin, Uzbekistan) typing]לף" description="‏‏أبع[Spelling for Uzbek (Latin, Uzbekistan)]לף" />
+      <string language="qps-ploc" displayName="[qOxdh][Ûžьεќ (Ŀаţīη, Ŭźвзκĩšťáñ) ţỳρїŉğ !!! !!! !]" description="[OJeXS][Śφєłℓîиģ ƒθг Ůźьзк (Ľάτίñ, Ůžьёќĩşŧäⁿ) !!! !!! !!]" />
+      <string language="pt-BR" displayName="Digitação em uzbeque (Latino, Uzbequistão)" description="Ortografia para uzbeque (Latino, Uzbequistão)" />
+      <string language="pt-PT" displayName="Escrita em usbeque (Latim, Usbequistão)" description="Ortografia para usbeque (Latim, Usbequistão)" />
+      <string language="ro-RO" displayName="Tastare pentru uzbekă (Latin, Uzbekistan)" description="Ortografie pentru uzbekă (Latin, Uzbekistan)" />
+      <string language="ru-RU" displayName="Ввод на узбекском языке (латиница, Узбекистан)" description="Проверка орфографии для узбекского языка (латиница, Узбекистан)" />
+      <string language="sk-SK" displayName="Písanie v uzbečtine (latinka, Uzbekistan)" description="Kontrola pravopisu pre uzbečtinu (latinka, Uzbekistan)" />
+      <string language="sl-SI" displayName="Vnašanje v uzbeščini (latinica, Uzbekistan)" description="Črkovanje v uzbeščini (latinica, Uzbekistan)" />
+      <string language="sr-Latn-RS" displayName="Kucanje za uzbečki (latinica, Uzbekistan)" description="Pravopis za uzbečki (latinica, Uzbekistan)" />
+      <string language="sv-SE" displayName="Skriva på uzbekiska (latinsk, Uzbekistan)" description="Stavning för uzbekiska (latinsk, Uzbekistan)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาอุซเบก (ละติน, อุซเบกิสถาน)" description="การสะกดภาษาอุซเบก (อุซเบกิสถาน)" />
+      <string language="tr-TR" displayName="Özbekçe (Latin, Özbekistan) yazı" description="Özbekçe (Latin, Özbekistan) için yazım denetimi" />
+      <string language="uk-UA" displayName="Введення тексту: узбецька (латиниця, Узбекистан)" description="Перевірка орфографії: узбецька (латиниця, Узбекистан)" />
+      <string language="zh-CN" displayName="乌兹别克语(拉丁语，乌兹别克斯坦)输入法" description="乌兹别克语(拉丁语，乌兹别克斯坦)拼写" />
+      <string language="zh-TW" displayName="烏茲別克文 (拉丁，烏茲別克) 輸入" description="適用於烏茲別克文 (拉丁，烏茲別克) 的拼字檢查" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="uz-latn-uz" />
+      </capability>
+    </declareCapability>
+    <update name="5f8e4f0b64611f81c8be4feef7e740d5">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-uz-latn-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="6212750" />
+  </package>
+</assembly>

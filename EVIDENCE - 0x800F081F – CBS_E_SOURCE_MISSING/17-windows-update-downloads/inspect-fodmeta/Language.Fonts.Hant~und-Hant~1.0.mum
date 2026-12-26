@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Additional fonts: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" displayName="Chinese (Traditional) Supplemental Fonts" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Hant-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="164" />
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="خطوط صينية (تقليدية) تكميلية" description="الخطوط الإضافية: DFKai-SB، وMingLiU، وPMingLiU، وMingLiU_HKSCS" />
+      <string language="bg-BG" displayName="Китайски (традиционен) – допълнителни шрифтове" description="Допълнителни шрифтове: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="cs-CZ" displayName="Doplňková písma pro tradiční čínštinu" description="Další písma: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="da-DK" displayName="Kinesisk (traditionelt) – supplerende skrifttyper" description="Ekstra skrifttyper: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="de-DE" displayName="Zusätzliche Schriftarten für Chinesisch (traditionell)" description="Zusätzliche Schriftarten: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="el-GR" displayName="Συμπληρωματικές γραμματοσειρές για Κινεζικά (Παραδοσιακά)" description="Πρόσθετες γραμματοσειρές: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="en-GB" displayName="Chinese (Traditional) Supplemental Fonts" description="Additional fonts: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="en-US" displayName="Chinese (Traditional) Supplemental Fonts" description="Additional fonts: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="es-ES" displayName="Fuentes complementarias chinas (tradicionales)" description="Fuentes adicionales: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="es-MX" displayName="Fuentes adicionales de chino (tradicionales)" description="Fuentes adicionales: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="et-EE" displayName="Lisafondid hiina (traditsiooniline) keele jaoks" description="Lisafondid: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="fi-FI" displayName="Kiinan (perinteinen) täydennysfontit" description="Lisää fontteja: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="fr-CA" displayName="Polices chinoises (traditionnelles) supplémentaires" description="Polices supplémentaires : DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="fr-FR" displayName="Polices chinoises (traditionnelles) supplémentaires" description="Polices supplémentaires : DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="he-IL" displayName="גופנים נוספים עבור סינית (מסורתית)" description="פונטים נוספים:  DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="hr-HR" displayName="Dodatni fontovi za kineski (tradicionalni)" description="Dodatni fontovi: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="hu-HU" displayName="Kínai (hagyományos) kiegészítő betűtípusok" description="További betűtípusok: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="it-IT" displayName="Tipi di carattere aggiuntivi cinese (tradizionale)" description="Tipi di carattere aggiuntivi: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="ja-JP" displayName="繁体字中国語補助フォント" description="追加フォント: DFKai-SB、MingLiU、PMingLiU、MingLiU_HKSCS" />
+      <string language="ko-KR" displayName="중국어(번체) 추가 글꼴" description="추가 글꼴: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="lt-LT" displayName="Kinų (tradicinės) kalbos papildomi šriftai" description="Papildomi šriftai: „DFKai-SB“, „MingLiU“, „PMingLiU“, „MingLiU_HKSCS“" />
+      <string language="lv-LV" displayName="Ķīniešu valodas (tradicionālās) papildu fonti" description="Papildu fonti: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="nb-NO" displayName="Ekstra skrifter for kinesisk (tradisjonell)" description="Tilleggsskrifter: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="nl-NL" displayName="Extra lettertypen voor Chinees (Traditioneel)" description="Extra lettertypen: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="pl-PL" displayName="Chiński (tradycyjny) — czcionki dodatkowe" description="Dodatkowe czcionki: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="qps-plocm" displayName="‏‏أبع[Chinese (Traditional) Supplemental Fonts]לף" description="‏‏أبع[Additional fonts: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS]לף" />
+      <string language="qps-ploc" displayName="[DXyZB][Čħĩήєšе (Τřąðĭťίǿήāľ) Ŝυрφℓěмěñтàĺ ₣ŏйţś !!! !!! !!!]" description="[dps0Y][Λđđíτìοⁿáĺ ƒôпťѕ: Ď₣Κăί-Şβ, МιпģŁįÜ, РМīпġ£їЦ, Μįņĝ₤ϊŨ_НΚЅČŜ !!! !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Fontes Complementares em Chinês (Tradicional)" description="Fontes adicionais: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="pt-PT" displayName="Tipos de letra suplementares de chinês (tradicional)" description="Tipos de letra adicionais: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="ro-RO" displayName="Fonturi suplimentare chineză (tradițională)" description="Fonturi suplimentare: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="ru-RU" displayName="Дополнительные шрифты для китайского языка (традиционное письмо)" description="Дополнительные шрифты: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="sk-SK" displayName="Čínske (tradičné) doplnkové písma" description="Ďalšie písma: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="sl-SI" displayName="Dodatne pisave za tradicionalno kitajščino" description="Dodatne pisave: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="sr-Latn-RS" displayName="Dodatni fontovi za kineski (tradicionalni)" description="Dodatni fontovi: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="sv-SE" displayName="Tilläggsteckensnitt för kinesiska (traditionell)" description="Ytterligare teckensnitt: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="th-TH" displayName="แบบอักษรเพิ่มเติมภาษาจีน (ดั้งเดิม)" description="แบบอักษรเพิ่มเติม: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="tr-TR" displayName="Çince (Geleneksel) Ek Yazı Tipleri" description="Ek yazı tipleri: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="uk-UA" displayName="Додаткові шрифти для китайської (традиційне письмо)" description="Додаткові шрифти: DFKai-SB, MingLiU, PMingLiU, MingLiU_HKSCS" />
+      <string language="zh-CN" displayName="中文(繁体)的补充字体" description="附加字体: DFKai、MingLiU、PMingLiU、MingLiU_HKSCS" />
+      <string language="zh-TW" displayName="中文 (繁體) 補充字型" description="其他字型: DFKai 單位元字元、 細明體、新細明體、 細明體_HKSCS" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Fonts.Hant" version="1.0" language="und-Hant" />
+      </capability>
+    </declareCapability>
+    <update name="19fc5318a58b70cd57f51c10430b9b1c">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Hant-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="32897254" />
+  </package>
+</assembly>

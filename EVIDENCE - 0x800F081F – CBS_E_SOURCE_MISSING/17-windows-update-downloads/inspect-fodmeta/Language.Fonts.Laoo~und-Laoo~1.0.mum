@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Additional fonts: DokChampa, Lao UI" displayName="Lao Supplemental Fonts" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Laoo-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="170" />
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="خطوط ‏‏لغة لاو التكميلية" description="‏‏خطوط إضافية: DokChampa, Lao UI" />
+      <string language="bg-BG" displayName="Допълнителни шрифтове за лао" description="Допълнителни шрифтове: DokChampa, Lao UI" />
+      <string language="cs-CZ" displayName="Laoština – dodatečná písma" description="Další písma: DokChampa, Lao UI" />
+      <string language="da-DK" displayName="Supplerende skrifttyper til laotisk" description="Ekstra skrifttyper: DokChampa, Lao UI" />
+      <string language="de-DE" displayName="Zusätzliche Schriftarten für Laotisch" description="Zusätzliche Schriftarten: DokChampa, Lao UI" />
+      <string language="el-GR" displayName="Συμπληρωματικές γραμματοσειρές για Λαοϊκά" description="Πρόσθετες γραμματοσειρές: DokChampa, Lao UI" />
+      <string language="en-GB" displayName="Lao Supplemental Fonts" description="Additional fonts: DokChampa, Lao UI" />
+      <string language="en-US" displayName="Lao Supplemental Fonts" description="Additional fonts: DokChampa, Lao UI" />
+      <string language="es-ES" displayName="Fuentes complementarias de lao" description="Fuentes adicionales: DokChampa, Lao UI" />
+      <string language="es-MX" displayName="Fuentes complementarias de lao" description="Fuentes adicionales: DokChampa, Lao UI" />
+      <string language="et-EE" displayName="Lisafondid lao keele jaoks" description="Lisafondid: DokChampa, Lao UI" />
+      <string language="fi-FI" displayName="Laon lisäfontit" description="Lisäfontit: DokChampa, Lao UI" />
+      <string language="fr-CA" displayName="Polices supplémentaires du lao" description="Polices supplémenaitres : DokChampa, Lao UI" />
+      <string language="fr-FR" displayName="Polices supplémentaires Laotien" description="Polices supplémentaires : DokChampa, Lao UI" />
+      <string language="he-IL" displayName="גופנים נוספים בלאו" description="גופנים נוספים: DokChampa, Lao UI" />
+      <string language="hr-HR" displayName="Dodatni font za laoški" description="Dodatni fontovi: DokChampa, Lao UI" />
+      <string language="hu-HU" displayName="Lao kiegészítő betűtípusok" description="További betűtípusok: DokChampa, Lao UI" />
+      <string language="it-IT" displayName="Tipi di carattere supplementari lao" description="Tipi di carattere aggiuntivi: DokChampa, Lao UI" />
+      <string language="ja-JP" displayName="ラオス語追加フォント" description="追加フォント: DokChampa, Lao UI" />
+      <string language="ko-KR" displayName="라오스어 추가 글꼴" description="추가 글꼴: DokChampa, Lao UI" />
+      <string language="lt-LT" displayName="Laosiečių papildomi šriftai" description="Papildomi šriftai: DokChampa, Lao UI" />
+      <string language="lv-LV" displayName="Laosiešu valodas papildinošie fonti" description="Papildu fonti: DokChampa, Lao UI" />
+      <string language="nb-NO" displayName="Lao tilleggsskrifter" description="Tilleggsskrifter: DokChampa, Lao UI" />
+      <string language="nl-NL" displayName="Aanvullende lettertypen voor Lao" description="Aanvullende lettertypen: DokChampa, Lao UI" />
+      <string language="pl-PL" displayName="Laotański — czcionki dodatkowe" description="Dodatkowe czcionki: DokChampa, Lao UI" />
+      <string language="qps-plocm" displayName="‏‏أبع[Lao Supplemental Fonts]לף" description="‏‏أبع[Additional fonts: DokChampa, Lao UI]לף" />
+      <string language="qps-ploc" displayName="[FvLLM][Ļåθ Śůφрℓзmèлţªℓ ₣οñŧş !!! !!]" description="[s9SyN][Δδδїтίόήάļ ƒóйтş: Ðǿк€ħåмφä, Łāό ÜЇ !!! !!! !]" />
+      <string language="pt-BR" displayName="Fontes Complementares de Laosiano" description="Fontes adicionais: DokChampa, Lao UI" />
+      <string language="pt-PT" displayName="Tipos de Letra Suplementares para Laosiano" description="Tipos de letra adicionais: DokChampa, Lao UI" />
+      <string language="ro-RO" displayName="Fonturi suplimentare pentru lao" description="Fonturi suplimentare: DokChampa, Lao UI" />
+      <string language="ru-RU" displayName="Дополнительные шрифты для лаосского языка" description="Дополнительные шрифты: DokChampa, Lao UI" />
+      <string language="sk-SK" displayName="Doplnkové laoské písma" description="Ďalšie písma: DokChampa, Lao UI" />
+      <string language="sl-SI" displayName="Dodatne pisave za laoščino" description="Dodatni pisavi: DokChampa, Lao UI" />
+      <string language="sr-Latn-RS" displayName="Dodatni fontovi za laoski" description="Dodatni fontovi: DokChampa, Lao UI" />
+      <string language="sv-SE" displayName="Tilläggsteckensnitt för laotiska" description="Ytterligare teckensnitt: DokChampa, Lao UI" />
+      <string language="th-TH" displayName="แบบอักษรเสริมลาว" description="แบบอักษรเพิ่มเติม: DokChampa, Lao UI" />
+      <string language="tr-TR" displayName="Lao Dili Tamamlayıcı Yazı Tipleri" description="Ek yazı tipleri: DokChampa, Lao UI" />
+      <string language="uk-UA" displayName="Додаткові шрифти для лаоської мови" description="Додаткові шрифти: DokChampa, Lao UI" />
+      <string language="zh-CN" displayName="老挝语补充字体" description="附加字体: DokChampa, Lao UI" />
+      <string language="zh-TW" displayName="寮文增補字型" description="其他字型: DokChampa, Lao UI" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Fonts.Laoo" version="1.0" language="und-Laoo" />
+      </capability>
+    </declareCapability>
+    <update name="acce236af9072ad1083f7dff9ae24706">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Laoo-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="338410" />
+  </package>
+</assembly>

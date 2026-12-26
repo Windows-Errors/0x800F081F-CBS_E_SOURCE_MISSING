@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling and document searching for Telugu" displayName="Telugu typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-te-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="136" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة بلغة التيلوغو" description="التدقيق الإملائي والبحث في المستند باللغة التيلوغو" />
+      <string language="bg-BG" displayName="Въвеждане на телугу" description="Правописна проверка и търсене на документ за телугу" />
+      <string language="cs-CZ" displayName="Psaní v telugštině" description="Kontrola pravopisu a hledání v dokumentech pro telugštinu" />
+      <string language="da-DK" displayName="Indtastning på telugu" description="Stavekontrol og dokumentsøgning til telugu" />
+      <string language="de-DE" displayName="Eingabe Telugu" description="Rechtschreibprüfung und Dokumentsuche für Telugu" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Τελουγκουϊκά" description="Ορθογραφία και αναζήτηση εγγράφου για Τελουγκουϊκά" />
+      <string language="en-GB" displayName="Telugu typing" description="Spelling and document searching for Telugu" />
+      <string language="en-US" displayName="Telugu typing" description="Spelling and document searching for Telugu" />
+      <string language="es-ES" displayName="Escritura de telugu" description="Ortografía y búsqueda de documentos en telugu" />
+      <string language="es-MX" displayName="Escritura en telugu" description="Ortografía y búsqueda de documentos en telugu" />
+      <string language="et-EE" displayName="Tippimine telugu keeles" description="Õigekirjakontroll ja dokumentidest otsimine telugu keele jaoks" />
+      <string language="fi-FI" displayName="Telugun kirjoittaminen" description="Telugun oikeinkirjoitus ja asiakirjahaku" />
+      <string language="fr-CA" displayName="Écriture du telugu" description="Orthographe et recherche de document en télougou" />
+      <string language="fr-FR" displayName="Saisie en télougou" description="Orthographe et recherche de document pour Télougou" />
+      <string language="he-IL" displayName="הקלדה בטלוגו" description="איות וחיפוש מסמכים לטלוגו" />
+      <string language="hr-HR" displayName="Teluški - tipkanje" description="Provjera pravopisa i pretraživanje dokumenata za Telugu" />
+      <string language="hu-HU" displayName="Telugu gépelés" description="Helyesírás-ellenőrzés és keresés a dokumentumokban telugu nyelven" />
+      <string language="it-IT" displayName="Digitazione telugu" description="Controllo ortografia e ricerca di documenti per telugu" />
+      <string language="ja-JP" displayName="テルグ語入力" description="テルグ語のスペル チェックとドキュメント検索" />
+      <string language="ko-KR" displayName="텔루구어 입력" description="텔루구어 맞춤법 및 문서 검색" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra telugų kalba" description="Rašyba ir dokumento ieška tegulų kalba" />
+      <string language="lv-LV" displayName="Telugu valodas mašīnrakstīšana" description="Pareizrakstība un dokumentu meklēšana telugu valodai" />
+      <string language="nb-NO" displayName="Telugu inntasting" description="Stavekontroll og dokumentsøk for Telugu" />
+      <string language="nl-NL" displayName="Telugu typen" description="Spelling en documenten doorzoeken voor Telugu" />
+      <string language="pl-PL" displayName="Pisanie w języku telugu" description="Pisownia i przeszukiwanie dokumentów dla języka telugu" />
+      <string language="qps-plocm" displayName="‏‏أبع[Telugu typing]לף" description="‏‏أبع[Spelling and document searching for Telugu]לף" />
+      <string language="qps-ploc" displayName="[Py5dz][Тěℓůğμ ţỳφιηġ !!!]" description="[Zemw0][Şφĕļľīŋġ åⁿð ðőсџmėиţ şēáяçћíπğ ƒοґ Τĕĺùğú !!! !!! !!! ]" />
+      <string language="pt-BR" displayName="Digitação de télugo" description="Ortografia e pesquisa em documento para télugo" />
+      <string language="pt-PT" displayName="Escrita em télego" description="Ortografia e pesquisa de documentos para télego" />
+      <string language="ro-RO" displayName="Tastare pentru telugu" description="Ortografie și căutare în documente pentru telugu" />
+      <string language="ru-RU" displayName="Ввод на языке телугу" description="Проверка орфографии и поиск в документе для языка телугу" />
+      <string language="sk-SK" displayName="Písanie v telugčine" description="Kontrola pravopisu a vyhľadávanie v dokumentoch pre telugčinu" />
+      <string language="sl-SI" displayName="Vnašanje v teluščini" description="Črkovanje in iskanje po dokumentu za teluščino" />
+      <string language="sr-Latn-RS" displayName="Telugu: kucanje" description="Pravopis i pretraživanje dokumenata za telugu" />
+      <string language="sv-SE" displayName="Skriva på telugo" description="Stavning och dokumentsökning för telugu" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาเตลุคู" description="การสะกดและการค้นหาเอกสารภาษาเตลุคู" />
+      <string language="tr-TR" displayName="Telugu dili yazısı" description="Telugu dili için yazım denetimi ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту мовою телугу" description="Перевірка орфографії та пошук у документах: телугу" />
+      <string language="zh-CN" displayName="泰卢固语输入法" description="泰卢固语拼写和文档搜索" />
+      <string language="zh-TW" displayName="特拉古文輸入" description="適用於特拉古文的拼字檢查與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="te-in" />
+      </capability>
+    </declareCapability>
+    <update name="e7c673f792a0920afb7cc42e64418dda">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-TextInput-te-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="8346673d060c1c7f1b6e1fd730f1d69a">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-Common-bn-gu-kn-ml-etc-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="f250b62e83d34dca388d5e8755a3e622">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-te-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="43b0d7c78ab0150d5bfee70ccaeaf71d">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-te-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="188dc1cddc73655a67e13bcb404ccd87">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-te-in-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="19211805" />
+  </package>
+</assembly>

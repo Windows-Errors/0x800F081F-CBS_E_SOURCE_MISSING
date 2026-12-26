@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling for Sakha (Russia)" displayName="Sakha (Russia) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-sah-ru-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="124" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الساخيّة (روسيا)" description="التدقيق الإملائي للغة الساخيّة (روسيا)" />
+      <string language="bg-BG" displayName="Въвеждане на сакха (Русия)" description="Правопис за сакха (Русия)" />
+      <string language="cs-CZ" displayName="Psaní v jakutštině (Rusko)" description="Kontrola pravopisu pro jakutštinu (Rusko)" />
+      <string language="da-DK" displayName="Indtastning på sakha (Rusland)" description="Stavekontrol til sakha (Rusland)" />
+      <string language="de-DE" displayName="Eingabe Sacha (Russland)" description="Rechtschreibprüfung für Sacha (Russland)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Σαχά (Ρωσίας)" description="Ορθογραφία για Σαχά (Ρωσίας)" />
+      <string language="en-GB" displayName="Sakha (Russia) typing" description="Spelling for Sakha (Russia)" />
+      <string language="en-US" displayName="Sakha (Russia) typing" description="Spelling for Sakha (Russia)" />
+      <string language="es-ES" displayName="Escritura en sakha (Rusia)" description="Ortografía para sakha (Rusia)" />
+      <string language="es-MX" displayName="Escritura en sajá (Rusia)" description="Ortografía para sajá (Rusia)" />
+      <string language="et-EE" displayName="Tippimine sahha (Venemaa) keeles" description="Õigekirjakontroll sahha (Venemaa) keele jaoks" />
+      <string language="fi-FI" displayName="Jakuutin (Venäjä) kirjoitus" description="Jakuutin (Venäjä) oikeinkirjoitus" />
+      <string language="fr-CA" displayName="Saisie en iakoute (Russie)" description="Orthographe du iakoute (Russie)" />
+      <string language="fr-FR" displayName="Saisie en sakha (Russie)" description="Vérification de l'orthographe pour le sakha (Russie)" />
+      <string language="he-IL" displayName="הקלדה בסחה (רוסיה)" description="איות עבור סחה (רוסיה)" />
+      <string language="hr-HR" displayName="Jakutski (Rusija), unos teksta" description="Provjera pravopisa za jakutski (Rusija)" />
+      <string language="hu-HU" displayName="Szaha (Oroszország) gépelés" description="Helyesírás-ellenőrzés szaha (Oroszország) nyelven" />
+      <string language="it-IT" displayName="Digitazione Sakha (Russia)" description="Controllo ortografia per Sakha (Russia)" />
+      <string language="ja-JP" displayName="サハ語 (ロシア) 入力" description="サハ語 (ロシア) のスペル チェック" />
+      <string language="ko-KR" displayName="사하어(러시아) 입력" description="사하어(러시아) 맞춤법" />
+      <string language="lt-LT" displayName="Rašymas jakutų (Rusija) kalba" description="Jakutų (Rusija) kalbos rašybos taisymas" />
+      <string language="lv-LV" displayName="Rakstīšana jakutu valodā (Krievija)" description="Pareizrakstība jakutu valodā (Krievija)" />
+      <string language="nb-NO" displayName="Sakha innskriving (Russland)" description="Stavekontroll for sakha (Russland)" />
+      <string language="nl-NL" displayName="Jakoets (Rusland) typen" description="Spelling voor Jakoets (Rusland)" />
+      <string language="pl-PL" displayName="Pisanie w języku jakuckim (Rosja)" description="Pisownia dla języka jakuckiego (Rosja)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Sakha (Russia) typing]לף" description="‏‏أبع[Spelling for Sakha (Russia)]לף" />
+      <string language="qps-ploc" displayName="[n64Fh][Ŝâκђà (Řūśśíа) тγрïⁿĝ !!! !]" description="[12ftO][Ŝφęłĺįйġ ƒôŕ Ŝãќћа (Γũѕşĭą) !!! !!!]" />
+      <string language="pt-BR" displayName="Digitação em sakha (Rússia)" description="Ortografia para sakha (Rússia)" />
+      <string language="pt-PT" displayName="Escrita em sakha (Rússia)" description="Ortografia para sakha (Rússia)" />
+      <string language="ro-RO" displayName="Tastare pentru sakha (Rusia)" description="Ortografie pentru sakha (Rusia)" />
+      <string language="ru-RU" displayName="Ввод: сахский (Россия)" description="Проверка орфографии для сахского (Россия)" />
+      <string language="sk-SK" displayName="Písanie v jakutčine (Rusko)" description="Kontrola pravopisu pre jakutčinu (Rusko)" />
+      <string language="sl-SI" displayName="Tipkanje v jakutščini (Rusija)" description="Črkovanje za jakutščino (Rusija)" />
+      <string language="sr-Latn-RS" displayName="Kucanje za jezik saha (Rusija)" description="Pravopis za jezik saha (Rusija)" />
+      <string language="sv-SE" displayName="Skriva på jakutiska (Ryssland)" description="Stavning för jakutiska (Ryssland)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาซาฮา (รัสเซีย)" description="การสะกดภาษาซาฮา (รัสเซีย)" />
+      <string language="tr-TR" displayName="Saka dili (Rusya) yazı" description="Saka dili (Rusya) için yazım denetimi" />
+      <string language="uk-UA" displayName="Введення тексту: якутська (Росія)" description="Перевірка правопису: якутська (Росія)" />
+      <string language="zh-CN" displayName="萨哈语(俄罗斯)键入" description="萨哈语(俄罗斯)拼写" />
+      <string language="zh-TW" displayName="薩哈文 (俄羅斯) 輸入" description="適用於薩哈文 (俄羅斯) 的拼字檢查" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="sah-ru" />
+      </capability>
+    </declareCapability>
+    <update name="af9de9b2230f15efd9d03bdd7ebacd1f">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-sah-ru-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="2959573" />
+  </package>
+</assembly>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Additional fonts: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" displayName="Arabic Script Supplemental Fonts" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Arab-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="155" />
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="خطوط تكميلية للخط العربي" description="خطوط إضافية: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="bg-BG" displayName="Допълнителни шрифтове за скриптове на арабски" description="Допълнителни шрифтове: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="cs-CZ" displayName="Doplňková písma pro arabštinu" description="Další písma: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="da-DK" displayName="Supplerende skrifttyper til arabisk skrift" description="Ekstra skrifttyper: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="de-DE" displayName="Zusätzliche Schriftarten für arabische Schrift" description="Zusätzliche Schriftarten: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="el-GR" displayName="Συμπληρωματικές γραμματοσειρές αραβικής γραφής" description="Πρόσθετες γραμματοσειρές: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="en-GB" displayName="Arabic Script Supplemental Fonts" description="Additional fonts: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="en-US" displayName="Arabic Script Supplemental Fonts" description="Additional fonts: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="es-ES" displayName="Fuentes complementarias del alfabeto árabe" description="Fuentes adicionales: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="es-MX" displayName="Fuentes complementarias para alfabeto árabe" description="Fuentes adicionales: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="et-EE" displayName="Araabia kirja lisafondid" description="Lisafondid: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="fi-FI" displayName="Arabian kirjoittamisen lisäfontit" description="Lisäfontit: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic ja Urdu Typesetting" />
+      <string language="fr-CA" displayName="Polices supplémentaires de l'arabe" description="Polices supplémentaires: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="fr-FR" displayName="Polices de script arabes supplémentaires" description="Polices supplémentaires : Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="he-IL" displayName="גופנים משלימים לכתב ערבי" description="גופנים נוספים: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="hr-HR" displayName="Dodatni fontovi za arapsko pismo" description="Dodatni fontovi: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="hu-HU" displayName="Arab írásrendszer kiegészítő betűtípusai" description="További betűtípusok: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="it-IT" displayName="Tipi di carattere aggiuntivi script arabo" description="Tipi di carattere aggiuntivi: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="ja-JP" displayName="アラビア文字追加フォント" description="追加フォント: Aldhabi、Andalus、Arabic Typesetting、Microsoft Uighur、Sakkal Majalla、Simplified Arabic、Traditional Arabic、Urdu Typesetting" />
+      <string language="ko-KR" displayName="아랍어 스크립트 추가 글꼴" description="추가 글꼴: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="lt-LT" displayName="Arabų rašto papildomi šriftai" description="Papildomi šriftai: „Aldhabi“, „Andalus“, „Arabic Typesetting“, „Microsoft Uighur“, „Sakkal Majalla“, „Simplified Arabic“, „Traditional Arabic“, „Urdu Typesetting“" />
+      <string language="lv-LV" displayName="Arābu rakstības papildu fonti" description="Papildu fonti: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="nb-NO" displayName="Tilleggsskrifter for arabisk skript" description="Tilleggsskrifter: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="nl-NL" displayName="Aanvullende lettertypen voor Arabisch schrift" description="Aanvullende lettertypen: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="pl-PL" displayName="Pismo arabskie — czcionki dodatkowe" description="Czcionki dodatkowe: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="qps-plocm" displayName="‏‏أبع[Arabic Script Supplemental Fonts]לף" description="‏‏أبع[Additional fonts: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting]לף" />
+      <string language="qps-ploc" displayName="[0ZWlH][Δгàъĭĉ Śςґíрţ Şцρрľěméπтαĺ ₣биťŝ !!! !!! !]" description="[dTZRM][Âďðίţįóñąℓ ƒôŉтš: Ăŀďĥαвî, Άήðªłµś, Άѓäъίċ Τуρēŝέţτįήģ, Мì¢ґοѕбƒť Ціġћúґ, Śдķκąļ Μäĵāĺĺǻ, Ŝìmφĺìƒϊèď Àгåьīċ, Тřдðιŧìόлαł Āґαвįč, Ûŗðů Τγρеšéτţįлġ !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Fontes Suplementares de Script Árabe" description="Fontes adicionais: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="pt-PT" displayName="Tipos de Letra Suplementares de Script Árabe" description="Tipos de letra adicionais: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="ro-RO" displayName="Fonturi suplimentare de scriere în arabă" description="Fonturi suplimentare: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="ru-RU" displayName="Дополнительные шрифты для арабского письма" description="Дополнительные шрифты: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="sk-SK" displayName="Doplnkové arabské písma" description="Ďalšie písma: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="sl-SI" displayName="Dodatne pisave za arabsko pisavo" description="Dodatne pisave: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="sr-Latn-RS" displayName="Dodatni fontovi za arapsko pismo" description="Dodatni fontovi: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="sv-SE" displayName="Tilläggsteckensnitt för arabisk skrift" description="Ytterligare teckensnitt: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="th-TH" displayName="แบบอักษรเพิ่มเติมของ Arabic Script" description="แบบอักษรเพิ่มเติม: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="tr-TR" displayName="Arapça Yazı İlave Yazı Tipleri" description="Ek yazı tipleri: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="uk-UA" displayName="Додаткові шрифти для арабського письма" description="Додаткові шрифти: Aldhabi, Andalus, Arabic Typesetting, Microsoft Uighur, Sakkal Majalla, Simplified Arabic, Traditional Arabic, Urdu Typesetting" />
+      <string language="zh-CN" displayName="阿拉伯语脚本补充字体" description="附加字体: Aldhabi、Andalus、Arabic Typesetting、Microsoft Uighur、Sakkal Majalla、Simplified Arabic、Traditional Arabic、Urdu Typesetting" />
+      <string language="zh-TW" displayName="阿拉伯文書寫體補充字型" description="其他字型: Aldhabi、Andalus、Arabic Typesetting、Microsoft Uighur、Sakkal Majalla、Simplified Arabic、Traditional Arabic、Urdu Typesetting" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Fonts.Arab" version="1.0" language="und-Arab" />
+      </capability>
+    </declareCapability>
+    <update name="1f631b3d8ddac270a7aca8f0bf8adb71">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Arab-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="4191525" />
+  </package>
+</assembly>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting [Beta] and pen for Kiswahili" displayName="Kiswahili handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-sw-ke-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="247" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة السواحيلية" description="الكتابة باليد [بيتا] والقلم للغة السواحيلية" />
+      <string language="bg-BG" displayName="Ръкописен текст на кисуахили" description="Ръкописен текст [бета-версия] и писалка за кисуахили" />
+      <string language="cs-CZ" displayName="Rukopis ve svahilštině" description="Funkce pro rukopis [Beta] a pero pro svahilštinu" />
+      <string language="da-DK" displayName="Kiswahili håndskrift" description="Håndskrift [beta] og pen til kiswahili" />
+      <string language="de-DE" displayName="Handschrift Kisuaheli" description="Handschrift [Beta] und Stift für Kisuaheli" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Κισουαχίλι" description="Χειρόγραφο κείμενο [Beta] και πένα για Κισουαχίλι" />
+      <string language="en-GB" displayName="Kiswahili handwriting" description="Handwriting [Beta] and pen for Kiswahili" />
+      <string language="en-US" displayName="Kiswahili handwriting" description="Handwriting [Beta] and pen for Kiswahili" />
+      <string language="es-ES" displayName="Escritura a mano en suajili" description="Escritura a mano [beta] y lápiz para suajili" />
+      <string language="es-MX" displayName="Escritura manual en suajili" description="Escritura manual [beta] y lápiz para suajili" />
+      <string language="et-EE" displayName="Käsitsikiri suahiili keeles" description="Käsitsikiri [beetaversioon] ja pliiats suahiili keele jaoks" />
+      <string language="fi-FI" displayName="Swahilin käsinkirjoitus" description="Käsinkirjoitus [beetaversio] ja kynä swahilille" />
+      <string language="fr-CA" displayName="Écriture manuscrite en swahili" description="Écriture manuscrite [bêta] et stylet en swahili" />
+      <string language="fr-FR" displayName="Écriture manuscrite Swahili" description="Écriture manuscrite [Bêta] et stylet pour Swahili" />
+      <string language="he-IL" displayName="כתב יד עבור קיסוואהילי" description="כתב יד [ביתא] ועט עבור קיסוואהילי" />
+      <string language="hr-HR" displayName="Rukopis za kiswahili" description="Rukopis [beta-verzija] i olovka za kiswahili" />
+      <string language="hu-HU" displayName="Szuahéli kézírás-felismerés" description="Kézírás-felismerés [bétaverzió] és tollkezelés szuahéli nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale kiswahili" description="Scrittura manuale [Beta] e penna per kiswahili" />
+      <string language="ja-JP" displayName="スワヒリ語手書き入力" description="スワヒリ語の手書き入力 [ベータ版] とペン" />
+      <string language="ko-KR" displayName="스와힐리어 필기" description="스와힐리어 필기 [베타] 및 펜" />
+      <string language="lt-LT" displayName="Kisvahilių rankraštis" description="Kisvahilių rankraštis [beta versija] ir liestukas" />
+      <string language="lv-LV" displayName="Svahili valodas rokraksts" description="Rokraksts [Beta] un pildspalva svahili valodai" />
+      <string language="nb-NO" displayName="Swahili håndskrift" description="Håndskrift [Beta] og penn for swahili" />
+      <string language="nl-NL" displayName="Handgeschreven tekst in het Kiswahili" description="Handgeschreven tekst [Bèta] en pen voor het Kiswahili" />
+      <string language="pl-PL" displayName="Pismo ręczne dla języka kiswahili" description="Pismo ręczne [Beta] i pióro dla języka kiswahili" />
+      <string language="qps-plocm" displayName="‏‏أبع[Kiswahili handwriting]לף" description="‏‏أبع[Handwriting [Beta] and pen for Kiswahili]לף" />
+      <string language="qps-ploc" displayName="[8u3od][Ķίѕẁäђĩℓί нάиďωґîтίпğ !!! !]" description="[0sOuZ][Ηάйðẁřĭťĩπģ [Вέтª] áήď ρεņ ƒøŕ Кιśẃǻħíŀї !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Manuscrito em quissuaíle" description="Manuscrito [beta] e caneta para quissuaíle" />
+      <string language="pt-PT" displayName="Escrita manual em kiswahili" description="Escrita manual [Beta] e com caneta para kiswahili" />
+      <string language="ro-RO" displayName="Scriere de mână pentru kiswahili" description="Scriere de mână [Beta] și stilou pentru kiswahili" />
+      <string language="ru-RU" displayName="Рукописный ввод на языке суахили" description="Рукописный ввод (бета-версия) и ввод с помощью пера на языке суахили" />
+      <string language="sk-SK" displayName="Písanie rukou pre swahilčinu" description="Písanie rukou [Beta] a perom pre swahilčinu" />
+      <string language="sl-SI" displayName="Rokopis za svahili" description="Rokopis [beta] in pero za svahili" />
+      <string language="sr-Latn-RS" displayName="Rukopis za svahili" description="Rukopis [Beta] i olovka za svahili" />
+      <string language="sv-SE" displayName="Handskrift för swahili" description="Handskrift [Beta] och penna för swahili" />
+      <string language="th-TH" displayName="ลายมือกีสวาฮีลี" description="ลายมือ [เบต้า] และปากกาสำหรับกีสวาฮีลี" />
+      <string language="tr-TR" displayName="Svahili dili el yazısı" description="Svahili dili için el yazısı [Beta] ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: суахілі" description="Рукописний текст (бета-версія) і перо: суахілі" />
+      <string language="zh-CN" displayName="斯瓦希里语手写" description="斯瓦希里语的手写 [Beta] 和笔" />
+      <string language="zh-TW" displayName="史瓦希里文手寫" description="適用於史瓦希里文的手寫 [搶鮮版 (Beta)] 與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="sw-ke" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="sw-ke" />
+      </dependency>
+    </declareCapability>
+    <update name="43b611cdc3c2fa8afe764710ea14530c">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-sw-ke-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="db0eb6492eebe936db84f2c373c728d3">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-sw-ke-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="8915266" />
+  </package>
+</assembly>

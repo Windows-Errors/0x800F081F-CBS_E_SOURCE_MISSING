@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Additional fonts: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" displayName="Korean Supplemental Fonts" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Kore-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="169" />
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="خطوط كورية تكميلية" description="الخطوط الإضافية: Batang، BatangChe، Dotum، DotumChe، Gulim، GulimChe، Gungsuh، GungsuhChe" />
+      <string language="bg-BG" displayName="Корейски – допълнителни шрифтове" description="Допълнителни шрифтове: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="cs-CZ" displayName="Doplňková korejská písma" description="Další písma: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="da-DK" displayName="Koreansk – supplerende skrifttyper" description="Ekstra skrifttyper: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="de-DE" displayName="Zusätzliche Schriftarten für Koreanisch" description="Zusätzliche Schriftarten: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="el-GR" displayName="Συμπληρωματικές γραμματοσειρές για Κορεατικά" description="Επιπλέον γραμματοσειρές: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="en-GB" displayName="Korean Supplemental Fonts" description="Additional fonts: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="en-US" displayName="Korean Supplemental Fonts" description="Additional fonts: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="es-ES" displayName="Fuentes complementarias coreanas" description="Fuentes adicionales: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="es-MX" displayName="Fuentes adicionales de coreano" description="Fuentes adicionales: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="et-EE" displayName="Lisafondid korea keele jaoks" description="Lisafondid: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="fi-FI" displayName="Korealaiset täydennysfontit" description="Lisäfontit: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh ja GungsuhChe" />
+      <string language="fr-CA" displayName="Polices coréennes supplémentaires" description="Polices supplémentaires : Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="fr-FR" displayName="Polices coréennes supplémentaires" description="Polices supplémentaires : Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="he-IL" displayName="גופנים נוספים עבור קוריאנית" description="גופנים נוספים: Batang,‏ BatangChe,‏ Dotum,‏ DotumChe,‏ Gulim,‏ GulimChe,‏ Gungsuh,‏ GungsuhChe" />
+      <string language="hr-HR" displayName="Dodatni fontovi za korejski" description="Dodatni fontovi: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="hu-HU" displayName="Koreai kiegészítő betűtípusok" description="További betűkészletek: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="it-IT" displayName="Tipi di carattere aggiuntivi coreano" description="Tipi di carattere aggiuntivi: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="ja-JP" displayName="韓国語補助フォント" description="追加フォント: Batang、BatangChe、Dotum、DotumChe、Gulim、GulimChe、Gungsuh、GungsuhChe" />
+      <string language="ko-KR" displayName="한국어 추가 글꼴" description="추가 글꼴: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="lt-LT" displayName="Korėjiečių kalbos papildomi šriftai" description="Papildomi šriftai: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="lv-LV" displayName="Korejiešu valodas papildu fonti" description="Papildu fonti: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="nb-NO" displayName="Flere koreanske skrifter" description="Flere skrifter: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="nl-NL" displayName="Extra lettertypen voor het Koreaans" description="Aanvullende lettertypen: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="pl-PL" displayName="Koreański — czcionki dodatkowe" description="Dodatkowe czcionki: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="qps-plocm" displayName="‏‏أبع[Korean Supplemental Fonts]לף" description="‏‏أبع[Additional fonts: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe]לף" />
+      <string language="qps-ploc" displayName="[zEMO4][Ķòřèдŉ Šųррℓēměñţαľ ₣øňŧş !!! !!!]" description="[A356j][Δďđιťîŏηàℓ ƒôйťś: Ьāτâńģ, ЬäтáⁿġÇħе, Ďöŧűм, ĎøţŭmĈħё, Ğűľім, Ġųľįм€ћé, Ĝϋηĝşŭħ, ĞųлġѕυнĊħė !!! !!! !!! !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Fontes Coreanas Complementares" description="Fontes adicionais: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="pt-PT" displayName="Tipos de letra suplementares de coreano" description="Tipos de letra adicionais: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="ro-RO" displayName="Fonturi suplimentare coreeană" description="Fonturi suplimentare: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="ru-RU" displayName="Дополнительные корейские шрифты" description="Дополнительные шрифты: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="sk-SK" displayName="Kórejské doplnkové písma" description="Ďalšie písma: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="sl-SI" displayName="Dodatne pisave za korejščino" description="Dodatne pisave: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="sr-Latn-RS" displayName="Dodatni fontovi za koreanski" description="Dodatni fontovi: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="sv-SE" displayName="Tilläggsteckensnitt för koreanska" description="Ytterligare teckensnitt: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="th-TH" displayName="แบบอักษรเพิ่มเติมภาษาเกาหลี" description="แบบอักษรเพิ่มเติม: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="tr-TR" displayName="Korece Ek Yazı Tipleri" description="Ek yazı tipleri: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="uk-UA" displayName="Додаткові шрифти для корейської" description="Додаткові шрифти: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="zh-CN" displayName="朝鲜语补充字体" description="附加字体: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+      <string language="zh-TW" displayName="韓文補充字型" description="其他字型: Batang, BatangChe, Dotum, DotumChe, Gulim, GulimChe, Gungsuh, GungsuhChe" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Fonts.Kore" version="1.0" language="und-Kore" />
+      </capability>
+    </declareCapability>
+    <update name="d9636815518530b7dac7a5be1dd5d9a4">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Kore-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="29820060" />
+  </package>
+</assembly>

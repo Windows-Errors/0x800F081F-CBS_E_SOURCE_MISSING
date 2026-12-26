@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling, text prediction, and document searching for Czech" displayName="Czech typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-cs-cz-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="45" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة التشيكية" description="التدقيق الإملائي وتوقع النص والبحث في المستند للتشيكية" />
+      <string language="bg-BG" displayName="Въвеждане на чешки език" description="Правописна проверка, предсказване на текст и търсене в документи за чешки език" />
+      <string language="cs-CZ" displayName="Psaní v češtině" description="Kontrola pravopisu, prediktivní vkládání textu a hledání v dokumentech pro češtinu" />
+      <string language="da-DK" displayName="Tjekkisk indtastning" description="Stavekontrol, tekstfuldførelse og dokumentsøgning til tjekkisk" />
+      <string language="de-DE" displayName="Eingabe Tschechisch" description="Rechtschreibprüfung, Textvorhersage und Dokumentsuche für Tschechisch" />
+      <string language="el-GR" displayName="Πληκτρολόγηση Τσεχικών" description="Ορθογραφία, πρόβλεψη κειμένου και αναζήτηση εγγράφων για Τσεχικά" />
+      <string language="en-GB" displayName="Czech typing" description="Spelling, text prediction and document searching for Czech" />
+      <string language="en-US" displayName="Czech typing" description="Spelling, text prediction, and document searching for Czech" />
+      <string language="es-ES" displayName="Escritura en checo" description="Ortografía, predicción de texto y búsqueda de documentos para checo" />
+      <string language="es-MX" displayName="Escritura en checo" description="Ortografía, predicción de texto y búsqueda de documentos para checo" />
+      <string language="et-EE" displayName="Tippimine tšehhi keeles" description="Õigekirjakontroll, tekstiennustus ja dokumentidest otsimine tšehhi keele jaoks" />
+      <string language="fi-FI" displayName="Tšekin kirjoitus" description="Oikeinkirjoitus, ennakoiva tekstinsyöttö ja asiakirjahaku tšekille" />
+      <string language="fr-CA" displayName="Saisie en tchèque" description="Orthographe, accélérateur de saisie et recherche de document pour le tchèque" />
+      <string language="fr-FR" displayName="Frappe en tchèque" description="Vérification d'orthographe, accélérateur de saisie et recherche de documents en tchèque" />
+      <string language="he-IL" displayName="הקלדה עבור צ'כית" description="איות, חיזוי טקסט וחיפוש מסמכים לצ'כית" />
+      <string language="hr-HR" displayName="Tipkanje na češkom" description="Provjera pravopisa, predviđanje teksta i pretraživanje dokumenata za češki" />
+      <string language="hu-HU" displayName="Cseh gépelés" description="Helyesírás-ellenőrzés, prediktív szövegbevitel és keresés a dokumentumokban cseh nyelven" />
+      <string language="it-IT" displayName="Digitazione ceco" description="Controllo ortografia, completamento del testo e ricerca di documenti per ceco" />
+      <string language="ja-JP" displayName="チェコ語入力" description="チェコ語のスペル チェック、予測入力、およびドキュメント検索" />
+      <string language="ko-KR" displayName="체코어 입력" description="체코어 맞춤법, 텍스트 자동 완성 및 문서 검색" />
+      <string language="lt-LT" displayName="Čekų rašymas klaviatūra" description="Rašyba, teksto numatymas ir dokumento ieška čekų kalba" />
+      <string language="lv-LV" displayName="Čehu valoda, rakstīšana" description="Pareizrakstība, teksta paredzēšana un dokumentu meklēšana čehu valodai" />
+      <string language="nb-NO" displayName="Tsjekkisk innskriving" description="Stavekontroll, tekstforutsigelse og dokumentsøk for tsjekkisk" />
+      <string language="nl-NL" displayName="Tsjechisch typen" description="Spelling, tekstvoorspelling en documenten doorzoeken voor Tsjechisch" />
+      <string language="pl-PL" displayName="Pisanie w języku czeskim" description="Pisownia, podpowiadanie tekstu i przeszukiwanie dokumentów dla języka czeskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Czech typing]לף" description="‏‏أبع[Spelling, text prediction, and document searching for Czech]לף" />
+      <string language="qps-ploc" displayName="[LuvxF][Ċžĕćħ тŷρîŉġ !!!]" description="[asKE3][Śрëŀłīиġ, ŧêжτ рґёδįςŧιοⁿ, ãńδ ðбçůмεηť ŝеªřćђīňġ ƒσѓ €żεċĥ !!! !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Digitação em tcheco" description="Ortografia, previsão de texto e pesquisa de documento para tcheco" />
+      <string language="pt-PT" displayName="Escrita em checo" description="Ortografia, predição de texto e pesquisa de documentos para Checo" />
+      <string language="ro-RO" displayName="Tastare pentru cehă" description="Ortografie, predicție text și căutare în documente pentru cehă" />
+      <string language="ru-RU" displayName="Ввод с клавиатуры для чешского языка" description="Проверка орфографии, прогнозирование текста и поиск в документе для чешского языка" />
+      <string language="sk-SK" displayName="Písanie – čeština" description="Kontrola pravopisu, dokončovanie textu a vyhľadávanie v dokumentoch pre češtinu" />
+      <string language="sl-SI" displayName="Tipkanje za češčino" description="Črkovanje, predvidevanje besedila in iskanje po dokumentu za češčino" />
+      <string language="sr-Latn-RS" displayName="Kucanje za češki" description="Pravopis, predviđanje teksta i pretraživanje dokumenata za češki" />
+      <string language="sv-SE" displayName="Skriva på tjeckiska" description="Stavning, textförutsägelse och dokumentsökning för tjeckiska" />
+      <string language="th-TH" displayName="พิมพ์ภาษาเช็ก" description="การสะกด การคาดเดาข้อความ และการค้นหาเอกสารเช็ก" />
+      <string language="tr-TR" displayName="Çek yazma" description="Çekçe için yazım denetimi, metin tahmini ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту: чеська" description="Перевірка правопису, завбачливий ввід тексту та пошук у документі: чеська" />
+      <string language="zh-CN" displayName="捷克语键入" description="捷克语拼写、文本预测和文档搜索" />
+      <string language="zh-TW" displayName="捷克文輸入" description="適用於捷克文的拼字檢查、文字預測與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="cs-cz" />
+      </capability>
+    </declareCapability>
+    <update name="ceb955ee76d5016b06503a6379c94b69">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-cs-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="d390e0ec96c53746fffb1f3ed83f46ae">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Hyphenation-Dictionaries-cs-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="1648ca6cc01b1500c1d2476b20e664f8">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-cs-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="40d16304c7afbbcfacdcc12e72fe4e8d">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-TextPrediction-Dictionaries-cs-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="31632857707945ee2b7ba9616f2c01af">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-cs-cz-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="19271702" />
+  </package>
+</assembly>

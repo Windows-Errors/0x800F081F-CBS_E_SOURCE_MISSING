@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana, text-to-speech, and Narrator for Italian" displayName="Italian text-to-speech" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-it-it-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="342" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تحويل النص إلى كلام باللغة الإيطالية" description="Cortana وتحويل النص إلى صوت والراوي للإيطالية" />
+      <string language="bg-BG" displayName="От текст към говор на италиански език" description="Cortana, функция &quot;от текст към говор&quot; и &quot;Разказвач&quot; за италиански език" />
+      <string language="cs-CZ" displayName="Převod textu na řeč pro italštinu" description="Cortana, převod textu na řeč a Předčítání pro italštinu" />
+      <string language="da-DK" displayName="Italiensk tekst-til-tale" description="Cortana, tekst-til-tale og Oplæser til italiensk" />
+      <string language="de-DE" displayName="Text-zu-Sprache Italienisch" description="Cortana, Text-zu-Sprache und Sprachausgabe für Italienisch" />
+      <string language="el-GR" displayName="Μετατροπή ιταλικού κειμένου σε ομιλία" description="Cortana, μετατροπή κειμένου σε ομιλία και Αφηγητής για Ιταλικά" />
+      <string language="en-GB" displayName="Italian text-to-speech" description="Cortana, text-to-speech and Narrator for Italian" />
+      <string language="en-US" displayName="Italian text-to-speech" description="Cortana, text-to-speech, and Narrator for Italian" />
+      <string language="es-ES" displayName="Texto a voz en italiano" description="Cortana, texto a voz y narrador para italiano" />
+      <string language="es-MX" displayName="Texto a voz en italiano" description="Cortana, texto a voz y Narrador para italiano" />
+      <string language="et-EE" displayName="Itaalia keele kõnesüntees" description="Cortana, kõnesüntees ja jutustaja itaalia keele jaoks" />
+      <string language="fi-FI" displayName="Italian teksti puheeksi" description="Cortana, teksti puheeksi ja Lukija italialle" />
+      <string language="fr-CA" displayName="Synthèse vocale pour l'italien" description="Cortana, synthèse vocale et Narrateur en italien" />
+      <string language="fr-FR" displayName="Conversion de texte par synthèse vocale en italien" description="Cortana, conversion de texte par synthèse vocale et Narrateur en italien" />
+      <string language="he-IL" displayName="טקסט לדיבור עבור איטלקית" description="Cortana, טקסט לדיבור וקורא הטקסטים לאיטלקית" />
+      <string language="hr-HR" displayName="Tekst u govor na talijanskom" description="Cortana, tekst u govor i pripovjedač za talijanski" />
+      <string language="hu-HU" displayName="Olasz szövegfelolvasás" description="Cortana, szövegfelolvasás és Narrátor olasz nyelven" />
+      <string language="it-IT" displayName="Sintesi vocale italiano" description="Cortana, sintesi vocale e Assistente vocale per italiano" />
+      <string language="ja-JP" displayName="イタリア語の音声合成" description="イタリア語の Cortana、音声合成、およびナレーター" />
+      <string language="ko-KR" displayName="이탈리아어 텍스트 음성 변환" description="이탈리아어 Cortana, 텍스트 음성 변환 및 내레이터" />
+      <string language="lt-LT" displayName="Italų k. modulis „tekstas į kalbą“" description="„Cortana“, tekstas į kalbą ir diktorius italų kalbai" />
+      <string language="lv-LV" displayName="Itāļu valodas teksta pārveidošana runā" description="Cortana, teksta-runas pārveidotājs un diktors itāļu valodai" />
+      <string language="nb-NO" displayName="Italiensk tekst-til-tale" description="Cortana, tekst-til-tale og Skjermleser for italiensk" />
+      <string language="nl-NL" displayName="Tekst naar spraak voor Italiaans" description="Cortana, tekst-naar-spraak en Verteller voor Italiaans" />
+      <string language="pl-PL" displayName="Zamiana tekstu na mowę dla języka włoskiego" description="Funkcja Cortana, zamiana tekstu na mowę i Narrator dla języka włoskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Italian text-to-speech]לף" description="‏‏أبع[Cortana, text-to-speech, and Narrator for Italian]לף" />
+      <string language="qps-ploc" displayName="[1unHn][Ĩŧāℓїäⁿ τє×ţ-τó-ŝрęєçн !!! !!]" description="[rmSp6][€õřтäήª, тĕхŧ-ţŏ-şρěēсĥ, äⁿď Пâяґăţόŕ ƒŏѓ Ìţąľįàπ !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Conversão de texto em fala em italiano" description="Cortana, conversão de texto em fala e Narrador para italiano" />
+      <string language="pt-PT" displayName="Conversão de texto em voz em italiano" description="Cortana, conversão de texto em voz e Narrador para Italiano" />
+      <string language="ro-RO" displayName="Text transformat în vorbire pentru italiană" description="Cortana, text transformat în vorbire și Narator pentru italiană" />
+      <string language="ru-RU" displayName="Преобразование текста в речь для итальянского языка" description="Кортана, преобразование текста в речь и экранный диктор для итальянского языка" />
+      <string language="sk-SK" displayName="Prevod textu na reč – taliančina" description="Cortana, prevod textu na reč a Moderátor pre taliančinu" />
+      <string language="sl-SI" displayName="Pretvarjanje besedila v govor za italijanščino" description="Cortana, pretvarjanje besedila v govor in Pripovedovalec za italijanščino" />
+      <string language="sr-Latn-RS" displayName="Tekst u govor za italijanski" description="Cortana, tekst u govor i Narator za italijanski" />
+      <string language="sv-SE" displayName="Text till tal för italienska" description="Cortana, text till tal och Skärmläsaren för italienska" />
+      <string language="th-TH" displayName="เป็นคำพูดภาษาอิตาลี" description="Cortana แปลงข้อความเป็นคำพูด และผู้บรรยายอิตาลี" />
+      <string language="tr-TR" displayName="İtalyanca metin okuma" description="İtalyanca için Cortana, metin okuma ve Ekran Okuyucu" />
+      <string language="uk-UA" displayName="Синтез мовлення: італійська" description="Cortana, синтез мовлення та екранний диктор: італійська" />
+      <string language="zh-CN" displayName="意大利语的文本到语音" description="意大利语 Cortana、文本到语音转换和讲述人" />
+      <string language="zh-TW" displayName="義大利文文字轉換語音" description="適用於義大利文的 Cortana、文字轉換語音與朗讀程式" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="it-it" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="it-it" />
+      </dependency>
+    </declareCapability>
+    <update name="5ed783d09f91eb7c6c0daae6f26652f0">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-it-it-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="c7e1a6f2f6aebecd9fa0cf3ae6263857">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-it-it-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="39310334" />
+  </package>
+</assembly>

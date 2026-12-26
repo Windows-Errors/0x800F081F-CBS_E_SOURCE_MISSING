@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling for Estonian" displayName="Estonian typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-et-ee-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="59" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الإستونية" description="التدقيق الإملائي للإستونية" />
+      <string language="bg-BG" displayName="Въвеждане на естонски" description="Правописна проверка за естонски език" />
+      <string language="cs-CZ" displayName="Psaní v estonštině" description="Kontrola pravopisu pro estonštinu" />
+      <string language="da-DK" displayName="Indtastning på estisk" description="Stavekontrol til estisk" />
+      <string language="de-DE" displayName="Eingabe Estnisch" description="Rechtschreibprüfung für Estnisch" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Εσθονικά" description="Ορθογραφία για Εσθονικά" />
+      <string language="en-GB" displayName="Estonian typing" description="Spelling for Estonian" />
+      <string language="en-US" displayName="Estonian typing" description="Spelling for Estonian" />
+      <string language="es-ES" displayName="Escritura de estonio" description="Ortografía para estonio" />
+      <string language="es-MX" displayName="Escritura en estonio" description="Ortografía para estonio" />
+      <string language="et-EE" displayName="Tippimine eesti keeles" description="Õigekirjakontroll eesti keele jaoks" />
+      <string language="fi-FI" displayName="Viron kirjoittaminen" description="Oikeinkirjoitus virolle" />
+      <string language="fr-CA" displayName="Écriture estonienne" description="Orthographe pour l'estonien" />
+      <string language="fr-FR" displayName="Saisie en estonien" description="Vérification d'orthographe en estonien" />
+      <string language="he-IL" displayName="הקלדה באסטונית" description="איות לאסטונית" />
+      <string language="hr-HR" displayName="Estonski - tipkanje" description="Provjera pravopisa za estonski" />
+      <string language="hu-HU" displayName="Észt gépelés" description="Helyesírás-ellenőrzés észt nyelven" />
+      <string language="it-IT" displayName="Digitazione estone" description="Controllo ortografia per estone" />
+      <string language="ja-JP" displayName="エストニア語入力" description="エストニア語のスペル チェック" />
+      <string language="ko-KR" displayName="에스토니아어 입력" description="에스토니아어 맞춤법" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra estų kalba" description="Rašyba estų kalba" />
+      <string language="lv-LV" displayName="Igauņu valodas mašīnrakstīšana" description="Pareizrakstība igauņu valodai" />
+      <string language="nb-NO" displayName="Estisk inntasting" description="Stavekontroll for estisk" />
+      <string language="nl-NL" displayName="Estlands typen" description="Spelling voor Ests" />
+      <string language="pl-PL" displayName="Pisanie w języku estońskim" description="Pisownia dla języka estońskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Estonian typing]לף" description="‏‏أبع[Spelling for Estonian]לף" />
+      <string language="qps-ploc" displayName="[QNMIz][Єśτŏήιăň ŧýрīйğ !!!]" description="[fzhuq][Ѕφêļĺίňġ ƒόř Σѕτòήĩáй !!! !]" />
+      <string language="pt-BR" displayName="Digitação de estoniano" description="Ortografia para estoniano" />
+      <string language="pt-PT" displayName="Tipo de letra estónio" description="Ortografia para Estónio" />
+      <string language="ro-RO" displayName="Tastare pentru estonă" description="Ortografie pentru estonă" />
+      <string language="ru-RU" displayName="Ввод на эстонском языке" description="Проверка орфографии для эстонского языка" />
+      <string language="sk-SK" displayName="Písanie v estónčine" description="Kontrola pravopisu pre estónčinu" />
+      <string language="sl-SI" displayName="Vnašanje v estonščini" description="Črkovanje za estonščino" />
+      <string language="sr-Latn-RS" displayName="Estonski: kucanje" description="Pravopis za estonski" />
+      <string language="sv-SE" displayName="Skriva på estniska" description="Stavning för estniska" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาเอสโตเนีย" description="การสะกดเอสโตเนีย" />
+      <string language="tr-TR" displayName="Estonca yazı" description="Estonca için yazım denetimi" />
+      <string language="uk-UA" displayName="Введення тексту естонською мовою" description="Перевірка правопису: естонська" />
+      <string language="zh-CN" displayName="爱沙尼亚语输入法" description="爱沙尼亚语拼写" />
+      <string language="zh-TW" displayName="愛沙尼亞文輸入" description="適用於愛沙尼亞文的拼字檢查" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="et-ee" />
+      </capability>
+    </declareCapability>
+    <update name="5ecb361c301aa26cf6c7f65508c60833">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-et-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="9385420" />
+  </package>
+</assembly>

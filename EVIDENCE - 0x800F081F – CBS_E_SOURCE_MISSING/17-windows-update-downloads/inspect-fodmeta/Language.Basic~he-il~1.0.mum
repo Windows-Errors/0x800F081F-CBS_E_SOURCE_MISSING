@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling, text prediction, and document searching for Hebrew" displayName="Hebrew typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-he-il-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="75" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة العبرية" description="التدقيق الإملائي وتوقع النص والبحث في المستند للعبرية" />
+      <string language="bg-BG" displayName="Въвеждане на иврит" description="Правописна проверка, предсказване на текст и търсене в документи за иврит" />
+      <string language="cs-CZ" displayName="Psaní v hebrejštině" description="Kontrola pravopisu, prediktivní vkládání textu a hledání v dokumentech pro hebrejštinu" />
+      <string language="da-DK" displayName="Indtastning på hebraisk" description="Stavekontrol, tekstfuldførelse og dokumentsøgning til hebraisk" />
+      <string language="de-DE" displayName="Eingabe Hebräisch" description="Rechtschreibprüfung, Textvorhersage und Dokumentsuche für Hebräisch" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Εβραϊκά" description="Ορθογραφία, πρόβλεψη κειμένου και αναζήτηση εγγράφων για Εβραϊκά" />
+      <string language="en-GB" displayName="Hebrew typing" description="Spelling, text prediction and document searching for Hebrew" />
+      <string language="en-US" displayName="Hebrew typing" description="Spelling, text prediction, and document searching for Hebrew" />
+      <string language="es-ES" displayName="Escritura de hebreo" description="Ortografía, predicción de texto y búsqueda de documentos para hebreo" />
+      <string language="es-MX" displayName="Escritura en hebreo" description="Ortografía, predicción de texto y búsqueda de documentos para hebreo" />
+      <string language="et-EE" displayName="Tippimine heebrea keeles" description="Õigekirjakontroll, tekstiennustus ja dokumentidest otsimine heebrea keele jaoks" />
+      <string language="fi-FI" displayName="Heprean kirjoittaminen" description="Oikeinkirjoitus, ennakoiva tekstinsyöttö ja asiakirjahaku heprealle" />
+      <string language="fr-CA" displayName="Écriture de l’hébreu" description="Orthographe, accélérateur de saisie et recherche de document pour l'hébreu" />
+      <string language="fr-FR" displayName="Saisie en hébreu" description="Vérification d'orthographe, accélérateur de saisie et recherche de documents en hébreu" />
+      <string language="he-IL" displayName="הקלדה בעברית" description="איות, חיזוי טקסט וחיפוש מסמכים לעברית" />
+      <string language="hr-HR" displayName="Hebrejski - tipkanje" description="Provjera pravopisa, predviđanje teksta i pretraživanje dokumenata za hebrejski" />
+      <string language="hu-HU" displayName="Héber gépelés" description="Helyesírás-ellenőrzés, prediktív szövegbevitel és keresés a dokumentumokban héber nyelven" />
+      <string language="it-IT" displayName="Digitazione ebraico" description="Controllo ortografia, completamento del testo e ricerca di documenti per ebraico" />
+      <string language="ja-JP" displayName="ヘブライ語入力" description="ヘブライ語のスペル チェック、予測入力、およびドキュメント検索" />
+      <string language="ko-KR" displayName="히브리어 입력" description="히브리어 맞춤법, 텍스트 자동 완성 및 문서 검색" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra hebrajų kalba" description="Rašyba, teksto numatymas ir dokumento ieška hebrajų kalba" />
+      <string language="lv-LV" displayName="Ivrita mašīnrakstīšana" description="Pareizrakstība, teksta paredzēšana un dokumentu meklēšana ivritam" />
+      <string language="nb-NO" displayName="Hebraisk inntasting" description="Stavekontroll, tekstforutsigelse og dokumentsøk for hebraisk" />
+      <string language="nl-NL" displayName="Hebreews typen" description="Spelling, tekstvoorspelling en documenten doorzoeken voor Hebreeuws" />
+      <string language="pl-PL" displayName="Pisanie w języku hebrajskim" description="Pisownia, podpowiadanie tekstu i przeszukiwanie dokumentów dla języka hebrajskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Hebrew typing]לף" description="‏‏أبع[Spelling, text prediction, and document searching for Hebrew]לף" />
+      <string language="qps-ploc" displayName="[PmvUN][Ĥзьґēώ ťÿρíпğ !!!]" description="[QPCCa][Ŝφéŀℓíńğ, ťéжτ ρяêδϊćτïоⁿ, дńď ďόςūm℮йť śзǻřçħійģ ƒбŗ Ηēъŗęш !!! !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Digitação de hebraico" description="Ortografia, previsão de texto e pesquisa de documento para hebraico" />
+      <string language="pt-PT" displayName="Escrita em hebraico" description="Ortografia, predição de texto e pesquisa de documentos para Hebraico" />
+      <string language="ro-RO" displayName="Tastare pentru ebraică" description="Ortografie, predicție text și căutare în documente pentru ebraică" />
+      <string language="ru-RU" displayName="Ввод на языке иврит" description="Проверка орфографии, прогнозирование текста и поиск в документе для иврита" />
+      <string language="sk-SK" displayName="Písanie v hebrejčine" description="Kontrola pravopisu, dokončovanie textu a vyhľadávanie v dokumentoch pre hebrejčinu" />
+      <string language="sl-SI" displayName="Vnašanje v hebrejščini" description="Črkovanje, predvidevanje besedila in iskanje po dokumentu za hebrejščino" />
+      <string language="sr-Latn-RS" displayName="Hebrejski: kucanje" description="Pravopis, predviđanje teksta i pretraživanje dokumenata za hebrejski" />
+      <string language="sv-SE" displayName="Skriva på hebreiska" description="Stavning, textförutsägelse och dokumentsökning för hebreiska" />
+      <string language="th-TH" displayName="การคาดเดาข้อความ การสะกด และเอกสารที่ค้นหาสำหรับภาษาฮิบรู" description="การสะกด การคาดเดาข้อความ และการค้นหาเอกสารฮิบรู" />
+      <string language="tr-TR" displayName="İbranice yazı" description="İbranice için yazım denetimi, metin tahmini ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту мовою іврит" description="Перевірка правопису, завбачливий ввід тексту та пошук у документі: іврит" />
+      <string language="zh-CN" displayName="希伯来语输入法" description="希伯来语拼写、文本预测和文档搜索" />
+      <string language="zh-TW" displayName="希伯來文輸入" description="適用於希伯來文的拼字檢查、文字預測與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="he-il" />
+      </capability>
+    </declareCapability>
+    <update name="53b4fa16801452cd8b188ff694159c58">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-he-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="8ab3af441fe3feeabf92e8ff971b4d2e">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-he-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="13c8ede3a59293facbd04fff49e0ac24">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-TextPrediction-Dictionaries-he-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="ab6d26eb66b77543c601dd1b2351de05">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-he-il-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="24040129" />
+  </package>
+</assembly>

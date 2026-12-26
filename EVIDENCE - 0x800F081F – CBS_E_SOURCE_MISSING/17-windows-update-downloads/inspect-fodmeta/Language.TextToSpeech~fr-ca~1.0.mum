@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana and text-to-speech for French (Canada)" displayName="French (Canada) text-to-speech" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-fr-ca-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="334" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تحويل النص إلى كلام باللغة الفرنسية (كندا)" description="Cortana وتحويل النص إلى كلام للغة الفرنسية (كندا)" />
+      <string language="bg-BG" displayName="Функция „от текст към говор“ за френски (Канада)" description="Cortana и функция „от текст към говор“ за френски (Канада)" />
+      <string language="cs-CZ" displayName="Převod textu na řeč pro francouzštinu (Kanada)" description="Cortana a převod textu na řeč pro francouzštinu (Kanada)" />
+      <string language="da-DK" displayName="Fransk (Canada) tekst-til-tale" description="Cortana og tekst-til-tale til fransk (Canada)" />
+      <string language="de-DE" displayName="Französisch (Kanada) Text-zu-Sprache" description="Cortana und Text-zu-Sprache für Französisch (Kanada)" />
+      <string language="el-GR" displayName="Μετατροπή κειμένου σε ομιλία για Γαλλικά (Καναδά)" description="Cortana, μετατροπή κειμένου σε ομιλία και Αφηγητής για Γαλλικά (Καναδά)" />
+      <string language="en-GB" displayName="French (Canada) text-to-speech" description="Cortana and text-to-speech for French (Canada)" />
+      <string language="en-US" displayName="French (Canada) text-to-speech" description="Cortana and text-to-speech for French (Canada)" />
+      <string language="es-ES" displayName="Texto a voz en francés (Canadá)" description="Cortana y texto a voz para francés (Canadá)" />
+      <string language="es-MX" displayName="Texto a voz en francés (Canadá)" description="Cortana y texto a voz para francés (Canadá)" />
+      <string language="et-EE" displayName="Prantsuse keele (Kanada) kõnesüntees" description="Cortana ja kõnesüntees prantsuse keele jaoks (Kanada)" />
+      <string language="fi-FI" displayName="Ranskan (Kanada) teksti puheeksi" description="Cortana ja teksti puheeksi ranskalle (Kanada)" />
+      <string language="fr-CA" displayName="Conversion de texte par synthèse vocale pour le français (Canada)" description="Cortana et conversion de texte par synthèse vocale pour le français (Canada)" />
+      <string language="fr-FR" displayName="Conversion de texte français (Canada) par synthèse vocale" description="Cortana et conversion de texte par synthèse vocale en français (Canada)" />
+      <string language="he-IL" displayName="טקסט לדיבור לצרפתית (קנדה)" description="Cortana וטקסט לדיבור לצרפתית (קנדה)" />
+      <string language="hr-HR" displayName="Francuski (Kanada) tekst u govor" description="Cortana i tekst u govor za francuski (Kanada)" />
+      <string language="hu-HU" displayName="Francia (Kanada) szövegfelolvasás" description="Cortana és szövegfelolvasás (kanadai) francia nyelven" />
+      <string language="it-IT" displayName="Sintesi vocale francese (Canada)" description="Cortana e sintesi vocale per francese (Canada)" />
+      <string language="ja-JP" displayName="フランス語 (カナダ) の音声合成" description="フランス語 (カナダ) の Cortana と音声合成" />
+      <string language="ko-KR" displayName="프랑스어(캐나다) 텍스트 음성 변환" description="프랑스어(캐나다) Cortana 및 텍스트 음성 변환" />
+      <string language="lt-LT" displayName="Prancūzų k. (Kanada) modulis „tekstas į kalbą“" description="„Cortana“, „tekstas į kalbą“ ir diktorius prancūzų kalbai (Kanada)" />
+      <string language="lv-LV" displayName="Franču (Kanāda) valodas teksta pārveidošana runā" description="Cortana, teksta pārveidošana runā un diktors franču (Kanāda) valodai" />
+      <string language="nb-NO" displayName="Fransk (Canada) – tekst-til-tale" description="Cortana og tekst til tale for fransk (Canada)" />
+      <string language="nl-NL" displayName="Frans (Canada), tekst-naar-spraak" description="Cortana en tekst-naar-spraak voor Frans (Canada)" />
+      <string language="pl-PL" displayName="Zamiana tekstu na mowę dla języka francuskiego (Kanada)" description="Cortana i zamiana tekstu na mowę dla języka francuskiego (Kanada)" />
+      <string language="qps-plocm" displayName="‏‏أبع[French (Canada) text-to-speech]לף" description="‏‏أبع[Cortana and text-to-speech for French (Canada)]לף" />
+      <string language="qps-ploc" displayName="[ZeLuq][₣řéŋ¢ħ (Ċàńдδā) тèхť-ţб-ŝрēэćн !!! !!! ]" description="[2h3Lz][Ĉǿŗťαйâ áņđ ŧэжŧ-ţò-śφéεςђ ƒόг ₣ŕêⁿсħ (Çдήāðá) !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Conversão de texto em fala em francês (Canadá)" description="Cortana e conversão de texto em fala para francês (Canadá)" />
+      <string language="pt-PT" displayName="Conversão de texto em voz para francês (Canadá)" description="Cortana e conversão de texto em voz para francês (Canadá)" />
+      <string language="ro-RO" displayName="Text transformat în vorbire pentru franceză (Canada)" description="Cortana și text transformat în vorbire pentru franceză (Canada)" />
+      <string language="ru-RU" displayName="Преобразование текста в речь для французского языка (Канада)" description="Кортана и преобразование текста в речь для французского языка (Канада)" />
+      <string language="sk-SK" displayName="Prevod textu na reč – francúzština (Kanada)" description="Cortana a prevod textu na reč pre francúzštinu (Kanada)" />
+      <string language="sl-SI" displayName="Pretvarjanje besedila v govor za francoščino (Kanada)" description="Cortana in pretvarjanje besedila v govor za francoščino (Kanada)" />
+      <string language="sr-Latn-RS" displayName="francuski (Kanada) – tekst u govor" description="Cortana i tekst u govor za francuski (Kanada)" />
+      <string language="sv-SE" displayName="Text till tal för franska (Kanada)" description="Cortana och text till tal för franska (Kanada)" />
+      <string language="th-TH" displayName="การแปลงข้อความเป็นคำพูดภาษาฝรั่งเศส (แคนาดา)" description="Cortana และการแปลงข้อความเป็นคำพูดสำหรับภาษาฝรั่งเศส (แคนาดา)" />
+      <string language="tr-TR" displayName="Fransızca (Kanada) metin okuma" description="Fransızca (Kanada) için Cortana ve metin okuma" />
+      <string language="uk-UA" displayName="Синтез мовлення: французька мова (Канада)" description="Cortana та синтез мовлення: французька мова (Канада)" />
+      <string language="zh-CN" displayName="法语(加拿大)文本到语音转换" description="法语(加拿大) Cortana 和文本到语音转换" />
+      <string language="zh-TW" displayName="法文 (加拿大) 文字轉換語音" description="適用於法文 (加拿大) 的 Cortana 與文字轉換語音" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="fr-ca" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="fr-ca" />
+      </dependency>
+    </declareCapability>
+    <update name="40d0aaa65a7807aaa317aa882eee3442">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-fr-ca-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="8608d0593fba5156a1a8aa799ddb0b2f">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-fr-ca-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="43581706" />
+  </package>
+</assembly>

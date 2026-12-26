@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Optical character recognition for Chinese (Taiwan)" displayName="Chinese (Taiwan) optical character recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-zh-tw-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="297" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تعرّف بصري على الحروف الصينية (تايوان)" description="تعرّف بصري على الحروف الصينية (تايوان)" />
+      <string language="bg-BG" displayName="Оптично разпознаване на знаци за китайски (Тайван)" description="Оптично разпознаване на знаци за китайски (Тайван)" />
+      <string language="cs-CZ" displayName="Technologie OCR pro čínštinu (Tchaj-wan)" description="Optické rozpoznávání znaků pro čínštinu (Tchaj-wan)" />
+      <string language="da-DK" displayName="Kinesisk (Taiwan) optisk tegngenkendelse" description="Optisk tegngenkendelse for kinesisk (Taiwan)" />
+      <string language="de-DE" displayName="Chinesisch (Taiwan) optische Zeichenerkennung" description="Optische Zeichenerkennung für Chinesisch (Taiwan)" />
+      <string language="el-GR" displayName="Οπτική αναγνώριση χαρακτήρων Κινεζικών (Ταϊβάν)" description="Οπτική αναγνώριση χαρακτήρων για Κινεζικά (Ταϊβάν)" />
+      <string language="en-GB" displayName="Chinese (Taiwan) optical character recognition" description="Optical character recognition for Chinese (Taiwan)" />
+      <string language="en-US" displayName="Chinese (Taiwan) optical character recognition" description="Optical character recognition for Chinese (Taiwan)" />
+      <string language="es-ES" displayName="Reconocimiento óptico de caracteres del chino (Taiwán)" description="Reconocimiento óptico de caracteres para chino (Taiwán)" />
+      <string language="es-MX" displayName="Reconocimiento óptico de caracteres en Chino (Taiwán)" description="Reconocimiento óptico de caracteres para chino (Taiwán)" />
+      <string language="et-EE" displayName="Hiina keele (Taiwan) optiline märgituvastus" description="Optiline märgituvastus hiina keele jaoks (Taiwan)" />
+      <string language="fi-FI" displayName="Kiinan (Taiwan) optinen merkkien tunnistus" description="Kiinan (Taiwan) optinen merkkien tunnistus" />
+      <string language="fr-CA" displayName="Reconnaissance optique des caractères chinois (Taiwan)" description="Reconnaissance optique de caractères pour le chinois (Taïwan)" />
+      <string language="fr-FR" displayName="Reconnaissance optique des caractères chinois (Taïwan)" description="Reconnaissance optique de caractères pour le chinois (Taïwan)" />
+      <string language="he-IL" displayName="זיהוי אופטי של תווים סיניים (טייוואן)" description="זיהוי תווים אופטי בסינית (טייוואן)" />
+      <string language="hr-HR" displayName="Optičko prepoznavanje znakova na kineskom (Tajvan)" description="Optičko prepoznavanje znakova za kineski (Tajvan)" />
+      <string language="hu-HU" displayName="Kínai (Tajvan) optikai karakterfelismerés" description="Optikai karakterfelismerés (tajvani) kínai nyelven" />
+      <string language="it-IT" displayName="Cinese (Taiwan), riconoscimento ottico dei caratteri" description="Riconoscimento ottico dei caratteri per cinese (Taiwan)" />
+      <string language="ja-JP" displayName="中国語 (台湾) の光学式文字認識" description="中国語 (台湾) の光学式文字認識" />
+      <string language="ko-KR" displayName="중국어(대만) 광학 인식" description="중국어(대만) 광학 인식" />
+      <string language="lt-LT" displayName="Kinų (Taivanas) kalbos optinis ženklų atpažinimas" description="Kinų (Taivanas) kalbos optinis ženklų atpažinimas" />
+      <string language="lv-LV" displayName="Ķīniešu (Taivāna) valodas optiskā rakstzīmju pazīšana" description="Optiskā rakstzīmju pazīšana ķīniešu (Taivāna) valodai" />
+      <string language="nb-NO" displayName="Kinesisk (Taiwan), optisk tegngjenkjenning" description="Optisk tegngjenkjenning for kinesisk (Taiwan)" />
+      <string language="nl-NL" displayName="Chinees (Taiwan), optische tekenherkenning" description="Optische tekenherkenning voor Chinees (Taiwan)" />
+      <string language="pl-PL" displayName="Optyczne rozpoznawanie znaków w języku chińskim (Tajwan)" description="Optyczne rozpoznawanie znaków dla języka chińskiego (Tajwan)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Chinese (Taiwan) optical character recognition]לף" description="‏‏أبع[Optical character recognition for Chinese (Taiwan)]לף" />
+      <string language="qps-ploc" displayName="[TBAOG][Çћΐлέś℮ (Ťдїώåŉ) ōφŧіčåĺ çђăŗăĉŧěґ řеčοğήĭťįбń !!! !!! !!! !]" description="[2u0F1][Óрţĩĉдľ ςнãгãçτėŕ ŗёčôģпιτîοŋ ƒбг Ćħιŋèŝэ (Ťάίẅāñ) !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Reconhecimento óptico de caracteres em chinês (Taiwan)" description="Reconhecimento óptico de caracteres para chinês (Taiwan)" />
+      <string language="pt-PT" displayName="Reconhecimento ótico de carateres para chinês (Taiwan)" description="Reconhecimento ótico de carateres para chinês (Taiwan)" />
+      <string language="ro-RO" displayName="Recunoașterea optică a caracterelor pentru chineză (Taiwan)" description="Recunoașterea optică a caracterelor pentru chineză (Taiwan)" />
+      <string language="ru-RU" displayName="Распознавание текста для китайского языка (Тайвань)" description="Распознавание текста для китайского языка (Тайвань)" />
+      <string language="sk-SK" displayName="Optické rozpoznávanie znakov OCR pre čínštinu (Taiwan)" description="Optické rozpoznávanie znakov OCR pre čínštinu (Taiwan)" />
+      <string language="sl-SI" displayName="Optično prepoznavanje znakov za kitajščino (Tajvan)" description="Optično prepoznavanje znakov za kitajščino (Tajvan)" />
+      <string language="sr-Latn-RS" displayName="kineski (Tajvan) – optičko prepoznavanje znakova" description="Optičko prepoznavanje znakova za kineski (Tajvan)" />
+      <string language="sv-SE" displayName="Optisk teckenläsning för kinesiska (Taiwan)" description="Optisk teckenläsning för kinesiska (Taiwan)" />
+      <string language="th-TH" displayName="การรู้จำอักขระด้วยแสงสำหรับภาษาจีน (ไต้หวัน)" description="การรู้จำอักขระด้วยแสงสำหรับภาษาจีน (ไต้หวัน)" />
+      <string language="tr-TR" displayName="Çince (Tayvan) optik karakter tanıma" description="Çince (Tayvan) için optik karakter tanıma" />
+      <string language="uk-UA" displayName="Оптичне розпізнавання символів: китайська мова (Тайвань)" description="Оптичне розпізнавання символів для китайської мови (Тайвань)" />
+      <string language="zh-CN" displayName="中文(台湾)光学字符识别" description="中文(台湾)光学字符识别" />
+      <string language="zh-TW" displayName="中文 (台灣) 光學字元辨識" description="適用於中文 (台灣) 的光學字元辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.OCR" version="1.0" language="zh-tw" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="zh-tw" />
+      </dependency>
+    </declareCapability>
+    <update name="84d1210d44ff121e559365597567d2f4">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-zh-tw-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="3755651" />
+  </package>
+</assembly>

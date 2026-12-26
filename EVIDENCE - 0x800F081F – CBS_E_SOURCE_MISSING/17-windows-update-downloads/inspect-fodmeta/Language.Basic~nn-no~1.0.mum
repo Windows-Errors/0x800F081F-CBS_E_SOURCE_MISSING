@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling for Norwegian (Nynorsk)" displayName="Norwegian (Nynorsk) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-nn-no-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="109" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة النرويجية (Nynorsk)" description="التدقيق الإملائي للنرويجية (نينورسك)" />
+      <string language="bg-BG" displayName="Въвеждане на норвежки (Nynorsk)" description="Правописна проверка за норвежки език (Нинорск)" />
+      <string language="cs-CZ" displayName="Psaní v norštině (Nynorsk)" description="Kontrola pravopisu pro norštinu (nynorsk)" />
+      <string language="da-DK" displayName="Indtastning på norsk (nynorsk)" description="Stavekontrol til norsk (nynorsk)" />
+      <string language="de-DE" displayName="Eingabe Norwegisch (Nynorsk)" description="Rechtschreibprüfung für Norwegisch (Nynorsk)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Νορβηγικά (Nynorsk)" description="Ορθογραφία για Νορβηγικά (Nynorsk)" />
+      <string language="en-GB" displayName="Norwegian (Nynorsk) typing" description="Spelling for Norwegian (Nynorsk)" />
+      <string language="en-US" displayName="Norwegian (Nynorsk) typing" description="Spelling for Norwegian (Nynorsk)" />
+      <string language="es-ES" displayName="Escritura de noruego (Nynorsk)" description="Ortografía para noruego (Nynorsk)" />
+      <string language="es-MX" displayName="Escritura en noruego (Nynorsk)" description="Ortografía para noruego (nynorsk)" />
+      <string language="et-EE" displayName="Tippimine norra (nynorsk) keeles" description="Õigekirjakontroll norra keele (nynorsk) jaoks" />
+      <string language="fi-FI" displayName="Norjan (nynorsk) kirjoittaminen" description="Oikeinkirjoitus norjalle (nynorsk)" />
+      <string language="fr-CA" displayName="Écriture norvégienne (nynorsk)" description="Orthographe pour le norvégien (nynorsk)" />
+      <string language="fr-FR" displayName="Saisie en norvégien (Nynorsk)" description="Vérification d'orthographe en norvégien (nynorsk)" />
+      <string language="he-IL" displayName="הקלדה בנורווגית (Nynorsk)" description="איות לנורווגית (Nynorsk)" />
+      <string language="hr-HR" displayName="Norveški (Nynorsk) - tipkanje" description="Provjera pravopisa za norveški (nynorsk)" />
+      <string language="hu-HU" displayName="Norvég (nynorsk) gépelés" description="Helyesírás-ellenőrzés (nynorsk) norvég nyelven" />
+      <string language="it-IT" displayName="Digitazione norvegese (Nynorsk)" description="Controllo ortografia per norvegese (Nynorsk)" />
+      <string language="ja-JP" displayName="ノルウェー語 (ニーノシュク) 入力" description="ノルウェー語 (ニーノシュク) のスペル チェック" />
+      <string language="ko-KR" displayName="노르웨이어(니노르스크) 입력" description="노르웨이어(니노르스크) 맞춤법" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra norvegų (Nynorsk) kalba" description="Rašyba norvegų kalba (Nynorsk)" />
+      <string language="lv-LV" displayName="Norvēģu (jaunnorvēģu) valodas mašīnrakstīšana" description="Pareizrakstība norvēģu valodai (jaunnorvēģu)" />
+      <string language="nb-NO" displayName="Norsk (nynorsk) inntasting" description="Stavekontroll for norsk (nynorsk)" />
+      <string language="nl-NL" displayName="Noors (Nynorsk) typen" description="Spelling voor Noors (Nynorsk)" />
+      <string language="pl-PL" displayName="Pisanie w języku norweskim (Nynorsk)" description="Pisownia dla języka norweskiego (Nynorsk)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Norwegian (Nynorsk) typing]לף" description="‏‏أبع[Spelling for Norwegian (Nynorsk)]לף" />
+      <string language="qps-ploc" displayName="[xRxfR][Ńŏŕŵéğĩăⁿ (Ňуπσґśκ) ţŷφΐńĝ !!! !!!]" description="[j8iCD][Śφéℓĺϊŋğ ƒοř Ńσгẃ℮ģïάņ (Ňγиôяŝк) !!! !!! !]" />
+      <string language="pt-BR" displayName="Digitação de norueguês (Nynorsk)" description="Ortografia para norueguês (Nynorsk)" />
+      <string language="pt-PT" displayName="Escrita em norueguês (nynorsk)" description="Ortografia para Norueguês (Nynorsk)" />
+      <string language="ro-RO" displayName="Tastare pentru norvegiană (Nynorsk)" description="Ortografie pentru norvegiană (Nynorsk)" />
+      <string language="ru-RU" displayName="Ввод на норвежском языке (нюнорск)" description="Проверка орфографии для норвежского языка (нюнорск)" />
+      <string language="sk-SK" displayName="Písanie v nórčine (Nynorsk)" description="Kontrola pravopisu pre nórčinu (Nynorsk)" />
+      <string language="sl-SI" displayName="Vnašanje v norveščini (ninorsk)" description="Črkovanje za norveščino (ninorsk)" />
+      <string language="sr-Latn-RS" displayName="Norveški (ninorsk): kucanje" description="Pravopis za norveški (ninorsk)" />
+      <string language="sv-SE" displayName="Skriva på norska (nynorsk)" description="Stavning för norska (nynorsk)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษานอร์เวย์ (Nynorsk)" description="การสะกดสำหรับภาษานอร์เวย์ (ไนนอสก์)" />
+      <string language="tr-TR" displayName="Norveççe (Nynorsk) yazı" description="Norveççe (Nynorsk) için yazım denetimi" />
+      <string language="uk-UA" displayName="Введення тексту норвезькою мовою (нюношк)" description="Перевірка правопису: норвезька (нюношк)" />
+      <string language="zh-CN" displayName="挪威语(尼诺斯克语)输入法" description="挪威语(尼诺斯克语)拼写" />
+      <string language="zh-TW" displayName="挪威文 (耐諾斯克) 輸入" description="適用於挪威文 (耐諾斯克) 的拼字檢查" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="nn-no" />
+      </capability>
+    </declareCapability>
+    <update name="88ded22b85e0556117f8bd5a90afdb72">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Hyphenation-Dictionaries-nn-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="0f0eef2b43f2b17e35a695d30d1e553a">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-nn-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="4103423" />
+  </package>
+</assembly>

@@ -1,0 +1,37 @@
+﻿2026-11-19 06:10:08, Info                  CBS    TI: --- Initializing Trusted Installer ---
+2026-11-19 06:10:08, Info                  CBS    TI: Last boot time: 2026-11-18 16:49:02.500
+2026-11-19 06:10:08, Info                  CBS    TrustedInstaller terminated with pending operations.
+2026-11-19 06:10:08, Info                  CBS    Starting TrustedInstaller initialization.
+2026-11-19 06:10:08, Info                  CBS    Lock: New lock added: CCbsPublicSessionClassFactory, level: 30, total lock:4
+2026-11-19 06:10:08, Info                  CBS    Lock: New lock added: CCbsPublicSessionClassFactory, level: 30, total lock:5
+2026-11-19 06:10:08, Info                  CBS    Lock: New lock added: WinlogonNotifyLock, level: 8, total lock:6
+2026-11-19 06:10:08, Info                  CBS    Ending TrustedInstaller initialization.
+2026-11-19 06:10:08, Info                  CBS    Starting the TrustedInstaller main loop.
+2026-11-19 06:10:08, Info                  CBS    TrustedInstaller service starts successfully.
+2026-11-19 06:10:08, Info                  CBS    Winlogon: Registering for CreateSession notifications
+2026-11-19 06:10:08, Info                  CBS    Winlogon: Loading SysNotify DLL
+2026-11-19 06:10:08, Info                  CBS    Winlogon: Starting notify server 
+2026-11-19 06:10:08, Info                  CBS    TI: started and RebootPending volatile key indicates that a reboot is pending, skip startup processing.
+2026-11-19 06:10:08, Info                  CBS    TI: Startup Processing completes, release startup processing lock.
+2026-11-19 06:10:09, Info                  CBS    Starting TiWorker initialization.
+2026-11-19 06:10:09, Info                  CBS    Lock: New lock added: TiWorkerClassFactory, level: 30, total lock:2
+2026-11-19 06:10:09, Info                  CBS    Ending TiWorker initialization.
+2026-11-19 06:10:09, Info                  CBS    Starting the TiWorker main loop.
+2026-11-19 06:10:09, Info                  CBS    TiWorker starts successfully.
+2026-11-19 06:10:09, Info                  CBS    No content found - 'C:\WINDOWS\SystemTemp\CbsTemp._ForDelete'
+2026-11-19 06:10:09, Info                  CBS    Priority: Restoring default priority
+2026-11-19 06:10:09, Info                  CBS    Lock: New lock added: CCbsWorker, level: 5, total lock:3
+2026-11-19 06:10:09, Info                  CBS    TiWorker: Client requests SFP repair object.
+2026-11-19 06:10:09, Info                  CBS    Universal Time is: 2026-11-19 14:10:09.405
+2026-11-19 06:10:09, Info                  CBS    Loaded Servicing Stack v10.0.26100.10013 with Core: C:\WINDOWS\winsxs\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.26100.10013_none_51abd6f274a1ba89\cbscore.dll
+2026-11-19 06:10:09, Info                  CBS    Build: 26100.6.amd64fre.ge_release_flt.260716-1700
+2026-11-19 06:10:09, Info                  CBS    Current Overlay Status: 0, Velocity configured status: 0
+2026-11-19 06:10:09, Info                  CSI    00000001@2026/11/19:14:10:09.415 WcpInitialize: wcp.dll version 10.0.26100.10013 (WinBuild.160101.0800)
+2026-11-19 06:10:09, Info                  CBS    Module starts contributing to an existing logging session
+2026-11-19 06:10:09, Info                  CBS    TurboContainer load Successful
+2026-11-19 06:10:09, Info                  CBS    Lock: New lock added: CCbsSessionManager, level: 11, total lock:9
+2026-11-19 06:10:09, Info                  CBS    Lock: New lock added: CSIInventoryCriticalSection, level: 64, total lock:10
+2026-11-19 06:10:09, Info                  CSI    00000002@2026/11/19:14:10:09.465 WcpInitialize: wcp.dll version 10.0.26100.10013 (WinBuild.160101.0800)
+2026-11-19 06:10:09, Info                  CSI    00000003 Perf: LRU Cache Initialize @0x553e20; Maximum Size: 1024 MiB; Initial Elements: 10485
+2026-11-19 06:10:09, Info                  CSI    00000004 CSI Store 22813088 initialized
+2026-11-19 06:10:09, Info                  CSI    00000005 Transaction merge required, do-not-merge flag passed.

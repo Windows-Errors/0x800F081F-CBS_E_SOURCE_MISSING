@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Speech recognition for Chinese (Hong Kong SAR)" displayName="Chinese (Hong Kong SAR) speech recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-zh-hk-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="313" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="التعرف على الكلام باللغة الصينية (المنطقة الإدارية الخاصة في هونج كونج)" description="التعرف على الكلام للصينية (هونغ كونغ .S. A. R)" />
+      <string language="bg-BG" displayName="Разпознаване на говор на китайски език (Хонконг, САР)" description="Разпознаване на говор за китайски език (Хонконг, САР)" />
+      <string language="cs-CZ" displayName="Rozpoznávání řeči pro čínštinu (Hongkong – zvláštní administrativní oblast)" description="Rozpoznávání řeči pro čínštinu (Hongkong – zvláštní administrativní oblast)" />
+      <string language="da-DK" displayName="Kinesisk (SAR Hongkong) talegenkendelse" description="Kinesisk (SAR Hongkong) talegenkendelse" />
+      <string language="de-DE" displayName="Spracherkennung Chinesisch (Hongkong SAR)" description="Spracherkennung für Chinesisch (Hongkong SAR)" />
+      <string language="el-GR" displayName="Αναγνώριση ομιλίας Κινεζικών (Χονγκ Κονγκ ΕΔΠ)" description="Αναγνώριση ομιλίας για Κινεζικά (Χονγκ Κονγκ ΕΔΠ)" />
+      <string language="en-GB" displayName="Chinese (Hong Kong SAR) speech recognition" description="Speech recognition for Chinese (Hong Kong SAR)" />
+      <string language="en-US" displayName="Chinese (Hong Kong SAR) speech recognition" description="Speech recognition for Chinese (Hong Kong SAR)" />
+      <string language="es-ES" displayName="Reconocimiento de voz en chino (RAE de Hong Kong)" description="Reconocimiento de voz para chino (RAE de Hong Kong)" />
+      <string language="es-MX" displayName="Reconocimiento de voz en chino (RAE de Hong Kong)" description="Reconocimiento de voz para chino (RAE de Hong Kong)" />
+      <string language="et-EE" displayName="Hiina keele (Hongkong) kõnetuvastus" description="Kõnetuvastus hiina keele jaoks (Hongkongi EHP)" />
+      <string language="fi-FI" displayName="Kiinan (Hongkong, erityishallintoalue) puheentunnistus" description="Puheentunnistus kiinalle (Hongkong, erityishallintoalue)" />
+      <string language="fr-CA" displayName="Reconnaissance vocale pour le chinois (Hong Kong RAS)" description="Reconnaissance vocale du chinois (Hong Kong RAS)" />
+      <string language="fr-FR" displayName="Reconnaissance vocale en chinois (Hong Kong R.A.S.)" description="Reconnaissance vocale en chinois (Hong Kong R.A.S.)" />
+      <string language="he-IL" displayName="זיהוי דיבור עבור סינית (הונג קונג SAR)" description="זיהוי דיבור לסינית (הונג קונג SAR)" />
+      <string language="hr-HR" displayName="Prepoznavanje govora na kineskom (Posebno upravno područje Hong Kong)" description="Prepoznavanje govora za kineski (Posebno upravno područje Hong Kong)" />
+      <string language="hu-HU" displayName="Kínai (Hongkong KKT) beszédfelismerés" description="Beszédfelismerés (hongkongi) kínai nyelven" />
+      <string language="it-IT" displayName="Riconoscimento vocale cinese (RAS di Hong Kong)" description="Riconoscimento vocale cinese (RAS di Hong Kong)" />
+      <string language="ja-JP" displayName="中国語 (香港特別行政区) の音声認識" description="中国語 (香港特別行政区) の音声認識" />
+      <string language="ko-KR" displayName="중국어(홍콩 특별 행정구) 음성 인식" description="중국어(홍콩 특별 행정구) 음성 인식" />
+      <string language="lt-LT" displayName="Kinų (YAKR Honkongas) kalbėjimo atpažinimas" description="Kalbėjimo kinų kalba atpažinimas (YAKR Honkongas)" />
+      <string language="lv-LV" displayName="Ķīniešu (īpašais administratīvais reģions Honkonga) valodas runas atpazīšana" description="Runas atpazīšana ķīniešu valodai (īpašais administratīvais reģions Honkonga)" />
+      <string language="nb-NO" displayName="Kinesisk talegjenkjenning (Hongkong SAR)" description="Talegjenkjenning for kinesisk (Hongkong SAR)" />
+      <string language="nl-NL" displayName="Spraakherkenning voor Chinees (Hongkong SAR)" description="Spraakherkenning voor Chinees (Hongkong SAR)" />
+      <string language="pl-PL" displayName="Rozpoznawanie mowy dla języka chińskiego (SRA Hongkong)" description="Rozpoznawanie mowy dla języka chińskiego (SRA Hongkong)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Chinese (Hong Kong SAR) speech recognition]לף" description="‏‏أبع[Speech recognition for Chinese (Hong Kong SAR)]לף" />
+      <string language="qps-ploc" displayName="[lJQ5G][Ċћїηèşē (Ηθиĝ Ķбņğ ŠĀЯ) ŝφěёςħ ŕęčǿģйīťĭōή !!! !!! !!! ]" description="[oHV2Q][Şφ℮ёсĥ яĕ¢οģпΐťïοл ƒôя Сћįήεѕė (Ноńĝ Кőⁿģ ЅĄЃ) !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Reconhecimento de fala em chinês (RAE de Hong Kong)" description="Reconhecimento de fala para chinês (RAE de Hong Kong)" />
+      <string language="pt-PT" displayName="Reconhecimento de voz em chinês (RAE de Hong Kong)" description="Reconhecimento de voz para Chinês (RAE de Hong Kong)" />
+      <string language="ro-RO" displayName="Recunoașterea vorbirii chineze (RAS Hong Kong)" description="Recunoașterea vorbirii pentru chineză (RAS Hong Kong)" />
+      <string language="ru-RU" displayName="Распознавание речи для китайского языка (Гонконг, САР)" description="Распознавание речи для китайского языка (Гонконг, САР)" />
+      <string language="sk-SK" displayName="Rozpoznávanie reči – čínština (Hongkong, OAO)" description="Rozpoznávanie reči pre čínštinu (Hongkong, OAO)" />
+      <string language="sl-SI" displayName="Prepoznavanje govora za kitajščino (Hongkong SAR)" description="Prepoznavanje govora za kitajščino (Hongkong SAR)" />
+      <string language="sr-Latn-RS" displayName="Prepoznavanje govora za kineski (Hongkong SAO)" description="Prepoznavanje govora za kineski (SAO Hongkong)" />
+      <string language="sv-SE" displayName="Taligenkänning för kinesiska (Hongkong SAR)" description="Taligenkänning för kinesiska (Hongkong SAR)" />
+      <string language="th-TH" displayName="การรู้จำเสียงภาษาจีน (ฮ่องกง SAR)" description="การรู้จำเสียงจีน (ฮ่องกง SAR)" />
+      <string language="tr-TR" displayName="Çince (Hong Kong ÖİB) konuşma tanıma" description="Çince (Hong Kong ÖİB) için konuşma tanıma" />
+      <string language="uk-UA" displayName="Розпізнавання мовлення: китайська (ОАР Гонконг)" description="Розпізнавання мовлення: китайська (ОАР Гонконг)" />
+      <string language="zh-CN" displayName="繁体中文(香港特别行政区)语音识别" description="中文(香港特别行政区)语音识别" />
+      <string language="zh-TW" displayName="中文 (香港特別行政區) 語音辨識" description="適用於中文 (香港特別行政區) 的語音辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Speech" version="1.0" language="zh-hk" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="zh-hk" />
+      </dependency>
+    </declareCapability>
+    <update name="656a419eede5a8be574abfa65c5a2ba7">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-zh-hk-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="a3d6fb9d5a23c9abdec3e5800c0fde61">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-zh-hk-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="73607411" />
+  </package>
+</assembly>

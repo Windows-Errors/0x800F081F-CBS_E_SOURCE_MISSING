@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Optical character recognition for Swedish" displayName="Swedish optical character recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-sv-se-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="293" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تعرّف بصري على الحروف السويدية" description="تعرّف بصري على الحروف السويدية" />
+      <string language="bg-BG" displayName="Оптично разпознаване на знаци за шведски" description="Оптично разпознаване на знаци за шведски" />
+      <string language="cs-CZ" displayName="Technologie OCR pro švédštinu" description="Optické rozpoznávání znaků pro švédštinu" />
+      <string language="da-DK" displayName="Svensk optisk tegngenkendelse" description="Optisk tegngenkendelse for svensk" />
+      <string language="de-DE" displayName="optische Zeichenerkennung für Schwedisch" description="Optische Zeichenerkennung für Schwedisch" />
+      <string language="el-GR" displayName="Οπτική αναγνώριση χαρακτήρων Σουηδικών" description="Οπτική αναγνώριση χαρακτήρων για Σουηδικά" />
+      <string language="en-GB" displayName="Swedish optical character recognition" description="Optical character recognition for Swedish" />
+      <string language="en-US" displayName="Swedish optical character recognition" description="Optical character recognition for Swedish" />
+      <string language="es-ES" displayName="Reconocimiento óptico de caracteres del sueco" description="Reconocimiento óptico de caracteres para sueco" />
+      <string language="es-MX" displayName="Reconocimiento óptico de caracteres en sueco" description="Reconocimiento óptico de caracteres para sueco" />
+      <string language="et-EE" displayName="Rootsi keele optiline märgituvastus" description="Optiline märgituvastus rootsi keele jaoks" />
+      <string language="fi-FI" displayName="Ruotsin optinen merkkien tunnistus" description="Ruotsin optinen merkkien tunnistus" />
+      <string language="fr-CA" displayName="Reconnaissance optique des caractères suédois" description="Reconnaissance optique de caractères pour le suédois" />
+      <string language="fr-FR" displayName="Reconnaissance optique des caractères suédois" description="Reconnaissance optique de caractères pour le suédois" />
+      <string language="he-IL" displayName="זיהוי אופטי של תווים שוודיים" description="זיהוי תווים אופטי בשוודית" />
+      <string language="hr-HR" displayName="Optičko prepoznavanje znakova na švedskom" description="Optičko prepoznavanje znakova za švedski" />
+      <string language="hu-HU" displayName="Svéd optikai karakterfelismerés" description="Optikai karakterfelismerés svéd nyelven" />
+      <string language="it-IT" displayName="Svedese, riconoscimento ottico dei caratteri" description="Riconoscimento ottico dei caratteri per svedese" />
+      <string language="ja-JP" displayName="スウェーデン語の光学式文字認識" description="スウェーデン語の光学式文字認識" />
+      <string language="ko-KR" displayName="스웨덴어 광학 인식" description="스웨덴어 광학 인식" />
+      <string language="lt-LT" displayName="Švedų kalbos optinis ženklų atpažinimas" description="Švedų kalbos optinis ženklų atpažinimas" />
+      <string language="lv-LV" displayName="Zviedru valodas optiskā rakstzīmju pazīšana" description="Optiskā rakstzīmju pazīšana zviedru valodai" />
+      <string language="nb-NO" displayName="Svensk, optisk tegngjenkjenning" description="Optisk tegngjenkjenning for svensk" />
+      <string language="nl-NL" displayName="Zweeds, optische tekenherkenning" description="Optische tekenherkenning voor Zweeds" />
+      <string language="pl-PL" displayName="Optyczne rozpoznawanie znaków w języku szwedzkim" description="Optyczne rozpoznawanie znaków dla języka szwedzkiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Swedish optical character recognition]לף" description="‏‏أبع[Optical character recognition for Swedish]לף" />
+      <string language="qps-ploc" displayName="[b7XPv][Šẅëďĭśћ оφŧіςàℓ ĉħăřäčτęя ѓë¢õĝńīţíôň !!! !!! !!]" description="[0OIAT][Ōрţΐсаł сħăґα¢ťĕŗ řėčóģηįτíøŉ ƒõг Ŝẁ℮ďιѕĥ !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Reconhecimento óptico de caracteres em sueco" description="Reconhecimento óptico de caracteres para sueco" />
+      <string language="pt-PT" displayName="Reconhecimento ótico de carateres para sueco" description="Reconhecimento ótico de carateres para sueco" />
+      <string language="ro-RO" displayName="Recunoașterea optică a caracterelor pentru suedeză" description="Recunoașterea optică a caracterelor pentru suedeză" />
+      <string language="ru-RU" displayName="Распознавание текста для шведского языка" description="Распознавание текста для шведского языка" />
+      <string language="sk-SK" displayName="Optické rozpoznávanie znakov OCR pre švédčinu" description="Optické rozpoznávanie znakov OCR pre švédčinu" />
+      <string language="sl-SI" displayName="Optično prepoznavanje znakov za švedščino" description="Optično prepoznavanje znakov za švedščino" />
+      <string language="sr-Latn-RS" displayName="švedski – optičko prepoznavanje znakova" description="Optičko prepoznavanje znakova za švedski" />
+      <string language="sv-SE" displayName="Optisk teckenläsning för svenska" description="Optisk teckenläsning för svenska" />
+      <string language="th-TH" displayName="การรู้จำอักขระด้วยแสงสำหรับภาษาสวีเดน" description="การรู้จำอักขระด้วยแสงสำหรับภาษาสวีเดน" />
+      <string language="tr-TR" displayName="İsveç dili optik karakter tanıma" description="İsveç dili için optik karakter tanıma" />
+      <string language="uk-UA" displayName="Оптичне розпізнавання символів: шведська мова" description="Оптичне розпізнавання символів для шведської мови" />
+      <string language="zh-CN" displayName="瑞典语光学字符识别" description="瑞典语光学字符识别" />
+      <string language="zh-TW" displayName="瑞典文光學字元辨識" description="適用於瑞典文的光學字元辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.OCR" version="1.0" language="sv-se" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="sv-se" />
+      </dependency>
+    </declareCapability>
+    <update name="10811c6bece20c4bfce0e4a7ff2464a3">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-sv-se-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="224472" />
+  </package>
+</assembly>

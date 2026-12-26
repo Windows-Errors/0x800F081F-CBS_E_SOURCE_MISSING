@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Optical character recognition for Serbian (Cyrillic)" displayName="Serbian (Cyrillic) optical character recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-sr-cyrl-rs-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="291" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تعرّف بصري على الحروف الصربية (السيريلية)" description="تعرّف بصري على الحروف الصربية (السيريلية)" />
+      <string language="bg-BG" displayName="Оптично разпознаване на знаци за сръбски (кирилица)" description="Оптично разпознаване на знаци за сръбски (кирилица)" />
+      <string language="cs-CZ" displayName="Technologie OCR pro srbštinu (cyrilice)" description="Optické rozpoznávání znaků pro srbštinu (cyrilice)" />
+      <string language="da-DK" displayName="Serbisk (kyrillisk) optisk tegngenkendelse" description="Optisk tegngenkendelse for serbisk (kyrillisk)" />
+      <string language="de-DE" displayName="Serbisch (Kyrillisch) optische Zeichenerkennung" description="Optische Zeichenerkennung für Serbisch (Kyrillisch)" />
+      <string language="el-GR" displayName="Οπτική αναγνώριση χαρακτήρων Σερβικών (Κυριλλικά)" description="Οπτική αναγνώριση χαρακτήρων για Σερβικά (Κυριλλικά)" />
+      <string language="en-GB" displayName="Serbian (Cyrillic) optical character recognition" description="Optical character recognition for Serbian (Cyrillic)" />
+      <string language="en-US" displayName="Serbian (Cyrillic) optical character recognition" description="Optical character recognition for Serbian (Cyrillic)" />
+      <string language="es-ES" displayName="Reconocimiento óptico de caracteres del serbio (cirílico)" description="Reconocimiento óptico de caracteres para serbio (cirílico)" />
+      <string language="es-MX" displayName="Reconocimiento óptico de caracteres en serbio (cirílico)" description="Reconocimiento óptico de caracteres para serbio (cirílico)" />
+      <string language="et-EE" displayName="Serbia keele (kirillitsa) optiline märgituvastus" description="Optiline märgituvastus serbia keele jaoks (kirillitsa)" />
+      <string language="fi-FI" displayName="Serbian (kyrillinen) optinen merkkien tunnistus" description="Serbian (kyrillinen) optinen merkkien tunnistus" />
+      <string language="fr-CA" displayName="Reconnaissance optique des caractères serbes (cyrilliques)" description="Reconnaissance optique de caractères pour le serbe (cyrillique)" />
+      <string language="fr-FR" displayName="Reconnaissance optique des caractères serbes (Cyrillique)" description="Reconnaissance optique de caractères pour le serbe (Cyrillique)" />
+      <string language="he-IL" displayName="זיהוי אופטי של תווים סרביים (קיריליים)" description="זיהוי תווים אופטי בסרבית (קיריליים)" />
+      <string language="hr-HR" displayName="Optičko prepoznavanje znakova na srpskom (ćirilica)" description="Optičko prepoznavanje znakova za srpski (ćirilica)" />
+      <string language="hu-HU" displayName="Szerb (cirill betűs) optikai karakterfelismerés" description="Optikai karakterfelismerés (cirill betűs) szerb nyelven" />
+      <string language="it-IT" displayName="Serbo (alfabeto cirillico), riconoscimento ottico dei caratteri" description="Riconoscimento ottico dei caratteri per serbo (alfabeto cirillico)" />
+      <string language="ja-JP" displayName="セルビア語 (キリル) の光学式文字認識" description="セルビア語 (キリル) の光学式文字認識" />
+      <string language="ko-KR" displayName="세르비아어(키릴 자모) 광학 인식" description="세르비아어(키릴 자모) 광학 인식" />
+      <string language="lt-LT" displayName="Serbų (kirilicos) kalbos optinis ženklų atpažinimas" description="Serbų (kirilicos) kalbos optinis ženklų atpažinimas" />
+      <string language="lv-LV" displayName="Serbu (kirilica) valodas optiskā rakstzīmju pazīšana" description="Serbu (kirilica) valodas optiskā rakstzīmju pazīšana" />
+      <string language="nb-NO" displayName="Optisk tegngjenkjenning for serbisk (kyrillisk)" description="Optisk tegngjenkjenning for serbisk (kyrillisk)" />
+      <string language="nl-NL" displayName="Servisch (Cyrillisch), optische tekenherkenning" description="Optische tekenherkenning voor Servisch (Cyrillisch)" />
+      <string language="pl-PL" displayName="Optyczne rozpoznawanie znaków w języku serbskim (cyrylica)" description="Optyczne rozpoznawanie znaków dla języka serbskiego (cyrylica)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Serbian (Cyrillic) optical character recognition]לף" description="‏‏أبع[Optical character recognition for Serbian (Cyrillic)]לף" />
+      <string language="qps-ploc" displayName="[Tv8lL][Şēявΐªи (Ĉŷяїłłїς) οрŧΐçдł ĉħǻřаςťèŕ řėςôĝñíтĭоή !!! !!! !!! !]" description="[6ASg5][Òрτïçăℓ сĥáŗăςτёř яεçóĝпĩтĩǿň ƒοґ Ѕěяьϊąņ (Ĉýяΐŀℓΐс) !!! !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Reconhecimento óptico de caracteres em sérvio (cirílico)" description="Reconhecimento óptico de caracteres para sérvio (cirílico)" />
+      <string language="pt-PT" displayName="Reconhecimento ótico de carateres para sérvio (Cirílico)" description="Reconhecimento ótico de carateres para sérvio (Cirílico)" />
+      <string language="ro-RO" displayName="Recunoașterea optică a caracterelor pentru sârbă (chirilic)" description="Recunoașterea optică a caracterelor pentru sârbă (chirilic)" />
+      <string language="ru-RU" displayName="Распознавание текста для сербского языка (кириллица)" description="Распознавание текста для сербского языка (кириллица)" />
+      <string language="sk-SK" displayName="Optické rozpoznávanie znakov OCR pre srbčinu (cyrilika)" description="Optické rozpoznávanie znakov OCR pre srbčinu (cyrilika)" />
+      <string language="sl-SI" displayName="Optično prepoznavanje znakov za srbščino (cirilica)" description="Optično prepoznavanje znakov za srbščino (cirilica)" />
+      <string language="sr-Latn-RS" displayName="srpski (ćirilica) – optičko prepoznavanje znakova" description="Optičko prepoznavanje znakova za srpski (ćirilica)" />
+      <string language="sv-SE" displayName="Optisk teckenläsning för serbiska (kyrillisk)" description="Optisk teckenläsning för serbiska (kyrillisk)" />
+      <string language="th-TH" displayName="การรู้จำอักขระด้วยแสงสำหรับภาษาเซอร์เบีย (ซิริลลิก)" description="การรู้จำอักขระด้วยแสงสำหรับภาษาเซอร์เบีย (ซิริลลิก)" />
+      <string language="tr-TR" displayName="Sırpça (Kiril) optik karakter tanıma" description="Sırpça (Kiril) için optik karakter tanıma" />
+      <string language="uk-UA" displayName="Оптичне розпізнавання символів: сербська мова (кирилиця)" description="Оптичне розпізнавання символів для сербської мови (кирилиця)" />
+      <string language="zh-CN" displayName="塞尔维亚语(西里尔文)光学字符识别" description="塞尔维亚语(西里尔文)光学字符识别" />
+      <string language="zh-TW" displayName="塞爾維亞文 (斯拉夫) 光學字元辨識" description="適用於塞爾維亞文 (斯拉夫) 的光學字元辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.OCR" version="1.0" language="sr-cyrl-rs" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="sr-cyrl-rs" />
+      </dependency>
+    </declareCapability>
+    <update name="f7db9e46340d716b4f944dffda151032">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-sr-cyrl-rs-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="284638" />
+  </package>
+</assembly>

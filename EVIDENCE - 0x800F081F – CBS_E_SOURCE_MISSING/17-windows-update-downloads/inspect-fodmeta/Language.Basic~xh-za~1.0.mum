@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling for isiXhosa (South Africa)" displayName="isiXhosa (South Africa) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-xh-za-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="149" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة بالخوسا (جنوب أفريقيا)" description="التدقيق الإملائي لالخوسا (جنوب أفريقيا)" />
+      <string language="bg-BG" displayName="Въвеждане на исикхоса (Южна Африка)" description="Правопис за исикхоса (Южна Африка)" />
+      <string language="cs-CZ" displayName="Psaní ve xhoštině (Jižní Afrika)" description="Kontrola pravopisu pro xhoštinu (Jižní Afrika)" />
+      <string language="da-DK" displayName="Indtastning på isiXhosa (Sydafrika)" description="Stavekontrol til isiXhosa (Sydafrika)" />
+      <string language="de-DE" displayName="Eingabe isi Xhosa (Südafrika)" description="Rechtschreibprüfung für isi Xhosa (Südafrika)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση για ίσι-Ξόσα (Νοτίου Αφρικής)" description="Ορθογραφικός έλεγχος για ίσι-Ξόσα (Νοτίου Αφρικής)" />
+      <string language="en-GB" displayName="isiXhosa (South Africa) typing" description="Spelling for isiXhosa (South Africa)" />
+      <string language="en-US" displayName="isiXhosa (South Africa) typing" description="Spelling for isiXhosa (South Africa)" />
+      <string language="es-ES" displayName="Escritura isiXhosa (Sudáfrica)" description="Ortografía del isiXhosa (Sudáfrica)" />
+      <string language="es-MX" displayName="Escritura para isiXhosa (Sudáfrica)" description="Ortografía para isiXhosa (Sudáfrica)" />
+      <string language="et-EE" displayName="Tippimine koosa keeles (Lõuna-Aafrika)" description="Õigekirjakontroll koosa keele jaoks (Lõuna-Aafrika)" />
+      <string language="fi-FI" displayName="Xhosan (Etelä-Afrikka) kirjoittaminen" description="Xhosan (Etelä-Afrikka) oikeinkirjoitus" />
+      <string language="fr-CA" displayName="Dactylographie de l'isiXhosa (Afrique du Sud)" description="Orthographe de l'isiXhosa (Afrique du Sud)" />
+      <string language="fr-FR" displayName="Frappe en isiXhosa (Afrique du Sud)" description="Vérification d'orthographe en isiXhosa (Afrique du Sud)" />
+      <string language="he-IL" displayName="הקלדת איסיקוזה (דרום אפריקה)" description="איות לאיסיקוזה (דרום אפריקה)" />
+      <string language="hr-HR" displayName="Unos teksta na koskom (Južnoafrička Republika)" description="Provjera pravopisa za koski (Južnoafrička Republika)" />
+      <string language="hu-HU" displayName="Xhosza (Dél-Afrika) gépelés" description="Helyesírás-ellenőrzés (dél-afrikai) xhosza nyelven" />
+      <string language="it-IT" displayName="Digitazione isiXhosa (Sudafrica)" description="Controllo ortografia per isiXhosa (Sudafrica)" />
+      <string language="ja-JP" displayName="コサ語 (南アフリカ) 入力" description="コサ語 (南アフリカ) のスペル チェック" />
+      <string language="ko-KR" displayName="코사어(남아프리카) 입력" description="코사어(남아프리카) 맞춤법" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra isikosų (Pietų Afrika) kalba" description="Rašyba isikosų (Pietų Afrika) kalba" />
+      <string language="lv-LV" displayName="Kosu (Dienvidāfrika) valodas mašīnrakstīšana" description="Kosu (Dienvidāfrika) valodas pareizrakstība" />
+      <string language="nb-NO" displayName="isiXhosa (Sør-Afrika) inntasting" description="Stavekontroll for isiXhosa (Sør-Afrika)" />
+      <string language="nl-NL" displayName="Xhosa (Zuid-Afrika) typen" description="Spelling voor Xhosa (Zuid-Afrika)" />
+      <string language="pl-PL" displayName="Pisanie w języku isiXhosa (Republika Południowej Afryki)" description="Pisownia dla języka isiXhosa (Republika Południowej Afryki)" />
+      <string language="qps-plocm" displayName="‏‏أبع[isiXhosa (South Africa) typing]לף" description="‏‏أبع[Spelling for isiXhosa (South Africa)]לף" />
+      <string language="qps-ploc" displayName="[LwDnh][ïѕįΧĥøşā (Śöцтћ Αƒřίсå) ţγρįŉğ !!! !!! ]" description="[Kuewh][Ŝφёĺŀīŉģ ƒθя ιşįχнóѕд (Ѕθμτн Āƒгιćã) !!! !!! !!]" />
+      <string language="pt-BR" displayName="Digitação em isiXhosa (África do Sul)" description="Ortografia para isiXhosa (África do Sul)" />
+      <string language="pt-PT" displayName="Escrita para isiXhosa (África do Sul)" description="Ortografia para  isiXhosa (África do Sul)" />
+      <string language="ro-RO" displayName="Tastare pentru isiXhosa (Africa de Sud)" description="Ortografie pentru isiXhosa (Africa de Sud)" />
+      <string language="ru-RU" displayName="Ввод текста на языке коса (Южная Африка)" description="Проверка орфографии для языка коса (Южная Африка)" />
+      <string language="sk-SK" displayName="Písanie – isiXhosa (Južná Afrika)" description="Kontrola pravopisu pre jazyk isiXhosa (Južná Afrika)" />
+      <string language="sl-SI" displayName="Vnašanje v koščini (Južna Afrika)" description="Črkovanje za koščino (Južna Afrika)" />
+      <string language="sr-Latn-RS" displayName="Kucanje za isikosa (Južna Afrika)" description="Pravopis za isikosa (Južna Afrika)" />
+      <string language="sv-SE" displayName="Skriva på isiXhosa (Sydafrika)" description="Stavning för isiXhosa (Sydafrika)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาอีซีโซซา (แอฟริกาใต้)" description="การสะกดสำหรับภาษาอีซีโซซา (แอฟริกาใต้)" />
+      <string language="tr-TR" displayName="Zosa dili (Güney Afrika) yazısı" description="Zosa dili (Güney Afrika) yazım denetimi" />
+      <string language="uk-UA" displayName="Введення тексту мовою коса (Південна Африка)" description="Перевірка орфографії для мови коса (Південна Африка)" />
+      <string language="zh-CN" displayName="索萨语(南非)输入法" description="索萨语(南非)拼写" />
+      <string language="zh-TW" displayName="科薩文 (南非) 輸入" description="適用於科薩文 (南非) 的拼字檢查" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="xh-za" />
+      </capability>
+    </declareCapability>
+    <update name="e1ece9bffc65fa6715dea4658ccb4183">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-xh-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="5693703" />
+  </package>
+</assembly>

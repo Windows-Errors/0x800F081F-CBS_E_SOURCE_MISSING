@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana, text-to-speech, and Narrator for Romanian (Romania)" displayName="Romanian (Romania) text-to-speech" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-ro-ro-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="352" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تحويل النص إلى كلام باللغة الرومانية (رومانيا)" description="Cortana وتحويل النص إلى كلام والراوي للرومانية (رومانيا)" />
+      <string language="bg-BG" displayName="От текст към говор за румънски (Румъния)" description="Cortana, от текст към говор и „Разказвач“ за румънски (Румъния)" />
+      <string language="cs-CZ" displayName="Převod textu na řeč pro rumunštinu (Rumunsko)" description="Cortana, převod textu na řeč a Předčítání pro rumunštinu (Rumunsko)" />
+      <string language="da-DK" displayName="Rumænsk (Rumænien) tekst-til-tale" description="Cortana, tekst-til-tale og Oplæser til rumænsk (Rumænien)" />
+      <string language="de-DE" displayName="Rumänisch (Rumänien) Text-zu-Sprache" description="Cortana, Text-zu-Sprache und Sprachausgabe für Rumänisch (Rumänien)" />
+      <string language="el-GR" displayName="Ρουμάνικα (Ρουμανίας) κείμενο σε ομιλία" description="Cortana, κείμενο σε ομιλία και Αφηγητής για Ρουμάνικα (Ρουμανίας)" />
+      <string language="en-GB" displayName="Romanian (Romania) text-to-speech" description="Cortana, text-to-speech and Narrator for Romanian (Romania)" />
+      <string language="en-US" displayName="Romanian (Romania) text-to-speech" description="Cortana, text-to-speech, and Narrator for Romanian (Romania)" />
+      <string language="es-ES" displayName="Texto a voz en rumano (Rumania)" description="Cortana, texto a voz y Narrador para rumano (Rumania)" />
+      <string language="es-MX" displayName="Texto a voz en rumano (Rumania)" description="Cortana, texto a voz y Narrador para rumano (Rumania)" />
+      <string language="et-EE" displayName="Rumeenia keele (Rumeenia) kõnesüntees" description="Cortana, kõnesüntees ja jutustaja rumeenia keele jaoks (Rumeenia)" />
+      <string language="fi-FI" displayName="Romanian (Romania) teksti puheeksi" description="Cortana, teksti puheeksi ja Lukija romanialle (Romania)" />
+      <string language="fr-CA" displayName="Conversion de texte par synthèse vocale en roumain (Roumanie)" description="Cortana, conversion de texte par synthèse vocale et Narrateur en roumain (Roumanie)" />
+      <string language="fr-FR" displayName="Conversion de texte par synthèse vocale du roumain (Roumanie)" description="Cortana, conversion de texte par synthèse vocale et Narrateur pour le roumain (Roumanie)" />
+      <string language="he-IL" displayName="טקסט לדיבור - רומנית (רומניה)" description="Cortana, טקסט לדיבור וקורא טקסטים עבור רומנית (רומניה)" />
+      <string language="hr-HR" displayName="Pretvorba teksta u govor za rumunjski (Rumunjska)" description="Cortana, pretvorba teksta u govor i pripovjedač za rumunjski (Rumunjska)" />
+      <string language="hu-HU" displayName="Román (Románia) szövegfelolvasás" description="Cortana, szövegfelolvasás és Narrátor (romániai) román nyelven" />
+      <string language="it-IT" displayName="Sintesi vocale romeno (Romania)" description="Cortana, sintesi vocale e Assistente vocale per romeno (Romania)" />
+      <string language="ja-JP" displayName="ルーマニア語 (ルーマニア) の音声合成" description="ルーマニア語 (ルーマニア) の Cortana、音声合成、およびナレーター" />
+      <string language="ko-KR" displayName="루마니아어(루마니아) 텍스트 음성 변환" description="루마니아어(루마니아) Cortana, 텍스트 음성 변환 및 내레이터" />
+      <string language="lt-LT" displayName="Rumunų (Rumunija) tekstas į kalbą" description="„Cortana“, tekstas į kalbą ir diktorius rumunų kalbai (Rumunijai)" />
+      <string language="lv-LV" displayName="Rumāņu (Rumānija) valodas teksta pārveidošana runā" description="Cortana, teksta-runas pārveidotājs un diktors rumāņu valodai (Rumānija)" />
+      <string language="nb-NO" displayName="Rumensk (Romania) – tekst-til-tale" description="Cortana, tekst-til-tale og Skjermleser for rumensk (Romania)" />
+      <string language="nl-NL" displayName="Roemeens (Roemenië) tekst-naar-spraak" description="Cortana, tekst-naar-spraak en Verteller voor Roemeens (Roemenië)" />
+      <string language="pl-PL" displayName="Zamiana tekstu na mowę dla języka rumuńskiego (Rumunia)" description="Cortana, zamiana tekstu na mowę i Narrator dla języka rumuńskiego (Rumunia)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Romanian (Romania) text-to-speech]לף" description="‏‏أبع[Cortana, text-to-speech, and Narrator for Romanian (Romania)]לף" />
+      <string language="qps-ploc" displayName="[tdWh9][Ŕбmªήïąπ (Ŗômąйιà) ŧê×τ-τó-ŝφεêčн !!! !!! !]" description="[qRmLG][€бŗтâņå, ťе×ŧ-ťò-şрėёċĥ, àпđ Ñάяřαţог ƒǿґ Ґόmªлідņ (Яŏmăŋίà) !!! !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Conversão de texto em fala em Romeno (Romênia)" description="Cortana, conversão de texto em fala e Narrador para romeno (Romênia)" />
+      <string language="pt-PT" displayName="Conversão de texto em voz de romeno (Roménia)" description="Cortana, conversão de texto em voz e Narrador para Romeno (Roménia)" />
+      <string language="ro-RO" displayName="Text transformat în vorbire pentru română (România)" description="Cortana, text transformat în vorbire și Narator pentru română (România)" />
+      <string language="ru-RU" displayName="Преобразование текста в речь для румынского языка (Румыния)" description="Кортана, преобразование текста в речь и экранный диктор для румынского языка (Румыния)" />
+      <string language="sk-SK" displayName="Prevod textu na reč – rumunčina (Rumunsko)" description="Cortana, prevod textu na reč a Moderátor pre rumunčinu (Rumunsko)" />
+      <string language="sl-SI" displayName="Pretvarjanje besedila v govor za romunščino (Romunija)" description="Cortana, pretvarjanje besedila v govor in Pripovedovalec za romunščino (Romunija)" />
+      <string language="sr-Latn-RS" displayName="Tekst u govor za rumunski (Rumunija)" description="Cortana, tekst u govor i Narator za rumunski (Rumunija)" />
+      <string language="sv-SE" displayName="Text till tal för rumänska (Rumänien)" description="Cortana, text till tal och Skärmläsaren för rumänska (Rumänien)" />
+      <string language="th-TH" displayName="การแปลงข้อความเป็นคำพูดภาษาโรมาเนีย (โรมาเนีย)" description="Cortana การแปลงข้อความเป็นคำพูด และโปรแกรมผู้บรรยายสำหรับภาษาโรมาเนีย (โรมาเนีย)" />
+      <string language="tr-TR" displayName="Rumence (Romanya) metin okuma" description="Rumence (Romanya) için Cortana, metin okuma ve Ekran Okuyucu" />
+      <string language="uk-UA" displayName="Синтез мовлення: румунська (Румунія)" description="Cortana, синтез мовлення та Екранний диктор: румунська (Румунія)" />
+      <string language="zh-CN" displayName="罗马尼亚语(罗马尼亚)文本到语音转换" description="罗马尼亚语(罗马尼亚) Cortana、文本到语音转换和讲述人" />
+      <string language="zh-TW" displayName="羅馬尼亞文 (羅馬尼亞) 文字轉換語音" description="適用於羅馬尼亞文 (羅馬尼亞) 的 Cortana、文字轉換語音與朗讀程式" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="ro-ro" />
+      </capability>
+    </declareCapability>
+    <update name="ffc7d5b88ae0122750f4a2195d752d54">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-ro-ro-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="031218808fc5cb34ca45b55f56877324">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-ro-ro-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="3739592" />
+  </package>
+</assembly>

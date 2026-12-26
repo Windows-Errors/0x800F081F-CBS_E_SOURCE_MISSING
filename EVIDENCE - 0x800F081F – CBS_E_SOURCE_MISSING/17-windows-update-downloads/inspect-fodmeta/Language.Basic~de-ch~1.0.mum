@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling, text prediction, and document searching for German (Switzerland)" displayName="German (Switzerland) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-de-ch-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="48" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الألمانية (سويسرا)" description="التدقيق الإملائي وتوقع النص والبحث في المستند للغة الألمانية (سويسرا)" />
+      <string language="bg-BG" displayName="Въвеждане на немски (Швейцария)" description="Правописна проверка, предсказване на текст и търсене в документи за немски (Швейцария)" />
+      <string language="cs-CZ" displayName="Psaní v němčině (Švýcarsko)" description="Kontrola pravopisu, prediktivní vkládání textu a hledání v dokumentech pro němčinu (Švýcarsko)" />
+      <string language="da-DK" displayName="Tysk (Schweiz) indtastning" description="Stavekontrol, tekstfuldførelse og dokumentsøgning til tysk (Schweiz)" />
+      <string language="de-DE" displayName="Eingabe Deutsch (Schweiz)" description="Rechtschreibprüfung, Textvorhersage und Dokumentsuche für Deutsch (Schweiz)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Γερμανικά (Ελβετίας)" description="Ορθογραφία, πρόβλεψη κειμένου και αναζήτηση εγγράφων για Γερμανικά (Ελβετίας)" />
+      <string language="en-GB" displayName="German (Switzerland) typing" description="Spelling, text prediction and document searching for German (Switzerland)" />
+      <string language="en-US" displayName="German (Switzerland) typing" description="Spelling, text prediction, and document searching for German (Switzerland)" />
+      <string language="es-ES" displayName="Escritura en alemán (Suiza)" description="Ortografía, predicción de texto y búsqueda de documentos para alemán (Suiza)" />
+      <string language="es-MX" displayName="Escritura en alemán (Suiza)" description="Ortografía, predicción de texto y búsqueda de documentos para alemán (Suiza)" />
+      <string language="et-EE" displayName="Tippimine saksa (Šveits) keeles" description="Õigekiri, tekstiennustus ja dokumendiotsing saksa (Šveits) keele jaoks" />
+      <string language="fi-FI" displayName="Saksan (Sveitsi) kirjoitus" description="Oikeinkirjoitus, ennakoiva tekstinsyöttö ja asiakirjahaku saksalle (Sveitsi)" />
+      <string language="fr-CA" displayName="Saisie en allemand (Suisse)" description="Orthographe, accélérateur de saisie et recherche de document pour l'allemand (Suisse)" />
+      <string language="fr-FR" displayName="Frappe en allemand (Suisse)" description="Vérification d'orthographe, accélérateur de saisie et recherche de documents en allemand (Suisse)" />
+      <string language="he-IL" displayName="הקלדה עבור גרמנית (שוויץ)" description="איות, חיזוי טקסט וחיפוש מסמכים לגרמנית (שוויץ)" />
+      <string language="hr-HR" displayName="Njemački (Švicarska) - tipkanje" description="Pravopis, predviđanje teksta i pretraživanje dokumenata za njemački (Švicarska)" />
+      <string language="hu-HU" displayName="Német (Svájc) gépelés" description="Helyesírás-ellenőrzés, prediktív szövegbevitel és keresés a dokumentumokban (svájci) német nyelven" />
+      <string language="it-IT" displayName="Digitazione tedesco (Svizzera)" description="Controllo ortografia, Vocabolario e ricerca di documenti per tedesco (Svizzera)" />
+      <string language="ja-JP" displayName="ドイツ語 (スイス) 入力" description="ドイツ語 (スイス) のスペルチェック、予測入力、ドキュメント検索" />
+      <string language="ko-KR" displayName="독일어(스위스) 입력" description="독일어(스위스) 맞춤법, 텍스트 예측 및 문서 검색" />
+      <string language="lt-LT" displayName="Vokiečių (Šveicarija) rašymas klaviatūra" description="Rašyba, teksto numatymas ir dokumento paieška vokiečių kalba (Šveicarija)" />
+      <string language="lv-LV" displayName="Vācu valodas (Šveice) rakstīšana" description="Pareizrakstība, teksta paredzēšana un dokumentu meklēšana vācu valodai (Šveice)" />
+      <string language="nb-NO" displayName="Tysk (Sveits) inntasting" description="Stavekontroll, tekstforutsigelse og dokumentsøk for tysk (Sveits)" />
+      <string language="nl-NL" displayName="Duits (Zwitserland) typen" description="Spelling, tekstvoorspelling en documenten zoeken voor Duits (Zwitserland)" />
+      <string language="pl-PL" displayName="Pisanie w języku niemieckim (Szwajcaria)" description="Pisownia, podpowiadanie tekstu i przeszukiwanie dokumentów dla języka niemieckiego (Szwajcaria)" />
+      <string language="qps-plocm" displayName="‏‏أبع[German (Switzerland) typing]לף" description="‏‏أبع[Spelling, text prediction, and document searching for German (Switzerland)]לף" />
+      <string language="qps-ploc" displayName="[nM83W][Ğёřмάπ (Ѕшįтźєřļàπđ) тỳρïŋģ !!! !!!]" description="[fROAB][Şφęℓℓїňğ, ťĕжт рřěďì¢ŧιøи, ąńđ ďóćûmзлŧ šęаřćћįňġ ƒŏř Ğêяmåņ (Ŝẃîŧżėřľąŉď) !!! !!! !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Digitação em alemão (Suíça)" description="Ortografia, previsão de texto e pesquisa de documento para alemão (Suíça)" />
+      <string language="pt-PT" displayName="Escrita em alemão (Suíça)" description="Ortografia, predição de texto e pesquisa de documentos em alemão (Suíça)" />
+      <string language="ro-RO" displayName="Tastare pentru germană (Elveția)" description="Ortografie, predicție text și căutare în documente pentru germană (Elveția)" />
+      <string language="ru-RU" displayName="Ввод с клавиатуры для немецкого языка (Швейцария)" description="Проверка орфографии, прогнозирование текста и поиск в документе для немецкого языка (Швейцария)" />
+      <string language="sk-SK" displayName="Písanie v nemčine (Švajčiarsko)" description="Kontrola pravopisu, dokončovanie textu a vyhľadávanie v dokumentoch pre nemčinu (Švajčiarsko)" />
+      <string language="sl-SI" displayName="Vnašanje za nemščino (Švica)" description="Črkovanje, predvidevanje besedila in iskanje po dokumentu za nemščino (Švica)" />
+      <string language="sr-Latn-RS" displayName="Kucanje za nemački (Švajcarska)" description="Pravopis, predviđanje teksta i pretraživanje dokumenata za nemački (Švajcarska)" />
+      <string language="sv-SE" displayName="Skriva på tyska (Schweiz)" description="Stavning, textförutsägelse och dokumentsökning för tyska (Schweiz)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาเยอรมัน (สวิตเซอร์แลนด์)" description="การสะกด การคาดเดาข้อความ และการค้นหาเอกสารสำหรับภาษาเยอรมัน (สวิตเซอร์แลนด์)" />
+      <string language="tr-TR" displayName="Almanca (İsviçre) yazma" description="Almanca (İsviçre) için yazım denetimi, metin tahmini ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту: німецька (Швейцарія)" description="Правопис, прогнозування тексту та пошук у документі: німецька (Швейцарія)" />
+      <string language="zh-CN" displayName="德语 （瑞士） 输入法" description="德语 (瑞士) 拼写、文本预测和文档搜索" />
+      <string language="zh-TW" displayName="德文 (瑞士) 輸入" description="德文 (瑞士) 的拼字檢查、文字預測和文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="de-ch" />
+      </capability>
+    </declareCapability>
+    <update name="94061e86c47ca763f4ea53a13d494310">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-de-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="1568b2bcd392ba6b5dfaa5ac04daf9ce">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-de-legacy-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="5f1026e3c3c87ec4c2cb1be08f96ae08">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Hyphenation-Dictionaries-de-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="b263c02b95835281538340200d658b15">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-de-ch-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="462f3f3bf3f3bb71fd1abca2e966811a">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-TextPrediction-Dictionaries-de-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="4859b5fc0294b9eb2b584266de2181c4">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-de-ch-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="46695976" />
+  </package>
+</assembly>

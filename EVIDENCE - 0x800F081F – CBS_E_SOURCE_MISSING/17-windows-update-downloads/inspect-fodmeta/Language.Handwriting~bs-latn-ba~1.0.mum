@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Bosnian (Latin)" displayName="Bosnian (Latin) handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-bs-latn-ba-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="186" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة اليدوية للغة البوسنية (اللاتينية)" description="الكتابة باليد والقلم للغة البوسنية (اللاتينية)" />
+      <string language="bg-BG" displayName="Ръкопис за босненски език (латиница)" description="Ръкопис и перо за босненски език (латиница)" />
+      <string language="cs-CZ" displayName="Rukopis pro bosenštinu (latinka)" description="Rukopis a pero pro bosenštinu (latinka)" />
+      <string language="da-DK" displayName="Bosnisk (latinsk) håndskrift" description="Håndskrift og pen til bosnisk (latinsk)" />
+      <string language="de-DE" displayName="Handschrift Bosnisch (Lateinisch)" description="Handschrift und Stift für Bosnisch (Lateinisch)" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο για Βοσνιακά (Λατινικά)" description="Χειρόγραφο κείμενο και πένα για Βοσνιακά (Λατινικά)" />
+      <string language="en-GB" displayName="Bosnian (Latin) handwriting" description="Handwriting and pen for Bosnian (Latin)" />
+      <string language="en-US" displayName="Bosnian (Latin) handwriting" description="Handwriting and pen for Bosnian (Latin)" />
+      <string language="es-ES" displayName="Escritura a mano en bosnio (latino)" description="Escritura a mano y lápiz para bosnio (latino)" />
+      <string language="es-MX" displayName="Escritura manual en bosnio (latino)" description="Escritura manual y lápiz para bosnio (latino)" />
+      <string language="et-EE" displayName="Käsitsikiri bosnia (ladina) keele jaoks" description="Käsitsikiri ja pliiats bosnia (ladina) keele jaoks" />
+      <string language="fi-FI" displayName="Bosnian (latinalainen) käsinkirjoitus" description="Käsinkirjoitus ja kynä bosnialle (latinalainen)" />
+      <string language="fr-CA" displayName="Écriture manuscrite en bosniaque (latin)" description="Écriture manuscrite et stylet en bosniaque (latin)" />
+      <string language="fr-FR" displayName="Écriture manuscrite en bosniaque (latin)" description="Écriture manuscrite et stylet pour le bosniaque (latin)" />
+      <string language="he-IL" displayName="כתב יד בבוסנית (לטינית)" description="כתב יד ועט לבוסנית (לטינית)" />
+      <string language="hr-HR" displayName="Rukopis za bosanski (latinica)" description="Rukopis i olovka za bosanski (latinica)" />
+      <string language="hu-HU" displayName="Bosnyák (latin betűs) kézírás-felismerés" description="Kézírás-felismerés és tollkezelés (latin betűs) bosnyák nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale bosniaco (alfabeto latino)" description="Scrittura manuale e penna per bosniaco (alfabeto latino)" />
+      <string language="ja-JP" displayName="ボスニア語 (ラテン) 手書き入力" description="ボスニア語 (ラテン) の手書き入力とペン" />
+      <string language="ko-KR" displayName="보스니아어(라틴 문자) 필기" description="보스니아어(라틴 문자) 필기 및 펜" />
+      <string language="lt-LT" displayName="Bosnių (lotynų) rankraštis" description="Bosnių (lotynų) rankraštis ir liestukas" />
+      <string language="lv-LV" displayName="Bosniešu (latīņu alfabēts) valodas rokraksts" description="Rokraksts un pildspalva bosniešu (latīņu alfabēts) valodai" />
+      <string language="nb-NO" displayName="Bosnisk (latin) håndskrift" description="Håndskrift og penn for bosnisk (latin)" />
+      <string language="nl-NL" displayName="Handgeschreven tekst in het Bosnisch (Latijns)" description="Handgeschreven tekst en pen voor het Bosnisch (Latijns)" />
+      <string language="pl-PL" displayName="Pismo ręczne dla języka bośniackiego (łacińskiego)" description="Pismo ręczne i pióro dla języka bośniackiego (łacińskiego)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Bosnian (Latin) handwriting]לף" description="‏‏أبع[Handwriting and pen for Bosnian (Latin)]לף" />
+      <string language="qps-ploc" displayName="[yNkw3][βőŝņιăй (Łǻтĭп) ĥăήďώгітĭпĝ !!! !!!]" description="[Tdu7S][Ħάňđщřιтîйĝ άлδ рэñ ƒőŗ ßòšⁿïάⁿ (Ľαţΐñ) !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Manuscrito para bósnio (latino)" description="Manuscrito e caneta para bósnio (latino)" />
+      <string language="pt-PT" displayName="Escrita manual em bósnio (latim)" description="Escrita manual e em caneta para bósnio (latim)" />
+      <string language="ro-RO" displayName="Scriere de mână pentru bosniacă (latin)" description="Scriere de mână și stilou pentru bosniacă (latin)" />
+      <string language="ru-RU" displayName="Рукописный ввод на боснийском языке (латиница)" description="Рукописный ввод и ввод с помощью пера на боснийском языке (латиница)" />
+      <string language="sk-SK" displayName="Písanie rukou pre bosniančinu (latinka)" description="Písanie rukou a perom pre bosniančinu (latinka)" />
+      <string language="sl-SI" displayName="Rokopis za bosanščino (latinica)" description="Rokopis in pero za bosanščino (latinica)" />
+      <string language="sr-Latn-RS" displayName="Rukopis za bosanski (latinica)" description="Rukopis i olovka za bosanski (latinica)" />
+      <string language="sv-SE" displayName="Handskrift för bosniska (latinsk)" description="Handskrift och penna för bosniska (latinsk)" />
+      <string language="th-TH" displayName="ข้อความที่เขียนด้วยลายมือภาษาบอสเนีย (ละติน)" description="ข้อความที่เขียนด้วยลายมือและปากกาสำหรับภาษาบอสเนีย (ละติน)" />
+      <string language="tr-TR" displayName="Boşnakça (Latin) el yazısı" description="Boşnakça (Latin) için el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: боснійська (латиниця)" description="Рукописний текст і перо: боснійська (латиниця)" />
+      <string language="zh-CN" displayName="波斯尼亚语(拉丁语)手写" description="波斯尼亚语(拉丁语)的手写和笔" />
+      <string language="zh-TW" displayName="波士尼亞文 (拉丁) 手寫" description="適用於波士尼亞文 (拉丁) 的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="bs-latn-ba" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="bs-latn-ba" />
+      </dependency>
+    </declareCapability>
+    <update name="954ad13f93f367af691a9742fe2e26f2">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-bs-latn-ba-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="269a7d6e1d29c100de4b0ea564e5546b">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-bs-latn-ba-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="5889121" />
+  </package>
+</assembly>

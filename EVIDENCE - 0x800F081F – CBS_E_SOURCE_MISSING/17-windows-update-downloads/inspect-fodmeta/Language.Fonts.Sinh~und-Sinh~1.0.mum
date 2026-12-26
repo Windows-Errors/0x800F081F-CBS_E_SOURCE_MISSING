@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Additional fonts: Iskoola Pota, Iskoola Pota Bold" displayName="Sinhala Supplemental Fonts" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Sinh-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="174" />
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="‏‏خطوط لغة سينهايا التكميلية" description="‏‏خطوط إضافية: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="bg-BG" displayName="Допълнителни шрифтове за синхала" description="Допълнителни шрифтове: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="cs-CZ" displayName="Sinhálština – dodatečná písma" description="Další písma: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="da-DK" displayName="Supplerende skrifttyper til sinhala" description="Ekstra skrifttyper: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="de-DE" displayName="Zusätzliche Schriftarten für Singhalesisch" description="Zusätzliche Schriftarten: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="el-GR" displayName="Συμπληρωματικές γραμματοσειρές για Σινχαλικά" description="Πρόσθετες γραμματοσειρές: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="en-GB" displayName="Sinhala Supplemental Fonts" description="Additional fonts: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="en-US" displayName="Sinhala Supplemental Fonts" description="Additional fonts: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="es-ES" displayName="Fuentes complementarias de sinhala" description="Fuentes adicionales: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="es-MX" displayName="Fuentes complementarias de sinhala" description="Fuentes adicionales: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="et-EE" displayName="Lisafondid singali keele jaoks" description="Lisafondid: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="fi-FI" displayName="Sinhalan lisäfontit" description="Lisäfontit: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="fr-CA" displayName="Polices supplémentaires du singhalais" description="Polices supplémentaires : Iskoola Pota, Iskoola Pota Bold" />
+      <string language="fr-FR" displayName="Polices supplémentaires Singhalais" description="Polices supplémentaires : Iskoola Pota, Iskoola Pota Bold" />
+      <string language="he-IL" displayName="גופנים נוספים בסינהאלה" description="גופנים נוספים: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="hr-HR" displayName="Dodatni font za sinhalsko pismo" description="Dodatni fontovi: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="hu-HU" displayName="Szingaléz kiegészítő betűtípusok" description="További betűtípusok: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="it-IT" displayName="Tipi di carattere supplementari sinhala" description="Tipi di carattere aggiuntivi: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="ja-JP" displayName="シンハラ語追加フォント" description="追加フォント: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="ko-KR" displayName="싱할라어 추가 글꼴" description="추가 글꼴: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="lt-LT" displayName="Sinhalų papildomi šriftai" description="Papildomi šriftai: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="lv-LV" displayName="Singāļu valodas papildinošie fonti" description="Papildu fonti: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="nb-NO" displayName="Singalesiske tilleggsskrifter" description="Tilleggsskrifter: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="nl-NL" displayName="Aanvullende lettertypen voor Sinhala" description="Aanvullende lettertypen: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="pl-PL" displayName="Syngaleski — czcionki dodatkowe" description="Dodatkowe czcionki: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="qps-plocm" displayName="‏‏أبع[Sinhala Supplemental Fonts]לף" description="‏‏أبع[Additional fonts: Iskoola Pota, Iskoola Pota Bold]לף" />
+      <string language="qps-ploc" displayName="[qnAvE][Ѕīηĥãļд Śΰφрŀёmєňţǻĺ ₣ŏηтş !!! !!!]" description="[6acHv][Äððїţĭσŋåĺ ƒōńτş: Ĭѕķόбľд Рθŧа, Îŝκòŏĺå Ρθťá Βôĺď !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Fontes Complementares de Cingalês" description="Fontes adicionais: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="pt-PT" displayName="Tipos de Letra Suplementares para Sinhala" description="Tipos de letra adicionais: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="ro-RO" displayName="Fonturi suplimentare Sinhala" description="Fonturi suplimentare: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="ru-RU" displayName="Дополнительные шрифты для сингальского языка" description="Дополнительные шрифты: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="sk-SK" displayName="Doplnkové sinhalské písma" description="Ďalšie písma: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="sl-SI" displayName="Dodatne pisave za sinhalščino" description="Dodatni pisavi: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="sr-Latn-RS" displayName="Dodatni fontovi za sinhaleski" description="Dodatni fontovi: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="sv-SE" displayName="Tilläggsteckensnitt för singalesiska" description="Ytterligare teckensnitt: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="th-TH" displayName="แบบอักษรเสริมสิงหล" description="แบบอักษรเพิ่มเติม: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="tr-TR" displayName="Sinhali Dili Tamamlayıcı Yazı Tipleri" description="Ek yazı tipleri: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="uk-UA" displayName="Додаткові шрифти для сингальської мови" description="Додаткові шрифти: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="zh-CN" displayName="僧伽罗补充字体" description="附加字体: Iskoola Pota, Iskoola Pota Bold" />
+      <string language="zh-TW" displayName="僧伽羅文增補字型" description="其他字型: Iskoola Pota, Iskoola Pota Bold" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Fonts.Sinh" version="1.0" language="und-Sinh" />
+      </capability>
+    </declareCapability>
+    <update name="5588ac03ed8de66d578e3e1564a21a8f">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Sinh-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="912428" />
+  </package>
+</assembly>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling for Setswana (South Africa)" displayName="Setswana (South Africa) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-tn-za-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="140" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة بالسيستوانية (جنوب أفريقيا) " description="التدقيق الإملائي للسيستوانا (جنوب أفريقيا)" />
+      <string language="bg-BG" displayName="Въвеждане на тсуана (Южна Африка)" description="Правопис за тсуана (Южна Африка)" />
+      <string language="cs-CZ" displayName="Psaní v čvanštině (Jižní Afrika)" description="Kontrola pravopisu pro čvanštinu (Jižní Afrika)" />
+      <string language="da-DK" displayName="Indtastning på setswana (Sydafrika)" description="Stavekontrol til setswana (Sydafrika)" />
+      <string language="de-DE" displayName="Eingabe Setswana (Südafrika)" description="Rechtschreibprüfung für Setswana (Südafrika)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση για Σετσουάνα (Νότιας Αφρικής)" description="Ορθογραφικός έλεγχος για Σετσουάνα (Νότιας Αφρικής)" />
+      <string language="en-GB" displayName="Setswana (South Africa) typing" description="Spelling for Setswana (South Africa)" />
+      <string language="en-US" displayName="Setswana (South Africa) typing" description="Spelling for Setswana (South Africa)" />
+      <string language="es-ES" displayName="Escritura setswana (Sudáfrica)" description="Ortografía del setswana (Sudáfrica)" />
+      <string language="es-MX" displayName="Escritura para setsuana (Sudáfrica)" description="Ortografía para setsuana (Sudáfrica)" />
+      <string language="et-EE" displayName="Tippimine tsvana keeles (Lõuna-Aafrika)" description="Õigekirjakontroll tsvana keele jaoks (Lõuna-Aafrika)" />
+      <string language="fi-FI" displayName="Tswanan (Etelä-Afrikka) kirjoittaminen" description="Tswanan (Etelä-Afrikka) oikeinkirjoitus" />
+      <string language="fr-CA" displayName="Dactylographie du setswana (Afrique du Sud)" description="Orthographe du setswana (Afrique du Sud)" />
+      <string language="fr-FR" displayName="Frappe en setswana (Afrique du Sud)" description="Vérification d'orthographe en setswana (Afrique du Sud)" />
+      <string language="he-IL" displayName="הקלדת סצוואנה (דרום אפריקה)" description="איות לסצוואנה (דרום אפריקה)" />
+      <string language="hr-HR" displayName="Unos teksta na secvanskom (Južnoafrička Republika)" description="Provjera pravopisa za secvanski (Južnoafrička Republika)" />
+      <string language="hu-HU" displayName="Setswana (Dél-Afrika) gépelés" description="Helyesírás-ellenőrzés (dél-afrikai) setswana nyelven" />
+      <string language="it-IT" displayName="Digitazione seTswana (Sudafrica)" description="Controllo ortografia per seTswana (Sudafrica)" />
+      <string language="ja-JP" displayName="セツワナ語 (南アフリカ) 入力" description="セツワナ語 (南アフリカ) のスペル チェック" />
+      <string language="ko-KR" displayName="세츠와나어(남아프리카) 입력" description="세츠와나어(남아프리카) 맞춤법" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra tsvanų (Pietų Afrika) kalba" description="Rašyba tsvanų (Pietų Afrika) kalba" />
+      <string language="lv-LV" displayName="Setsvānas (Dienvidāfrika) valodas mašīnrakstīšana" description="Setsvānas (Dienvidāfrika) valodas pareizrakstība" />
+      <string language="nb-NO" displayName="Setswana (Sør-Afrika) inntasting" description="Stavekontroll for setswana (Sør-Afrika)" />
+      <string language="nl-NL" displayName="Setswana (Zuid-Afrika) typen" description="Spelling voor Setswana (Zuid-Afrika)" />
+      <string language="pl-PL" displayName="Pisanie w języku Setswana (Republika Południowej Afryki)" description="Pisownia dla języka Setswana (Republika Południowej Afryki)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Setswana (South Africa) typing]לף" description="‏‏أبع[Spelling for Setswana (South Africa)]לף" />
+      <string language="qps-ploc" displayName="[o7O0r][Śëŧşẅåйª (Śøųťћ Аƒřìсǻ) ťуφìňġ !!! !!! ]" description="[FYvNe][Şρèĺľїŉģ ƒόŗ Ŝēτŝωªŉă (Ŝοùťћ Ąƒґîćа) !!! !!! !!]" />
+      <string language="pt-BR" displayName="Digitação em setsuana (África do Sul)" description="Ortografia para setsuana (África do Sul)" />
+      <string language="pt-PT" displayName="Escrita para setswana (África do Sul)" description="Ortografia para setswana (África do Sul)" />
+      <string language="ro-RO" displayName="Tastare pentru setswana (Africa de Sud)" description="Ortografie pentru setswana (Africa de Sud)" />
+      <string language="ru-RU" displayName="Ввод текста на языке тсвана (Южная Африка)" description="Проверка орфографии для языка тсвана (Южная Африка)" />
+      <string language="sk-SK" displayName="Písanie – tswančina (Južná Afrika)" description="Kontrola pravopisu pre tswančinu (Južná Afrika)" />
+      <string language="sl-SI" displayName="Vnašanje v tsvani (Južna Afrika)" description="Črkovanje za tsvano (Južna Afrika)" />
+      <string language="sr-Latn-RS" displayName="Kucanje za secvana (Južna Afrika)" description="Pravopis za secvana (Južna Afrika)" />
+      <string language="sv-SE" displayName="Skriva på tswana (Sydafrika)" description="Stavning för tswana (Sydafrika)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาเซซวานา (แอฟริกาใต้)" description="การสะกดสำหรับภาษาเซซวานา (แอฟริกาใต้)" />
+      <string language="tr-TR" displayName="Setsvana dili (Güney Afrika) yazısı" description="Setsvana dili (Güney Afrika) yazım denetimi" />
+      <string language="uk-UA" displayName="Введення тексту мовою сетсвана (Південна Африка)" description="Перевірка орфографії для мови сетсвана (Південна Африка)" />
+      <string language="zh-CN" displayName="茨瓦纳语(南非)输入法" description="茨瓦纳语(南非)拼写" />
+      <string language="zh-TW" displayName="塞茲瓦納文 (南非) 輸入" description="適用於塞茲瓦納文 (南非) 的拼字檢查" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="tn-za" />
+      </capability>
+    </declareCapability>
+    <update name="b8fc5dafc318efad092afe6c06401f49">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-tn-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="1103219" />
+  </package>
+</assembly>

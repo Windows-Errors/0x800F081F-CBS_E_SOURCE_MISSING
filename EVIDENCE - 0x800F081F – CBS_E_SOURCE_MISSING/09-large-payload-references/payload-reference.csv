@@ -1,0 +1,4 @@
+SourcePath,SizeBytes,SHA1,Notes
+H:\_working\WindowsUpdate\UUP-26340.10013-EnterpriseClientSync\Windows11.0-KB5127842-x64.clean.msu,4932355196,e0bcfbcf03d24e5a757917bc3187c65309939ba2,"UUP metadata SHA-1; original retained outside dossier"
+H:\_working\WindowsUpdate\UUP-26340.10013-EnterpriseClientSync\Windows11.0-KB5132193-x64.msu,4878567815,04661C81D3CB2F2D0EA64A91B7C6C712446858C3,"UUP metadata SHA-1; original retained outside dossier"
+H:\_working\WindowsUpdate\UUP-26340.9750-EnterpriseClientSync\msu-wim-inspect\Windows11.0-KB5127842-x64.wim,,,"Extracted internal WIM; copied inspection tree is included in dossier"

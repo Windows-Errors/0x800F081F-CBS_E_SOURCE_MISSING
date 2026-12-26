@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling, text prediction, and document searching for Italian" displayName="Italian typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-it-it-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="83" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الإيطالية" description="التدقيق الإملائي وتوقع النص والبحث في المستند للإيطالية" />
+      <string language="bg-BG" displayName="Въвеждане на италиански език" description="Правописна проверка, предсказване на текст и търсене в документи за италиански език" />
+      <string language="cs-CZ" displayName="Psaní v italštině" description="Kontrola pravopisu, prediktivní vkládání textu a hledání v dokumentech pro italštinu" />
+      <string language="da-DK" displayName="Italiensk indtastning" description="Stavekontrol, tekstfuldførelse og dokumentsøgning til italiensk" />
+      <string language="de-DE" displayName="Eingabe Italienisch" description="Rechtschreibprüfung, Textvorhersage und Dokumentsuche für Italienisch" />
+      <string language="el-GR" displayName="Πληκτρολόγηση Ιταλικών" description="Ορθογραφία, πρόβλεψη κειμένου και αναζήτηση εγγράφων για Ιταλικά" />
+      <string language="en-GB" displayName="Italian typing" description="Spelling, text prediction and document searching for Italian" />
+      <string language="en-US" displayName="Italian typing" description="Spelling, text prediction, and document searching for Italian" />
+      <string language="es-ES" displayName="Escritura en italiano" description="Ortografía, predicción de texto y búsqueda de documentos para italiano" />
+      <string language="es-MX" displayName="Escritura en italiano" description="Ortografía, predicción de texto y búsqueda de documentos para italiano" />
+      <string language="et-EE" displayName="Tippimine itaalia keeles" description="Õigekirjakontroll, tekstiennustus ja dokumentidest otsimine itaalia keele jaoks" />
+      <string language="fi-FI" displayName="Italian kirjoitus" description="Oikeinkirjoitus, ennakoiva tekstinsyöttö ja asiakirjahaku italialle" />
+      <string language="fr-CA" displayName="Saisie en italien" description="Orthographe, accélérateur de saisie et recherche de document pour l'italien" />
+      <string language="fr-FR" displayName="Frappe en italien" description="Vérification d'orthographe, accélérateur de saisie et recherche de documents en italien" />
+      <string language="he-IL" displayName="הקלדה עבור איטלקית" description="איות, חיזוי טקסט וחיפוש מסמכים לאיטלקית" />
+      <string language="hr-HR" displayName="Tipkanje na talijanskom" description="Provjera pravopisa, predviđanje teksta i pretraživanje dokumenata za talijanski" />
+      <string language="hu-HU" displayName="Olasz gépelés" description="Helyesírás-ellenőrzés, prediktív szövegbevitel és keresés a dokumentumokban olasz nyelven" />
+      <string language="it-IT" displayName="Digitazione italiano" description="Controllo ortografia, completamento del testo e ricerca di documenti per italiano" />
+      <string language="ja-JP" displayName="イタリア語入力" description="イタリア語のスペル チェック、予測入力、およびドキュメント検索" />
+      <string language="ko-KR" displayName="이탈리아어 입력" description="이탈리아어 맞춤법, 텍스트 자동 완성 및 문서 검색" />
+      <string language="lt-LT" displayName="Italų rašymas klaviatūra" description="Rašyba, teksto numatymas ir dokumento ieška italų kalba" />
+      <string language="lv-LV" displayName="Itāļu valoda, rakstīšana" description="Pareizrakstība, teksta paredzēšana un dokumentu meklēšana itāļu valodai" />
+      <string language="nb-NO" displayName="Italiensk innskriving" description="Stavekontroll, tekstforutsigelse og dokumentsøk for italiensk" />
+      <string language="nl-NL" displayName="Italiaans typen" description="Spelling, tekstvoorspelling en documenten doorzoeken voor Italiaans" />
+      <string language="pl-PL" displayName="Pisanie w języku włoskim" description="Pisownia, podpowiadanie tekstu i przeszukiwanie dokumentów dla języka włoskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Italian typing]לף" description="‏‏أبع[Spelling, text prediction, and document searching for Italian]לף" />
+      <string language="qps-ploc" displayName="[7iW8w][Ίтäĺĭâп ţỳφìńģ !!!]" description="[XXYS2][Šρéℓłíйĝ, ţê×т φřĕδιстіοñ, αлď δõĉџмėņτ ѕёăяçĥїлģ ƒоŗ Îťаℓĩáπ !!! !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Digitação em italiano" description="Ortografia, previsão de texto e pesquisa de documento para italiano" />
+      <string language="pt-PT" displayName="Escrita em italiano" description="Ortografia, predição de texto e pesquisa de documentos para Italiano" />
+      <string language="ro-RO" displayName="Tastare pentru italiană" description="Ortografie, predicție text și căutare în documente pentru italiană" />
+      <string language="ru-RU" displayName="Ввод с клавиатуры для итальянского языка" description="Проверка орфографии, прогнозирование текста и поиск в документе для итальянского языка" />
+      <string language="sk-SK" displayName="Písanie – taliančina" description="Kontrola pravopisu, dokončovanie textu a vyhľadávanie v dokumentoch pre taliančinu" />
+      <string language="sl-SI" displayName="Tipkanje za italijanščino" description="Črkovanje, predvidevanje besedila in iskanje po dokumentu za italijanščino" />
+      <string language="sr-Latn-RS" displayName="Kucanje za italijanski" description="Pravopis, predviđanje teksta i pretraživanje dokumenata za italijanski" />
+      <string language="sv-SE" displayName="Skriva på italienska" description="Stavning, textförutsägelse och dokumentsökning för italienska" />
+      <string language="th-TH" displayName="พิมพ์ภาษาอิตาลี" description="การสะกด การคาดเดาข้อความ และการค้นหาเอกสารอิตาลี" />
+      <string language="tr-TR" displayName="İtalyanca yazma" description="İtalyanca için yazım denetimi, metin tahmini ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту: італійська" description="Перевірка правопису, завбачливий ввід тексту та пошук у документі: італійська" />
+      <string language="zh-CN" displayName="意大利语键入" description="意大利语拼写、文本预测和文档搜索" />
+      <string language="zh-TW" displayName="義大利文輸入" description="適用於義大利文的拼字檢查、文字預測與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="it-it" />
+      </capability>
+    </declareCapability>
+    <update name="ad40cdcbd5c1706cb5d354d0c580cee7">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-Common-hi-it-nb-pt-sv-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="335aa127874fd6acfabd1dccd6193022">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-it-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="74f2cb19a7a0392a75bd7d1232d8773e">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Hyphenation-Dictionaries-it-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="515141b250a5bf8c64b0070df45b44bf">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-it-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="565d16668f5fe3a33092ba1efd873e72">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-TextPrediction-Dictionaries-it-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="9b181d244f618b801b156a9715206a14">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-it-it-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="26807128" />
+  </package>
+</assembly>

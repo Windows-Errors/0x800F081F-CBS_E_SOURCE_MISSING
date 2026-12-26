@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling for Turkmen (Turkmenistan)" displayName="Turkmen (Turkmenistan) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-tk-tm-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="139" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة التركمانية (تركمانستان)" description="التدقيق الإملائي للغة التركمانية (تركمانستان)" />
+      <string language="bg-BG" displayName="Въвеждане на туркменски (Туркменистан)" description="Правопис за туркменски (Туркменистан)" />
+      <string language="cs-CZ" displayName="Psaní v turkmenštině (Turkmenistán)" description="Kontrola pravopisu pro turkmenštinu (Turkmenistán)" />
+      <string language="da-DK" displayName="Indtastning på turkmensk (Turkmenistan)" description="Stavekontrol til turkmensk (Turkmenistan)" />
+      <string language="de-DE" displayName="Eingabe Turkmenisch (Turkmenistan)" description="Rechtschreibprüfung für Turkmenisch (Turkmenistan)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Τουρκμενικά (Τουρκμενιστάν)" description="Ορθογραφία για Τουρκμενικά (Τουρκμενιστάν)" />
+      <string language="en-GB" displayName="Turkmen (Turkmenistan) typing" description="Spelling for Turkmen (Turkmenistan)" />
+      <string language="en-US" displayName="Turkmen (Turkmenistan) typing" description="Spelling for Turkmen (Turkmenistan)" />
+      <string language="es-ES" displayName="Escritura en turcomano (Turkmenistán)" description="Ortografía para turcomano (Turkmenistán)" />
+      <string language="es-MX" displayName="Escritura en turcomano (Turkmenistán)" description="Ortografía para turcomano (Turkmenistán)" />
+      <string language="et-EE" displayName="Tippimine türkmeeni (Türkmenistan) keeles" description="Õigekirjakontroll türkmeeni (Türkmenistan) keele jaoks" />
+      <string language="fi-FI" displayName="Turkmeenin (Turkmenistan) kirjoitus" description="Turkmeenin (Turkmenistan) oikeinkirjoitus" />
+      <string language="fr-CA" displayName="Saisie en turkmène (Turkménistan)" description="Orthographe du turkmène (Turkménistan)" />
+      <string language="fr-FR" displayName="Saisie en turkmène (Turkménistan)" description="Vérification de l’orthographe pour le turkmène (Turkménistan)" />
+      <string language="he-IL" displayName="הקלדה בטורקמנית (טורקמניסטן)" description="איות עבור טורקמנית (טורקמניסטן)" />
+      <string language="hr-HR" displayName="Turkmenski (Turkmenistan), unos teksta" description="Provjera pravopisa za turkmenski (Turkmenistan)" />
+      <string language="hu-HU" displayName="Türkmén (Türkmenisztán) gépelés" description="Helyesírás-ellenőrzés türkmén (Türkmenisztán) nyelven" />
+      <string language="it-IT" displayName="Digitazione turkmeno (Turkmenistan)" description="Controllo ortografia per turkmeno (Turkmenistan)" />
+      <string language="ja-JP" displayName="トルクメン語 (トルクメニスタン) 入力" description="トルクメン語 (トルクメニスタン) のスペル チェック" />
+      <string language="ko-KR" displayName="투르크멘어(투르크메니스탄) 입력" description="투르크멘어(투르크메니스탄) 맞춤법" />
+      <string language="lt-LT" displayName="Rašymas turkmėnų (Turkmėnistanas) kalba" description="Turkmėnų (Turkmėnistanas) kalbos rašybos taisymas" />
+      <string language="lv-LV" displayName="Rakstīšana turkmēņu valodā (Turkmenistāna)" description="Pareizrakstība turkmēņu valodā (Turkmenistāna)" />
+      <string language="nb-NO" displayName="Turkmensk innskriving (Turkmenistan)" description="Stavekontroll for turkmensk (Turkmenistan)" />
+      <string language="nl-NL" displayName="Turkmeens (Turkmenistan) typen" description="Spelling voor Turkmeens (Turkmenistan)" />
+      <string language="pl-PL" displayName="Pisanie w języku turkmeńskim (Turkmenistan)" description="Pisownia dla języka turkmeńskiego (Turkmenistan)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Turkmen (Turkmenistan) typing]לף" description="‏‏أبع[Spelling for Turkmen (Turkmenistan)]לף" />
+      <string language="qps-ploc" displayName="[u79Yp][Тύгĸmęπ (Τųяќmєлíѕţªņ) τỳρíñġ !!! !!! ]" description="[2qpGr][Ѕреĺĺîŋģ ƒоŗ Тμяќмĕŋ (Тŭřĸm℮ŉĩŝτǻπ) !!! !!! !]" />
+      <string language="pt-BR" displayName="Digitação em turcomeno (Turcomenistão)" description="Ortografia para turcomeno (Turcomenistão)" />
+      <string language="pt-PT" displayName="Escrita em turcomeno (Turquemenistão)" description="Ortografia para turcomeno (Turquemenistão)" />
+      <string language="ro-RO" displayName="Tastare pentru turkmenă (Turkmenistan)" description="Ortografie pentru turkmenă (Turkmenistan)" />
+      <string language="ru-RU" displayName="Ввод: туркменский (Туркменистан)" description="Проверка орфографии для туркменского (Туркменистан)" />
+      <string language="sk-SK" displayName="Písanie v turkménčine (Turkménsko)" description="Kontrola pravopisu pre turkménčinu (Turkménsko)" />
+      <string language="sl-SI" displayName="Tipkanje v turkmenščini (Turkmenistan)" description="Črkovanje za turkmenščino (Turkmenistan)" />
+      <string language="sr-Latn-RS" displayName="Kucanje za turkmenski (Turkmenistan)" description="Pravopis za turkmenski (Turkmenistan)" />
+      <string language="sv-SE" displayName="Skriva på turkmeniska (Turkmenistan)" description="Stavning för turkmeniska (Turkmenistan)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาเติร์ก (เติร์กเมนิสถาน) " description="การสะกดภาษาเติร์ก (เติร์กเมนิสถาน)" />
+      <string language="tr-TR" displayName="Türkmence (Türkmenistan) yazı" description="Türkmence (Türkmenistan) için yazım denetimi" />
+      <string language="uk-UA" displayName="Введення тексту: туркменська (Туркменістан)" description="Перевірка правопису: туркменська (Туркменістан)" />
+      <string language="zh-CN" displayName="土库曼语(土库曼斯坦)键入" description="土库曼语(土库曼斯坦)拼写" />
+      <string language="zh-TW" displayName="土庫曼文 (土庫曼) 輸入" description="適用於土庫曼文 (土庫曼) 的拼字檢查" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="tk-tm" />
+      </capability>
+    </declareCapability>
+    <update name="d4bca07b353cb2c5cb79e951a1ffb58c">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-tk-tm-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="1989364" />
+  </package>
+</assembly>

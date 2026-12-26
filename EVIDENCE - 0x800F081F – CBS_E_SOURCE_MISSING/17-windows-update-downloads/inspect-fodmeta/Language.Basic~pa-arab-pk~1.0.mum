@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Basic typing for Punjabi (Arabic)" displayName="Punjabi (Arabic) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-pa-arab-pk-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="112" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة بالنجابية (العربية)" description="الكتابة الأساسية للبنجابية (العربية)" />
+      <string language="bg-BG" displayName="Въвеждане на панджабски (арабски)" description="Основно въвеждане за панджабски (арабски)" />
+      <string language="cs-CZ" displayName="Psaní v paňdžábštině (arabština)" description="Základní psaní pro paňdžábštinu (arabština)" />
+      <string language="da-DK" displayName="Punjabisk indtastning (arabisk)" description="Grundlæggende indtastning af punjabisk (arabisk)" />
+      <string language="de-DE" displayName="Punjabi (Arabisch)-Eingabe" description="Allgemeine Eingabe für Punjabi (Arabisch)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση σε γλώσσα Παντζάμπι (Αραβικά)" description="Βασική πληκτρολόγηση σε γλώσσα Παντζάμπι (Αραβικά)" />
+      <string language="en-GB" displayName="Punjabi (Arabic) typing" description="Basic typing for Punjabi (Arabic)" />
+      <string language="en-US" displayName="Punjabi (Arabic) typing" description="Basic typing for Punjabi (Arabic)" />
+      <string language="es-ES" displayName="Escritura para punyabí (árabe)" description="Escritura básica para punyabí (árabe)" />
+      <string language="es-MX" displayName="Escritura en punyabí (árabe)" description="Escritura básica para punyabí (árabe)" />
+      <string language="et-EE" displayName="Tippimine pandžabi (araabia tähestik) keeles" description="Lihtne tippimine pandžabi (araabia tähestik) keeles" />
+      <string language="fi-FI" displayName="Pandžabin (arabialainen) kirjoittaminen" description="Pandžabin (arabialainen) tavallinen kirjoittaminen" />
+      <string language="fr-CA" displayName="Saisie en Pendjabi (arabe)" description="Saisie de base en Pendjabi (arabe)" />
+      <string language="fr-FR" displayName="Frappe en pendjabi (arabe)" description="Frappe de base en pendjabi (arabe)" />
+      <string language="he-IL" displayName="הקלדה בפנג'אבית (ערבית)" description="הקלדה בסיסית עבור פנג'אבית (ערבית)" />
+      <string language="hr-HR" displayName="Upisivanje na pandžapski (arapsko pismo)" description="Osnovno upisivanje za pandžapski (arapsko pismo)" />
+      <string language="hu-HU" displayName="Pandzsábi (arab betűs) gépelés" description="Egyszerű gépelés pandzsábi (arab) nyelven" />
+      <string language="it-IT" displayName="Digitazione in punjabi (arabo)" description="Digitazione di base per punjabi (arabo)" />
+      <string language="ja-JP" displayName="パンジャブ語 (アラビア語) の入力" description="パンジャブ語 (アラビア語) の基本入力" />
+      <string language="ko-KR" displayName="펀잡어(아랍어) 입력" description="펀잡어(아랍어)어에 대한 기본 입력" />
+      <string language="lt-LT" displayName="Rašymas pendžabų (arabų) kalba" description="Paprastasis rašymas punjabių (arabų) kalba" />
+      <string language="lv-LV" displayName="Pandžabu (arābu) rakstīšana" description="Pandžabu (arābu) pamata rakstīšana" />
+      <string language="nb-NO" displayName="Skriving på panjabi (arabisk)" description="Grunnleggende skriving for panjabi (arabisk)" />
+      <string language="nl-NL" displayName="Punjabi (Arabisch) typen" description="Eenvoudig typen voor Punjabi (Arabisch)" />
+      <string language="pl-PL" displayName="Pisanie w języku pendżabskim (arabskim)" description="Pisanie podstawowe dla języka pendżabskiego (arabski)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Punjabi (Arabic) typing]לף" description="‏‏أبع[Basic typing for Punjabi (Arabic)]לף" />
+      <string language="qps-ploc" displayName="[KYSeQ][Ρυñјàвї (Ąґáьїç) ŧурϊņĝ !!! !!]" description="[AZ7c5][Ъάśìς ŧỳφïήģ ƒôг Ρυйĵάьї (Аґãвíс) !!! !!! !]" />
+      <string language="pt-BR" displayName="Digitando em Punjabi" description="Digitação básica em Punjabi" />
+      <string language="pt-PT" displayName="Escrita Panjabi (Árabe)" description="Escrita básica de Punjabi (Árabe)" />
+      <string language="ro-RO" displayName="Tastare Punjabi (Arab)" description="Tastare de bază pentru Punjabi (Arab)" />
+      <string language="ru-RU" displayName="Ввод на панджаби (арабское письмо)" description="Базовый ввод на панджаби (арабское письмо)" />
+      <string language="sk-SK" displayName="Písanie v pandžábčine (arabčina)" description="Základné písanie pre pandžábčinu (arabčina)" />
+      <string language="sl-SI" displayName="Vnašanje v pandžabščini (arabska pisava)" description="Osnovno vnašanje za pandžabščino (arabska pisava)" />
+      <string language="sr-Latn-RS" displayName="Kucanje za pendžapski (arapski)" description="Osnovno kucanje za pendžapski (arapski)" />
+      <string language="sv-SE" displayName="Skriva på Punjabi (arabiska)" description="Grundläggande inmatning för Punjabi (arabiska)" />
+      <string language="th-TH" displayName="การพิมพ์ปัญจาบ (อาหรับ)" description="การพิมพ์พื้นฐานสำหรับปัญจาบ (อาหรับ)" />
+      <string language="tr-TR" displayName="Pencapça (Arapça) yazım" description="Pencapça (Arapça) için temel yazım" />
+      <string language="uk-UA" displayName="Введення тексту: панджабі (арабська)" description="Основне введення тексту мовою панджабі (арабською)" />
+      <string language="zh-CN" displayName="旁遮普语(阿拉伯语)输入法" description="旁遮普语基本输入法(阿拉伯语)" />
+      <string language="zh-TW" displayName="旁遮普文 (阿拉伯文) 輸入" description="旁遮普文 (阿拉伯文) 的基本輸入" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="pa-arab-pk" />
+      </capability>
+    </declareCapability>
+    <update name="b8895755f4ac185c5cc6eb367474c3d8">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-pa-pk-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="782059" />
+  </package>
+</assembly>

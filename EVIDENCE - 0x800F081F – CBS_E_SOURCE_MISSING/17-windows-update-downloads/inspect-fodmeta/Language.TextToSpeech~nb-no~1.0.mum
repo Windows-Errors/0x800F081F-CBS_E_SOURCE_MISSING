@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana, text-to-speech, and Narrator for Norwegian" displayName="Norwegian text-to-speech" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-nb-no-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="346" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تحويل النص إلى كلام باللغة النرويجية" description="Cortana وتحويل النص إلى كلام والراوي للغة النرويجية" />
+      <string language="bg-BG" displayName="Функция „от текст към говор“ за норвежки" description="Cortana, функция „от текст към говор“ и „Разказвач“ за норвежки" />
+      <string language="cs-CZ" displayName="Převod textu na řeč pro norštinu" description="Cortana, převod textu na řeč a Předčítání pro norštinu" />
+      <string language="da-DK" displayName="Norsk tekst-til-tale" description="Cortana, tekst-til-tale og Oplæser til norsk" />
+      <string language="de-DE" displayName="Norwegisch Text-zu-Sprache" description="Cortana, Text-zu-Sprache und Sprachausgabe für Norwegisch" />
+      <string language="el-GR" displayName="Μετατροπή κειμένου σε ομιλία για Νορβηγικά" description="Cortana, μετατροπή κειμένου σε ομιλία και Αφηγητής για Νορβηγικά" />
+      <string language="en-GB" displayName="Norwegian text-to-speech" description="Cortana, text-to-speech and Narrator for Norwegian" />
+      <string language="en-US" displayName="Norwegian text-to-speech" description="Cortana, text-to-speech, and Narrator for Norwegian" />
+      <string language="es-ES" displayName="Texto a voz en noruego" description="Cortana, texto a voz y Narrador para noruego" />
+      <string language="es-MX" displayName="Texto a voz en noruego" description="Cortana, texto a voz y Narrador para noruego" />
+      <string language="et-EE" displayName="Norra keele kõnesüntees" description="Cortana, kõnesüntees ja jutustaja norra keele jaoks" />
+      <string language="fi-FI" displayName="Norjan teksti puheeksi" description="Cortana, teksti puheeksi ja Lukija norjalle" />
+      <string language="fr-CA" displayName="Conversion de texte par synthèse vocale pour le norvégien" description="Cortana, conversion de texte par synthèse vocale et Narrateur pour le norvégien" />
+      <string language="fr-FR" displayName="Conversion de texte norvégien par synthèse vocale" description="Cortana, conversion de texte par synthèse vocale et Narrateur en norvégien" />
+      <string language="he-IL" displayName="טקסט לדיבור לנורווגית" description="Cortana, טקסט לדיבור וקורא טקסטים לנורווגית" />
+      <string language="hr-HR" displayName="Norveški tekst u govor" description="Cortana, tekst u govor i Pripovjedač za norveški" />
+      <string language="hu-HU" displayName="Norvég szövegfelolvasás" description="Cortana, szövegfelolvasás és Narrátor norvég nyelven" />
+      <string language="it-IT" displayName="Sintesi vocale norvegese" description="Cortana, sintesi vocale e Assistente vocale per norvegese" />
+      <string language="ja-JP" displayName="ノルウェー語の音声合成" description="ノルウェー語の Cortana、音声合成、およびナレーター" />
+      <string language="ko-KR" displayName="노르웨이어 텍스트 음성 변환" description="노르웨이어 Cortana, 텍스트 음성 변환 및 내레이터" />
+      <string language="lt-LT" displayName="Norvegų k. modulis „tekstas į kalbą“" description="„Cortana“, „tekstas į kalbą“ ir diktorius norvegų kalbai" />
+      <string language="lv-LV" displayName="Norvēģu valodas teksta pārveidošana runā" description="Cortana, teksta pārveidošana runā un diktors norvēģu valodai" />
+      <string language="nb-NO" displayName="Norsk – tekst-til-tale" description="Cortana, tekst-til-tale og Skjermleser for norsk" />
+      <string language="nl-NL" displayName="Noors, tekst-naar-spraak" description="Cortana, tekst-naar-spraak en Verteller voor Noors" />
+      <string language="pl-PL" displayName="Zamiana tekstu na mowę dla języka norweskiego" description="Cortana, zamiana tekstu na mowę i Narrator dla języka norweskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Norwegian text-to-speech]לף" description="‏‏أبع[Cortana, text-to-speech, and Narrator for Norwegian]לף" />
+      <string language="qps-ploc" displayName="[bJWlo][Пōŕẅеĝĩâπ ţē×τ-ŧǿ-ŝрёĕсћ !!! !!]" description="[hexVn][Čоŕţǻňâ, ţ℮хť-το-şрэēĉћ, ªňď Йāгŗáтöя ƒοґ Иöґẅ℮ģĩªⁿ !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Conversão de texto em fala em norueguês" description="Cortana, conversão de texto em fala e Narrador para norueguês" />
+      <string language="pt-PT" displayName="Conversão de texto em voz para norueguês" description="Cortana, conversão de texto em voz e Narrador para norueguês" />
+      <string language="ro-RO" displayName="Text transformat în vorbire pentru norvegiană" description="Cortana, text transformat în vorbire și Narator pentru norvegiană" />
+      <string language="ru-RU" displayName="Преобразование текста в речь для норвежского языка" description="Кортана, преобразование текста в речь и экранный диктор для норвежского языка" />
+      <string language="sk-SK" displayName="Prevod textu na reč – nórčina" description="Cortana, prevod textu na reč a Moderátor pre nórčinu" />
+      <string language="sl-SI" displayName="Pretvarjanje besedila v govor za norveščino" description="Cortana, pretvarjanje besedila v govor in Pripovedovalec za norveščino" />
+      <string language="sr-Latn-RS" displayName="norveški – tekst u govor" description="Cortana, tekst u govor i Narator za norveški" />
+      <string language="sv-SE" displayName="Text till tal för norska" description="Cortana, text till tal och Skärmläsaren för norska" />
+      <string language="th-TH" displayName="การแปลงข้อความเป็นคำพูดภาษานอร์เวย์" description="Cortana, การแปลงข้อความเป็นคำพูด และโปรแกรมผู้บรรยายสำหรับภาษานอร์เวย์" />
+      <string language="tr-TR" displayName="Norveçce metin okuma" description="Norveçce için Cortana, metin okuma ve Ekran Okuyucusu" />
+      <string language="uk-UA" displayName="Синтез мовлення: норвезька мова" description="Cortana, синтез мовлення та Екранний диктор: норвезька мова" />
+      <string language="zh-CN" displayName="挪威语文本到语音转换" description="挪威语 Cortana、文本到语音转换和讲述人" />
+      <string language="zh-TW" displayName="挪威文文字轉換語音" description="適用於挪威文的 Cortana、文字轉換語音與朗讀程式" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="nb-no" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="nb-no" />
+      </dependency>
+    </declareCapability>
+    <update name="d26bbc3c69c5c003dc5c18494f99a0c9">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-nb-no-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="8ea469d07e3caf6ee1480aca18217d4c">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-nb-no-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="8634861" />
+  </package>
+</assembly>

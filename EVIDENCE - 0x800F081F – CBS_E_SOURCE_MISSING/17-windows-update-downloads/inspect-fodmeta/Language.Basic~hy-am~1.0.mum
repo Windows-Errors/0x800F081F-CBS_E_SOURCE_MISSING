@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling for Armenian" displayName="Armenian typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-hy-am-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="79" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الأرمينية" description="التدقيق الإملائي للأرمينية" />
+      <string language="bg-BG" displayName="Въвеждане на арменски" description="Правописна проверка за арменски език" />
+      <string language="cs-CZ" displayName="Psaní v arménštině" description="Kontrola pravopisu pro arménštinu" />
+      <string language="da-DK" displayName="Indtastning på armensk" description="Stavekontrol til armensk" />
+      <string language="de-DE" displayName="Eingabe Armenisch" description="Rechtschreibprüfung für Armenisch" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Αρμενικά" description="Ορθογραφία για Αρμενικά" />
+      <string language="en-GB" displayName="Armenian typing" description="Spelling for Armenian" />
+      <string language="en-US" displayName="Armenian typing" description="Spelling for Armenian" />
+      <string language="es-ES" displayName="Escritura de armenio" description="Ortografía para armenio" />
+      <string language="es-MX" displayName="Escritura en armenio" description="Ortografía para armenio" />
+      <string language="et-EE" displayName="Tippimine armeenia keeles" description="Õigekirjakontroll armeenia keele jaoks" />
+      <string language="fi-FI" displayName="Armenian kirjoittaminen" description="Oikeinkirjoitus armenialle" />
+      <string language="fr-CA" displayName="Écriture arménienne" description="Orthographe pour l'arménien" />
+      <string language="fr-FR" displayName="Saisie en arménien" description="Vérification d'orthographe en arménien" />
+      <string language="he-IL" displayName="הקלדה בארמנית" description="איות לארמנית" />
+      <string language="hr-HR" displayName="Armenski - tipkanje" description="Provjera pravopisa za armenski" />
+      <string language="hu-HU" displayName="Örmény gépelés" description="Helyesírás-ellenőrzés örmény nyelven" />
+      <string language="it-IT" displayName="Digitazione armeno" description="Controllo ortografia per armeno" />
+      <string language="ja-JP" displayName="アルメニア語入力" description="アルメニア語のスペル チェック" />
+      <string language="ko-KR" displayName="아르메니아어 입력" description="아르메니아어 맞춤법" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra armėnų kalba" description="Rašyba armėnų kalba" />
+      <string language="lv-LV" displayName="Armēņu valodas mašīnrakstīšana" description="Pareizrakstība armēņu valodai" />
+      <string language="nb-NO" displayName="Armensk inntasting" description="Stavekontroll for armensk" />
+      <string language="nl-NL" displayName="Armeens typen" description="Spelling voor Armeens" />
+      <string language="pl-PL" displayName="Pisanie w języku ormiańskim" description="Pisownia dla języka ormiańskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Armenian typing]לף" description="‏‏أبع[Spelling for Armenian]לף" />
+      <string language="qps-ploc" displayName="[rpjWm][Αŗмэйĩåń ťỳрїηģ !!!]" description="[qpSty][Šрзℓŀϊиĝ ƒοŗ Άѓмęпĭàⁿ !!! !]" />
+      <string language="pt-BR" displayName="Digitação de armênio" description="Ortografia para armênio" />
+      <string language="pt-PT" displayName="Escrita em arménio" description="Ortografia para Arménio" />
+      <string language="ro-RO" displayName="Tastare pentru armeană" description="Ortografie pentru armeană" />
+      <string language="ru-RU" displayName="Ввод на армянском языке" description="Проверка орфографии для армянского языка" />
+      <string language="sk-SK" displayName="Písanie v arménčine" description="Kontrola pravopisu pre arménčinu" />
+      <string language="sl-SI" displayName="Vnašanje v armenščini" description="Črkovanje za armenščino" />
+      <string language="sr-Latn-RS" displayName="Jermenski: kucanje" description="Pravopis za jermenski" />
+      <string language="sv-SE" displayName="Skriva på armeniska" description="Stavning för armeniska" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาอาร์เมเนีย" description="การสะกดอาร์เมเนีย" />
+      <string language="tr-TR" displayName="Ermenice yazı" description="Ermenice için yazım denetimi" />
+      <string language="uk-UA" displayName="Введення тексту вірменською мовою" description="Перевірка правопису: вірменська" />
+      <string language="zh-CN" displayName="亚美尼亚语输入法" description="亚美尼亚语拼写" />
+      <string language="zh-TW" displayName="亞美尼亞文輸入" description="適用於亞美尼亞文的拼字檢查" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="hy-am" />
+      </capability>
+    </declareCapability>
+    <update name="64c4ada95ffe7c977dfb79d22dd6e7ea">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-hy-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="5518429" />
+  </package>
+</assembly>

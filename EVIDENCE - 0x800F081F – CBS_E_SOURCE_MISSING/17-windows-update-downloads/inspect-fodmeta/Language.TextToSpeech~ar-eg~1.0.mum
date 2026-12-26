@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana, text-to-speech, and Narrator for Arabic (Egypt)" displayName="Arabic (Egypt) text-to-speech" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-ar-eg-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="315" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تحويل النص إلى كلام باللغة العربية (مصر)" description="Cortana، تحويل النص إلى كلام والراوي للغة العربية (مصر)" />
+      <string language="bg-BG" displayName="Функция „от текст към говор“ за арабски (Египет)" description="Cortana, функция „от текст към говор“ и „Разказвач“ за арабски (Египет)" />
+      <string language="cs-CZ" displayName="Převod textu na řeč pro arabštinu (Egypt)" description="Cortana, převod textu na řeč a Předčítání pro arabštinu (Egypt)" />
+      <string language="da-DK" displayName="Arabisk (Egypten) tekst-til-tale" description="Cortana, tekst-til-tale og Oplæser til arabisk (Egypten)" />
+      <string language="de-DE" displayName="Arabisch (Ägypten) Text-zu-Sprache" description="Cortana, Text-zu-Sprache und Sprachausgabe für Arabisch (Ägypten)" />
+      <string language="el-GR" displayName="Μετατροπή ομιλίας σε κείμενο για Αραβικά (Αιγύπτου)" description="Cortana, μετατροπή ομιλίας σε κείμενο και Αφηγητής για Αραβικά (Αιγύπτου)" />
+      <string language="en-GB" displayName="Arabic (Egypt) text-to-speech" description="Cortana, text-to-speech and Narrator for Arabic (Egypt)" />
+      <string language="en-US" displayName="Arabic (Egypt) text-to-speech" description="Cortana, text-to-speech, and Narrator for Arabic (Egypt)" />
+      <string language="es-ES" displayName="Texto a voz en árabe (Egipto)" description="Cortana, texto a voz y Narrador para árabe (Egipto)" />
+      <string language="es-MX" displayName="Texto a voz en árabe (Egipto)" description="Cortana, texto a voz y Narrador para árabe (Egipto)" />
+      <string language="et-EE" displayName="Araabia keele (Egiptus) kõnesüntees" description="Cortana, kõnesüntees ja jutustaja araabia keele jaoks (Egiptus)" />
+      <string language="fi-FI" displayName="Arabian (Egypti) teksti puheeksi" description="Cortana, teksti puheeksi ja Lukija arabialle (Egypti)" />
+      <string language="fr-CA" displayName="Conversion de texte par synthèse vocale pour l’arabe (Égypte)" description="Cortana, conversion de texte par synthèse vocale et Narrateur pour l’arabe (Égypte)" />
+      <string language="fr-FR" displayName="Conversion de texte arabe (Égypte) par synthèse vocale" description="Cortana, conversion de texte par synthèse vocale et Narrateur en arabe (Égypte)" />
+      <string language="he-IL" displayName="טקסט לדיבור לערבית (מצרים)" description="Cortana, טקסט לדיבור וקורא טקסטים לערבית (מצרים)" />
+      <string language="hr-HR" displayName="Arapski (Egipat) tekst u govor" description="Cortana, tekst u govor i Pripovjedač za arapski (Egipat)" />
+      <string language="hu-HU" displayName="Arab (Egyiptom) szövegfelolvasás" description="Cortana, szövegfelolvasás és Narrátor (egyiptomi) arab nyelven" />
+      <string language="it-IT" displayName="Sintesi vocale arabo (Egitto)" description="Cortana, sintesi vocale e Assistente vocale per arabo (Egitto)" />
+      <string language="ja-JP" displayName="アラビア語 (エジプト) の音声合成" description="アラビア語 (エジプト) の Cortana、音声合成、およびナレーター" />
+      <string language="ko-KR" displayName="아랍어(이집트) 텍스트 음성 변환" description="아랍어(이집트) Cortana, 텍스트 음성 변환 및 내레이터" />
+      <string language="lt-LT" displayName="Arabų (Egiptas) k. modulis „tekstas į kalbą“" description="„Cortana“, „tekstas į kalbą“ ir diktorius arabų kalbai (Egiptas)" />
+      <string language="lv-LV" displayName="Arābu (Ēģipte) valodas teksta pārveidošana runā" description="Cortana, teksta pārveidošana runā un diktors arābu (Ēģipte) valodai" />
+      <string language="nb-NO" displayName="Arabisk (Egypt) – tekst til tale" description="Cortana, tekst-til-tale og Skjermleser for arabisk (Egypt)" />
+      <string language="nl-NL" displayName="Arabisch (Egypte), tekst-naar-spraak" description="Cortana, tekst-naar-spraak en Verteller voor Arabisch (Egypte)" />
+      <string language="pl-PL" displayName="Zamiana tekstu na mowę dla języka arabskiego (Egipt)" description="Cortana, zamiana tekstu na mowę i Narrator dla języka arabskiego (Egipt)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Arabic (Egypt) text-to-speech]לף" description="‏‏أبع[Cortana, text-to-speech, and Narrator for Arabic (Egypt)]לף" />
+      <string language="qps-ploc" displayName="[arfME][Αřåвīς (Єĝўрť) тēжт-тσ-šρεëćĥ !!! !!! ]" description="[nptAL][Čòяŧªήã, τę×т-тθ-šрēзċħ, āŋď Ŋãґгăтøґ ƒθř Δгàъĭς (Еğурτ) !!! !!! !!! !!! ]" />
+      <string language="pt-BR" displayName="Conversão de texto em fala em árabe (Egito)" description="Cortana, conversão de texto em fala e Narrador para árabe (Egito)" />
+      <string language="pt-PT" displayName="Conversão de texto em voz para árabe (Egito)" description="Cortana, conversão de texto em voz e Narrador para árabe (Egito)" />
+      <string language="ro-RO" displayName="Text transformat în vorbire pentru arabă (Egipt)" description="Cortana, text transformat în vorbire și Narator pentru arabă (Egipt)" />
+      <string language="ru-RU" displayName="Преобразование текста в речь для арабского языка (Египет)" description="Кортана, преобразование текста в речь и экранный диктор для арабского языка (Египет)" />
+      <string language="sk-SK" displayName="Prevod textu na reč – arabčina (Egypt)" description="Cortana, prevod textu na reč a Moderátor pre arabčinu (Egypt)" />
+      <string language="sl-SI" displayName="Pretvarjanje besedila v govor za arabščino (Egipt)" description="Cortana, pretvarjanje besedila v govor in Pripovedovalec za arabščino (Egipt)" />
+      <string language="sr-Latn-RS" displayName="arapski (Egipat) – tekst u govor" description="Cortana, tekst u govor i Narator za arapski (Egipat)" />
+      <string language="sv-SE" displayName="Text till tal för arabiska (Egypten)" description="Cortana, text till tal och Skärmläsaren för arabiska (Egypten)" />
+      <string language="th-TH" displayName="การแปลงข้อความเป็นคำพูดภาษาอาหรับ (อียิปต์)" description="Cortana, การแปลงข้อความเป็นคำพูด และโปรแกรมผู้บรรยายสำหรับภาษาอาหรับ (อียิปต์)" />
+      <string language="tr-TR" displayName="Arapça (Mısır) metin okuma" description="Arapça (Mısır) için Cortana, metin okuma ve Ekran Okuyucusu" />
+      <string language="uk-UA" displayName="Синтез мовлення: арабська мова (Єгипет)" description="Cortana, синтез мовлення та Екранний диктор: арабська мова (Єгипет)" />
+      <string language="zh-CN" displayName="阿拉伯语(埃及)文本到语音转换" description="阿拉伯语(埃及) Cortana、文本到语音转换和讲述人" />
+      <string language="zh-TW" displayName="阿拉伯文 (埃及) 文字轉換語音" description="適用於阿拉伯文 (埃及) 的 Cortana、文字轉換語音與朗讀程式" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="ar-eg" />
+      </capability>
+    </declareCapability>
+    <update name="5441782fe88bdd50a69757d9841a724b">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-ar-eg-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="60c1ad4a69d66c2ae76b6825f69554ff">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-ar-eg-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="32300000" />
+  </package>
+</assembly>

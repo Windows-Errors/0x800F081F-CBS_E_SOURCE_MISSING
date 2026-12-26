@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling and document searching for Serbian (Cyrillic)" displayName="Serbian (Cyrillic) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-sr-cyrl-rs-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="131" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الصربية (السيريلية)" description="التدقيق الإملائي والبحث بالمستند للصربية (السيريلية)" />
+      <string language="bg-BG" displayName="Въвеждане на сръбски (кирилица)" description="Правописна проверка и търсене в документи за сръбски език (кирилица)" />
+      <string language="cs-CZ" displayName="Psaní ve srbštině (cyrilice)" description="Kontrola pravopisu a hledání v dokumentech pro srbštinu (cyrilice)" />
+      <string language="da-DK" displayName="Indtastning på serbisk (kyrillisk)" description="Stavekontrol og dokumentsøgning til serbisk (kyrillisk)" />
+      <string language="de-DE" displayName="Eingabe Serbisch (Kyrillisch)" description="Rechtschreibprüfung und Dokumentsuche für Serbisch (Kyrillisch)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Σερβικά (Κυριλλικά)" description="Ορθογραφία και αναζήτηση εγγράφων για Σερβικά (Κυριλλικά)" />
+      <string language="en-GB" displayName="Serbian (Cyrillic) typing" description="Spelling and document searching for Serbian (Cyrillic)" />
+      <string language="en-US" displayName="Serbian (Cyrillic) typing" description="Spelling and document searching for Serbian (Cyrillic)" />
+      <string language="es-ES" displayName="Escritura de serbio (cirílico)" description="Ortografía y búsqueda de documentos para serbio (cirílico)" />
+      <string language="es-MX" displayName="Escritura en serbio (cirílico)" description="Ortografía y búsqueda de documentos para serbio (cirílico)" />
+      <string language="et-EE" displayName="Tippimine serbia (kirillitsa) keeles" description="Õigekirjakontroll ja dokumentidest otsimine serbia keele (kirillitsa) jaoks" />
+      <string language="fi-FI" displayName="Serbian (kyrillinen) kirjoittaminen" description="Oikeinkirjoitus ja asiakirjahaku serbialle (kyrillinen)" />
+      <string language="fr-CA" displayName="Écriture manuscrite serbe (cyrillique)" description="Orthographe et recherche de document pour le serbe (cyrillique)" />
+      <string language="fr-FR" displayName="Saisie en serbe (Cyrillique)" description="Vérification d'orthographe et recherche de documents en serbe (cyrillique)" />
+      <string language="he-IL" displayName="הקלדה בסרבית (קיריטלית)" description="איות וחיפוש מסמכים לסרבית (קירילית)" />
+      <string language="hr-HR" displayName="Srpski (ćirilica) - tipkanje" description="Provjera pravopisa i pretraživanje dokumenata za španjolski (ćirilica)" />
+      <string language="hu-HU" displayName="Szerb (cirill betűs) gépelés" description="Helyesírás-ellenőrzés és keresés a dokumentumokban (cirill betűs) szerb nyelven" />
+      <string language="it-IT" displayName="Digitazione serbo (alfabeto cirillico)" description="Controllo ortografia e ricerca di documenti per serbo (alfabeto cirillico)" />
+      <string language="ja-JP" displayName="セルビア語 (キリル) 入力" description="セルビア語 (キリル) のスペル チェックとドキュメント検索" />
+      <string language="ko-KR" displayName="세르비아어(키릴 자모) 입력" description="세르비아어(키릴 자모) 맞춤법 및 문서 검색" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra serbų (kirilica) kalba" description="Rašyba ir dokumento ieška serbų kalba (kirilica)" />
+      <string language="lv-LV" displayName="Serbu (kirilica) valodas mašīnrakstīšana" description="Pareizrakstība un dokumentu meklēšana serbu valodai (kirilica)" />
+      <string language="nb-NO" displayName="Serbisk (kyrillisk) inntasting" description="Stavekontroll og dokumentsøk for serbisk (kyrillisk)" />
+      <string language="nl-NL" displayName="Servisch (Cyrillisch) typen" description="Spelling en documenten doorzoeken voor Servisch (Cyrillisch)" />
+      <string language="pl-PL" displayName="Pisanie w języku serbskim (cyrylica)" description="Pisownia i przeszukiwanie dokumentów dla języka serbskiego (cyrylica)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Serbian (Cyrillic) typing]לף" description="‏‏أبع[Spelling and document searching for Serbian (Cyrillic)]לף" />
+      <string language="qps-ploc" displayName="[f5N0V][Šėřъĩåл (Ċγřįľłі¢) ťγρįπģ !!! !!!]" description="[Q3Ajg][Ŝρěľĺϊήĝ āńð ďöςũmеηт śεдѓćнįήģ ƒōя Śεґьíαⁿ (Ćўґîℓłįς) !!! !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Digitação de sérvio (cirílico)" description="Ortografia e pesquisa de documento para sérvio (cirílico)" />
+      <string language="pt-PT" displayName="Escrita em sérvio (cirílico)" description="Ortografia e pesquisa de documentos para Sérvio (Cirílico)" />
+      <string language="ro-RO" displayName="Tastare pentru sârbă (chirilic)" description="Ortografie și căutare în documente pentru sârbă (chirilic)" />
+      <string language="ru-RU" displayName="Ввод на сербском языке (кириллица)" description="Проверка орфографии и поиск в документе для сербского языка (кириллица)" />
+      <string language="sk-SK" displayName="Písanie v srbčine (cyrilika)" description="Kontrola pravopisu a vyhľadávanie v dokumentoch pre srbčinu (cyrilika)" />
+      <string language="sl-SI" displayName="Vnašanje v srbščini (cirilica)" description="Črkovanje in iskanje po dokumentu za srbščino (cirilica)" />
+      <string language="sr-Latn-RS" displayName="Srpski (ćirilica): kucanje" description="Pravopis i pretraživanje dokumenata za srpski (ćirilica)" />
+      <string language="sv-SE" displayName="Skriva på serbiska (kyrillisk)" description="Stavning och dokumentsökning för serbiska (kyrillisk)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาเซอร์เบีย (ซิริลลิก)" description="การสะกดและการค้นหาเอกสารเซอร์เบีย (ซิริลลิก)" />
+      <string language="tr-TR" displayName="Sıpça (Kiril) yazı" description="Sırpça (Kiril) için yazım denetimi, metin tahmini ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту сербською мовою (кирилиця)" description="Перевірка правопису та пошук у документі: сербська (кирилиця)" />
+      <string language="zh-CN" displayName="塞尔维亚语(西里尔文)输入法" description="塞尔维亚语(西里尔文)拼写和文档搜索" />
+      <string language="zh-TW" displayName="塞爾維亞文 (斯拉夫) 輸入" description="適用於塞爾維亞文 (斯拉夫) 的拼字檢查與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="sr-cyrl-rs" />
+      </capability>
+    </declareCapability>
+    <update name="c0c10a1eb9dc9a59e77ccd675e6ff1b0">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-Common-bg-ca-hr-is-etc-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="b6d34f2dd1a580a767adc5e5e9365f00">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-sr-Cyrl-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="f9083f32f4715c229b5e860399e3c4db">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-sr-cyrl-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="11248e25bf6326449bf53cd618c024f7">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-sr-cyrl-rs-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="20456381" />
+  </package>
+</assembly>

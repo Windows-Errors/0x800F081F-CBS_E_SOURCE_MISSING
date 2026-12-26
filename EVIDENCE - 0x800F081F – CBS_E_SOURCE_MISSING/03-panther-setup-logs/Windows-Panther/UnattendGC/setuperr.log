@@ -1,0 +1,33 @@
+﻿2026-09-19 11:59:16, Error                        [ReAgentc.exe] Failed to get length of setting SSID. Error: 0x80070002
+2026-09-19 11:59:16, Error                        [ReAgentc.exe] Failed to get length of setting SSID. Error: 0x80070002
+2026-09-19 11:59:16, Error                        [ReAgentc.exe] failed to write settings for WinRE to : 0x57
+2026-09-28 04:49:42, Error                        [ReAgentc.exe] Failed to get length of setting SSID. Error: 0x80070002
+2026-09-28 04:49:42, Error                        [ReAgentc.exe] Failed to get length of setting SSID. Error: 0x80070002
+2026-09-28 04:49:42, Error                        [ReAgentc.exe] failed to write settings for WinRE to : 0x57
+2026-10-09 19:26:17, Error                        [ReAgentc.exe] Failed to get length of setting SSID. Error: 0x80070002
+2026-10-09 19:26:17, Error                        [ReAgentc.exe] Failed to get length of setting SSID. Error: 0x80070002
+2026-10-09 19:26:17, Error                        [ReAgentc.exe] failed to write settings for WinRE to : 0x57
+2026-10-10 02:00:03, Error                        [ReAgentc.exe] Failed to get length of setting SSID. Error: 0x80070002
+2026-10-10 02:00:03, Error                        [ReAgentc.exe] Failed to get length of setting SSID. Error: 0x80070002
+2026-10-10 02:00:03, Error                        [ReAgentc.exe] failed to write settings for WinRE to : 0x57
+2026-10-10 03:56:34, Error                        [HardenSystemSecurity.exe] Retrieving wifi ssid
+2026-10-10 03:56:34, Error                        [HardenSystemSecurity.exe] Failed to get length of setting SSID. Error: 0x80070002
+2026-10-10 03:56:34, Error                        [HardenSystemSecurity.exe] Failed to get length of setting SSID. Error: 0x80070002
+2026-10-10 03:56:34, Error                        [HardenSystemSecurity.exe] Failed to get setting value. Error: 0x0
+2026-10-10 04:06:53, Error                        [ReAgentc.exe] Failed to get length of setting SSID. Error: 0x80070002
+2026-10-10 04:06:53, Error                        [ReAgentc.exe] Failed to get length of setting SSID. Error: 0x80070002
+2026-10-10 04:06:53, Error                        [ReAgentc.exe] failed to write settings for WinRE to : 0x57
+2026-10-10 16:30:47, Error                        [ReAgentc.exe] Failed to get length of setting SSID. Error: 0x80070002
+2026-10-10 16:30:47, Error                        [ReAgentc.exe] Failed to get length of setting SSID. Error: 0x80070002
+2026-10-10 16:30:47, Error                        [ReAgentc.exe] failed to write settings for WinRE to : 0x57
+2026-10-11 08:07:35, Error                        [ReAgentc.exe] Failed to get length of setting SSID. Error: 0x80070002
+2026-10-11 08:07:36, Error                        [ReAgentc.exe] Failed to get length of setting SSID. Error: 0x80070002
+2026-10-11 08:07:36, Error                        [ReAgentc.exe] failed to write settings for WinRE to : 0x57
+2026-10-17 16:45:15, Error                        [HardenSystemSecurity.exe] Retrieving wifi ssid
+2026-10-17 16:45:15, Error                        [HardenSystemSecurity.exe] Failed to get length of setting SSID. Error: 0x80070002
+2026-10-17 16:45:15, Error                        [HardenSystemSecurity.exe] Failed to get length of setting SSID. Error: 0x80070002
+2026-10-17 16:45:15, Error                        [HardenSystemSecurity.exe] Failed to get setting value. Error: 0x0
+2026-10-29 05:26:23, Error                        [HardenSystemSecurity.exe] Retrieving wifi ssid
+2026-10-29 05:26:23, Error                        [HardenSystemSecurity.exe] Failed to get length of setting SSID. Error: 0x80070002
+2026-10-29 05:26:23, Error                        [HardenSystemSecurity.exe] Failed to get length of setting SSID. Error: 0x80070002
+2026-10-29 05:26:23, Error                        [HardenSystemSecurity.exe] Failed to get setting value. Error: 0x0

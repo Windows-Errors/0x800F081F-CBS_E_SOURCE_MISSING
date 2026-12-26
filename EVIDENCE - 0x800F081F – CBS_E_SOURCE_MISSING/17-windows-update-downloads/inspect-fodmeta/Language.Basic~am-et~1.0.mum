@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Basic typing for Amharic" displayName="Amharic typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-am-et-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="33" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة الأمهرية" description="الكتابة الأساسية للأمهرية" />
+      <string language="bg-BG" displayName="Въвеждане на амхарски" description="Базово въвеждане за амхарски" />
+      <string language="cs-CZ" displayName="Psaní v amharštině" description="Základní psaní pro amharštinu" />
+      <string language="da-DK" displayName="Amharisk indtastning" description="Grundlæggende indtastning af amharisk" />
+      <string language="de-DE" displayName="Eingabe in Amharisch" description="Allgemeine Eingabe für Amharisch" />
+      <string language="el-GR" displayName="Πληκτρολόγηση Αμχαρικών" description="Βασική πληκτρολόγηση για Αμχαρικά" />
+      <string language="en-GB" displayName="Amharic typing" description="Basic typing for Amharic" />
+      <string language="en-US" displayName="Amharic typing" description="Basic typing for Amharic" />
+      <string language="es-ES" displayName="Escritura de amárico" description="Escritura básica para amárico" />
+      <string language="es-MX" displayName="Escritura amárica" description="Escritura básica para Amárico" />
+      <string language="et-EE" displayName="Amhara tippimine" description="Lihtne tippimine amhara jaoks" />
+      <string language="fi-FI" displayName="Amharan kirjoittaminen" description="Amharan tavallinen kirjoittaminen" />
+      <string language="fr-CA" displayName="Saisie amharique" description="Saisie de base pour l’amharique" />
+      <string language="fr-FR" displayName="Saisie amharique" description="Saisie de base pour l’amharique" />
+      <string language="he-IL" displayName="הקלדה באמהרית" description="הקלדה בסיסית עבור אמהרית" />
+      <string language="hr-HR" displayName="Upisivanje za amharski" description="Osnovno upisivanje za amharski" />
+      <string language="hu-HU" displayName="Amhara gépelés" description="Egyszerű amhara gépelés" />
+      <string language="it-IT" displayName="Digitazione in amarico" description="Digitazione di base per amarico" />
+      <string language="ja-JP" displayName="アムハラ語入力" description="アムハラ語の基本入力" />
+      <string language="ko-KR" displayName="암하라어 입력" description="암하라어 기본 입력" />
+      <string language="lt-LT" displayName="Įvedimas amharų kalba" description="Pagrindinis įvedimas amharų kalba" />
+      <string language="lv-LV" displayName="Amharu rakstīšana" description="Pamata rakstīšana amharu" />
+      <string language="nb-NO" displayName="Amharisk skriving" description="Grunnleggende skriving for Amharisk" />
+      <string language="nl-NL" displayName="Amhaars typen" description="Eenvoudig typen voor Amhaars" />
+      <string language="pl-PL" displayName="Pisanie w języku amharskim" description="Pisanie podstawowe dla języka amharskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Amharic typing]לף" description="‏‏أبع[Basic typing for Amharic]לף" />
+      <string language="qps-ploc" displayName="[yQHmw][Δmĥªřϊ¢ τγрīйğ !!!]" description="[epRni][βªѕїć τýρĭņġ ƒόŗ Àмħäřîć !!! !!]" />
+      <string language="pt-BR" displayName="Digitação de amárico" description="Digitação básica para Amárico" />
+      <string language="pt-PT" displayName="Escrita em amárico" description="Escrita básica para amárico" />
+      <string language="ro-RO" displayName="Tastare pentru amharică" description="Tastare de bază pentru amharică" />
+      <string language="ru-RU" displayName="Ввод на амхарском" description="Базовый ввод для амхарского" />
+      <string language="sk-SK" displayName="Písanie v amharčine" description="Základné písanie pre amharčinu" />
+      <string language="sl-SI" displayName="Tipkanje v amharščini" description="Osnovni tipkanje za amharščino" />
+      <string language="sr-Latn-RS" displayName="Kucanje na amharskom" description="Osnovno kucanje za amharski" />
+      <string language="sv-SE" displayName="Amharisk textning" description="Grundläggande inmatning för amhariska" />
+      <string language="th-TH" displayName="การพิมพ์อัมฮารา" description="การพิมพ์พื้นฐานสําหรับอัมฮารา" />
+      <string language="tr-TR" displayName="Amharca yazı" description="Amharca için temel yazı" />
+      <string language="uk-UA" displayName="Введення тексту амхарською мовою" description="Основне введення тексту амхарською мовою" />
+      <string language="zh-CN" displayName="阿姆哈拉语输入法" description="阿姆哈拉语基本输入法" />
+      <string language="zh-TW" displayName="正在輸入阿姆哈拉文" description="阿姆哈拉文的基本輸入" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="am-et" />
+      </capability>
+    </declareCapability>
+    <update name="72c6da8c2de589075fc8ace5a8d55a78">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-am-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="797546" />
+  </package>
+</assembly>

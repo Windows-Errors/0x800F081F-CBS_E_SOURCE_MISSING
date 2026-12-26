@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling for Mongolian (Mongolia)" displayName="Mongolian (Mongolia) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-mn-mn-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="100" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة المنغولية (منغوليا)" description="التدقيق الإملائي للغة المنغولية (منغوليا)" />
+      <string language="bg-BG" displayName="Въвеждане на монголски (Монголия)" description="Правопис за монголски (Монголия)" />
+      <string language="cs-CZ" displayName="Psaní v mongolštině (Mongolsko)" description="Kontrola pravopisu pro mongolštinu (Mongolsko)" />
+      <string language="da-DK" displayName="Indtastning på mongolsk (Mongoliet)" description="Stavekontrol til mongolsk (Mongoliet)" />
+      <string language="de-DE" displayName="Eingabe Mongolisch (Mongolei)" description="Rechtschreibprüfung für Mongolisch (Mongolei)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Μογγολικά (Μογγολίας)" description="Ορθογραφία για Μογγολικά (Μογγολίας)" />
+      <string language="en-GB" displayName="Mongolian (Mongolia) typing" description="Spelling for Mongolian (Mongolia)" />
+      <string language="en-US" displayName="Mongolian (Mongolia) typing" description="Spelling for Mongolian (Mongolia)" />
+      <string language="es-ES" displayName="Escritura en mongol (Mongolia)" description="Ortografía para mongol (Mongolia)" />
+      <string language="es-MX" displayName="Escritura en mongol (Mongolia)" description="Ortografía para mongol (Mongolia)" />
+      <string language="et-EE" displayName="Tippimine mongoli (Mongoolia) keeles" description="Õigekirjakontroll mongoli (Mongoolia) keele jaoks" />
+      <string language="fi-FI" displayName="Mongolin (Mongolia) kirjoitus" description="Mongolin (Mongolia) oikeinkirjoitus" />
+      <string language="fr-CA" displayName="Saisie en mongol (Mongolie)" description="Orthographe du mongol (Mongolie)" />
+      <string language="fr-FR" displayName="Saisie en mongol (Mongolie)" description="Vérification de l’orthographe pour le mongol (Mongolie)" />
+      <string language="he-IL" displayName="הקלדה במונגולית (מונגוליה)" description="איות עבור מונגולית (מונגוליה)" />
+      <string language="hr-HR" displayName="Mongolski (Mongolija), unos teksta" description="Provjera pravopisa za mongolski (Mongolija)" />
+      <string language="hu-HU" displayName="Mongol (Mongólia) gépelés" description="Helyesírás-ellenőrzés mongol (Mongólia) nyelven" />
+      <string language="it-IT" displayName="Digitazione mongolo (Mongolia)" description="Controllo ortografia per mongolo (Mongolia)" />
+      <string language="ja-JP" displayName="モンゴル語 (モンゴル) 入力" description="モンゴル語 (モンゴル) のスペル チェック" />
+      <string language="ko-KR" displayName="몽골어(몽골) 입력" description="몽골어(몽골) 맞춤법" />
+      <string language="lt-LT" displayName="Rašymas mongolų (Mongolija) kalba" description="Mongolų (Mongolija) kalbos rašybos taisymas" />
+      <string language="lv-LV" displayName="Rakstīšana mongoļu valodā (Mongolija)" description="Pareizrakstība mongoļu valodā (Mongolija)" />
+      <string language="nb-NO" displayName="Mongolsk innskriving (Mongolia)" description="Stavekontroll for mongolsk (Mongolia)" />
+      <string language="nl-NL" displayName="Mongools (Mongolië) typen" description="Spelling voor Mongools (Mongolië)" />
+      <string language="pl-PL" displayName="Pisanie w języku mongolskim (Mongolia)" description="Pisownia dla języka mongolskiego (Mongolia)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Mongolian (Mongolia) typing]לף" description="‏‏أبع[Spelling for Mongolian (Mongolia)]לף" />
+      <string language="qps-ploc" displayName="[qwFqf][Мбñġбľίªй (Мσŋĝóŀīǻ) туφілġ !!! !!!]" description="[hDb6g][Şφεĺľíйģ ƒбѓ Мŏηġǿℓίдŋ (Μòπġοļīά) !!! !!! !]" />
+      <string language="pt-BR" displayName="Digitação em mongol (Mongólia)" description="Ortografia para mongol (Mongólia)" />
+      <string language="pt-PT" displayName="Escrita em mongol (Mongólia)" description="Ortografia para mongol (Mongólia)" />
+      <string language="ro-RO" displayName="Tastare pentru mongolă (Mongolia)" description="Ortografie pentru mongolă (Mongolia)" />
+      <string language="ru-RU" displayName="Ввод: монгольский (Монголия)" description="Проверка орфографии для монгольского (Монголия)" />
+      <string language="sk-SK" displayName="Písanie v mongolčine (Mongolsko)" description="Kontrola pravopisu pre mongolčinu (Mongolsko)" />
+      <string language="sl-SI" displayName="Tipkanje v mongolščini (Mongolija)" description="Črkovanje za mongolščino (Mongolija)" />
+      <string language="sr-Latn-RS" displayName="Kucanje za mongolski (Mongolija)" description="Pravopis za mongolski (Mongolija)" />
+      <string language="sv-SE" displayName="Skriva på mongoliska (Mongoliet)" description="Stavning för mongoliska (Mongoliet)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษามองโกเลีย (มองโกเลีย) " description="การสะกดภาษามองโกเลีย (มองโกเลีย)" />
+      <string language="tr-TR" displayName="Moğolca (Moğolistan) yazı" description="Moğolca (Moğolistan) için yazım denetimi" />
+      <string language="uk-UA" displayName="Введення тексту: монгольська (Монголія)" description="Перевірка правопису: монгольська (Монголія)" />
+      <string language="zh-CN" displayName="蒙古语(蒙古)键入" description="蒙古语(蒙古)拼写" />
+      <string language="zh-TW" displayName="蒙古文 (蒙古) 輸入" description="適用於蒙古文 (蒙古) 的拼字檢查" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="mn-mn" />
+      </capability>
+    </declareCapability>
+    <update name="da5041d43fc6570a171d89dbcee28a97">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-mn-mn-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="5838018" />
+  </package>
+</assembly>

@@ -1,0 +1,696 @@
+ï»¿2026-11-18 22:26:44, Info                  MOUPG  *************** SetupHost Logging Begin ***************
+2026-11-18 22:26:44, Info                  MOUPG  SetupHost::Initialize
+2026-11-18 22:26:44, Info                  MOUPG  SetupHost::Initialize: ModulePath             = [C:\$WINDOWS.~BT\Sources]
+2026-11-18 22:26:44, Info                  MOUPG  SetupHost::Initialize: WorkingPath            = [C:\$WINDOWS.~BT\Sources]
+2026-11-18 22:26:44, Info                  MOUPG  SetupHost::Initialize: LoggingPath            = [C:\$WINDOWS.~BT\Sources\Panther]
+2026-11-18 22:26:44, Info                  MOUPG  SetupHost::Initialize: MediaPath              = [F:]
+2026-11-18 22:26:44, Info                  MOUPG  SetupHost::Initialize: InstallFilePath        = [F:\Sources\Install.wim]
+2026-11-18 22:26:44, Info                  MOUPG  SetupHost::Initialize: ActionListFilePath     = []
+2026-11-18 22:26:44, Info                  MOUPG  SetupHost::Initialize: Payload Path           = []
+2026-11-18 22:26:44, Info                  MOUPG  SetupHost::Initialize: CmdLine                = [/Install /Media  /InstallFile "F:\Sources\Install.wim" /MediaPath "F:"]
+2026-11-18 22:26:44, Info                  MOUPG  SetupHost::Initialize: Mode                   = [0x2]
+2026-11-18 22:26:44, Info                  MOUPG  SetupHost::Initialize: Scenario               = [0x1]
+2026-11-18 22:26:44, Info                  MOUPG  SetupHost::Initialize: Product                = [0x0]
+2026-11-18 22:26:44, Info                  MOUPG  SetupHost::Initialize: Flags                  = [0x800]
+2026-11-18 22:26:44, Info                  MOUPG  SetupHost: Setup build version is: 10.0.26100.9767 (ge_prerelease_im.261015-1803)
+2026-11-18 22:26:44, Info                         pGetHostCSDBuildNumber: 'HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\CSDBuildNumber' does not exist. Assume 0
+2026-11-18 22:26:44, Info                         Host OS version: 10.0.26340.0  (0.0) Platform 0x2, SuiteMask 0x100, ProdType 0x1
+2026-11-18 22:26:44, Info                         Source OS: Host SKU Info: Edition = 'Professional', Edition Type = 'Client', Installation Type = 'Complete', Product Name = 'Windows 11 Pro Insider Preview', Arch = amd64, StationType = Client Workstation, Stage type = Staged Image
+2026-11-18 22:26:45, Info                  MOUPG      Host OS License State   [ Genuine ]
+2026-11-18 22:26:45, Info                  MOUPG      Host OS Architecture    [ x64 ]
+2026-11-18 22:26:45, Info                  MOUPG      Host OS Language Id     [ 1033 ]
+2026-11-18 22:26:45, Info                  MOUPG      User UI Language Id     [ 1033 ]
+2026-11-18 22:26:45, Info                  MOUPG      Host OS Edition         [ Professional ]
+2026-11-18 22:26:45, Info                  MOUPG      Host OS Version         [ 10.0.26340 ]
+2026-11-18 22:26:45, Info                  MOUPG      Host OS Build String    [ 26100.6.amd64fre.ge_release_flt.260716-1700 ]
+2026-11-18 22:26:45, Info                  MOUPG  SetupHost: Creating setup mutex...
+2026-11-18 22:26:45, Info                  MOUPG  SetupHost::InitializeComponents
+2026-11-18 22:26:45, Info                  MOUPG  SetupHost: Loading ID: [c7b6e4de-b741-42d8-ac05-16738c9e0bc5] from [C:\$WINDOWS.~BT\Sources\MediaSetupUIMgr.dll]...
+2026-11-18 22:26:45, Info                  MOUPG  SetupHost: Loading complete.
+2026-11-18 22:26:45, Info                  MOUPG  CInstallUI::Initialize
+2026-11-18 22:26:45, Info                  MOUPG  SetupHost: Loading ID: [3d3ad714-f8d8-4c84-ad5f-10938c2f3339] from [C:\$WINDOWS.~BT\Sources\SetupCore.dll]...
+2026-11-18 22:26:45, Info                  MOUPG  SetupHost: Loading complete.
+2026-11-18 22:26:45, Info                  MOUPG  SetupHost: Loading AutomationManager manager...
+2026-11-18 22:26:45, Info                  MOUPG  SetupHost: Loading ID: [edac948b-844e-4a51-9ba9-34520bd9ff9f] from [C:\$WINDOWS.~BT\Sources\SetupCore.dll]...
+2026-11-18 22:26:45, Info                  MOUPG  SetupHost: Loading complete.
+2026-11-18 22:26:45, Info                  MOUPG  SetupHost: Initializing automation...
+2026-11-18 22:26:45, Info                         CSetupLangIniLoader::Initialize: LANG.INI Directory = C:\$WINDOWS.~BT\Sources
+2026-11-18 22:26:45, Info                         CSetupLangIniLoader::Initialize: Language Pack Root = ..\Langpacks
+2026-11-18 22:26:45, Info                         CSetupLangIniLoader::Initialize: 1 languages found.
+2026-11-18 22:26:45, Info                         CSetupLangIniLoader::Initialize: Adding language: index: 0
+2026-11-18 22:26:45, Info                         CSetupLangIniLoader::Initialize:     Language name     : en-us
+2026-11-18 22:26:45, Info                         CSetupLangIniLoader::Initialize:     Language pack file: ..\Langpacks\en-us\LP.CAB
+2026-11-18 22:26:45, Info                         CSetupLangIniLoader::Initialize:     IsDefault         : 1
+2026-11-18 22:26:45, Info                         CSetupLangIniLoader::Initialize:     IsInstallInImage  : 1
+2026-11-18 22:26:45, Info                         CSetupLangIniLoader::Initialize:     Media number      : 0
+2026-11-18 22:26:45, Info                         CSetupLangIniLoader::Initialize: Set default UI language = en-us.
+2026-11-18 22:26:45, Info                         CSetupLangIniLoader::Initialize: Set default install language = en-us.
+2026-11-18 22:26:45, Info                         SPGenerateCopyListFromConfigFile: Didn't find file list in C:\$WINDOWS.~BT\Sources\SetupPlatform.cfg, section Footprint.Basic.amd64
+2026-11-18 22:26:45, Info                         SPGetFootprintCapabilities: Starting verification of footprint section Footprint.Basic
+2026-11-18 22:26:45, Info                         SPGetFootprintCapabilities: Could not find footprint file C:\$WINDOWS.~BT\Sources\WinSetupBoot.sys
+2026-11-18 22:26:45, Warning                      SPGetFootprintCapabilities: Footprint [Footprint.Basic] incomplete; the platform capability will not be available
+2026-11-18 22:26:45, Info                         SPGenerateCopyListFromConfigFile: Didn't find file list in C:\$WINDOWS.~BT\Sources\SetupPlatform.cfg, section Footprint.Servicing.amd64
+2026-11-18 22:26:45, Info                         SPGetFootprintCapabilities: Starting verification of footprint section Footprint.Servicing
+2026-11-18 22:26:45, Info                         SPGetFootprintCapabilities: Could not find footprint file C:\$WINDOWS.~BT\Sources\dismapi.dll
+2026-11-18 22:26:45, Warning                      SPGetFootprintCapabilities: Footprint [Footprint.Servicing] incomplete; the platform capability will not be available
+2026-11-18 22:26:45, Info                         SPGenerateCopyListFromConfigFile: Didn't find file list in C:\$WINDOWS.~BT\Sources\SetupPlatform.cfg, section Footprint.ICB.amd64
+2026-11-18 22:26:45, Info                         SPGetFootprintCapabilities: Starting verification of footprint section Footprint.ICB
+2026-11-18 22:26:45, Info                         SPGetFootprintCapabilities: Could not find footprint file C:\$WINDOWS.~BT\Sources\AppExtAgent.dll
+2026-11-18 22:26:45, Warning                      SPGetFootprintCapabilities: Footprint [Footprint.ICB] incomplete; the platform capability will not be available
+2026-11-18 22:26:45, Info                         SPGenerateCopyListFromConfigFile: Didn't find file list in C:\$WINDOWS.~BT\Sources\SetupPlatform.cfg, section Footprint.Migration.amd64
+2026-11-18 22:26:45, Info                         SPGetFootprintCapabilities: Starting verification of footprint section Footprint.Migration
+2026-11-18 22:26:45, Info                         SPGetFootprintCapabilities: Could not find footprint file C:\$WINDOWS.~BT\Sources\AppExtAgent.dll
+2026-11-18 22:26:45, Warning                      SPGetFootprintCapabilities: Footprint [Footprint.Migration] incomplete; the platform capability will not be available
+2026-11-18 22:26:45, Info                  SP     CAPABILITIES: Platform footprint capabilities: 0x00000000
+2026-11-18 22:26:45, Info                  SP     CAPABILITIES: Failed to load migcore.dll, migration capability will not be available. Error: 0x0000007E
+2026-11-18 22:26:45, Info                  SP     CSetupPlatform::Initialize: Setup log starts:
+2026-11-18 22:26:45, Info                  SP     SEH: Enter CExceptionHandler::CExceptionHandler
+2026-11-18 22:26:45, Info                  SP     SEH: Exit CExceptionHandler::CExceptionHandler
+2026-11-18 22:26:45, Info                         Use Paged memory for telemetry
+2026-11-18 22:26:45, Info                         VDS available
+2026-11-18 22:26:45, Info                         Key CollectTrace is not available.
+2026-11-18 22:26:45, Info                  SP     Suspending and releasing setup platform
+2026-11-18 22:26:45, Info                  SP     Existing CV from Telemetry : [NULL]
+2026-11-18 22:26:45, Info                  SP     Input CV : [NULL]
+2026-11-18 22:26:45, Info                  SP     Closing Panther Logging
+2026-11-18 22:26:45, Info                  MOUPG  SetupHost: Automation information not found. Releasing automation object.
+2026-11-18 22:26:45, Info                  MOUPG  SetupHost: Attempting to initialize OneSettings values
+2026-11-18 22:26:45, Info                  MOUPG  OneSettings: ScenarioId [1]
+2026-11-18 22:26:45, Info                  MOUPG  OneSettings: EditionId [Professional]
+2026-11-18 22:26:45, Info                  MOUPG  OneSettings: InstallationType [Client]
+2026-11-18 22:26:45, Info                  MOUPG  OneSettings: Sku [48]
+2026-11-18 22:26:45, Info                  MOUPG  OneSettings: DeviceId [{F7A97B17-56D7-44DC-B024-7647691B8AD1}]
+2026-11-18 22:26:45, Info                  MOUPG  OneSettings: Ring [External]
+2026-11-18 22:26:45, Info                         Target OS version: 10.0.26100.9767
+2026-11-18 22:26:45, Info                  MOUPG  OneSettings: AppVer [10.0.26100.9767]
+2026-11-18 22:26:45, Info                  MOUPG  OneSettings: Branch [ge_prerelease_im]
+2026-11-18 22:26:45, Info                  MOUPG  OneSettings: Initialization succeeded, found 1 values.
+2026-11-18 22:26:45, Info                  MOUPG  SetupHost: OneSettings Initialized -> [Yes]
+2026-11-18 22:26:45, Info                  MOUPG  OneSettings: Found [MIGNEOENABLED] -> [False]
+2026-11-18 22:26:45, Info                  MOUPG  SetupHost: Loading ID: [c7b6e4de-b741-42d8-ac05-16738c9e0bc5] from [C:\$WINDOWS.~BT\Sources\SetupMgr.dll]...
+2026-11-18 22:26:45, Info                  MOUPG  SetupHost: Loading complete.
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager::Initialize: WorkingPath            = [C:\$WINDOWS.~BT\Sources]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager::Initialize: MediaPath              = [F:]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager::Initialize: InstallFilePath        = [F:\Sources\Install.wim]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager::Initialize: ActionListFilePath     = []
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager::Initialize: PayloadPath            = []
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager::Initialize: Mode                   = [0x2]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager::Initialize: Scenario               = [0x1]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager::Initialize: Product                = [0x0]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager::Initialize: Flags                  = [0x800]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Working Directory:  [C:\$WINDOWS.~BT\Sources]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Local Media Path:   [C:\$WINDOWS.~BT]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Scratch Path:       [C:\$WINDOWS.~BT\Sources\Panther]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: ESD Download Path:  []
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Media Path:         [F:]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Drivers Path:       [C:\$WINDOWS.~BT\Drivers]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: LangPacks Path:     [C:\$WINDOWS.~BT\LangPacks]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Install file found: [F:\Sources\Install.wim]
+2026-11-18 22:26:45, Info                  MOUPG      WIM Path        [ F:\Sources\Install.wim ]
+2026-11-18 22:26:45, Info                  MOUPG      Image Count     [ 11 ]
+2026-11-18 22:26:45, Info                  MOUPG      Install Count   [ 11 ]
+2026-11-18 22:26:45, Info                  MOUPG      WinPE Count     [ 0 ]
+2026-11-18 22:26:45, Info                  MOUPG  -------------------------
+2026-11-18 22:26:45, Info                  MOUPG      Install Index   [ 1 ]
+2026-11-18 22:26:45, Info                  MOUPG      Product Name    [ Microsoft® Windows® Operating System ]
+2026-11-18 22:26:45, Info                  MOUPG      Version         [ 10.0.26340 (9767.0) ]
+2026-11-18 22:26:45, Info                  MOUPG      Architecture    [ x64 ]
+2026-11-18 22:26:45, Info                  MOUPG      Edition         [ Core ]
+2026-11-18 22:26:45, Info                  MOUPG      Language        [ en-US ]
+2026-11-18 22:26:45, Info                  MOUPG  -------------------------
+2026-11-18 22:26:45, Info                  MOUPG      Install Index   [ 2 ]
+2026-11-18 22:26:45, Info                  MOUPG      Product Name    [ Microsoft® Windows® Operating System ]
+2026-11-18 22:26:45, Info                  MOUPG      Version         [ 10.0.26340 (9767.0) ]
+2026-11-18 22:26:45, Info                  MOUPG      Architecture    [ x64 ]
+2026-11-18 22:26:45, Info                  MOUPG      Edition         [ CoreN ]
+2026-11-18 22:26:45, Info                  MOUPG      Language        [ en-US ]
+2026-11-18 22:26:45, Info                  MOUPG  -------------------------
+2026-11-18 22:26:45, Info                  MOUPG      Install Index   [ 3 ]
+2026-11-18 22:26:45, Info                  MOUPG      Product Name    [ Microsoft® Windows® Operating System ]
+2026-11-18 22:26:45, Info                  MOUPG      Version         [ 10.0.26340 (9767.0) ]
+2026-11-18 22:26:45, Info                  MOUPG      Architecture    [ x64 ]
+2026-11-18 22:26:45, Info                  MOUPG      Edition         [ CoreSingleLanguage ]
+2026-11-18 22:26:45, Info                  MOUPG      Language        [ en-US ]
+2026-11-18 22:26:45, Info                  MOUPG  -------------------------
+2026-11-18 22:26:45, Info                  MOUPG      Install Index   [ 4 ]
+2026-11-18 22:26:45, Info                  MOUPG      Product Name    [ Microsoft® Windows® Operating System ]
+2026-11-18 22:26:45, Info                  MOUPG      Version         [ 10.0.26340 (9767.0) ]
+2026-11-18 22:26:45, Info                  MOUPG      Architecture    [ x64 ]
+2026-11-18 22:26:45, Info                  MOUPG      Edition         [ Education ]
+2026-11-18 22:26:45, Info                  MOUPG      Language        [ en-US ]
+2026-11-18 22:26:45, Info                  MOUPG  -------------------------
+2026-11-18 22:26:45, Info                  MOUPG      Install Index   [ 5 ]
+2026-11-18 22:26:45, Info                  MOUPG      Product Name    [ Microsoft® Windows® Operating System ]
+2026-11-18 22:26:45, Info                  MOUPG      Version         [ 10.0.26340 (9767.0) ]
+2026-11-18 22:26:45, Info                  MOUPG      Architecture    [ x64 ]
+2026-11-18 22:26:45, Info                  MOUPG      Edition         [ EducationN ]
+2026-11-18 22:26:45, Info                  MOUPG      Language        [ en-US ]
+2026-11-18 22:26:45, Info                  MOUPG  -------------------------
+2026-11-18 22:26:45, Info                  MOUPG      Install Index   [ 6 ]
+2026-11-18 22:26:45, Info                  MOUPG      Product Name    [ Microsoft® Windows® Operating System ]
+2026-11-18 22:26:45, Info                  MOUPG      Version         [ 10.0.26340 (9767.0) ]
+2026-11-18 22:26:45, Info                  MOUPG      Architecture    [ x64 ]
+2026-11-18 22:26:45, Info                  MOUPG      Edition         [ Professional ]
+2026-11-18 22:26:45, Info                  MOUPG      Language        [ en-US ]
+2026-11-18 22:26:45, Info                  MOUPG  -------------------------
+2026-11-18 22:26:45, Info                  MOUPG      Install Index   [ 7 ]
+2026-11-18 22:26:45, Info                  MOUPG      Product Name    [ Microsoft® Windows® Operating System ]
+2026-11-18 22:26:45, Info                  MOUPG      Version         [ 10.0.26340 (9767.0) ]
+2026-11-18 22:26:45, Info                  MOUPG      Architecture    [ x64 ]
+2026-11-18 22:26:45, Info                  MOUPG      Edition         [ ProfessionalN ]
+2026-11-18 22:26:45, Info                  MOUPG      Language        [ en-US ]
+2026-11-18 22:26:45, Info                  MOUPG  -------------------------
+2026-11-18 22:26:45, Info                  MOUPG      Install Index   [ 8 ]
+2026-11-18 22:26:45, Info                  MOUPG      Product Name    [ Microsoft® Windows® Operating System ]
+2026-11-18 22:26:45, Info                  MOUPG      Version         [ 10.0.26340 (9767.0) ]
+2026-11-18 22:26:45, Info                  MOUPG      Architecture    [ x64 ]
+2026-11-18 22:26:45, Info                  MOUPG      Edition         [ ProfessionalEducation ]
+2026-11-18 22:26:45, Info                  MOUPG      Language        [ en-US ]
+2026-11-18 22:26:45, Info                  MOUPG  -------------------------
+2026-11-18 22:26:45, Info                  MOUPG      Install Index   [ 9 ]
+2026-11-18 22:26:45, Info                  MOUPG      Product Name    [ Microsoft® Windows® Operating System ]
+2026-11-18 22:26:45, Info                  MOUPG      Version         [ 10.0.26340 (9767.0) ]
+2026-11-18 22:26:45, Info                  MOUPG      Architecture    [ x64 ]
+2026-11-18 22:26:45, Info                  MOUPG      Edition         [ ProfessionalEducationN ]
+2026-11-18 22:26:45, Info                  MOUPG      Language        [ en-US ]
+2026-11-18 22:26:45, Info                  MOUPG  -------------------------
+2026-11-18 22:26:45, Info                  MOUPG      Install Index   [ 10 ]
+2026-11-18 22:26:45, Info                  MOUPG      Product Name    [ Microsoft® Windows® Operating System ]
+2026-11-18 22:26:45, Info                  MOUPG      Version         [ 10.0.26340 (9767.0) ]
+2026-11-18 22:26:45, Info                  MOUPG      Architecture    [ x64 ]
+2026-11-18 22:26:45, Info                  MOUPG      Edition         [ ProfessionalWorkstation ]
+2026-11-18 22:26:45, Info                  MOUPG      Language        [ en-US ]
+2026-11-18 22:26:45, Info                  MOUPG  -------------------------
+2026-11-18 22:26:45, Info                  MOUPG      Install Index   [ 11 ]
+2026-11-18 22:26:45, Info                  MOUPG      Product Name    [ Microsoft® Windows® Operating System ]
+2026-11-18 22:26:45, Info                  MOUPG      Version         [ 10.0.26340 (9767.0) ]
+2026-11-18 22:26:45, Info                  MOUPG      Architecture    [ x64 ]
+2026-11-18 22:26:45, Info                  MOUPG      Edition         [ ProfessionalWorkstationN ]
+2026-11-18 22:26:45, Info                  MOUPG      Language        [ en-US ]
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore::Initialize
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore::RegisterSetupActions
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered IMAGE_EXIT action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered DU_SETUP action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered DU_IMAGE action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered COMPAT_SYSREQ action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered COMPAT_DRIVERDOWNLOADREQ action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered COMPAT_GATED action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered DISKSPACE_DOWNLOADREQ action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered DISKSPACE_INSTALLREQ action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered COMPAT_MIGCHOICE action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered PKEY_VALIDATE action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered EULA action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered COMPAT_INSTALLREQ action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered DISK_PARTITION action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered COMPAT_RECOVERYREQ action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered ACTIVATION action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered SUMMARY action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered IMAGE_DEPLOY action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered DATA_MIGRATE action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered PACKAGE_MIGRATE action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered DEBUGGER_OPTIONS action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered PRE_FINALIZE action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered IMAGE_FINALIZE action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered BOOT_FINALIZE action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered ADVERTISE action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered INSTALL_GET_WEBSETUP_USER_INPUT action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered MEDIA_CREATE_SUCCESS action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered PKEY_GET_EDITION action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered UPDATEMEDIA action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered QueryNEOStatus action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered LANGUAGE_SELECTION action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered LANGUAGE_INSTALLATION action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered LAUNCH_CHOICE action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered LATE_F6_DRIVER action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered F6_DRIVER_COPY action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered EARLY_F6_DRIVER action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered EMS_OPTIONS action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered DISK_MANAGEMENT action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered WINPE_INITIALIZATION action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered UNATTEND_DRIVER action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered UNATTEND_DRIVER_COPY action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered DISKSPACE_BOOTREQ action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered MISC_UNATTEND action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered CLEAR_TPM action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered COMPUTER_NAME action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered DATA_IMAGE action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered CLEAN_INSTALL_DRIVE action
+2026-11-18 22:26:45, Info                  MOUPG  SetupCore: Registered CREATE_SERVICED_SYSTEM action
+2026-11-18 22:26:45, Info                  MOUPG  DlpMgrInit: WorkingPath = [C:\$WINDOWS.~BT\Sources\Panther], Disposition = [Open], Flags = [0x1], Diagnostics = [Yes], StockRegistrar = [Yes], UserRegistrar = [Yes]
+2026-11-18 22:26:45, Info                  MOUPG  DlpMgrInit: WorkingPath = [C:\$WINDOWS.~BT\Sources\Panther], Disposition = [Create], Flags = [0x1], Diagnostics = [Yes], StockRegistrar = [Yes], UserRegistrar = [Yes]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Region detected [US]
+2026-11-18 22:26:45, Info                  MOUPG  Check for FU Reserve tag on directory: [C:\$WINDOWS.~BT\Sources]
+2026-11-18 22:26:45, Info                  MOUPG  Directory [C:\$WINDOWS.~BT\Sources] tagged as Hard Reserve: [FALSE]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Reporting Data - DataId = [23], Value = [2]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Detected storage reserves mode [2]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Reporting Data - DataId = [1], Value = [9]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Reporting Data - DataId = [2], Value = [1]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Reporting Data - DataId = [4], Value = [2]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Reporting Data - DataId = [17], Value = [134395432054900432]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Reporting Data - DataId = [6], Value = [2]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Reporting Data - DataId = [9], Value = [0]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Reporting Data - DataId = [15], Value = [ee5821a5-4056-4e3a-8c81-73b55ba2c22a]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Reporting Data - DataId = [13], Value = [0]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Reporting Data - DataId = [10], Value = [5]
+2026-11-18 22:26:45, Info                         pGetHostCSDBuildNumber: 'HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\CSDBuildNumber' does not exist. Assume 0
+2026-11-18 22:26:45, Info                         Host OS version: 10.0.26340.0  (0.0) Platform 0x2, SuiteMask 0x100, ProdType 0x1
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: WebSetup data file not found
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: DiagnosticPrompt Disabled via detection.
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Use SafeOS Flow disabled via Scenario detection.
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: PartitionResize Enabled by default.
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: NEO Constraint set via override: [-1].
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Target Drive Letter set to [C] via default.
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: DU Channels Flag -> [0x3]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: DU Categories Flag -> [0x3F]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: DU Choice Cmdline -> [0x7F]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Reporting Data - DataId = [16], Value = [0]
+2026-11-18 22:26:45, Info                  MOUPG  SetupHost::Execute
+2026-11-18 22:26:45, Info                  MOUPG  Setup StudyID was [not found]
+2026-11-18 22:26:45, Info                  MOUPG  A previous StudyID was [not restored]
+2026-11-18 22:26:45, Info                  MOUPG  SetupUI: Creating main window...
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Reporting Data - DataId = [22], Value = [0]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager::Execute called
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Reporting Data - DataId = [3], Value = [7]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: Reporting Data - DataId = [18], Value = [1]
+2026-11-18 22:26:45, Info                  MOUPG  SetupUI: Detecting connected standby capability...
+2026-11-18 22:26:45, Info                  MOUPG  SetupUI: Connected standby: [No]
+2026-11-18 22:26:45, Info                  MOUPG  SetupUI: Creating power request...
+2026-11-18 22:26:45, Info                  MOUPG  SetupUI: Calling PowerSetRequest with type [0x1]...
+2026-11-18 22:26:45, Info                  MOUPG  SetupUI: Power request granted!
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager::DetermineSetupPhase: CurrentSetupPhase [SetupPhaseUnpack]
+2026-11-18 22:26:45, Info                  MOUPG  Setup phase change: [SetupPhaseUnknown] -> [SetupPhaseUnpack]
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager::OpenOrCreateTask: Creating new task [Unpack].
+2026-11-18 22:26:45, Info                  MOUPG  CreateTask: Name = [Unpack], WorkingPath = [C:\$WINDOWS.~BT\Sources], TransportId = [00000000-0000-0000-0000-000000000000], Flags = [0x0]
+2026-11-18 22:26:45, Info                  MOUPG  MediaLayout: Entering Prepare Method
+2026-11-18 22:26:45, Info                  MOUPG  MediaLayout: Leaving Prepare Method
+2026-11-18 22:26:45, Info                  MOUPG  SetupManager: InstallAttempts = [13]
+2026-11-18 22:26:45, Info                  MOUPG  DlpTask: Entering Execute Method
+2026-11-18 22:26:45, Info                  MOUPG  DlpTask: Transport not set. Skipping download phase.
+2026-11-18 22:26:45, Info                  MOUPG  DlpTask: Executing Actions...
+2026-11-18 22:26:45, Info                  MOUPG  Action execution thread timeout period: [1000 ms]
+2026-11-18 22:26:45, Info                  MOUPG  MediaLayout: Initializing Source Layout Path: [F:]
+2026-11-18 22:26:45, Info                  MOUPG  MediaLayout: Initializing Target Layout Path: [C:\$WINDOWS.~BT]
+2026-11-18 22:26:45, Info                  MOUPG  MediaLayout: Initializing PreserveExistingFiles: [TRUE]
+2026-11-18 22:26:45, Info                  MOUPG  ProgressHandlerAction: Sending initial progress message for action [0].
+2026-11-18 22:26:45, Warning               MOUPG  CSetupDiagnostics::ReportData - Not reporting WINDLP data point [0x2002]
+2026-11-18 22:26:45, Info                  MOUPG  CInstallUI::OnActionChanged
+2026-11-18 22:26:45, Info                  MOUPG  CInstallUI::OnActionChanged: Posted MSG_INSTALLUI_UPDATE_PROGRESS
+2026-11-18 22:26:45, Info                  MOUPG  MediaLayout: Entering Execute Method
+2026-11-18 22:26:45, Info                  MOUPG  MediaLayout: Checking source layout path: [F:]
+2026-11-18 22:26:45, Info                  MOUPG  MediaLayout: Checking target layout path: [C:\$WINDOWS.~BT]
+2026-11-18 22:26:45, Info                  MOUPG  MediaLayout: Calculating size of media path: [Boot]...
+2026-11-18 22:26:45, Info                  MOUPG  MediaLayout: Calculating size of media path: [Efi]...
+2026-11-18 22:26:45, Info                  MOUPG  MediaLayout: Calculating size of media path: [Sources]...
+2026-11-18 22:26:45, Info                  MOUPG  DlpTask: Resetting action [0] progress start time.
+2026-11-18 22:26:45, Info                  MOUPG  Action progress: [0%]
+2026-11-18 22:26:45, Info                  MOUPG  Task progress: [0%]
+2026-11-18 22:26:45, Info                  MOUPG  Overall progress: [0%]
+2026-11-18 22:26:45, Info                  MOUPG  Mapped Global progress: [0%]
+2026-11-18 22:26:45, Info                  MOUPG  Setup Phase: [3]
+2026-11-18 22:26:45, Info                  MOUPG  Setup SubPhase: [3]
+2026-11-18 22:26:45, Info                  MOUPG  MediaLayout: Copying layout path: [Boot]...
+2026-11-18 22:26:45, Info                  MOUPG  MediaLayout: Copying layout path: [Efi]...
+2026-11-18 22:26:45, Info                  MOUPG  MediaLayout: Copying layout path: [Sources]...
+2026-11-18 22:26:46, Info                  MOUPG  MediaLayout: Leaving Execute Method
+2026-11-18 22:26:46, Warning               MOUPG  CSetupDiagnostics::ReportData - Not reporting WINDLP data point [0x2004]
+2026-11-18 22:26:46, Warning               MOUPG  CSetupDiagnostics::ReportData - Not reporting WINDLP data point [0x2003]
+2026-11-18 22:26:46, Info                  MOUPG  ProgressHandlerAction: Sending final progress message for action [0].
+2026-11-18 22:26:46, Info                  MOUPG  ProgressHandlerAction FinalUpdate: 0x0, 0x64 / 0x64, 0x0
+2026-11-18 22:26:46, Info                  MOUPG  Action: 100%, Delta: 0.91s, 100 ticks, Avg: 109.865 ticks/s
+2026-11-18 22:26:46, Info                  MOUPG  Action progress: [100%]
+2026-11-18 22:26:46, Info                  MOUPG  Task progress: [100%]
+2026-11-18 22:26:46, Info                  MOUPG  Overall progress: [5%]
+2026-11-18 22:26:46, Info                  MOUPG  Mapped Global progress: [5%]
+2026-11-18 22:26:46, Info                  MOUPG  ProgressHandlerAction: Sending final progress message for action [0].
+2026-11-18 22:26:46, Info                  MOUPG  ProgressHandlerAction FinalUpdate: 0x0, 0x64 / 0x64, 0x64
+2026-11-18 22:26:46, Info                  MOUPG  Signalling actions thread to shut down.
+2026-11-18 22:26:46, Info                  MOUPG  Waiting for actions thread to exit.
+2026-11-18 22:26:46, Info                  MOUPG  Actions thread has exited.
+2026-11-18 22:26:46, Warning               MOUPG  CSetupDiagnostics::ReportData - Not reporting WINDLP data point [0x2004]
+2026-11-18 22:26:46, Warning               MOUPG  CSetupDiagnostics::ReportData - Not reporting WINDLP data point [0x2000]
+2026-11-18 22:26:46, Warning               MOUPG  CSetupDiagnostics::ReportData - Not reporting WINDLP data point [0x3000]
+2026-11-18 22:26:46, Info                  MOUPG  DlpTask: Leaving Execute Method
+2026-11-18 22:26:46, Info                  MOUPG  Setup phase change: [SetupPhaseUnpack] -> [SetupPhasePrepare]
+2026-11-18 22:26:46, Info                  MOUPG  SetupManager::OpenOrCreateTask: Creating new task [Prepare].
+2026-11-18 22:26:46, Info                  MOUPG  CreateTask: Name = [Prepare], WorkingPath = [C:\$WINDOWS.~BT\Sources], TransportId = [00000000-0000-0000-0000-000000000000], Flags = [0x0]
+2026-11-18 22:26:46, Info                  MOUPG  DUSetup: Entering Prepare Method
+2026-11-18 22:26:46, Info                  MOUPG  DUSetup: Leaving Prepare Method
+2026-11-18 22:26:46, Info                  MOUPG  ProductKeyValidate: Entering Prepare Method
+2026-11-18 22:26:46, Info                  MOUPG  ProductKeyValidate: Leaving Prepare Method
+2026-11-18 22:26:46, Info                  MOUPG  CompatSysRequirement: Entering Prepare Method
+2026-11-18 22:26:46, Info                  MOUPG  CompatSysRequirement: Leaving Prepare Method
+2026-11-18 22:26:46, Info                  MOUPG  UpdateMedia: Entering Prepare Method
+2026-11-18 22:26:46, Info                  MOUPG  UpdateMedia: Leaving Prepare Method
+2026-11-18 22:26:46, Info                  MOUPG  Eula: Entering Prepare Method
+2026-11-18 22:26:46, Info                  MOUPG  Eula: Leaving Prepare Method
+2026-11-18 22:26:46, Info                  MOUPG  CompatMigrationChoice: Entering Prepare Method
+2026-11-18 22:26:46, Info                  MOUPG  CompatMigrationChoice: Leaving Prepare Method
+2026-11-18 22:26:46, Info                  MOUPG  DUImage: Entering Prepare Method
+2026-11-18 22:26:46, Info                  MOUPG  DUImage: Leaving Prepare Method
+2026-11-18 22:26:46, Info                  MOUPG  CompatInstallRequirement: Entering Prepare Method
+2026-11-18 22:26:46, Info                  MOUPG  CompatInstallRequirement: Leaving Prepare Method
+2026-11-18 22:26:46, Info                  MOUPG  DiskSpaceInstallRequirement: Entering Prepare Method
+2026-11-18 22:26:46, Info                  MOUPG  DiskSpaceInstallRequirement: Leaving Prepare Method
+2026-11-18 22:26:46, Info                  MOUPG  Summary: Entering Prepare Method
+2026-11-18 22:26:46, Info                  MOUPG  Summary: Leaving Prepare Method
+2026-11-18 22:26:46, Info                  MOUPG  ExecuteMitigations Calculating file hash...
+2026-11-18 22:26:46, Info                  MOUPG  ExecuteMitigations: Loading [C:\$WINDOWS.~BT\Sources\Mitigation.dll]...
+2026-11-18 22:26:46, Info                  MOUPG  ExecuteMitigations: Creating MitigationMgr object...
+2026-11-18 22:26:46, Info                  MOUPG  MitigationManager: Initializing from [C:\$WINDOWS.~BT\Sources]...
+2026-11-18 22:26:46, Info                  MOUPG  ExecuteMitigations: Loading mitigations...
+2026-11-18 22:26:46, Info                  MOUPG  LoadOperationsFromModule: Loading operations from [C:\$WINDOWS.~BT\Sources\Mitigation.dll]...
+2026-11-18 22:26:46, Info                  MOUPG  LoadOperationsFromModule: Verifying signature of [C:\$WINDOWS.~BT\Sources\Mitigation.dll]...
+2026-11-18 22:26:46, Info                  MOUPG  LoadOperationsFromModule: Loading module [C:\$WINDOWS.~BT\Sources\Mitigation.dll]...
+2026-11-18 22:26:46, Info                  MOUPG  ExecuteMitigations: Executing desktop upgrade mitigations...
+2026-11-18 22:26:46, Info                  MOUPG  Execute: Scenario=[3]
+2026-11-18 22:26:46, Info                  MOUPG  Execute: Found [3] mitigations.
+2026-11-18 22:26:46, Info                  MOUPG  Execute: Processing mitigation [0]...
+2026-11-18 22:26:46, Info                  MOUPG  ProcessMitigation: Checking applicability for [Setup360]...
+2026-11-18 22:26:46, Info                  MOUPG  CheckApplicability: scenario=[desktopUpgrade], minVersion=[*], maxVersion=[*]
+2026-11-18 22:26:46, Info                  MOUPG  ProcessMitigation: Mitigation [Setup360] is applicable.
+2026-11-18 22:26:46, Info                  MOUPG  ProcessMitigation: Found [4] total operations.
+2026-11-18 22:26:46, Info                  MOUPG  ProcessMitigation: Processing registry operation, index=[0]...
+2026-11-18 22:26:46, Info                  MOUPG  ProcessRegistryOperation: action=[delete], key=[HKLM], path=[System\Setup\MoSetup\RegBackup]
+2026-11-18 22:26:46, Info                  MOUPG  ProcessRegistryOperation: Key path [HKLM\System\Setup\MoSetup\RegBackup] was not found... skipping.
+2026-11-18 22:26:46, Info                  MOUPG  ProcessMitigation: Processing registry operation, index=[1]...
+2026-11-18 22:26:46, Info                  MOUPG  ProcessRegistryOperation: action=[delete], key=[HKLM], path=[System\Setup\SetupWatson]
+2026-11-18 22:26:46, Info                  MOUPG  ProcessRegistryOperation: Key path [HKLM\System\Setup\SetupWatson] was not found... skipping.
+2026-11-18 22:26:46, Info                  MOUPG  ProcessMitigation: Processing custom operation, index=[2]...
+2026-11-18 22:26:46, Info                  MOUPG  ProcessCustomOperation: procName=[CleanupSafeOsImages]
+2026-11-18 22:26:46, Info                  MOUPG  ProcessCustomOperation: Verifying signature of [C:\$WINDOWS.~BT\Sources\Mitigation.dll]...
+2026-11-18 22:26:46, Info                  MOUPG  ProcessCustomOperation: Loading module [C:\$WINDOWS.~BT\Sources\Mitigation.dll]...
+2026-11-18 22:26:46, Info                  MOUPG  ProcessCustomOperation: Calling [CleanupSafeOsImages]...
+2026-11-18 22:26:46, Info                  MOUPG  CleanupSafeOsImages: Mounted image count=[3]
+2026-11-18 22:26:46, Info                  MOUPG  CleanupSafeOsImages: Setup Root Path: [C:\$Windows.~BT]
+2026-11-18 22:26:46, Info                  MOUPG  Mitigation-CleanupSafeOsImages: Result               = [0x0]
+2026-11-18 22:26:46, Info                  MOUPG  Mitigation-CleanupSafeOsImages: Scenario             = [3]
+2026-11-18 22:26:46, Info                  MOUPG  Mitigation-CleanupSafeOsImages: ScenarioSupported    = [yes]
+2026-11-18 22:26:46, Info                  MOUPG  Mitigation-CleanupSafeOsImages: MountedImageCount    = [3]
+2026-11-18 22:26:46, Info                  MOUPG  Mitigation-CleanupSafeOsImages: MountedImageMatches  = [0]
+2026-11-18 22:26:46, Info                  MOUPG  Mitigation-CleanupSafeOsImages: MountedImagesFailed  = [0]
+2026-11-18 22:26:46, Info                  MOUPG  Mitigation-CleanupSafeOsImages: MountedImagesRemoved = [0]
+2026-11-18 22:26:46, Info                  MOUPG  Mitigation-CleanupSafeOsImages: MountedImagesSkipped = [0]
+2026-11-18 22:26:46, Info                  MOUPG  LogOperationTime: [CustomTime], Elapsed time=[57482]
+2026-11-18 22:26:46, Info                  MOUPG  ProcessMitigation: Processing custom operation, index=[3]...
+2026-11-18 22:26:46, Info                  MOUPG  ProcessCustomOperation: procName=[FixupWimmountSysPath]
+2026-11-18 22:26:46, Info                  MOUPG  ProcessCustomOperation: Verifying signature of [C:\$WINDOWS.~BT\Sources\Mitigation.dll]...
+2026-11-18 22:26:46, Info                  MOUPG  ProcessCustomOperation: Loading module [C:\$WINDOWS.~BT\Sources\Mitigation.dll]...
+2026-11-18 22:26:46, Info                  MOUPG  ProcessCustomOperation: Calling [FixupWimmountSysPath]...
+2026-11-18 22:26:46, Info                  MOUPG  FixupWimmountSysPath: ImagePath value under WIMMount service key matches default value.
+2026-11-18 22:26:46, Info                  MOUPG  Mitigation-FixupWimmountSysPath: Result               = [0x0]
+2026-11-18 22:26:46, Info                  MOUPG  Mitigation-FixupWimmountSysPath: Scenario             = [3]
+2026-11-18 22:26:46, Info                  MOUPG  Mitigation-FixupWimmountSysPath: ScenarioSupported    = [yes]
+2026-11-18 22:26:46, Info                  MOUPG  Mitigation-FixupWimmountSysPath: ImagePathDefault     = [yes]
+2026-11-18 22:26:46, Info                  MOUPG  Mitigation-FixupWimmountSysPath: ImagePathFixedup     = [no]
+2026-11-18 22:26:46, Info                  MOUPG  LogOperationTime: [CustomTime], Elapsed time=[60060]
+2026-11-18 22:26:46, Info                  MOUPG  ProcessMitigation: Elapsed time=[117542]
+2026-11-18 22:26:46, Info                  MOUPG  CSetupDiagnostics: ReportEventMitigationResult -> [0x0][3][Setup360][0][yes][0][2][0][2][][-1][117542][Media360][acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:46, Info                  MOUPG  Execute: [Setup360] Result=[0x0], Applicable=[yes]
+2026-11-18 22:26:46, Info                  MOUPG  Execute: Processing mitigation [1]...
+2026-11-18 22:26:46, Info                  MOUPG  ProcessMitigation: Checking applicability for [ArbiterEditionId]...
+2026-11-18 22:26:46, Info                  MOUPG  CheckApplicability: scenario=[unknown], minVersion=[10.0.15063.*], maxVersion=[10.0.15063.*]
+2026-11-18 22:26:46, Info                  MOUPG  CheckApplicability: Scenario does not match.
+2026-11-18 22:26:46, Info                  MOUPG  ProcessMitigation: Mitigation [ArbiterEditionId] not applicable.
+2026-11-18 22:26:46, Info                  MOUPG  ProcessMitigation: Elapsed time=[0]
+2026-11-18 22:26:46, Info                  MOUPG  CSetupDiagnostics: ReportEventMitigationResult -> [0x0][3][ArbiterEditionId][1][no][-1][-1][-1][-1][][-1][0][Media360][acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:46, Info                  MOUPG  Execute: [ArbiterEditionId] Result=[0x0], Applicable=[no]
+2026-11-18 22:26:46, Info                  MOUPG  Execute: Processing mitigation [2]...
+2026-11-18 22:26:46, Info                  MOUPG  ProcessMitigation: Checking applicability for [CryptcatsvcRebuild]...
+2026-11-18 22:26:46, Info                  MOUPG  CheckApplicability: scenario=[desktopServicing], minVersion=[10.0.16299.*], maxVersion=[10.0.19603.*]
+2026-11-18 22:26:46, Info                  MOUPG  CheckApplicability: Scenario does not match.
+2026-11-18 22:26:46, Info                  MOUPG  ProcessMitigation: Mitigation [CryptcatsvcRebuild] not applicable.
+2026-11-18 22:26:46, Info                  MOUPG  ProcessMitigation: Elapsed time=[0]
+2026-11-18 22:26:46, Info                  MOUPG  CSetupDiagnostics: ReportEventMitigationResult -> [0x0][3][CryptcatsvcRebuild][2][no][-1][-1][-1][-1][][-1][0][Media360][acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:46, Info                  MOUPG  Execute: [CryptcatsvcRebuild] Result=[0x0], Applicable=[no]
+2026-11-18 22:26:46, Info                  MOUPG  Execute: Elapsed time=[117542]
+2026-11-18 22:26:46, Info                  MOUPG  CSetupDiagnostics: ReportEventMitigationSummary -> [0x0][3][3][1][0][117542][Media360][acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:46, Info                  MOUPG  ExecuteMitigations: Storing file hash...
+2026-11-18 22:26:46, Info                  MOUPG  DlpTask: Entering Execute Method
+2026-11-18 22:26:46, Info                  MOUPG  DlpTask: Transport not set. Skipping download phase.
+2026-11-18 22:26:46, Info                  MOUPG  DlpTask: Executing Actions...
+2026-11-18 22:26:46, Info                  MOUPG  Action execution thread timeout period: [1000 ms]
+2026-11-18 22:26:46, Info                  MOUPG  DUSetup: Initializing Working Path:      [C:\$WINDOWS.~BT\DUDownload\Setup]
+2026-11-18 22:26:46, Info                  MOUPG  DUSetup: Initializing Du OptIn Default:  [TRUE]
+2026-11-18 22:26:46, Info                  MOUPG  DUSetup: Initializing Sqm OptIn Default: [TRUE]
+2026-11-18 22:26:46, Info                  MOUPG  DUSetup: Initializing Force Default:     [FALSE]
+2026-11-18 22:26:46, Info                  MOUPG  DUSetup: Initializing IsServer:          [FALSE]
+2026-11-18 22:26:46, Info                  MOUPG  DUSetup: Initializing IsEnterpriseGSKU:  [FALSE]
+2026-11-18 22:26:46, Info                  MOUPG  DUSetup: Initializing DU Channels Flag:  [0x3]
+2026-11-18 22:26:46, Info                  MOUPG  DUSetup: Initializing Facilitator Url:   []
+2026-11-18 22:26:46, Info                  MOUPG  DUSetup: Initializing DU Sandbox Path:   [C:\$WINDOWS.~BT\DUSetupSandbox]
+2026-11-18 22:26:46, Info                  MOUPG  ProgressHandlerAction: Sending initial progress message for action [0].
+2026-11-18 22:26:46, Warning               MOUPG  CSetupDiagnostics::ReportData - Not reporting WINDLP data point [0x2002]
+2026-11-18 22:26:46, Info                  MOUPG  CInstallUI::OnActionChanged
+2026-11-18 22:26:46, Info                  MOUPG  CInstallUI::OnActionChanged: Posted MSG_INSTALLUI_UPDATE_PROGRESS
+2026-11-18 22:26:46, Info                  MOUPG  DUSetup: Entering Execute Method
+2026-11-18 22:26:46, Info                  MOUPG  DUSetup: Could not get DoNotConnectToWindowsUpdateInternetLocations value. [0x80070002]
+2026-11-18 22:26:46, Info                  MOUPG  DynamicUpdate: Entering Response Execute Method
+2026-11-18 22:26:46, Info                  MOUPG  CInstallUI::ShowPage: Posted MSG_INSTALLUI_SWITCH_TO_RESPONSE_PAGE
+2026-11-18 22:26:46, Info                  MOUPG  CInstallUI::CInstallUIMessageWindow::SwitchToResponsePage
+2026-11-18 22:26:46, Info                  MOUPG  CInstallUI::SwitchToResponsePage
+2026-11-18 22:26:47, Info                  MOUPG  Action progress: [0%]
+2026-11-18 22:26:47, Info                  MOUPG  Task progress: [0%]
+2026-11-18 22:26:47, Info                  MOUPG  Setup Phase: [4]
+2026-11-18 22:26:47, Info                  MOUPG  Setup SubPhase: [4]
+2026-11-18 22:26:57, Info                  MOUPG  CInstallUI::ShowMessageBox: Showing MessageBox
+2026-11-18 22:26:58, Info                  MOUPG  CInstallUI::ConfirmCanceled: User cancel confirmed
+2026-11-18 22:26:58, Info                  MOUPG  CInstallUI::ShowExitingSetup: Posted MSG_INSTALLUI_SWITCH_TO_PROGRESS_PAGE
+2026-11-18 22:26:58, Info                  MOUPG  CInstallUI::ShowProgress: Posted MSG_INSTALLUI_SWITCH_TO_PROGRESS_PAGE
+2026-11-18 22:26:58, Info                  MOUPG  CSetupResponseTemplate<class IDlpResponse>::ExecuteRoutine: Cancel button clicked.
+2026-11-18 22:26:58, Info                  MOUPG  CInstallUI::CInstallUIMessageWindow::SwitchToProgressPage
+2026-11-18 22:26:58, Info                  MOUPG  CInstallUI::SwitchToProgressPage
+2026-11-18 22:26:58, Error                 MOUPG  CSetupResponseTemplate<class IDlpResponse>::OnCancel(240): Result = 0x800704C7[gle=0x00000578]
+2026-11-18 22:26:58, Info                  MOUPG  CInstallUI::CInstallUIMessageWindow::SwitchToProgressPage
+2026-11-18 22:26:58, Error                 MOUPG  CSetupResponseTemplate<class IDlpResponse>::ExecuteRoutine(142): Result = 0x800704C7[gle=0x00000578]
+2026-11-18 22:26:58, Info                  MOUPG  CInstallUI::SwitchToProgressPage
+2026-11-18 22:26:58, Error                 MOUPG  CDlpResponseImpl<class CDlpErrorImpl<class CDlpObjectInternalImpl<class CUnknownImpl<class IDlpResponse> > > >::Execute(1982): Result = 0x800704C7[gle=0x00000578]
+2026-11-18 22:26:58, Info                  MOUPG  DynamicUpdate: Leaving Response Execute Method
+2026-11-18 22:26:58, Error                 MOUPG  CDlpActionImpl<class CDlpErrorImpl<class CDlpObjectInternalImpl<class CUnknownImpl<class IMoSetupDlpAction> > > >::ExecuteResponse(1407): Result = 0x800704C7[gle=0x00000578]
+2026-11-18 22:26:58, Error                 MOUPG  CDlpActionDU::ExecuteDUSetup(3128): Result = 0x800704C7[gle=0x00000578]
+2026-11-18 22:26:58, Error                 MOUPG  CDlpActionDU::ExecuteRoutine(506): Result = 0x800704C7[gle=0x00000578]
+2026-11-18 22:26:58, Error                 MOUPG  CDlpActionImpl<class CDlpErrorImpl<class CDlpObjectInternalImpl<class CUnknownImpl<class IMoSetupDlpAction> > > >::Execute(503): Result = 0x800704C7
+2026-11-18 22:26:58, Info                  MOUPG  DUSetup: Leaving Execute Method
+2026-11-18 22:26:58, Error                 MOUPG  CDlpTask::ExecuteAction(3334): Result = 0x800704C7
+2026-11-18 22:26:58, Warning               MOUPG  CSetupDiagnostics::ReportData - Not reporting WINDLP data point [0x2004]
+2026-11-18 22:26:58, Warning               MOUPG  CSetupDiagnostics::ReportData - Not reporting WINDLP data point [0x2003]
+2026-11-18 22:26:58, Error                 MOUPG  CDlpTask::ExecuteActions(3487): Result = 0x800704C7
+2026-11-18 22:26:58, Info                  MOUPG  Signalling actions thread to shut down.
+2026-11-18 22:26:58, Info                  MOUPG  Waiting for actions thread to exit.
+2026-11-18 22:26:58, Info                  MOUPG  Actions thread has exited.
+2026-11-18 22:26:58, Warning               MOUPG  CSetupDiagnostics::ReportData - Not reporting WINDLP data point [0x2004]
+2026-11-18 22:26:58, Warning               MOUPG  CSetupDiagnostics::ReportData - Not reporting WINDLP data point [0x2000]
+2026-11-18 22:26:58, Error                 MOUPG  CDlpTask::Execute(1643): Result = 0x800704C7
+2026-11-18 22:26:58, Warning               MOUPG  CSetupDiagnostics::ReportData - Not reporting WINDLP data point [0x3000]
+2026-11-18 22:26:58, Info                  MOUPG  DlpTask: Leaving Execute Method
+2026-11-18 22:26:58, Error                 MOUPG  CSetupManager::ExecuteTask(3435): Result = 0x800704C7
+2026-11-18 22:26:58, Error                 MOUPG  CSetupManager::ExecuteTask(3397): Result = 0x800704C7
+2026-11-18 22:26:58, Error                 MOUPG  CSetupManager::ExecuteInstallMode(1244): Result = 0x800704C7
+2026-11-18 22:26:58, Error                 MOUPG  CSetupManager::ExecuteDownlevelMode(693): Result = 0x800704C7
+2026-11-18 22:26:58, Info                  MOUPG  Setup phase change: [SetupPhasePrepare] -> [SetupPhaseError]
+2026-11-18 22:26:58, Info                  MOUPG  SetupManager::OpenOrCreateTask: Creating new task [Exit].
+2026-11-18 22:26:58, Info                  MOUPG  CreateTask: Name = [Exit], WorkingPath = [C:\$WINDOWS.~BT\Sources], TransportId = [00000000-0000-0000-0000-000000000000], Flags = [0x0]
+2026-11-18 22:26:58, Info                  MOUPG  Finalize: Entering Prepare Method
+2026-11-18 22:26:58, Info                  MOUPG  Finalize: Leaving Prepare Method
+2026-11-18 22:26:58, Info                  MOUPG  DlpTask: Entering Execute Method
+2026-11-18 22:26:58, Info                  MOUPG  DlpTask: Transport not set. Skipping download phase.
+2026-11-18 22:26:58, Info                  MOUPG  DlpTask: Executing Actions...
+2026-11-18 22:26:58, Info                  MOUPG  Action execution thread timeout period: [1000 ms]
+2026-11-18 22:26:58, Error                 MOUPG  CDlpActionImpl<class CDlpErrorImpl<class CDlpObjectInternalImpl<class CUnknownImpl<class IMoSetupDlpAction> > > >::GetResults(742): Result = 0x8007139F
+2026-11-18 22:26:58, Error                 MOUPG  CSetupManager::GetDUSetupResults(9877): Result = 0x8007139F
+2026-11-18 22:26:58, Info                  MOUPG  InitializeRoutine: MOSETUP_ACTION_IMAGE_EXIT
+2026-11-18 22:26:58, Info                  MOUPG  ImageExit: Initializing SetupResult: [0x800704c7]
+2026-11-18 22:26:58, Info                  MOUPG  ImageExit: Initializing Extended:    [0x40004]
+2026-11-18 22:26:58, Info                  MOUPG  ImageExit: Initializing Scenario:    [1]
+2026-11-18 22:26:58, Info                  MOUPG  ImageExit: Initializing Mode:        [2]
+2026-11-18 22:26:58, Info                  MOUPG  ImageExit: Initializing Product:     [0]
+2026-11-18 22:26:58, Info                  MOUPG  ImageExit: Initializing WatsonSku:   [1]
+2026-11-18 22:26:58, Info                  MOUPG  ImageExit: Initializing Target:      [C]
+2026-11-18 22:26:58, Info                  MOUPG  ImageExit: Initializing SQM:         [TRUE]
+2026-11-18 22:26:58, Info                  MOUPG  ImageExit: Initializing PostReboot:  [FALSE]
+2026-11-18 22:26:58, Info                  MOUPG  ImageExit: Initializing SystemType: [NewSystem]
+2026-11-18 22:26:58, Info                  MOUPG  ProgressHandlerAction: Sending initial progress message for action [0].
+2026-11-18 22:26:58, Warning               MOUPG  CSetupDiagnostics::ReportData - Not reporting WINDLP data point [0x2002]
+2026-11-18 22:26:58, Info                  MOUPG  Finalize: Entering Execute Method
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Identifier -> [FinalizeExit]
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Loading Setup Platform...
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Determine if the expected version of Setup Platform has been loaded...
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Platform and Setup binaries match!
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Attempting resurrect of Setup Platform object...
+2026-11-18 22:26:58, Info                         SPGenerateCopyListFromConfigFile: Didn't find file list in C:\$WINDOWS.~BT\Sources\SetupPlatform.cfg, section Footprint.Basic.amd64
+2026-11-18 22:26:58, Info                         SPGetFootprintCapabilities: Starting verification of footprint section Footprint.Basic
+2026-11-18 22:26:58, Info                         SPGetFootprintCapabilities: The requested footprint is present
+2026-11-18 22:26:58, Info                         SPGenerateCopyListFromConfigFile: Didn't find file list in C:\$WINDOWS.~BT\Sources\SetupPlatform.cfg, section Footprint.Servicing.amd64
+2026-11-18 22:26:58, Info                         SPGetFootprintCapabilities: Starting verification of footprint section Footprint.Servicing
+2026-11-18 22:26:58, Info                         SPGetFootprintCapabilities: The requested footprint is present
+2026-11-18 22:26:58, Info                         SPGenerateCopyListFromConfigFile: Didn't find file list in C:\$WINDOWS.~BT\Sources\SetupPlatform.cfg, section Footprint.ICB.amd64
+2026-11-18 22:26:58, Info                         SPGetFootprintCapabilities: Starting verification of footprint section Footprint.ICB
+2026-11-18 22:26:58, Info                         SPGetFootprintCapabilities: The requested footprint is present
+2026-11-18 22:26:58, Info                         SPGenerateCopyListFromConfigFile: Didn't find file list in C:\$WINDOWS.~BT\Sources\SetupPlatform.cfg, section Footprint.Migration.amd64
+2026-11-18 22:26:58, Info                         SPGetFootprintCapabilities: Starting verification of footprint section Footprint.Migration
+2026-11-18 22:26:58, Info                         SPGetFootprintCapabilities: The requested footprint is present
+2026-11-18 22:26:58, Info                  SP     CAPABILITIES: Platform footprint capabilities: 0x0000000F
+2026-11-18 22:26:58, Info                  SP     CSetupPlatform::Initialize: Setup log starts:
+2026-11-18 22:26:58, Info                  SP     SEH: Enter CExceptionHandler::CExceptionHandler
+2026-11-18 22:26:58, Info                  SP     SEH: Exit CExceptionHandler::CExceptionHandler
+2026-11-18 22:26:58, Info                         There is already a running setup user mode etw session!
+2026-11-18 22:26:58, Info                         VDS available
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Setup Platform object resurrected!
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Enable diagnosis mode
+2026-11-18 22:26:58, Info                         Key CollectTrace is not available.
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Setting Correlation vector
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Persisting telemetry data
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Restartable: [no]
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Not persisting telemetry data
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Resurrecting system object from [C:\$Windows.~BT\Sources]
+2026-11-18 22:26:58, Info                  SP     Attempting to resurrect a new system from C:\$Windows.~BT\Sources
+2026-11-18 22:26:58, Warning               SP     CSetupPlatform::ResurrectNewSystem: Cannot find new system serialized data.
+2026-11-18 22:26:58, Warning               MOUPG  ImageExit: Unable to resurrect NewSystem object. hr=0x80070002
+2026-11-18 22:26:58, Info                  SP     SetupPlatform opted-in to sqm
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Upload telemetry data
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Setting Watson bucketing parameter -> [0]=[1.1]
+2026-11-18 22:26:58, Info                         Set Watson bucketing parameter #0 to 1.1
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Setting Watson bucketing parameter -> [1]=[2]
+2026-11-18 22:26:58, Info                         Set Watson bucketing parameter #1 to 2
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Setting Watson bucketing parameter -> [4]=[0x800704C7]
+2026-11-18 22:26:58, Info                         Set Watson bucketing parameter #4 to 0x800704C7
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Setting Watson bucketing parameter -> [5]=[0x40004]
+2026-11-18 22:26:58, Info                         Set Watson bucketing parameter #5 to 0x40004
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Setting Watson bucketing parameter -> [3]=[2]
+2026-11-18 22:26:58, Info                         Set Watson bucketing parameter #3 to 2
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Setting Watson bucketing parameter -> [6]=[26340]
+2026-11-18 22:26:58, Info                         Set Watson bucketing parameter #6 to 26340
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Setting Watson bucketing parameter -> [7]=[ge_release_flt]
+2026-11-18 22:26:58, Info                         Set Watson bucketing parameter #7 to ge_release_flt
+2026-11-18 22:26:58, Info                         pGetHostCSDBuildNumber: 'HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\CSDBuildNumber' does not exist. Assume 0
+2026-11-18 22:26:58, Info                         Host OS version: 10.0.26340.0  (0.0) Platform 0x2, SuiteMask 0x100, ProdType 0x1
+2026-11-18 22:26:58, Info                         Source OS: Host SKU Info: Edition = 'Professional', Edition Type = 'Client', Installation Type = 'Complete', Product Name = 'Windows 11 Pro Insider Preview', Arch = amd64, StationType = Client Workstation, Stage type = Staged Image
+2026-11-18 22:26:58, Info                  MOUPG  Module path is [C:\$WINDOWS.~BT\Sources\SetupHost.exe]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [STRING] -> [SetupBuildString]=[10.0.26100.9767.amd64fre.ge_prerelease_im.261015-1803] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [SetupCompilationType]=[0x0] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                         Target OS version: 10.0.26100.9767
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [SetupVersionMajor]=[0xA] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [SetupVersionMinor]=[0x0] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [SetupVersionBuildNumber]=[0x65F4] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [SetupVersionCSDBuildNumber]=[0x2627] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [SetupBuildDate]=[0x3FB97] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [STRING] -> [SetupBranchName]=[ge_prerelease_im] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [SetupBranchHash]=[0x97E0581C] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [SystemPhysicalMemory]=[0x1F78E18] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [SystemProcessorCount]=[0x18] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [SystemCpuModel]=[0x9] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [SystemProcessorArchitecture]=[0x9] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [STRING] -> [SystemManufacturer]=[Gigabyte Technology Co., Ltd.] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [STRING] -> [SystemProductName]=[Z890 AORUS MASTER] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [STRING] -> [SystemCpuDescription]=[Intel(R) Core(TM) Ultra 9 285K] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [SourcesFolderTaggedAsHardReserve]=[0x2] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [NativeProcessorArchitecture]=[0x9] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [Setup360Scenario]=[0x1] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [Setup360Mode]=[0x2] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [WindowsLicenseState]=[0x2] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [IsWebSetupCreatedMedia]=[0x0] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [LegacySetupInterrupt]=[0x0] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [SetupMediaDriveType]=[0x5] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [ReflectDrivers]=[0x0] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [PostRollbackContext]=[0x0] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [SetupUpgradeAttempts]=[0x7] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [SetupPriority]=[0x1] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [MediaLayoutTime]=[0x1] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [DUSetupTime]=[0xC] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [HostOsMajorVersion]=[0xA] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [HostOsMinorVersion]=[0x0] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [HostOsBuildNumber]=[0x66E4] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [HostOsArchitecture]=[0x2] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [HostOsStageType]=[0x1] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [HostOsEditionType]=[0x2] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [SetupFailureCount]=[0x0] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [HostOsLanguage]=[0x409] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [HostOsSkuId]=[0x288] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [HostOsSuiteMask]=[0x100] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [HostOsProductType]=[0x1] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [HostOsCompact]=[0x0] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [HostOsWimBoot]=[0x0] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [SourceOsMajorVersion]=[0xA] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [SourceOsMinorVersion]=[0x0] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [SourceOsBuildNumber]=[0x65F4] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [SourceOsBuildQFE]=[0x2627] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [QUADWORD] -> [SetupStartTime]=[0x1dd77eef31146d0] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [STRING] -> [WuId]=[ee5821a5-4056-4e3a-8c81-73b55ba2c22a] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [STRING] -> [HostOsEditionId]=[Professional] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [STRING] -> [HostOsInstallationType]=[Client] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [STRING] -> [HostOsSkuName]=[Windows 11 Pro Insider Preview] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [STRING] -> [HostOsBranchName]=[ge_release_flt] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [STRING] -> [SourceOsEditionId]=[Professional] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [STRING] -> [SourceOsLanguage]=[en-US] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  SP     SetupPlatform opted-in to sqm
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Upload telemetry data
+2026-11-18 22:26:58, Info                  MOUPG  Finalize: Leaving install error [0x800704C7] as-is for telemetry.
+2026-11-18 22:26:58, Info                  MOUPG  Finalize: Reporting result value: [0x800704C7]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [Setup360MappedResult]=[0x800704C7] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [Setup360Result]=[0x800704C7] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [Setup360Extended]=[0x40004] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [CUSTOM] -> [WindowsUpdateExit] -> [Media360][acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [CUSTOM] -> [Downlevel] -> [Media360][acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][ee5821a5-4056-4e3a-8c81-73b55ba2c22a][][Cancelled][Windows 11 Pro Insider Preview][26340][1][2][0x800704c7][0x40004][26100]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: TraceOneSettingsEvent -> [0x0][1][scenarioId=1;platformEdition=Professional;platformInstallationType=Client;sku=48;ring=External;AppVer=10.0.26100.9767;appBuildLab=ge_prerelease_im][MIGNEOENABLED=False][Media360][acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  Finalize: Retrieving downlevel ticks from registry...
+2026-11-18 22:26:58, Info                  MOUPG  Finalize: Converting [2] downlevel ticks to seconds...
+2026-11-18 22:26:58, Info                  MOUPG  Finalize: Reporting total downlevel time: [10 seconds]
+2026-11-18 22:26:58, Info                  MOUPG  CSetupDiagnostics: Tracing Data [DWORD] -> [Setup360DownlevelTime]=[0xA] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Release Identifier -> [FinalizeExit]
+2026-11-18 22:26:58, Info                  MOUPG  MoSetupPlatform: Releasing Setup Platform object...
+2026-11-18 22:26:58, Info                  SP     Releasing the setup platform
+2026-11-18 22:26:58, Info                  SP       StopTelemetry: 1
+2026-11-18 22:26:58, Info                  SP       UploadTelemetryData: 1
+2026-11-18 22:26:58, Info                  SP       CorrelationVector: qseCT9XMXUidZUjR.3
+2026-11-18 22:26:58, Info                  SP     Try to merge diagnostics data from default new system data file
+2026-11-18 22:26:58, Info                  SP     Skip merge diagnostics data since C:\$WINDOWS.~BT\Sources\Diagnostics\diagnostics.dat is not exist
+2026-11-18 22:26:58, Info                  SP     Finish merge diagnostics data
+2026-11-18 22:26:58, Info                  SP     Persisting diagnostics data for future upload 
+2026-11-18 22:26:58, Info                         Persisting diagnostics data to C:\$WINDOWS.~BT\Sources\Diagnostics\diagnostics.dat
+2026-11-18 22:26:58, Info                         Diagnostics data saved successfully
+2026-11-18 22:26:58, Info                  SP     Diagnostics data flush to disk successfully
+2026-11-18 22:26:58, Info                         Key CollectTrace is not available.
+2026-11-18 22:26:58, Info                  SP     Existing CV from Telemetry : [qseCT9XMXUidZUjR.2]
+2026-11-18 22:26:58, Info                  SP     Input CV : [qseCT9XMXUidZUjR.3]
+2026-11-18 22:26:58, Warning               SP     Input CV is different form existing CV
+2026-11-18 22:26:59, Info                         Copy telemetry file: source folder: C:\$WINDOWS.~BT\Sources\Panther, destination folder: C:\ProgramData\Microsoft\Diagnosis\ETLLogs
+2026-11-18 22:26:59, Info                         Copy etl files: source: C:\$WINDOWS.~BT\Sources\Panther\DlTel-Merge.etl, destination: C:\ProgramData\Microsoft\Diagnosis\ETLLogs\DlTel-Merge.etl
+2026-11-18 22:26:59, Info                         pCopyTelemetryFile: Wrote CV qseCT9XMXUidZUjR.3 to ETL C:\ProgramData\Microsoft\Diagnosis\ETLLogs\DlTel-Merge.etl:$ETLUNIQUECVDATA
+2026-11-18 22:26:59, Error                        Service DiagTrack is not available
+2026-11-18 22:26:59, Info                  SP     Closing Panther Logging
+2026-11-18 22:26:59, Info                  MOUPG  MoSetupPlatform: Setup Platform object released!
+2026-11-18 22:26:59, Info                  MOUPG  Finalize: Leaving Execute Method
+2026-11-18 22:26:59, Warning               MOUPG  CSetupDiagnostics::ReportData - Not reporting WINDLP data point [0x2004]
+2026-11-18 22:26:59, Warning               MOUPG  CSetupDiagnostics::ReportData - Not reporting WINDLP data point [0x2003]
+2026-11-18 22:26:59, Warning               MOUPG  CSetupDiagnostics::ReportData - Not reporting WINDLP data point [0x2001]
+2026-11-18 22:26:59, Info                  MOUPG  ProgressHandlerAction: Sending final progress message for action [0].
+2026-11-18 22:26:59, Info                  MOUPG  ProgressHandlerAction FinalUpdate: 0x0, 0x0 / 0x0, 0x0
+2026-11-18 22:26:59, Info                  MOUPG  ProgressHandlerAction: Sending final progress message for action [0].
+2026-11-18 22:26:59, Info                  MOUPG  ProgressHandlerAction FinalUpdate: 0x0, 0x0 / 0x0, 0x0
+2026-11-18 22:26:59, Info                  MOUPG  Signalling actions thread to shut down.
+2026-11-18 22:26:59, Info                  MOUPG  Waiting for actions thread to exit.
+2026-11-18 22:26:59, Info                  MOUPG  Actions thread has exited.
+2026-11-18 22:26:59, Warning               MOUPG  CSetupDiagnostics::ReportData - Not reporting WINDLP data point [0x2004]
+2026-11-18 22:26:59, Warning               MOUPG  CSetupDiagnostics::ReportData - Not reporting WINDLP data point [0x2000]
+2026-11-18 22:26:59, Warning               MOUPG  CSetupDiagnostics::ReportData - Not reporting WINDLP data point [0x3000]
+2026-11-18 22:26:59, Info                  MOUPG  DlpTask: Leaving Execute Method
+2026-11-18 22:26:59, Info                  MOUPG  SetupManager::ExecuteCustomScript: Type = [0x3]
+2026-11-18 22:26:59, Info                  MOUPG  SetupManager::ExecuteCustomScript: No scripts found. Finished type [0x3]
+2026-11-18 22:26:59, Info                  MOUPG  SetupNotify::Leaving well-known error [0x800704C7] as-is for WU/Store
+2026-11-18 22:26:59, Info                  MOUPG  Requesting full cleanup.
+2026-11-18 22:26:59, Info                  MOUPG  SetupNotify: Specifying extended data [0x40004] for error [0x800704C7].
+2026-11-18 22:26:59, Info                  MOUPG  SetupHost: Reporting error event -> [0x800704C7, 0x40004]
+2026-11-18 22:26:59, Warning               MOUPG  SetupNotify::ReportEvent - Report ID or Event Reporter not available.
+2026-11-18 22:26:59, Info                  MOUPG  SetupManager: FailureCount = [2]
+2026-11-18 22:26:59, Info                  MOUPG  SetupManager: Requesting cleanup level [0x1] from parent process.
+2026-11-18 22:26:59, Info                  MOUPG  SetupManager: Resetting WinDlp state for full cleanup...
+2026-11-18 22:26:59, Error                 MOUPG  CDlpTask::Cancel(991): Result = 0xC1800104[gle=0x00000003]
+2026-11-18 22:26:59, Error                 MOUPG  CDlpTask::Cancel(995): Result = 0xC180010A[gle=0x00000003]
+2026-11-18 22:26:59, Error                 MOUPG  CDlpTask::Cancel(991): Result = 0xC1800104[gle=0x00000003]
+2026-11-18 22:26:59, Error                 MOUPG  CSetupManager::Execute(397): Result = 0x800704C7
+2026-11-18 22:26:59, Error                 MOUPG  CSetupHost::Execute(565): Result = 0x800704C7
+2026-11-18 22:26:59, Info                  MOUPG  SetupHost: Creating directory: [C:\WINDOWS\logs\SetupDiag]
+2026-11-18 22:26:59, Info                  MOUPG  SetupHost: Using Diagnostic tool: ["C:\$WINDOWS.~BT\Sources\SetupDiag.exe" /Scenario:Upgrade /ZipLogs:False /Format:xml /Output:C:\WINDOWS\logs\SetupDiag\SetupDiagResults.xml /RegPath:HKEY_LOCAL_MACHINE\SYSTEM\Setup\SetupDiag\Results]
+2026-11-18 22:26:59, Info                  MOUPG  SetupHost: Diagnostic results location: [C:\WINDOWS\logs\SetupDiag\SetupDiagResults.xml]
+2026-11-18 22:26:59, Info                  MOUPG  SetupHost: Diagnostic Analysis timeout value: [90000] ms
+2026-11-18 22:26:59, Info                  MOUPG  SetupHost: Diagnostic Analysis - START
+2026-11-18 22:26:59, Info                  MOUPG  CSetupDiagnostics: Tracing Data [TIME] -> [DiagnosticAnalysisStart]=[2026-11-18 22:26:59] [acef77cd-17c5-42f6-b19e-de4655960ddf][1f0f14c8-457a-45c1-a689-910bc44842da][][0x1]

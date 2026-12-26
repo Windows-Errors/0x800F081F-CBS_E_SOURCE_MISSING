@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Optical character recognition for Czech" displayName="Czech optical character recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-cs-cz-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="266" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تعرّف بصري على الحروف للغة التشيكية" description="تعرّف بصري على الحروف للغة التشيكية" />
+      <string language="bg-BG" displayName="Оптично разпознаване на знаци за чешки" description="Оптично разпознаване на знаци за чешки" />
+      <string language="cs-CZ" displayName="Technologie OCR pro češtinu" description="Optické rozpoznávání znaků pro češtinu" />
+      <string language="da-DK" displayName="Tjekkisk optisk tegngenkendelse" description="Optisk tegngenkendelse for tjekkisk" />
+      <string language="de-DE" displayName="optische Zeichenerkennung für Tschechisch" description="Optische Zeichenerkennung für Tschechisch" />
+      <string language="el-GR" displayName="Οπτική αναγνώριση χαρακτήρων Τσεχικών" description="Οπτική αναγνώριση χαρακτήρων για Τσεχικά" />
+      <string language="en-GB" displayName="Czech optical character recognition" description="Optical character recognition for Czech" />
+      <string language="en-US" displayName="Czech optical character recognition" description="Optical character recognition for Czech" />
+      <string language="es-ES" displayName="Reconocimiento óptico de caracteres del checo" description="Reconocimiento óptico de caracteres para checo" />
+      <string language="es-MX" displayName="Reconocimiento óptico de caracteres en checo" description="Reconocimiento óptico de caracteres para checo" />
+      <string language="et-EE" displayName="Tšehhi keele optiline märgituvastus" description="Optiline märgituvastus tšehhi keele jaoks" />
+      <string language="fi-FI" displayName="Tšekin optinen merkkien tunnistus" description="Tšekin optinen merkkien tunnistus" />
+      <string language="fr-CA" displayName="Reconnaissance optique des caractères tchèques" description="Reconnaissance optique de caractères pour le tchèque" />
+      <string language="fr-FR" displayName="Reconnaissance optique des caractères tchèques" description="Reconnaissance optique de caractères pour le tchèque" />
+      <string language="he-IL" displayName="זיהוי אופטי של תווים צ'כיים" description="זיהוי תווים אופטי בצ'כית" />
+      <string language="hr-HR" displayName="Optičko prepoznavanje znakova na češkom" description="Optičko prepoznavanje znakova za češki" />
+      <string language="hu-HU" displayName="Cseh optikai karakterfelismerés" description="Optikai karakterfelismerés cseh nyelven" />
+      <string language="it-IT" displayName="Ceco, riconoscimento ottico dei caratteri" description="Riconoscimento ottico dei caratteri per ceco" />
+      <string language="ja-JP" displayName="チェコ語の光学式文字認識" description="チェコ語の光学式文字認識" />
+      <string language="ko-KR" displayName="체코어 광학 인식" description="체코어 광학 인식" />
+      <string language="lt-LT" displayName="Čekų kalbos optinis ženklų atpažinimas" description="Čekų kalbos optinis ženklų atpažinimas" />
+      <string language="lv-LV" displayName="Čehu valodas optiskā rakstzīmju pazīšana" description="Optiskā rakstzīmju pazīšana čehu valodai" />
+      <string language="nb-NO" displayName="Optisk tegngjenkjenning for tsjekkisk" description="Optisk tegngjenkjenning for tsjekkisk" />
+      <string language="nl-NL" displayName="Tsjechisch, optische tekenherkenning" description="Optische tekenherkenning voor Tsjechisch" />
+      <string language="pl-PL" displayName="Optyczne rozpoznawanie znaków w języku czeskim" description="Optyczne rozpoznawanie znaków dla języka czeskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Czech optical character recognition]לף" description="‏‏أبع[Optical character recognition for Czech]לף" />
+      <string language="qps-ploc" displayName="[1XSPE][Ċźєčђ óрţĭçǻℓ снåŕǻ¢тзŗ ґėčōģπįŧïοŋ !!! !!! !]" description="[TyK5N][Õφţĩςǻŀ ςћãŗаçţëя гéçøĝйΐтіôп ƒσř Čźεсћ !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Reconhecimento óptico de caracteres em tcheco" description="Reconhecimento óptico de caracteres para tcheco" />
+      <string language="pt-PT" displayName="Reconhecimento ótico de carateres para checo" description="Reconhecimento ótico de carateres para checo" />
+      <string language="ro-RO" displayName="Recunoașterea optică a caracterelor pentru cehă" description="Recunoașterea optică a caracterelor pentru cehă" />
+      <string language="ru-RU" displayName="Распознавание текста для чешского языка" description="Распознавание текста для чешского языка" />
+      <string language="sk-SK" displayName="Optické rozpoznávanie znakov OCR pre češtinu" description="Optické rozpoznávanie znakov OCR pre češtinu" />
+      <string language="sl-SI" displayName="Optično prepoznavanje znakov za češčino" description="Optično prepoznavanje znakov za češčino" />
+      <string language="sr-Latn-RS" displayName="češki – optičko prepoznavanje znakova" description="Optičko prepoznavanje znakova za češki" />
+      <string language="sv-SE" displayName="Optisk teckenläsning för tjeckiska" description="Optisk teckenläsning för tjeckiska" />
+      <string language="th-TH" displayName="การรู้จำอักขระด้วยแสงสำหรับภาษาเช็ก" description="การรู้จำอักขระด้วยแสงสำหรับภาษาเช็ก" />
+      <string language="tr-TR" displayName="Çekçe optik karakter tanıma" description="Çekçe için optik karakter tanıma" />
+      <string language="uk-UA" displayName="Оптичне розпізнавання символів: чеська мова" description="Оптичне розпізнавання символів для чеської мови" />
+      <string language="zh-CN" displayName="捷克语光学字符识别" description="捷克语光学字符识别" />
+      <string language="zh-TW" displayName="捷克文光學字元辨識" description="適用於捷克文的光學字元辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.OCR" version="1.0" language="cs-cz" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="cs-cz" />
+      </dependency>
+    </declareCapability>
+    <update name="6150c2fa674a1d2db1f9abfbe806770e">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-cs-cz-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="371119" />
+  </package>
+</assembly>

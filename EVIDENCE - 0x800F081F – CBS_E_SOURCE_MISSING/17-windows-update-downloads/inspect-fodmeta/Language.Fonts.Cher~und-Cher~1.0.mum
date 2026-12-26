@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Additional font: Plantagenet Cherokee" displayName="Cherokee Supplemental Fonts" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Cher-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="158" />
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="‏‏خطوط لغة تشيروكي التكميلية" description="‏‏خط إضافي: Plantagenet Cherokee" />
+      <string language="bg-BG" displayName="Допълнителни шрифтове за чероки" description="Допълнителен шрифт: Plantagenet Cherokee" />
+      <string language="cs-CZ" displayName="Čerokézština – dodatečná písma" description="Další písmo: Plantagenet Cherokee" />
+      <string language="da-DK" displayName="Supplerende skrifttyper til cherokee" description="Ekstra skrifttype: Plantagenet Cherokee" />
+      <string language="de-DE" displayName="Zusätzliche Schriftarten für Cherokee" description="Zusätzliche Schriftart: Plantagenet Cherokee" />
+      <string language="el-GR" displayName="Συμπληρωματικές γραμματοσειρές για Τσερόκι" description="Πρόσθετη γραμματοσειρά: Plantagenet Cherokee" />
+      <string language="en-GB" displayName="Cherokee Supplemental Fonts" description="Additional font: Plantagenet Cherokee" />
+      <string language="en-US" displayName="Cherokee Supplemental Fonts" description="Additional font: Plantagenet Cherokee" />
+      <string language="es-ES" displayName="Fuentes complementarias de cheroqui" description="Fuente adicional: Plantagenet Cherokee" />
+      <string language="es-MX" displayName="Fuentes complementarias de cherokee" description="Fuente adicional: Plantagenet Cherokee" />
+      <string language="et-EE" displayName="Lisafondid tšerokii keele jaoks" description="Lisafont: Plantagenet Cherokee" />
+      <string language="fi-FI" displayName="Cherokeen lisäfontit" description="Lisäfontti: Plantagenet Cherokee" />
+      <string language="fr-CA" displayName="Polices supplémentaires du cherokee" description="Police supplémentaire : Plantagenet Cherokee" />
+      <string language="fr-FR" displayName="Polices supplémentaires Cherokee" description="Police supplémentaires : Plantagenet Cherokee" />
+      <string language="he-IL" displayName="גופנים נוספים בצ'רוקי" description="גופן נוסף: Plantagenet Cherokee" />
+      <string language="hr-HR" displayName="Dodatni font za čirokijsko pismo" description="Dodatni font: Plantagenet Cherokee" />
+      <string language="hu-HU" displayName="Cseroki kiegészítő betűtípusok" description="További betűtípus: Plantagenet Cherokee" />
+      <string language="it-IT" displayName="Tipi di carattere supplementari cherokee" description="Tipo di carattere aggiuntivo: Plantagenet Cherokee" />
+      <string language="ja-JP" displayName="チェロキー語追加フォント" description="追加フォント: Plantagenet Cherokee" />
+      <string language="ko-KR" displayName="체로키어 추가 글꼴" description="추가 글꼴: Plantagenet Cherokee" />
+      <string language="lt-LT" displayName="Čerokių papildomi šriftai" description="Papildomas šriftas: „Plantagenet Cherokee“" />
+      <string language="lv-LV" displayName="Čiroku valodas papildinošie fonti" description="Papildu fonts: Plantagenet Cherokee" />
+      <string language="nb-NO" displayName="Cherokee tilleggsskrifter" description="Tilleggsskrift: Plantagenet Cherokee" />
+      <string language="nl-NL" displayName="Aanvullende lettertypen voor Cherokee" description="Aanvullend lettertype: Plantagenet Cherokee" />
+      <string language="pl-PL" displayName="Czirokeski — czcionki dodatkowe" description="Dodatkowa czcionka: Plantagenet Cherokee" />
+      <string language="qps-plocm" displayName="‏‏أبع[Cherokee Supplemental Fonts]לף" description="‏‏أبع[Additional font: Plantagenet Cherokee]לף" />
+      <string language="qps-ploc" displayName="[gcVzD][Ĉħëŗőķзз Ѕύррℓ℮mêиţάℓ ₣οήтś !!! !!!]" description="[lnbfd][∆δđΐтïóйäļ ƒθπт: Рĺãńτäğēŋ℮т Ĉђέѓθкєē !!! !!! !!]" />
+      <string language="pt-BR" displayName="Fontes Complementares de Cheroqui" description="Fonte adicional: Plantagenet Cherokee" />
+      <string language="pt-PT" displayName="Tipos de Letra Suplementares para Cherokee" description="Tipo de letra adicional: Plantagenet Cherokee" />
+      <string language="ro-RO" displayName="Fonturi suplimentare Cherokee" description="Font suplimentar: Plantagenet Cherokee" />
+      <string language="ru-RU" displayName="Дополнительные шрифты для языка чероки" description="Дополнительный шрифт: Plantagenet Cherokee" />
+      <string language="sk-SK" displayName="Doplnkové čerokézske písma" description="Ďalšie písmo: Plantagenet Cherokee" />
+      <string language="sl-SI" displayName="Dodatne pisave za čerokeščino" description="Dodatna pisava: Plantagenet Cherokee" />
+      <string language="sr-Latn-RS" displayName="Dodatni fontovi za čeroki" description="Dodatni font: Plantagenet Cherokee" />
+      <string language="sv-SE" displayName="Tilläggsteckensnitt för cherokesiska" description="Ytterligare teckensnitt: Plantagenet Cherokee" />
+      <string language="th-TH" displayName="แบบอักษรเสริมเชอโรกี" description="แบบอักษรเพิ่มเติม: Plantagenet Cherokee" />
+      <string language="tr-TR" displayName="Çeroki Dili Tamamlayıcı Yazı Tipleri" description="Ek yazı tipi: Plantagenet Cherokee" />
+      <string language="uk-UA" displayName="Додаткові шрифти для мови черокі" description="Додатковий шрифт: Plantagenet Cherokee" />
+      <string language="zh-CN" displayName="切罗基语补充字体" description="附加字体: Plantagenet Cherokee" />
+      <string language="zh-TW" displayName="卻洛奇文增補字型" description="其他字型: Plantagenet Cherokee" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Fonts.Cher" version="1.0" language="und-Cher" />
+      </capability>
+    </declareCapability>
+    <update name="0fb0b8ec4c2f2f0b4194f688f8261c41">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Cher-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="234675" />
+  </package>
+</assembly>

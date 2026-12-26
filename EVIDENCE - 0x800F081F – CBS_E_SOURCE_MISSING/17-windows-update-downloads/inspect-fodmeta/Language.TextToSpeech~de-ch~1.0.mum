@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana, text-to-speech, and Narrator for German (Switzerland)" displayName="German (Switzerland) text-to-speech" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-de-ch-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="322" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تحويل النص إلى كلام باللغة الألمانية (سويسرا)" description="Cortana وتحويل النص إلى كلام والراوي للألمانية (سويسرا)" />
+      <string language="bg-BG" displayName="От текст към говор за немски (Швейцария)" description="Cortana, от текст към говор и „Разказвач“ за немски (Швейцария)" />
+      <string language="cs-CZ" displayName="Převod textu na řeč pro němčinu (Švýcarsko)" description="Cortana, převod textu na řeč a Předčítání pro němčinu (Švýcarsko)" />
+      <string language="da-DK" displayName="Tysk (Schweiz) tekst-til-tale" description="Cortana, tekst-til-tale og Oplæser til tysk (Schweiz)" />
+      <string language="de-DE" displayName="Deutsch (Schweiz) Text-zu-Sprache" description="Cortana, Text-zu-Sprache und Sprachausgabe für Deutsch (Schweiz)" />
+      <string language="el-GR" displayName="Γερμανικά (Ελβετίας) κείμενο σε ομιλία" description="Cortana, κείμενο σε ομιλία και Αφηγητής για Γερμανικά (Ελβετίας)" />
+      <string language="en-GB" displayName="German (Switzerland) text-to-speech" description="Cortana, text-to-speech and Narrator for German (Switzerland)" />
+      <string language="en-US" displayName="German (Switzerland) text-to-speech" description="Cortana, text-to-speech, and Narrator for German (Switzerland)" />
+      <string language="es-ES" displayName="Texto a voz en alemán (Suiza)" description="Cortana, texto a voz y Narrador para alemán (Suiza)" />
+      <string language="es-MX" displayName="Texto a voz en alemán (Suiza)" description="Cortana, texto a voz y Narrador para alemán (Suiza)" />
+      <string language="et-EE" displayName="Saksa keele (Šveits) kõnesüntees" description="Cortana, kõnesüntees ja jutustaja saksa keele jaoks (Šveits)" />
+      <string language="fi-FI" displayName="Saksan (Sveitsi) teksti puheeksi" description="Cortana, teksti puheeksi ja Lukija saksalle (Sveitsi)" />
+      <string language="fr-CA" displayName="Conversion de texte par synthèse vocale en allemand (Suisse)" description="Cortana, conversion de texte par synthèse vocale et Narrateur en allemand (Suisse)" />
+      <string language="fr-FR" displayName="Conversion de texte par synthèse vocale de l’allemand (Suisse)" description="Cortana, conversion de texte par synthèse vocale et Narrateur pour l’allemand (Suisse)" />
+      <string language="he-IL" displayName="טקסט לדיבור - גרמנית (שווייץ)" description="Cortana, טקסט לדיבור וקורא טקסטים עבור גרמנית (שווייץ)" />
+      <string language="hr-HR" displayName="Pretvorba teksta u govor za njemački (Švicarska)" description="Cortana, pretvorba teksta u govor i pripovjedač za njemački (Švicarska)" />
+      <string language="hu-HU" displayName="Német (Svájc) szövegfelolvasás" description="Cortana, szövegfelolvasás és Narrátor (svájci) német nyelven" />
+      <string language="it-IT" displayName="Sintesi vocale tedesco (Svizzera)" description="Cortana, sintesi vocale e Assistente vocale per tedesco (Svizzera)" />
+      <string language="ja-JP" displayName="ドイツ語 (スイス) の音声合成" description="ドイツ語 (スイス) の Cortana、音声合成、およびナレーター" />
+      <string language="ko-KR" displayName="독일어(스위스) 텍스트 음성 변환" description="독일어(스위스) Cortana, 텍스트 음성 변환 및 내레이터" />
+      <string language="lt-LT" displayName="Vokiečių (Šveicarija) tekstas į kalbą" description="„Cortana“, tekstas į kalbą ir diktorius vokiečių kalbai (Šveicarija)" />
+      <string language="lv-LV" displayName="Vācu (Šveice) valodas teksta pārveidošana runā" description="Cortana, teksta-runas pārveidotājs un diktors vācu valodai (Šveice)" />
+      <string language="nb-NO" displayName="Tekst-til-tale for tysk (Sveits)" description="Cortana, tekst-til-tale og Skjermleser for tysk (Sveits)" />
+      <string language="nl-NL" displayName="Duits (Zwitserland) tekst-naar-spraak" description="Cortana, tekst-naar-spraak en Verteller voor Duits (Zwitserland)" />
+      <string language="pl-PL" displayName="Zamiana tekstu na mowę dla języka niemieckiego (Szwajcaria)" description="Cortana, zamiana tekstu na mowę i Narrator dla języka niemieckiego (Szwajcaria)" />
+      <string language="qps-plocm" displayName="‏‏أبع[German (Switzerland) text-to-speech]לף" description="‏‏أبع[Cortana, text-to-speech, and Narrator for German (Switzerland)]לף" />
+      <string language="qps-ploc" displayName="[7b6U3][Ġ℮ѓmªπ (Şẁĭţźзѓļãйð) ťèжŧ-ťő-śρęèсĥ !!! !!! !]" description="[KOeA3][Ćŏřŧąŋá, τē×ţ-то-ŝрēеćђ, αŋδ Лāřŗāťŏя ƒōѓ Ġêѓmāŋ (Şωĩτźэгłаňδ) !!! !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Conversão de texto em fala em alemão (Suíça)" description="Cortana, conversão de texto em fala e Narrador para alemão (Suíça)" />
+      <string language="pt-PT" displayName="Conversão de texto em voz de alemão (Suíça)" description="Cortana, conversão de texto em voz e Narrador para Alemão (Suíça)" />
+      <string language="ro-RO" displayName="Text transformat în vorbire pentru germană (Elveția)" description="Cortana, text transformat în vorbire și Narator pentru germană (Elveția)" />
+      <string language="ru-RU" displayName="Преобразование текста в речь для немецкого языка (Швейцария)" description="Кортана, преобразование текста в речь и экранный диктор для немецкого языка (Швейцария)" />
+      <string language="sk-SK" displayName="Prevod textu na reč – nemčina (Švajčiarsko)" description="Cortana, prevod textu na reč a Moderátor pre nemčinu (Švajčiarsko)" />
+      <string language="sl-SI" displayName="Pretvarjanje besedila v govor za nemščino (Švica)" description="Cortana, pretvarjanje besedila v govor in Pripovedovalec za nemščino (Švica)" />
+      <string language="sr-Latn-RS" displayName="Tekst u govor za nemački (Švajcarska)" description="Cortana, tekst u govor i Narator za nemački (Švajcarska)" />
+      <string language="sv-SE" displayName="Text till tal för tyska (Schweiz)" description="Cortana, text till tal och Skärmläsaren för tyska (Schweiz)" />
+      <string language="th-TH" displayName="การแปลงข้อความเป็นคำพูดภาษาเยอรมัน (สวิตเซอร์แลนด์)" description="Cortana การแปลงข้อความเป็นคำพูด และโปรแกรมผู้บรรยายสำหรับภาษาเยอรมัน (สวิตเซอร์แลนด์)" />
+      <string language="tr-TR" displayName="Almanca (İsviçre) metin okuma" description="Almanca (İsviçre) için Cortana, metin okuma ve Ekran Okuyucu" />
+      <string language="uk-UA" displayName="Синтез мовлення: німецька (Швейцарія)" description="Cortana, синтез мовлення та Екранний диктор: німецька (Швейцарія)" />
+      <string language="zh-CN" displayName="德语(瑞士)文本到语音转换" description="德语(瑞士) Cortana、文本到语音转换和讲述人" />
+      <string language="zh-TW" displayName="德文 (瑞士) 文字轉換語音" description="適用於德文 (瑞士) 的 Cortana、文字轉換語音與朗讀程式" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="de-ch" />
+      </capability>
+    </declareCapability>
+    <update name="7bd1311bd55e84f24cf2eeee906e0074">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-de-ch-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="8153928147b548036502f3782fc0cf5a">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-de-ch-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="7716958" />
+  </package>
+</assembly>

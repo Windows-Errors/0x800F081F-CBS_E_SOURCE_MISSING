@@ -1,0 +1,19 @@
+﻿
+FeatureName                                State
+-----------                                -----
+VirtualMachinePlatform                   Enabled
+WorkFolders-Client                       Enabled
+Microsoft-Hyper-V-All                    Enabled
+Microsoft-Hyper-V                        Enabled
+Microsoft-Hyper-V-Tools-All              Enabled
+Microsoft-Hyper-V-Management-PowerShell  Enabled
+Microsoft-Hyper-V-Hypervisor             Enabled
+Microsoft-Hyper-V-Services               Enabled
+Microsoft-Hyper-V-Management-Clients     Enabled
+Containers-DisposableClientVM           Disabled
+Containers-Server-For-Application-Guard Disabled
+Containers                               Enabled
+Containers-HNS                          Disabled
+Containers-SDN                           Enabled
+
+

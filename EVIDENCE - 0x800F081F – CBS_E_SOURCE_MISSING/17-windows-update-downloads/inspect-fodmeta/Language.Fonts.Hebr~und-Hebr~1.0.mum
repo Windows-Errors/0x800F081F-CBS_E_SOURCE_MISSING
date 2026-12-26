@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Additional fonts: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" displayName="Hebrew Supplemental Fonts" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Hebr-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="165" />
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="خطوط ‏‏اللغة العبرية التكميلية" description="خطوط إضافية: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="bg-BG" displayName="Допълнителни шрифтове за иврит" description="Допълнителни шрифтове: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="cs-CZ" displayName="Rukopis pro hebrejštinu" description="Další písma: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="da-DK" displayName="Supplerende skrifttyper til hebraisk" description="Ekstra skrifttyper: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="de-DE" displayName="Zusätzliche Schriftarten für Hebräisch" description="Zusätzliche Schriftarten: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="el-GR" displayName="Συμπληρωματικές γραμματοσειρές για Εβραϊκά" description="Πρόσθετες γραμματοσειρές: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="en-GB" displayName="Hebrew Supplemental Fonts" description="Additional fonts: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="en-US" displayName="Hebrew Supplemental Fonts" description="Additional fonts: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="es-ES" displayName="Fuentes complementarias de hebreo" description="Fuentes adicionales: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="es-MX" displayName="Fuentes complementarias de hebreo" description="Fuentes adicionales: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="et-EE" displayName="Lisafondid heebrea keele jaoks" description="Lisafondid: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="fi-FI" displayName="Heprean lisäfontit" description="Lisäfontit: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="fr-CA" displayName="Polices supplémentaires de l’hébreu" description="Polices supplémentaires : Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="fr-FR" displayName="Polices supplémentaires Hébreu" description="Polices supplémentaires : Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="he-IL" displayName="גופנים נוספים בעברית" description="גופנים נוספים:Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="hr-HR" displayName="Dodatni fontovi za hebrejski" description="Dodatni fontovi: podebljani Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="hu-HU" displayName="Héber kiegészítő betűtípusok" description="További betűtípusok: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="it-IT" displayName="Tipi di carattere supplementari ebraico" description="Tipi di carattere aggiuntivi: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="ja-JP" displayName="ヘブライ語追加フォント" description="追加フォント: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="ko-KR" displayName="히브리어 추가 글꼴" description="추가 글꼴: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="lt-LT" displayName="Hebrajų papildomi šriftai" description="Papildomi šriftai: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="lv-LV" displayName="Ivrita papildinošie fonti" description="Papildu fonti: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="nb-NO" displayName="Hebraiske tilleggsskrifter" description="Tilleggsskrifter: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="nl-NL" displayName="Aanvullende lettertypen voor Hebreeuws" description="Aanvullende lettertypen: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="pl-PL" displayName="Hebrajski — czcionki dodatkowe" description="Dodatkowe czcionki: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="qps-plocm" displayName="‏‏أبع[Hebrew Supplemental Fonts]לף" description="‏‏أبع[Additional fonts: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod]לף" />
+      <string language="qps-ploc" displayName="[QfL1q][Ħзвř℮ŵ Šϋрρļзmёŋŧαℓ ₣óŋτѕ !!! !!!]" description="[AgJCs][Дđδιťĩбñдĺ ƒóñтŝ: Днǻґôňì Ьθļđ, Đăνιđ, ₣яáйĸҐūеħł, Ğīѕнą, ₤ёνзπīm МТ, Міŕĭăм, Μίřĭāм ₣ϊ×éð, Ñãяĸιśm, Γσð !!! !!! !!! !!! !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Fontes Complementares de Hebraico" description="Fontes adicionais: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="pt-PT" displayName="Tipos de Letra Suplementares para Hebraico" description="Tipos de letra adicionais: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="ro-RO" displayName="Fonturi suplimentare pentru ebraică" description="Fonturi suplimentare: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="ru-RU" displayName="Дополнительные шрифты для языка иврит" description="Дополнительные шрифты: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="sk-SK" displayName="Doplnkové hebrejské písma" description="Ďalšie písma: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="sl-SI" displayName="Dodatne pisave za hebrejščino" description="Dodatne pisave: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="sr-Latn-RS" displayName="Dodatni fontovi za hebrejski" description="Dodatni fontovi: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="sv-SE" displayName="Tilläggsteckensnitt för hebreiska" description="Ytterligare teckensnitt: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="th-TH" displayName="แบบอักษรเสริมฮิบรู" description="แบบอักษรเพิ่มเติม: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="tr-TR" displayName="İbranice Tamamlayıcı Yazı Tipleri" description="Ek yazı tipleri: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="uk-UA" displayName="Додаткові шрифти для мови іврит" description="Додаткові шрифти: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="zh-CN" displayName="希伯来语补充字体" description="附加字体: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+      <string language="zh-TW" displayName="希伯來文增補字型" description="其他字型: Aharoni Bold, David, FrankRuehl, Gisha, Levenim MT, Miriam, Miriam Fixed, Narkism, Rod" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Fonts.Hebr" version="1.0" language="und-Hebr" />
+      </capability>
+    </declareCapability>
+    <update name="7187a1dae4b2307f6c0894ec931c04c0">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Hebr-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="949888" />
+  </package>
+</assembly>

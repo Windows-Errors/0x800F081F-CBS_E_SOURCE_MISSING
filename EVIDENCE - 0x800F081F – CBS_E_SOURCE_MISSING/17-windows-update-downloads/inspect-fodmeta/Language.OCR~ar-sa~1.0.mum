@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Optical character recognition for Arabic (SA)" displayName="Arabic (SA) optical character recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-ar-sa-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="263" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="التعرّف البصري على الحروف العربية (المملكة العربية السعودية)" description="تعرّف بصري على الحروف العربية (المملكة العربية السعودية)" />
+      <string language="bg-BG" displayName="Оптично разпознаване на знаци за арабски (Саудитска Арабия)" description="Оптично разпознаване на знаци за арабски (Саудитска Арабия)" />
+      <string language="cs-CZ" displayName="Technologie OCR pro arabštinu (Saúdská Arábie)" description="Optické rozpoznávání znaků pro arabštinu (Saúdská Arábie)" />
+      <string language="da-DK" displayName="Arabisk (SA) optisk tegngenkendelse" description="Optisk tegngenkendelse for arabisk (SA)" />
+      <string language="de-DE" displayName="optische Zeichenerkennung für Arabisch (SA)" description="Optische Zeichenerkennung für Arabisch (SA)" />
+      <string language="el-GR" displayName="Οπτική αναγνώριση χαρακτήρων Αραβικών (Σαουδικής Αραβίας)" description="Οπτική αναγνώριση χαρακτήρων για Αραβικά (Σαουδικής Αραβίας)" />
+      <string language="en-GB" displayName="Arabic (SA) optical character recognition" description="Optical character recognition for Arabic (SA)" />
+      <string language="en-US" displayName="Arabic (SA) optical character recognition" description="Optical character recognition for Arabic (SA)" />
+      <string language="es-ES" displayName="Reconocimiento óptico de caracteres del árabe (Arabia Saudí)" description="Reconocimiento óptico de caracteres para árabe (Arabia Saudí)" />
+      <string language="es-MX" displayName="Reconocimiento óptico de caracteres en árabe (Arabia Saudí)" description="Reconocimiento óptico de caracteres para árabe (Arabia Saudí)" />
+      <string language="et-EE" displayName="Araabia keele (SA) optiline märgituvastus" description="Optiline märgituvastus araabia keele jaoks (SA)" />
+      <string language="fi-FI" displayName="Arabian (SA) optinen merkkien tunnistus" description="Arabian (SA) optinen merkkien tunnistus" />
+      <string language="fr-CA" displayName="Reconnaissance optique des caractères arabes (AS)" description="Reconnaissance optique de caractères pour l'arabe (AS)" />
+      <string language="fr-FR" displayName="Reconnaissance optique des caractères arabes (standard)" description="Reconnaissance optique de caractères pour l’arabe (standard)" />
+      <string language="he-IL" displayName="זיהוי אופטי של תווים ערביים (ערב הסעודית)" description="זיהוי תווים אופטי בערבית (ערב הסעודית)" />
+      <string language="hr-HR" displayName="Optičko prepoznavanje znakova na arapskom (SA)" description="Optičko prepoznavanje znakova za arapski (SA)" />
+      <string language="hu-HU" displayName="Arab (Szaúd-Arábia) optikai karakterfelismerés" description="Optikai karakterfelismerés (szaúd-arábiai) arab nyelven" />
+      <string language="it-IT" displayName="Arabo (Arabia Saudita), riconoscimento ottico dei caratteri" description="Riconoscimento ottico dei caratteri per arabo (Arabia Saudita)" />
+      <string language="ja-JP" displayName="アラビア語 (SA) の光学式文字認識" description="アラビア語 (SA) の光学式文字認識" />
+      <string language="ko-KR" displayName="아랍어(사우디아라비아) 광학 인식" description="아랍어(사우디아라비아) 광학 인식" />
+      <string language="lt-LT" displayName="Arabų (Saudo Arabija) kalbos optinis ženklų atpažinimas" description="Arabų (Saudo Arabija) kalbos optinis ženklų atpažinimas" />
+      <string language="lv-LV" displayName="Arābu (SA) valodas optiskā rakstzīmju pazīšana" description="Optiskā rakstzīmju pazīšana arābu (SA) valodai" />
+      <string language="nb-NO" displayName="Arabisk (SA) – optisk tegngjenkjenning" description="Optisk tegngjenkjenning for arabisk (SA)" />
+      <string language="nl-NL" displayName="Arabisch (SA), optische tekenherkenning" description="Optische tekenherkenning voor Arabisch (SA)" />
+      <string language="pl-PL" displayName="Optyczne rozpoznawanie znaków w języku arabskim (Arabia Saudyjska)" description="Optyczne rozpoznawanie znaków dla języka arabskiego (Arabia Saudyjska)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Arabic (SA) optical character recognition]לף" description="‏‏أبع[Optical character recognition for Arabic (SA)]לף" />
+      <string language="qps-ploc" displayName="[rqoe2][Āŕáьĭс (Ŝ∆) öрťι¢āł ĉнªřдςτĕг ŗέĉоğňīтĩǿπ !!! !!! !!!]" description="[TvD3r][Ωρťìçáℓ ċĥàѓα¢τëґ гêčōġņĩťіøή ƒőř Āřâвіс (ŚД) !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Reconhecimento óptico de caracteres para árabe (AS)" description="Reconhecimento óptico de caracteres para árabe (AS)" />
+      <string language="pt-PT" displayName="Reconhecimento ótico de carateres para árabe (SA)" description="Reconhecimento ótico de carateres para árabe (SA)" />
+      <string language="ro-RO" displayName="Recunoașterea optică a caracterelor pentru arabă (AS)" description="Recunoașterea optică a caracterelor pentru arabă (AS)" />
+      <string language="ru-RU" displayName="Распознавание текста для арабского языка (Саудовская Аравия)" description="Распознавание текста для арабского языка (Саудовская Аравия)" />
+      <string language="sk-SK" displayName="Optické rozpoznávanie znakov OCR pre arabčinu (SA)" description="Optické rozpoznávanie znakov OCR pre arabčinu (SA)" />
+      <string language="sl-SI" displayName="Optično prepoznavanje znakov za arabščino (SA)" description="Optično prepoznavanje znakov za arabščino (SA)" />
+      <string language="sr-Latn-RS" displayName="arapski (Saudijska Arabija) – optičko prepoznavanje znakova" description="Optičko prepoznavanje znakova za arapski (Saudijska Arabija)" />
+      <string language="sv-SE" displayName="Optisk teckenläsning för arabiska (Saudiarabien)" description="Optisk teckenläsning för arabiska (Saudiarabien)" />
+      <string language="th-TH" displayName="การรู้จำอักขระด้วยแสงสำหรับภาษาอาหรับ (ซาอุดีอาระเบีย)" description="การรู้จำอักขระด้วยแสงสำหรับภาษาอาหรับ (ซาอุดีอาระเบีย)" />
+      <string language="tr-TR" displayName="Arapça (SA) optik karakter tanıma" description="Arapça (SA) için optik karakter tanıma" />
+      <string language="uk-UA" displayName="Оптичне розпізнавання символів для арабської мови (СА)" description="Оптичне розпізнавання символів: арабська мова (СА)" />
+      <string language="zh-CN" displayName="阿拉伯语(沙特阿拉伯)光学字符识别" description="阿拉伯语(沙特阿拉伯)光学字符识别" />
+      <string language="zh-TW" displayName="阿拉伯文 (沙烏地阿拉伯) 光學字元辨識" description="適用於阿拉伯文 (沙烏地阿拉伯) 的光學字元辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.OCR" version="1.0" language="ar-sa" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="ar-sa" />
+      </dependency>
+    </declareCapability>
+    <update name="a168c589647d742879461eecbd8e4049">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-ar-sa-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="526906" />
+  </package>
+</assembly>

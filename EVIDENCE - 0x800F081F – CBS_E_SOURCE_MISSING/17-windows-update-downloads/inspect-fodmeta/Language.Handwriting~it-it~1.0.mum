@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Italian" displayName="Italian handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-it-it-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="212" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة الإيطالية" description="الكتابة باليد والقلم للغة الإيطالية" />
+      <string language="bg-BG" displayName="Ръкопис на италиански език" description="Ръкопис и перо за италиански език" />
+      <string language="cs-CZ" displayName="Rukopis pro italštinu" description="Rukopis a pero pro italštinu" />
+      <string language="da-DK" displayName="Italiensk håndskrift" description="Håndskrift og pen til italiensk" />
+      <string language="de-DE" displayName="Handschrift Italienisch" description="Handschrift und Stift für Italienisch" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Ιταλικών" description="Χειρόγραφο κείμενο και πένα για Ιταλικά" />
+      <string language="en-GB" displayName="Italian handwriting" description="Handwriting and pen for Italian" />
+      <string language="en-US" displayName="Italian handwriting" description="Handwriting and pen for Italian" />
+      <string language="es-ES" displayName="Escritura a mano en italiano" description="Escritura a mano y a lápiz en italiano" />
+      <string language="es-MX" displayName="Escritura manual en italiano" description="Escritura manual y lápiz para italiano" />
+      <string language="et-EE" displayName="Käsitsikiri itaalia keeles" description="Käsitsikiri ja pliiats itaalia keele jaoks" />
+      <string language="fi-FI" displayName="Italian käsinkirjoitus" description="Käsinkirjoitus ja kynä italialle" />
+      <string language="fr-CA" displayName="Écriture manuscrite pour l'italien" description="Écriture manuscrite et stylet pour l'italien" />
+      <string language="fr-FR" displayName="Écriture manuscrite en italien" description="Écriture manuscrite et stylet pour l'italien" />
+      <string language="he-IL" displayName="כתב יד עבור איטלקית" description="כתב יד ועט עבור איטלקית" />
+      <string language="hr-HR" displayName="Talijanski rukopis" description="Rukopis i olovka za talijanski" />
+      <string language="hu-HU" displayName="Olasz kézírás-felismerés" description="Kézírás-felismerés és tollkezelés olasz nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale" description="Scrittura manuale e penna per italiano" />
+      <string language="ja-JP" displayName="イタリア語の手書き" description="イタリア語の手書きとペン" />
+      <string language="ko-KR" displayName="이탈리아어 필기" description="이탈리아어 필기 및 펜" />
+      <string language="lt-LT" displayName="Italų rankraštis" description="Italų rankraštis ir liestukas" />
+      <string language="lv-LV" displayName="Itāļu valodas rokraksts" description="Rokraksts un pildspalva itāļu valodai" />
+      <string language="nb-NO" displayName="Italiensk håndskrift" description="Håndskrift og penn for italiensk" />
+      <string language="nl-NL" displayName="Handgeschreven tekst in het Italiaans" description="Handgeschreven tekst en pen voor Italiaans" />
+      <string language="pl-PL" displayName="Pismo ręczne dla języka włoskiego" description="Pismo ręczne i pióro dla języka włoskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Italian handwriting]לף" description="‏‏أبع[Handwriting and pen for Italian]לף" />
+      <string language="qps-ploc" displayName="[4JK8a][Īτāℓīąή ĥąпðшгίţίńģ !!! !]" description="[Y2rEt][Ĥåπðẁřїŧΐиĝ ąŉδ ρęи ƒōř Іτàŀїάπ !!! !!! ]" />
+      <string language="pt-BR" displayName="Manuscrito em italiano" description="Manuscrito e caneta para Italiano" />
+      <string language="pt-PT" displayName="Escrita manual em italiano" description="Escrita manual e caneta para italiano" />
+      <string language="ro-RO" displayName="Scriere de mână pentru italiană" description="Scriere de mână și stilou pentru italiană" />
+      <string language="ru-RU" displayName="Рукописный ввод для итальянского языка" description="Рукописный ввод и перо для итальянского языка" />
+      <string language="sk-SK" displayName="Písanie rukou – taliančina" description="Písanie rukou a perom pre taliančinu" />
+      <string language="sl-SI" displayName="Rokopis za italijanščino" description="Rokopis in pero za italijanščino" />
+      <string language="sr-Latn-RS" displayName="Pisanje rukom za italijanski" description="Pisanje rukom i olovka za italijanski" />
+      <string language="sv-SE" displayName="Handskrift för italienska" description="Handskrift och penna för italienska" />
+      <string language="th-TH" displayName="ลายมือภาษาอิตาลี" description="ลายมือและปากกาสำหรับอิตาลี" />
+      <string language="tr-TR" displayName="İtalyanca el yazısı" description="İtalyanca el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: італійська" description="Рукописний текст і перо: італійська" />
+      <string language="zh-CN" displayName="意大利语手写" description="意大利语的手写和笔" />
+      <string language="zh-TW" displayName="義大利文手寫" description="適用於義大利文的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="it-it" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="it-it" />
+      </dependency>
+    </declareCapability>
+    <update name="2e93a314dda2956245de43f81972ba74">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-it-it-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="6e513fbe24f1b36610345dade24aca08">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-it-it-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="6798198" />
+  </package>
+</assembly>

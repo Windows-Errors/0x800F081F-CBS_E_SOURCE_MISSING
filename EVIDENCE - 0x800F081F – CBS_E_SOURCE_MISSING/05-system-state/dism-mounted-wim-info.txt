@@ -1,0 +1,11 @@
+﻿
+Deployment Image Servicing and Management tool
+Version: 10.0.28000.1
+
+The /Online and /Image options cannot be used in this context.
+For more information, refer to the help by running DISM.exe /?.
+
+Error: 87
+
+
+The DISM log file can be found at C:\WINDOWS\Logs\DISM\dism.log

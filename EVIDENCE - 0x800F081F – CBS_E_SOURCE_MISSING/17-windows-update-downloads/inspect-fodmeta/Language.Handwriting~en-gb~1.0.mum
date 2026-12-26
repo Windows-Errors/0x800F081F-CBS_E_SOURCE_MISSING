@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for English (GB)" displayName="English (GB) handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-en-gb-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="194" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة الإنجليزية (بريطانيا)" description="الكتابة باليد والقلم للغة الإنجليزية (بريطانيا)" />
+      <string language="bg-BG" displayName="Ръкопис на английски език (Обединеното кралство)" description="Ръкопис и перо за английски език (Обединеното кралство)" />
+      <string language="cs-CZ" displayName="Anglický rukopis (GB)" description="Rukopis a pero pro angličtinu (GB)" />
+      <string language="da-DK" displayName="Engelsk (Storbritannien) håndskrift" description="Håndskrift og pen til engelsk (Storbritannien)" />
+      <string language="de-DE" displayName="Handschrift Englisch (GB)" description="Handschrift und Stift für Englisch (GB)" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Αγγλικών (ΗΒ)" description="Χειρόγραφο κείμενο και πένα για Αγγλικά (ΗΒ)" />
+      <string language="en-GB" displayName="English (GB) handwriting" description="Handwriting and pen for English (GB)" />
+      <string language="en-US" displayName="English (GB) handwriting" description="Handwriting and pen for English (GB)" />
+      <string language="es-ES" displayName="Escritura a mano en inglés (Reino Unido)" description="Escritura a mano y a lápiz en inglés (Reino Unido)" />
+      <string language="es-MX" displayName="Escritura manual en inglés (Reino Unido)" description="Escritura manual y lápiz para inglés (Reino Unido)" />
+      <string language="et-EE" displayName="Käsitsikiri inglise keeles (Suurbritannia)" description="Käsitsikiri ja pliiats inglise keele jaoks (Suurbritannia)" />
+      <string language="fi-FI" displayName="Englannin (Yhdistynyt kuningaskunta) käsinkirjoitus" description="Käsinkirjoitus ja kynä englannille (Yhdistynyt kuningaskunta)" />
+      <string language="fr-CA" displayName="Écriture manuscrite pour l'anglais (R.-U.)" description="Écriture manuscrite et stylet pour l'anglais (R.-U.)" />
+      <string language="fr-FR" displayName="Écriture manuscrite en anglais (GB)" description="Écriture manuscrite et stylet pour l'anglais (GB)" />
+      <string language="he-IL" displayName="כתב יד עבור אנגלית (בריטניה)" description="כתב יד ועט עבור אנגלית (בריטניה)" />
+      <string language="hr-HR" displayName="Engleski (UK) rukopis" description="Rukopis i olovka za engleski (UK)" />
+      <string language="hu-HU" displayName="Angol (brit) kézírás-felismerés" description="Kézírás-felismerés és tollkezelés (brit) angol nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale inglese (Regno Unito)" description="Scrittura manuale e penna per inglese (Regno Unito)" />
+      <string language="ja-JP" displayName="英語 (英国) の手書き" description="英語 (英国) の手書きとペン" />
+      <string language="ko-KR" displayName="영어(GB) 필기" description="영어(GB) 필기 및 펜" />
+      <string language="lt-LT" displayName="Anglų (DB) rankraštis" description="Anglų (DB) rankraštis ir liestukas" />
+      <string language="lv-LV" displayName="Angļu (GB) valodas rokraksts" description="Rokraksts un pildspalva angļu (GB) valodai" />
+      <string language="nb-NO" displayName="Engelsk håndskrift (Storbritannia)" description="Håndskrift og penn for engelsk (Storbritannia)" />
+      <string language="nl-NL" displayName="Handgeschreven tekst in het Engels (VK)" description="Handgeschreven tekst en pen voor Engels (VK)" />
+      <string language="pl-PL" displayName="Pismo ręczne dla języka angielskiego (Wielka Brytania)" description="Pismo ręczne i pióro dla języka angielskiego (Wielka Brytania)" />
+      <string language="qps-plocm" displayName="‏‏أبع[English (GB) handwriting]לף" description="‏‏أبع[Handwriting and pen for English (GB)]לף" />
+      <string language="qps-ploc" displayName="[YfXQi][Ëпģĺĩśђ (Ğß) ђãņďẁŕíтìńġ !!! !!]" description="[mPVm4][Ηăňđŵŕΐτійğ áπδ рěл ƒσя Èπğĺїşн (Ğβ) !!! !!! !!]" />
+      <string language="pt-BR" displayName="Manuscrito em inglês (GB)" description="Manuscrito e caneta para Inglês (GB)" />
+      <string language="pt-PT" displayName="Escrita manual em inglês (Reino Unido)" description="Escrita manual e caneta para inglês (Reino Unido)" />
+      <string language="ro-RO" displayName="Scriere de mână pentru engleză (RU)" description="Scriere de mână și stilou pentru engleză (RU)" />
+      <string language="ru-RU" displayName="Рукописный ввод для английского языка (Соединенное Королевство)" description="Рукописный ввод и перо для английского языка (Соединенное Королевство)" />
+      <string language="sk-SK" displayName="Písanie rukou – angličtina (Spojené kráľovstvo)" description="Písanie rukou a perom pre angličtinu (Spojené kráľovstvo)" />
+      <string language="sl-SI" displayName="Rokopis za angleščino (VB)" description="Rokopis in pero za angleščino (VB)" />
+      <string language="sr-Latn-RS" displayName="Pisanje rukom za engleski (VB)" description="Pisanje rukom i olovka za engleski (VB)" />
+      <string language="sv-SE" displayName="Handskrift för engelska (Storbritannien)" description="Handskrift och penna för engelska (Storbritannien)" />
+      <string language="th-TH" displayName="ข้อความที่เขียนด้วยลายมือภาษาอังกฤษ (สหราชอาณาจักร)" description="ข้อความที่เขียนด้วยลายมือและปากกาสำหรับภาษาอังกฤษ (สหราชอาณาจักร)" />
+      <string language="tr-TR" displayName="İngilizce (GB) el yazısı" description="İngilizce (GB) el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: англійська (Сполучене Королівство)" description="Рукописний текст і перо: англійська (Сполучене Королівство)" />
+      <string language="zh-CN" displayName="英国英语手写" description="英国英语的手写和笔" />
+      <string language="zh-TW" displayName="英文 (英國) 手寫" description="適用於英文 (英國) 的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="en-gb" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="en-gb" />
+      </dependency>
+    </declareCapability>
+    <update name="6e86a7d5e2edde1703a00147a51c8150">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-en-gb-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="f935fe16f2345e6fff6078c0e932ede0">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-en-gb-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="20691672" />
+  </package>
+</assembly>

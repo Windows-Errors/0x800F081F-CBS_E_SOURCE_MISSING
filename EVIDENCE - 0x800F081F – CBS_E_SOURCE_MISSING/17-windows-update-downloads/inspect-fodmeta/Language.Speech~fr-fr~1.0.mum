@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana and speech recognition for French (France)" displayName="French (France) speech recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-fr-fr-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="308" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="التعرف على الكلام للفرنسية (فرنسا)" description="Cortana والتعرف على الكلام للفرنسية (فرنسا)" />
+      <string language="bg-BG" displayName="Разпознаване на говор за френски език (Франция)" description="Cortana и разпознаване на говор за френски език (Франция)" />
+      <string language="cs-CZ" displayName="Rozpoznávání řeči pro francouzštinu (Francie)" description="Cortana a rozpoznávání řeči pro francouzštinu (Francie)" />
+      <string language="da-DK" displayName="Fransk (Frankrig) talegenkendelse" description="Cortana og talegenkendelse til fransk (Frankrig)" />
+      <string language="de-DE" displayName="Spracherkennung Französisch (Frankreich)" description="Cortana und Spracherkennung für Französisch (Frankreich)" />
+      <string language="el-GR" displayName="Αναγνώριση ομιλίας για Γαλλικά (Γαλλίας)" description="Cortana και αναγνώριση ομιλίας για Γαλλικά (Γαλλίας)" />
+      <string language="en-GB" displayName="French (France) speech recognition" description="Cortana and speech recognition for French (France)" />
+      <string language="en-US" displayName="French (France) speech recognition" description="Cortana and speech recognition for French (France)" />
+      <string language="es-ES" displayName="Reconocimiento de voz en francés (Francia)" description="Cortana y reconocimiento de voz para francés (Francia)" />
+      <string language="es-MX" displayName="Reconocimiento de voz de francés (Francia)" description="Cortana y reconocimiento de voz para francés (Francia)" />
+      <string language="et-EE" displayName="Prantsuse keele (Prantsusmaa) kõnetuvastus" description="Cortana ja kõnetuvastus prantsuse keele jaoks (Prantsusmaa)" />
+      <string language="fi-FI" displayName="Ranskan (ranska) puheentunnistus" description="Cortana ja puheentunnistus ranskalle (Ranska)" />
+      <string language="fr-CA" displayName="Reconnaissance vocale du français (France)" description="Cortana et reconnaissance vocale en français (France)" />
+      <string language="fr-FR" displayName="Reconnaissance vocale en français (France)" description="Cortana et reconnaissance vocale en français (France)" />
+      <string language="he-IL" displayName="זיהוי טקסט בצרפתית (צרפת)" description="Cortana וזיהוי טקסט לצרפתית (צרפת)" />
+      <string language="hr-HR" displayName="Prepoznavanje govora za francuski (Francuska)" description="Cortana i prepoznavanje govora za francuski (Francuska)" />
+      <string language="hu-HU" displayName="Francia (Franciaország) beszédfelismerés" description="Cortana és beszédfelismerés (franciaországi) francia nyelven" />
+      <string language="it-IT" displayName="Riconoscimento vocale francese (Francia)" description="Cortana e riconoscimento vocale per francese (Francia)" />
+      <string language="ja-JP" displayName="フランス語 (フランス) の音声認識" description="フランス語 (フランス) の Cortana と音声認識" />
+      <string language="ko-KR" displayName="프랑스어(프랑스) 음성 인식" description="프랑스어(프랑스) Cortana 및 음성 인식" />
+      <string language="lt-LT" displayName="Kalbėjimo prancūzų kalba (Prancūzija) atpažinimas" description="„Cortana“ ir kalbėjimo atpažinimas prancūzų kalba (Prancūzija)" />
+      <string language="lv-LV" displayName="Runas atpazīšana franču valodā (Francija)" description="Cortana un runas atpazīšana franču valodai (Francija)" />
+      <string language="nb-NO" displayName="Fransk talegjenkjenning (Frankrike)" description="Cortana og talegjenkjenning for fransk (Frankrike)" />
+      <string language="nl-NL" displayName="Franse (Frankrijk) spraakherkenning" description="Cortana en spraakherkenning voor Frans (Frankrijk)" />
+      <string language="pl-PL" displayName="Rozpoznawanie mowy dla języka francuskiego (Francja)" description="Funkcja Cortana i rozpoznawanie mowy dla języka francuskiego (Francja)" />
+      <string language="qps-plocm" displayName="‏‏أبع[French (France) speech recognition]לף" description="‏‏أبع[Cortana and speech recognition for French (France)]לף" />
+      <string language="qps-ploc" displayName="[1hyZI][₣ѓęήçħ (₣ґăйςē) šрéēĉħ гэсòġñîтïòй !!! !!! !]" description="[Lr886][Čоřţăňâ åňð ŝφēё¢ђ řéċöģñíŧïòπ ƒŏř ₣ŕеηςħ (₣ŗâлс℮) !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Reconhecimento de fala para francês (França)" description="Cortana e reconhecimento de fala para francês (França)" />
+      <string language="pt-PT" displayName="Reconhecimento de voz para Francês (França)" description="Cortana e reconhecimento de voz para Francês (França)" />
+      <string language="ro-RO" displayName="Recunoașterea vorbirii pentru franceză (Franța)" description="Cortana și recunoașterea vorbirii pentru franceză (Franța)" />
+      <string language="ru-RU" displayName="Распознавание речи для французского языка (Франция)" description="Кортана и распознавание речи для французского языка (Франция)" />
+      <string language="sk-SK" displayName="Rozpoznávanie reči pre francúzštinu (Francúzsko)" description="Cortana a rozpoznávanie reči pre francúzštinu (Francúzsko)" />
+      <string language="sl-SI" displayName="Prepoznavanje govora za francoščino (Francija)" description="Cortana in prepoznavanje govora za francoščino (Francija)" />
+      <string language="sr-Latn-RS" displayName="Prepoznavanje govora za francuski (Francuska)" description="Cortana i prepoznavanje govora za francuski (Francuska)" />
+      <string language="sv-SE" displayName="Taligenkänning för franska (Frankrike)" description="Cortana och taligenkänning för franska (Frankrike)" />
+      <string language="th-TH" displayName="การรู้จำเสียงฝรั่งเศส (ฝรั่งเศส)" description="Cortana และการรู้จำเสียงฝรั่งเศส (ฝรั่งเศส)" />
+      <string language="tr-TR" displayName="Fransızca (Fransa) konuşma tanıma" description="Fransızca (Fransa) için Cortana ve konuşma tanıma" />
+      <string language="uk-UA" displayName="Розпізнавання мовлення французькою мовою (Франція)" description="Cortana та розпізнавання мовлення: французька (Франція)" />
+      <string language="zh-CN" displayName="法语(法国)语音识别" description="法语(法国) Cortana 和语音识别" />
+      <string language="zh-TW" displayName="法文 (法國) 語音辨識" description="適用於法文 (法國) 的 Cortana 與語音辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Speech" version="1.0" language="fr-fr" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="fr-fr" />
+      </dependency>
+    </declareCapability>
+    <update name="15893b1f7e86d070561869e427a09df4">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-fr-fr-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="d1fba1c0ad8f68a2d432f648a1d426b8">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-fr-fr-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="77336719" />
+  </package>
+</assembly>

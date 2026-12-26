@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana, text-to-speech, and Narrator for Bulgarian (Bulgaria)" displayName="Bulgarian (Bulgaria) text-to-speech" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-bg-bg-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="317" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تحويل النص إلى كلام باللغة البلغارية (بلغاريا)" description="Cortana وتحويل النص إلى كلام والراوي للبلغارية (بلغاريا)" />
+      <string language="bg-BG" displayName="От текст към говор на български (България)" description="Cortana, от текст към говор и „Разказвач“ за български (България)" />
+      <string language="cs-CZ" displayName="Převod textu na řeč pro bulharštinu (Bulharsko)" description="Cortana, převod textu na řeč a Předčítání pro bulharštinu (Bulharsko)" />
+      <string language="da-DK" displayName="Bulgarsk (Bulgarien) tekst-til-tale" description="Cortana, tekst-til-tale og Oplæser til bulgarsk (Bulgarien)" />
+      <string language="de-DE" displayName="Bulgarisch (Bulgarien) Text-zu-Sprache" description="Cortana, Text-zu-Sprache und Sprachausgabe für Bulgarisch (Bulgarien)" />
+      <string language="el-GR" displayName="Βουλγαρικά (Βουλγαρίας) κείμενο σε ομιλία" description="Cortana, κείμενο σε ομιλία και Αφηγητής για Βουλγαρικά (Βουλγαρίας)" />
+      <string language="en-GB" displayName="Bulgarian (Bulgaria) text-to-speech" description="Cortana, text-to-speech and Narrator for Bulgarian (Bulgaria)" />
+      <string language="en-US" displayName="Bulgarian (Bulgaria) text-to-speech" description="Cortana, text-to-speech, and Narrator for Bulgarian (Bulgaria)" />
+      <string language="es-ES" displayName="Texto a voz en búlgaro (Bulgaria)" description="Cortana, texto a voz y Narrador para búlgaro (Bulgaria)" />
+      <string language="es-MX" displayName="Texto a voz en búlgaro (Bulgaria)" description="Cortana, texto a voz y Narrador para búlgaro (Bulgaria)" />
+      <string language="et-EE" displayName="Blugaaria keele (Bulgaaria) kõnesüntees" description="Cortana, kõnesüntees ja jutustaja bulgaaria keele jaoks (Bulgaaria)" />
+      <string language="fi-FI" displayName="Bulgarian (Bulgaria) teksti puheeksi" description="Cortana, teksti puheeksi ja Lukija bulgarialle (Bulgaria)" />
+      <string language="fr-CA" displayName="Conversion de texte par synthèse vocale en bulgare (Bulgarie)" description="Cortana, conversion de texte par synthèse vocale et Narrateur en bulgare (Bulgarie)" />
+      <string language="fr-FR" displayName="Conversion de texte par synthèse vocale pour le bulgare (Bulgarie)" description="Cortana, conversion de texte par synthèse vocale et Narrateur pour le bulgare (Bulgarie)" />
+      <string language="he-IL" displayName="טקסט לדיבור - בולגרית (בולגריה)" description="Cortana, טקסט לדיבור וקורא טקסטים עבור בולגרית (בולגריה)" />
+      <string language="hr-HR" displayName="Tekst u govor za bugarski (Bugarska)" description="Cortana, tekst u govor i Pripovjedač za bugarski (Bugarska)" />
+      <string language="hu-HU" displayName="Bolgár (Bulgária) szövegfelolvasás" description="Cortana, szövegfelolvasás és Narrátor bolgár (Bulgária) nyelven" />
+      <string language="it-IT" displayName="Sintesi vocale bulgaro (Bulgaria)" description="Cortana, sintesi vocale e Assistente vocale per bulgaro (Bulgaria)" />
+      <string language="ja-JP" displayName="ブルガリア語 (ブルガリア) の音声合成" description="ブルガリア語 (ブルガリア) の Cortana、音声合成、およびナレーター" />
+      <string language="ko-KR" displayName="불가리아어(불가리아) 텍스트 음성 변환" description="불가리아어(불가리아) Cortana, 텍스트 음성 변환 및 내레이터" />
+      <string language="lt-LT" displayName="Bulgarų kalbos (Bulgarija) modulis „tekstas į kalbą“" description="„Cortana“, „tekstas į kalbą“ ir diktorius, skirtas bulgarų kalbai (Bulgarija)" />
+      <string language="lv-LV" displayName="Bulgāru (Bulgārija) valodas teksta pārveidošana runā" description="Cortana, teksta-runas pārveidotājs un diktors bulgāru valodai (Bulgārija)" />
+      <string language="nb-NO" displayName="Bulgarsk (Bulgaria) – tekst-til-tale" description="Cortana, tekst-til-tale og Skjermleser for bulgarsk (Bulgaria)" />
+      <string language="nl-NL" displayName="Tekst-naar-spraak voor Bulgaars (Bulgarije)" description="Cortana, tekst-naar-spraak en Verteller voor Bulgaars (Bulgarije)" />
+      <string language="pl-PL" displayName="Zamiana tekstu na mowę dla języka bułgarskiego (Bułgaria)" description="Cortana, zamiana tekstu na mowę i Narrator dla języka bułgarskiego (Bułgaria)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Bulgarian (Bulgaria) text-to-speech]לף" description="‏‏أبع[Cortana, text-to-speech, and Narrator for Bulgarian (Bulgaria)]לף" />
+      <string language="qps-ploc" displayName="[4O4xS][ßůłĝαřΐåŉ (Βΰľğäяìα) τèжτ-τǿ-ѕφє℮ĉн !!! !!! !]" description="[CvUxY][Ċόѓтäήа, ťēжţ-ţő-šρз℮ćħ, ăŉđ Ňάřŗăτòř ƒôѓ Бũľĝāřΐăŉ (Ъύℓġâгîά) !!! !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Conversão de texto em fala em búlgaro (Bulgária)" description="Cortana, conversão de texto em fala e Narrador para búlgaro (Bulgária)" />
+      <string language="pt-PT" displayName="Conversão de texto em voz de Búlgaro (Bulgária)" description="Cortana, conversão de texto em voz e Narrador para Búlgaro (Bulgária)" />
+      <string language="ro-RO" displayName="Text transformat în vorbire pentru bulgară (Bulgaria)" description="Cortana, text transformat în vorbire și Narator pentru bulgară (Bulgaria)" />
+      <string language="ru-RU" displayName="Преобразование текста в речь для болгарского языка (Болгария)" description="Кортана, преобразование текста в речь и экранный диктор для болгарского языка (Болгария)" />
+      <string language="sk-SK" displayName="Prevod textu na reč – bulharčina (Bulharsko)" description="Cortana, prevod textu na reč a Moderátor pre bulharčinu (Bulharsko)" />
+      <string language="sl-SI" displayName="Pretvorba besedila v govor za bolgarščino (Bolgarija)" description="Cortana, pretvorba besedila v govor in Pripovedovalec za bolgarščino (Bolgarija)" />
+      <string language="sr-Latn-RS" displayName="Tekst u govor za bugarski (Bugarska)" description="Cortana, tekst u govor i Narator za bugarski (Bugarska)" />
+      <string language="sv-SE" displayName="Text till tal för bulgariska (Bulgarien)" description="Cortana, text till tal och Skärmläsaren för bulgariska (Bulgarien)" />
+      <string language="th-TH" displayName="การแปลงข้อความเป็นคำพูดภาษาบัลแกเรีย (บัลแกเรีย)" description="Cortana การแปลงข้อความเป็นคำพูด และโปรแกรมผู้บรรยายสำหรับภาษาบัลแกเรีย (บัลแกเรีย)" />
+      <string language="tr-TR" displayName="Bulgarca (Bulgaristan) metin okuma" description="Bulgarca (Bulgaristan) için Cortana, metin okuma ve Ekran Okuyucusu" />
+      <string language="uk-UA" displayName="Синтез мовлення: болгарська (Болгарія)" description="Cortana, синтез мовлення та Екранний диктор: болгарська (Болгарія)" />
+      <string language="zh-CN" displayName="保加利亚语(保加利亚)文本到语音转换" description="保加利亚语(保加利亚) Cortana、文本到语音转换和讲述人" />
+      <string language="zh-TW" displayName="保加利亞文 (保加利亞) 文字轉換語音" description="適用於保加利亞文 (保加利亞) 的 Cortana、文字轉換語音與朗讀程式" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="bg-bg" />
+      </capability>
+    </declareCapability>
+    <update name="31ba09b53578949a84b301eba74e1fcb">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-bg-bg-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="bc12d7d042ec2299634e8c4d09cc04c0">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-bg-bg-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="9760755" />
+  </package>
+</assembly>

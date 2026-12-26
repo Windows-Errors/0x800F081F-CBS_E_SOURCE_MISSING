@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana, text-to-speech, and Narrator for English (IN)" displayName="English (IN) text-to-speech" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-en-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="329" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <parent buildCompare="GE" revisionCompare="GE">
+      <assemblyIdentity name="Microsoft-Windows-Foundation-Package" version="10.0.10500.0" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+    </parent>
+    <parent buildCompare="GE" revisionCompare="GE">
+      <assemblyIdentity name="Microsoft-Windows-ServerCore-Package" version="10.0.10500.0" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+    </parent>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تحويل النص إلى كلام باللغة الإنجليزية (الهند)‬" description="Cortana، تحويل النص إلى كلام والراوي للغة الإنجليزية (الهند)" />
+      <string language="bg-BG" displayName="Функция „от текст към говор“ за английски (Индия)" description="Cortana, функция „от текст към говор“ и „Разказвач“ за английски (Индия)" />
+      <string language="cs-CZ" displayName="Převod textu na řeč pro angličtinu (Indie)" description="Cortana, převod textu na řeč a Předčítání pro angličtinu (Indie)" />
+      <string language="da-DK" displayName="Engelsk (Indien) tekst-til-tale" description="Cortana, tekst-til-tale og Oplæser til engelsk (Indien)" />
+      <string language="de-DE" displayName="Englisch (IND) Text-zu-Sprache" description="Cortana, Text-zu-Sprache und Sprachausgabe für Englisch (IND)" />
+      <string language="el-GR" displayName="Μετατροπή κειμένου σε ομιλία για Αγγλικά (Ιρλανδίας)" description="Cortana, μετατροπή κειμένου σε ομιλία και Αφηγητής για Αγγλικά (Ιρλανδίας)" />
+      <string language="en-GB" displayName="English (IN) text-to-speech" description="Cortana, text-to-speech and Narrator for English (IN)" />
+      <string language="en-US" displayName="English (IN) text-to-speech" description="Cortana, text-to-speech, and Narrator for English (IN)" />
+      <string language="es-ES" displayName="Texto a voz en inglés (IN)" description="Cortana, texto a voz y Narrador para inglés (IN)" />
+      <string language="es-MX" displayName="Texto a voz en inglés (India)" description="Cortana, texto a voz y Narrador para inglés (India)" />
+      <string language="et-EE" displayName="Inglise keele (IN) kõnesüntees" description="Cortana, kõnetuvastus ja jutustaja inglise keele jaoks (IN)" />
+      <string language="fi-FI" displayName="Englannin (IN) teksti puheeksi" description="Cortana, teksti puheeksi ja Lukija englannille (IN)" />
+      <string language="fr-CA" displayName="Conversion de texte par synthèse vocale pour l’anglais (Inde)" description="Cortana, conversion de texte par synthèse vocale et Narrateur pour l'anglais (Inde)" />
+      <string language="fr-FR" displayName="Conversion de texte anglais (IN) par synthèse vocale" description="Cortana, conversion de texte par synthèse vocale et Narrateur en anglais (IN)" />
+      <string language="he-IL" displayName="טקסט לדיבור לאנגלית (הודו)" description="Cortana, טקסט לדיבור וקורא טקסטים לאנגלית (הודו)" />
+      <string language="hr-HR" displayName="Engleski (Indija) tekst u govor" description="Cortana, tekst u govor i Pripovjedač za engleski (Indija)" />
+      <string language="hu-HU" displayName="Angol (India) szövegfelolvasás" description="Cortana, szövegfelolvasás és Narrátor (indiai) angol nyelven" />
+      <string language="it-IT" displayName="Sintesi vocale inglese (IN)" description="Cortana, sintesi vocale e Assistente vocale per inglese (IN)" />
+      <string language="ja-JP" displayName="英語 (インド) の音声合成" description="英語 (インド) の Cortana、音声合成、およびナレーター" />
+      <string language="ko-KR" displayName="영어(인도) 텍스트 음성 변환" description="영어(인도) Cortana, 텍스트 음성 변환 및 내레이터" />
+      <string language="lt-LT" displayName="Anglų (Indija) k. modulis „tekstas į kalbą“" description="„Cortana“, „tekstas į kalbą“ ir diktorius anglų kalbai (Indija)" />
+      <string language="lv-LV" displayName="Angļu (IN) valodas teksta pārveidošana runā" description="Cortana, teksta pārveidošana runā un diktors angļu (IN) valodai" />
+      <string language="nb-NO" displayName="Engelsk tekst-til-tale (IN)" description="Cortana, tekst-til-tale og Skjermleser for engelsk (IN)" />
+      <string language="nl-NL" displayName="Engels (IN), tekst-naar-spraak" description="Cortana, tekst-naar-spraak en Verteller voor Engels (IN)" />
+      <string language="pl-PL" displayName="Zamiana tekstu na mowę dla języka angielskiego (Indie)" description="Cortana, zamiana tekstu na mowę i Narrator dla języka angielskiego (Indie)" />
+      <string language="qps-plocm" displayName="‏‏أبع[English (IN) text-to-speech]לף" description="‏‏أبع[Cortana, text-to-speech, and Narrator for English (IN)]לף" />
+      <string language="qps-ploc" displayName="[570wY][Èņģłïšћ (ІŃ) τĕхτ-тõ-şρěêċĥ !!! !!!]" description="[77yxX][Ĉøгтáήà, ţé×ţ-ŧб-ѕрęεćђ, ãⁿđ Ņαяядтøя ƒǿŕ Ëńğĺїśн (ĮЛ) !!! !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Conversão de texto em fala em inglês (IN)" description="Cortana, conversão de texto em fala e Narrador para inglês (IN)" />
+      <string language="pt-PT" displayName="Conversão de texto em voz para inglês (IN)" description="Cortana, conversão de texto em voz e Narrador para inglês (IN)" />
+      <string language="ro-RO" displayName="Text transformat în vorbire pentru engleză (IN)" description="Cortana, text transformat în vorbire și Narator pentru engleză (IN)" />
+      <string language="ru-RU" displayName="Преобразование текста в речь для английского языка (международный)" description="Кортана, преобразование текста в речь и экранный диктор для английского языка (международный)" />
+      <string language="sk-SK" displayName="Prevod textu na reč – angličtina (IN)" description="Cortana, prevod textu na reč a Moderátor pre angličtinu (IN)" />
+      <string language="sl-SI" displayName="Pretvarjanje besedila v govor za angleščino (IN)" description="Cortana, pretvarjanje besedila v govor in Pripovedovalec za angleščino (IN)" />
+      <string language="sr-Latn-RS" displayName="engleski (Indija) – tekst u govor" description="Cortana, tekst u govor i Narator za engleski (Indija)" />
+      <string language="sv-SE" displayName="Text till tal för engelska (Indien)" description="Cortana, text till tal och Skärmläsaren för engelska (Indien)" />
+      <string language="th-TH" displayName="การแปลงข้อความเป็นคำพูดภาษาอังกฤษ (อินเดีย)" description="Cortana, การแปลงข้อความเป็นคำพูด และผู้บรรยายสำหรับภาษาอังกฤษ (อินเดีย)" />
+      <string language="tr-TR" displayName="İngilizce (Hindistan) metin okuma" description="İngilizce (Hindistan) için Cortana, metin okuma ve Ekran Okuyucusu" />
+      <string language="uk-UA" displayName="Синтез мовлення: англійська мова (Індія)" description="Cortana, синтез мовлення та Екранний диктор: англійська мова (Індія)" />
+      <string language="zh-CN" displayName="英语(印度)文本到语音转换" description="英语(印度) Cortana、文本到语音转换和讲述人" />
+      <string language="zh-TW" displayName="英文 (印度) 文字轉換語音" description="適用於英文 (印度) 的 Cortana、文字轉換語音與朗讀程式" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="en-in" />
+      </capability>
+    </declareCapability>
+    <update name="bfca0496d8012376acb4bc173ec7a61e">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-en-in-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="00c2e127f8a43cc083844ebfe5879cc2">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-en-in-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="83080973" />
+  </package>
+</assembly>

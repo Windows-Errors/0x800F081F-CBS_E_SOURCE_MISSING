@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Additional fonts: DengXian, FangSong, KaiTi, SimHei" displayName="Chinese (Simplified) Supplemental Fonts" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Hans-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="163" />
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="خطوط صينية (مبسطة) تكميلية" description="الخطوط الإضافية: DengXian، FangSong، KaiTi، SimHei" />
+      <string language="bg-BG" displayName="Китайски (опростен) – допълнителни шрифтове" description="Допълнителни шрифтове: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="cs-CZ" displayName="Doplňková písma pro zjednodušenou čínštinu" description="Další písma: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="da-DK" displayName="Kinesisk (forenklet) – supplerende skrifttyper" description="Ekstra skrifttyper: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="de-DE" displayName="Zusätzliche Schriftarten für Chinesisch (vereinfacht)" description="Zusätzliche Schriftarten: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="el-GR" displayName="Συμπληρωματικές γραμματοσειρές για Κινεζικά (Απλοποιημένα)" description="Επιπλέον γραμματοσειρές: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="en-GB" displayName="Chinese (Simplified) Supplemental Fonts" description="Additional fonts: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="en-US" displayName="Chinese (Simplified) Supplemental Fonts" description="Additional fonts: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="es-ES" displayName="Fuentes complementarias chinas (simplificadas)" description="Fuentes adicionales: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="es-MX" displayName="Fuentes adicionales de chino (simplificadas)" description="Fuentes adicionales: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="et-EE" displayName="Lisafondid hiina (lihtsustatud) keele jaoks" description="Lisafondid: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="fi-FI" displayName="Kiinan (yksinkertainen) täydennysfontit" description="Lisäfontit: DengXian, FangSong, KaiTi ja SimHei" />
+      <string language="fr-CA" displayName="Polices chinoises (simplifiées) supplémentaires" description="Polices supplémentaires : DengXian, FangSong, KaiTi, SimHei" />
+      <string language="fr-FR" displayName="Polices supplémentaires pour le chinois (simplifié)" description="Polices supplémentaires : DengXian, FangSong, KaiTi, SimHei" />
+      <string language="he-IL" displayName="גופנים נוספים עבור סינית (פשוטה)" description="גופנים נוספים: DengXian,‏ FangSong,‏ KaiTi,‏ SimHei" />
+      <string language="hr-HR" displayName="Dodatni fontovi za kineski (pojednostavnjeni)" description="Dodatni fontovi: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="hu-HU" displayName="Kínai (egyszerűsített) kiegészítő betűtípusok" description="További betűtípusok: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="it-IT" displayName="Tipi di carattere aggiuntivi cinese (semplificato)" description="Tipi di carattere aggiuntivi: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="ja-JP" displayName="簡体字中国語補助フォント" description="追加フォント: DengXian、FangSong、KaiTi、SimHei" />
+      <string language="ko-KR" displayName="중국어(간체) 추가 글꼴" description="추가 글꼴:DengXian, FangSong, KaiTi, SimHei" />
+      <string language="lt-LT" displayName="Kinų (supaprastintosios) kalbos papildomi šriftai" description="Papildomi šriftai: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="lv-LV" displayName="Ķīniešu valodas (vienkāršotās) papildu fonti" description="Papildu fonti: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="nb-NO" displayName="Ekstra skrifter for kinesisk (forenklet)" description="Tilleggs skrifter: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="nl-NL" displayName="Extra lettertypen voor het Vereenvoudigd Chinees" description="Aanvullende lettertypen: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="pl-PL" displayName="Chiński (uproszczony) — czcionki dodatkowe" description="Dodatkowe czcionki: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="qps-plocm" displayName="‏‏أبع[Chinese (Simplified) Supplemental Fonts]לף" description="‏‏أبع[Additional fonts: DengXian, FangSong, KaiTi, SimHei]לף" />
+      <string language="qps-ploc" displayName="[Aw8Y6][Сħíñеѕě (Šìmρłíƒιзď) Şŭρрℓємêήťаĺ ₣σиτѕ !!! !!! !!!]" description="[ro1F7][Δđđĭτïǿñªļ ƒσήτş: ÐėňģЖīаń, ₣αⁿğЅбŋġ, ΚªīТî, ŜїмĤει !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Fontes Complementares de Chinês (Simplificado)" description="Fontes adicionais: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="pt-PT" displayName="Tipos de letra suplementares de chinês (simplificado)" description="Tipos de letra adicionais: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="ro-RO" displayName="Fonturi suplimentare chineză (simplificată)" description="Fonturi suplimentare: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="ru-RU" displayName="Дополнительные шрифты для китайского языка (упрощенное письмо)" description="Дополнительные шрифты: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="sk-SK" displayName="Čínske (zjednodušené) doplnkové písma" description="Ďalšie písma: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="sl-SI" displayName="Dodatne pisave za poenostavljeno kitajščino" description="Dodatne pisave: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="sr-Latn-RS" displayName="Dodatni fontovi za kineski (pojednostavljeni)" description="Dodatni fontovi: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="sv-SE" displayName="Tilläggsteckensnitt för kinesiska (förenklad)" description="Ytterligare teckensnitt: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="th-TH" displayName="แบบอักษรเพิ่มเติมภาษาจีน (ประยุกต์)" description="แบบอักษรเพิ่มเติม: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="tr-TR" displayName="Çince (Basitleştirilmiş) Ek Yazı Tipleri" description="Ek yazı tipleri: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="uk-UA" displayName="Додаткові шрифти для китайської (спрощене письмо)" description="Додаткові шрифти: DengXian, FangSong, KaiTi, SimHei" />
+      <string language="zh-CN" displayName="简体中文补充字体" description="附加字体: 等线、仿宋、楷体、黑体" />
+      <string language="zh-TW" displayName="中文 (簡體) 補充字型" description="其他字型: DengXian, FangSong, KaiTi, SimHei" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Fonts.Hans" version="1.0" language="und-Hans" />
+      </capability>
+    </declareCapability>
+    <update name="e87cfa0e7a43dc17cb56e697d4b76786">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Hans-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="80329924" />
+  </package>
+</assembly>

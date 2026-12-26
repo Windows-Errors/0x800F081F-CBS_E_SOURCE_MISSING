@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling, text prediction, and document searching for Indonesian" displayName="Indonesian typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-id-id-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="80" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الإندونيسية" description="التدقيق الإملائي وتوقع النص والبحث في المستند للإندونيسية" />
+      <string language="bg-BG" displayName="Въвеждане на индонезийски" description="Правописна проверка, предсказване на текст и търсене в документи за индонезийски език" />
+      <string language="cs-CZ" displayName="Psaní v indonéštině" description="Kontrola pravopisu, prediktivní vkládání textu a hledání v dokumentech pro indonéštinu" />
+      <string language="da-DK" displayName="Indtastning på indonesisk" description="Stavekontrol, tekstfuldførelse og dokumentsøgning til indonesisk" />
+      <string language="de-DE" displayName="Eingabe Indonesisch" description="Rechtschreibprüfung, Textvorhersage und Dokumentsuche für Indonesisch" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Ινδονησιακά" description="Ορθογραφία, πρόβλεψη κειμένου και αναζήτηση εγγράφων για Ινδονησιακά" />
+      <string language="en-GB" displayName="Indonesian typing" description="Spelling, text prediction and document searching for Indonesian" />
+      <string language="en-US" displayName="Indonesian typing" description="Spelling, text prediction, and document searching for Indonesian" />
+      <string language="es-ES" displayName="Escritura de indonesio" description="Ortografía, predicción de texto y búsqueda de documentos para indonesio" />
+      <string language="es-MX" displayName="Escritura en indonesio" description="Ortografía, predicción de texto y búsqueda de documentos para indonesio" />
+      <string language="et-EE" displayName="Tippimine indoneesia keeles" description="Õigekirjakontroll, tekstiennustus ja dokumentidest otsimine indoneesia keele jaoks" />
+      <string language="fi-FI" displayName="Indonesian kirjoittaminen" description="Oikeinkirjoitus, ennakoiva tekstinsyöttö ja asiakirjahaku indonesialle" />
+      <string language="fr-CA" displayName="Écriture indonésienne" description="Orthographe, accélérateur de saisie et recherche de document pour l'indonésien" />
+      <string language="fr-FR" displayName="Saisie en indonésien" description="Vérification d'orthographe, accélérateur de saisie et recherche de documents en indonésien" />
+      <string language="he-IL" displayName="הקלדה באינדונזית" description="איות, חיזוי טקסט וחיפוש מסמכים לאינדונזית" />
+      <string language="hr-HR" displayName="Indonezijski - tipkanje" description="Provjera pravopisa, predviđanje teksta i pretraživanje dokumenata za indonezijski" />
+      <string language="hu-HU" displayName="Indonéz gépelés" description="Helyesírás-ellenőrzés, prediktív szövegbevitel és keresés a dokumentumokban indonéz nyelven" />
+      <string language="it-IT" displayName="Digitazione indonesiano" description="Controllo ortografia. completamento del testo e ricerca di documenti per indonesiano" />
+      <string language="ja-JP" displayName="インドネシア語入力" description="インドネシア語のスペル チェック、予測入力、およびドキュメント検索" />
+      <string language="ko-KR" displayName="인도네시아어 입력" description="인도네시아어 맞춤법, 텍스트 자동 완성 및 문서 검색" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra indoneziečių kalba" description="Rašyba, teksto numatymas ir dokumento ieška indoneziečių kalba" />
+      <string language="lv-LV" displayName="Indonēziešu valodas mašīnrakstīšana" description="Pareizrakstība, teksta paredzēšana un dokumentu meklēšana indonēziešu valodai" />
+      <string language="nb-NO" displayName="Indonesisk inntasting" description="Stavekontroll, tekstforutsigelse og dokumentsøk for indonesisk" />
+      <string language="nl-NL" displayName="Indonesisch typen" description="Spelling, tekstvoorspelling en documenten doorzoeken voor Indonesisch" />
+      <string language="pl-PL" displayName="Pisanie w języku indonezyjskim" description="Pisownia, podpowiadanie tekstu i przeszukiwanie dokumentów dla języka indonezyjskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Indonesian typing]לף" description="‏‏أبع[Spelling, text prediction, and document searching for Indonesian]לף" />
+      <string language="qps-ploc" displayName="[bxa13][Įηđôиēѕίàи ťурīйĝ !!! ]" description="[gb1B9][Śφ℮ℓłĩŉģ, ţé×τ рřеďîςτîôл, âήď δǿ¢ΰm℮ňт šέαŕçнïņģ ƒбŕ Ϊňðōñєśιаñ !!! !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Digitação de indonésio" description="Ortografia, previsão de texto e pesquisa de documento para indonésio" />
+      <string language="pt-PT" displayName="Escrita em indonésio" description="Ortografia, predição de texto e pesquisa de documentos para Indonésio" />
+      <string language="ro-RO" displayName="Tastare pentru indoneziană" description="Ortografie, predicție text și căutare în documente pentru indoneziană" />
+      <string language="ru-RU" displayName="Ввод на индонезийском языке" description="Проверка орфографии, прогнозирование текста и поиск в документе для индонезийского языка" />
+      <string language="sk-SK" displayName="Písanie v indonézštine" description="Kontrola pravopisu, dokončovanie textu a vyhľadávanie v dokumentoch pre indonézštinu" />
+      <string language="sl-SI" displayName="Vnašanje v indonezijščini" description="Črkovanje, predvidevanje besedila in iskanje po dokumentu za indonezijščino" />
+      <string language="sr-Latn-RS" displayName="Indonežanski: kucanje" description="Pravopis, predviđanje teksta i pretraživanje dokumenata za indonežanski" />
+      <string language="sv-SE" displayName="Skriva på indonesiska" description="Stavning, textförutsägelse och dokumentsökning för indonesiska" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาอินโดนีเซีย" description="การสะกด การคาดเดาข้อความ และการค้นหาเอกสารอินโดนีเซีย" />
+      <string language="tr-TR" displayName="Endonezya dili yazısı" description="Endonezya dili için yazım denetimi, metin tahmini ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту індонезійською мовою" description="Перевірка правопису, завбачливий ввід тексту та пошук у документі: індонезійська" />
+      <string language="zh-CN" displayName="印度尼西亚语输入法" description="印度尼西亚语拼写、文本预测和文档搜索" />
+      <string language="zh-TW" displayName="印尼文輸入" description="適用於印尼文的拼字檢查、文字預測與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="id-id" />
+      </capability>
+    </declareCapability>
+    <update name="526334a2863f3e5d4c6da4c2977014a7">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-Common-id-ms-uk-vi-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="7f16a652dc5fc8fb90c87c880e0480a2">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-id-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="abecff279e9485c46fd6bda75201c94d">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-id-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="750b25be2d8fa82237f1576bcd1e374b">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-TextPrediction-Dictionaries-id-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="e58f3320da6b13c7ba07f0c4b59b8485">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-id-id-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="17251786" />
+  </package>
+</assembly>

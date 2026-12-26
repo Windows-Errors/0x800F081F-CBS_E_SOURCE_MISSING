@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ActionList xmlns="urn:schemas-microsoft-com:os-update-actionlist" SessionId="2026-11-19T05:43:03" Revision="1" SessionData="DesktopServicing" BuildInfo="ge_release_flt_upr.26100.1746.260723-0253" CorrelationVector="G1ztIznAhkSgWkdW.1" Operation="DesktopServicing">
+    <Downloads>
+        <Package Id="Package_for_RollupFix~~amd64~~26100.10013.1.2" Reason="CumulativeUpdate" FeatureId="CumulativeUpdate_KB5132193" PackagePath="Package_for_RollupFix~~amd64~~26100.10013.1.2" ExpressPackagePath="metadata\Windows11.0-KB5132193-x64">
+            <Payload PayloadType="Express" Hash="IHaslwno292lVPSoBczfGzQL6/TLWTP6H27lyVPPXRE=" DownloadSize="137358206" SourceName="Windows11.0-KB5132193-x64.mumx.esd" ExpressHash="qBdbgx1MF0lR66hlN1d9Q9dKWJJ5D8HJvJnh5Wz/B3M=" ExpressSourceName="Windows11.0-KB5132193-x64.psf" ExpressTargetName="Windows11.0-KB5132193-x64_psf.rng" CiXPath="Windows11.0-KB5132193-x64\express.psf.cix.xml" ExpressPackagePath="metadata\Windows11.0-KB5132193-x64"/>
+        </Package>
+    </Downloads>
+    <Plan>
+        <InstallFeature Id="CumulativeUpdate_KB5132193" Group="Microsoft"/>
+    </Plan>
+    <Actions>
+        <InstallPackage Keyform="Package_for_RollupFix~~amd64~~26100.10013.1.2" InstalledSize="9999999999" StagedSize="0" PayloadType="Express" FilePath="Package_for_RollupFix~~amd64~~26100.10013.1.2" ExpressPackagePath="metadata\Windows11.0-KB5132193-x64" ExpressMetadataContainerPath="Windows11.0-KB5132193-x64.mumx.esd" Reason="CumulativeUpdate" FeatureId="CumulativeUpdate_KB5132193" Partition="MainOS" BinaryPartition="false">
+            <InstallPayload FilePath="Windows11.0-KB5132193-x64.mumx.esd" ExpressPackagePath="metadata\Windows11.0-KB5132193-x64" ExpressMetadataContainerPath="Windows11.0-KB5132193-x64.mumx.esd" PayloadType="Express"/>
+        </InstallPackage>
+    </Actions>
+</ActionList>

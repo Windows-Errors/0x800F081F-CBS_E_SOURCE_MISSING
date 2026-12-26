@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana and speech recognition for Portuguese (Brazil)" displayName="Portuguese (Brazil) speech recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-pt-br-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="311" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="التعرف على الكلام للغة البرتغالية (البرازيل)" description="Cortana والتعرف على الكلام للغة البرتغالية (البرازيل)" />
+      <string language="bg-BG" displayName="Разпознаване на говор за португалски (Бразилия)" description="Cortana и разпознаване на говор за португалски (Бразилия)" />
+      <string language="cs-CZ" displayName="Rozpoznávání řeči pro portugalštinu (Brazílie)" description="Cortana a rozpoznávání řeči pro portugalštinu (Brazílie)" />
+      <string language="da-DK" displayName="Portugisisk (Brasilien) talegenkendelse" description="Cortana og talegenkendelse til portugisisk (Brasilien)" />
+      <string language="de-DE" displayName="Portugiesisch (Brasilien) Spracherkennung" description="Cortana und Spracherkennung für Portugiesisch (Brasilien)" />
+      <string language="el-GR" displayName="Αναγνώριση ομιλίας Πορτογαλικών (Βραζιλίας)" description="Cortana και αναγνώριση ομιλίας για Πορτογαλικά (Βραζιλίας)" />
+      <string language="en-GB" displayName="Portuguese (Brazil) speech recognition" description="Cortana and speech recognition for Portuguese (Brazil)" />
+      <string language="en-US" displayName="Portuguese (Brazil) speech recognition" description="Cortana and speech recognition for Portuguese (Brazil)" />
+      <string language="es-ES" displayName="Reconocimiento de voz en portugués (Brasil)" description="Cortana y reconocimiento de voz para portugués (Brasil)" />
+      <string language="es-MX" displayName="Reconocimiento de voz en portugués (Brasil)" description="Cortana y reconocimiento de voz para portugués (Brasil)" />
+      <string language="et-EE" displayName="Portugali keele (Brasiilia) kõnetuvastus" description="Cortana ja kõnetuvastus portugali keele jaoks (Brasiilia)" />
+      <string language="fi-FI" displayName="Portugalin (Brasilia) puheentunnistus" description="Cortana ja puheentunnistus portugalille (Brasilia)" />
+      <string language="fr-CA" displayName="Reconnaissance vocale pour le portugais (Brésil)" description="Cortana et reconnaissance vocale en portugais (Brésil)" />
+      <string language="fr-FR" displayName="Reconnaissance vocale en portugais (Brésil)" description="Cortana et reconnaissance vocale en portugais (Brésil)" />
+      <string language="he-IL" displayName="זיהוי דיבור לפורטוגזית (ברזיל)" description="Cortana וזיהוי דיבור לפורטוגזית (ברזיל)" />
+      <string language="hr-HR" displayName="Prepoznavanje govora na portugalskom (Brazil)" description="Cortana i prepoznavanje govora za portugalski (Brazil)" />
+      <string language="hu-HU" displayName="Portugál (Brazília) beszédfelismerés" description="Cortana és beszédfelismerés (brazíliai) portugál nyelven" />
+      <string language="it-IT" displayName="Portoghese (Brasile), riconoscimento vocale" description="Cortana e riconoscimento vocale per portoghese (Brasile)" />
+      <string language="ja-JP" displayName="ポルトガル語 (ブラジル) の音声認識" description="ポルトガル語 (ブラジル) の Cortana と音声認識" />
+      <string language="ko-KR" displayName="포르투갈어(브라질) 음성 인식" description="포르투갈어(브라질) Cortana 및 음성 인식" />
+      <string language="lt-LT" displayName="Portugalų (Brazilija) kalbos atpažinimas" description="„Cortana“ ir kalbėjimo atpažinimas portugalų (Brazilija) kalba" />
+      <string language="lv-LV" displayName="Portugāļu (Brazīlija) valodas runas atpazīšana" description="Cortana un runas atpazīšana portugāļu (Brazīlija) valodai" />
+      <string language="nb-NO" displayName="Portugisisk (Brasil) – talegjenkjenning" description="Cortana og talegjenkjenning for portugisisk (Brasil)" />
+      <string language="nl-NL" displayName="Portugees (Brazilië), spraakherkenning" description="Cortana en spraakherkenning voor Portugees (Brazilië)" />
+      <string language="pl-PL" displayName="Rozpoznawanie mowy dla języka portugalskiego (Brazylia)" description="Cortana i rozpoznawanie mowy dla języka portugalskiego (Brazylia)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Portuguese (Brazil) speech recognition]לף" description="‏‏أبع[Cortana and speech recognition for Portuguese (Brazil)]לף" />
+      <string language="qps-ploc" displayName="[jICMS][Ρôгτµġΰэśë (Ъґãżīł) şрēêċђ řēçôğήΐтïθл !!! !!! !!]" description="[0V4it][Ćøгτåņã äйđ śрéēčђ ŕэĉоĝηïтίōŋ ƒôř Ρθґŧџĝűêšë (Бгāźîľ) !!! !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Reconhecimento de fala em português (Brasil)" description="Cortana e reconhecimento de fala para português (Brasil)" />
+      <string language="pt-PT" displayName="Reconhecimento de voz para português (Brasil)" description="Cortana e reconhecimento de voz para português (Brasil)" />
+      <string language="ro-RO" displayName="Recunoașterea vorbirii pentru portugheză (Brazilia)" description="Cortana și recunoașterea vorbirii pentru portugheză (Brazilia)" />
+      <string language="ru-RU" displayName="Распознавание речи для португальского языка (Бразилия)" description="Кортана и распознавание речи для португальского языка (Бразилия)" />
+      <string language="sk-SK" displayName="Rozpoznávanie reči – portugalčina (Brazília)" description="Cortana a rozpoznávanie reči pre portugalčinu (Brazília)" />
+      <string language="sl-SI" displayName="Prepoznavanje govora za portugalščino (Brazilija)" description="Cortana in prepoznavanje govora za portugalščino (Brazilija)" />
+      <string language="sr-Latn-RS" displayName="Prepoznavanje govora za portugalski (Brazil)" description="Cortana i prepoznavanje govora za portugalski (Brazil)" />
+      <string language="sv-SE" displayName="Taligenkänning för portugisiska (Brasilien)" description="Cortana och taligenkänning för portugisiska (Brasilien)" />
+      <string language="th-TH" displayName="การรู้จำเสียงภาษาโปรตุเกส (บราซิล)" description="Cortana และการรู้จำเสียงสำหรับภาษาโปรตุเกส (บราซิล)" />
+      <string language="tr-TR" displayName="Portekizce (Brezilya) konuşma tanıma" description="Portekizce (Brezilya) için Cortana ve konuşma tanıma" />
+      <string language="uk-UA" displayName="Розпізнавання мовлення: портуґальська мова (Бразілія)" description="Cortana та розпізнавання мовлення: портуґальська мова (Бразілія)" />
+      <string language="zh-CN" displayName="葡萄牙语(巴西)语音识别" description="葡萄牙语(巴西) Cortana 和语音识别" />
+      <string language="zh-TW" displayName="葡萄牙文 (巴西) 語音辨識" description="適用於葡萄牙文 (巴西) 的 Cortana 與語音辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Speech" version="1.0" language="pt-br" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="pt-br" />
+      </dependency>
+    </declareCapability>
+    <update name="74cca4d8957d75eff23d7adc30b92665">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-pt-br-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="3adf5a88f4f2a50f21b5d39f6f37a940">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-pt-br-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="6226639" />
+  </package>
+</assembly>

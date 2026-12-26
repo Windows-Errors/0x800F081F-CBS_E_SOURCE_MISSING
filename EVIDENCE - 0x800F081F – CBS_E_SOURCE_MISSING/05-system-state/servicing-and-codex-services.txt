@@ -1,0 +1,38 @@
+﻿
+
+Name                : CodexSandboxService.OpenAI.Codex
+RequiredServices    : {staterepository}
+CanPauseAndContinue : False
+CanShutdown         : True
+CanStop             : True
+DisplayName         : ChatGPT
+DependentServices   : {}
+MachineName         : .
+ServiceName         : CodexSandboxService.OpenAI.Codex
+ServicesDependedOn  : {staterepository}
+ServiceHandle       : 
+Status              : Running
+ServiceType         : 528
+StartType           : Automatic
+Site                : 
+Container           : 
+
+Name                : TrustedInstaller
+RequiredServices    : {}
+CanPauseAndContinue : False
+CanShutdown         : False
+CanStop             : False
+DisplayName         : Windows Modules Installer
+DependentServices   : {}
+MachineName         : .
+ServiceName         : TrustedInstaller
+ServicesDependedOn  : {}
+ServiceHandle       : 
+Status              : Running
+ServiceType         : Win32OwnProcess
+StartType           : Automatic
+Site                : 
+Container           : 
+
+
+

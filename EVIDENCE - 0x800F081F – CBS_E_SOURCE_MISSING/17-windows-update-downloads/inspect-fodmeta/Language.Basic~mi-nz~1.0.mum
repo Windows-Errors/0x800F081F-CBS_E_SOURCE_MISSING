@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling for Maori" displayName="Maori typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-mi-nz-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="97" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الماورية" description="التدقيق الإملائي للماورية" />
+      <string language="bg-BG" displayName="Въвеждане на маорски" description="Правописна проверка за маорски език" />
+      <string language="cs-CZ" displayName="Psaní v maorštině" description="Kontrola pravopisu pro maorštinu" />
+      <string language="da-DK" displayName="Indtastning på maori" description="Stavekontrol til maori" />
+      <string language="de-DE" displayName="Eingabe Maori" description="Rechtschreibprüfung für Maori" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Μαορί" description="Ορθογραφία για Μαορί" />
+      <string language="en-GB" displayName="Maori typing" description="Spelling for Maori" />
+      <string language="en-US" displayName="Maori typing" description="Spelling for Maori" />
+      <string language="es-ES" displayName="Escritura de maorí" description="Ortografía para maorí" />
+      <string language="es-MX" displayName="Escritura en maorí" description="Ortografía para maorí" />
+      <string language="et-EE" displayName="Tippimine maoori keeles" description="Õigekirjakontroll maoori keele jaoks" />
+      <string language="fi-FI" displayName="Maorin kirjoittaminen" description="Oikeinkirjoitus maorille" />
+      <string language="fr-CA" displayName="Écriture maorie" description="Orthographe pour le maori" />
+      <string language="fr-FR" displayName="Saisie en maori" description="Vérification d'orthographe en maori" />
+      <string language="he-IL" displayName="הקלדה במאורית" description="איות למאורית" />
+      <string language="hr-HR" displayName="Maorski - tipkanje" description="Provjera pravopisa za maorski" />
+      <string language="hu-HU" displayName="Maori gépelés" description="Helyesírás-ellenőrzés maori nyelven" />
+      <string language="it-IT" displayName="Digitazione maori" description="Controllo ortografia per maori" />
+      <string language="ja-JP" displayName="マオリ語入力" description="マオリ語のスペル チェック" />
+      <string language="ko-KR" displayName="마오리어 입력" description="마오리어 맞춤법" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra maorių kalba" description="Rašyba maorių kalba" />
+      <string language="lv-LV" displayName="Maoru valodas mašīnrakstīšana" description="Pareizrakstība maoru valodai" />
+      <string language="nb-NO" displayName="Maori inntasting" description="Stavekontroll for maori" />
+      <string language="nl-NL" displayName="Maori typen" description="Spelling voor Maori" />
+      <string language="pl-PL" displayName="Pisanie w języku maoryjskim" description="Pisownia dla języka maoryjskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Maori typing]לף" description="‏‏أبع[Spelling for Maori]לף" />
+      <string language="qps-ploc" displayName="[N5XU6][Μåôѓï ťўрïиġ !!!]" description="[IiJ0d][Śφέĺℓïŋġ ƒôŗ Мãóřī !!! ]" />
+      <string language="pt-BR" displayName="Digitação de maori" description="Ortografia para maori" />
+      <string language="pt-PT" displayName="Escrita em maori" description="Ortografia para Maori" />
+      <string language="ro-RO" displayName="Tastare pentru maori" description="Ortografie pentru maori" />
+      <string language="ru-RU" displayName="Ввод на языке маори" description="Проверка орфографии для языка маори" />
+      <string language="sk-SK" displayName="Písanie v maorijčine" description="Kontrola pravopisu pre maorčinu" />
+      <string language="sl-SI" displayName="Vnašanje v maorščini" description="Črkovanje za maorščino" />
+      <string language="sr-Latn-RS" displayName="Maori: kucanje" description="Pravopis za maorski" />
+      <string language="sv-SE" displayName="Skriva på maori" description="Stavning för maori" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาเมารี" description="การสะกดสำหรับภาษาเมารี" />
+      <string language="tr-TR" displayName="Maori dili yazısı" description="Maori dili için yazım denetimi" />
+      <string language="uk-UA" displayName="Введення тексту мовою маорі" description="Перевірка правопису: маорі" />
+      <string language="zh-CN" displayName="毛利语输入法" description="毛利语拼写" />
+      <string language="zh-TW" displayName="毛利文輸入" description="適用於毛利文的拼字檢查" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="mi-nz" />
+      </capability>
+    </declareCapability>
+    <update name="d28e36e552f9bc4452d84fc188ba43ae">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-mi-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="1751898" />
+  </package>
+</assembly>

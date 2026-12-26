@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CompDB xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" CreatedDate="2024-04-01T14:37:03.0496546Z" Revision="1" SchemaVersion="1.2" Product="Desktop" BuildID="95bc7bd3-e24a-fc6b-da0f-492e94898738" BuildInfo="ge_release.26100.1.240331-1435" OSVersion="10.0.26100.1" BuildArch="amd64" ReleaseType="Production" Type="Build" Name="Build~amd64~Desktop_ISO~~gl-ES" xmlns="http://schemas.microsoft.com/embedded/2004/10/ImageUpdate">
+  <Tags Type="Language">
+    <Tag Name="Language" Value="gl-ES" />
+    <Tag Name="UpdateType" Value="Canonical" />
+  </Tags>
+  <Features>
+    <Feature Type="LIP" FeatureID="Language.UI.Client~gl-ES" FMID="MSDL" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-Lip-Language-Pack~~amd64~gl-ES~" PackageType="FeaturePackage" />
+      </Packages>
+    </Feature>
+  </Features>
+  <Packages>
+    <Package ID="Microsoft-Windows-Lip-Language-Pack~~amd64~gl-ES~" InstalledSize="22256019" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <DeclareInfo>
+          <Declare Type="language" Value="gl-ES" />
+        </DeclareInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="cYRHObVVOVYd6mcipQa7ew0c0IDguCxsnx0K0W9rzxg=" PayloadSize="3665327" Path="Microsoft-Windows-Lip-Language-Pack_x64_gl-ES.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+  </Packages>
+</CompDB>

@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CompDB xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" CreatedDate="2024-04-01T07:06:30.641876Z" Revision="1" SchemaVersion="1.2" Product="Desktop" BuildID="95bc7bd3-e24a-fc6b-da0f-492e94898738" BuildInfo="ge_release.26100.1.240331-1435" OSVersion="10.0.26100.1" BuildArch="amd64" ReleaseType="Production" Type="Build" Name="Build~amd64~Desktop~~" xmlns="http://schemas.microsoft.com/embedded/2004/10/ImageUpdate">
+  <Tags Type="Neutral">
+    <Tag Name="UpdateType" Value="Canonical" />
+  </Tags>
+  <Features>
+    <Feature FeatureID="BaseNeutral" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-Foundation-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-EditionSpecific-CoreCountrySpecific-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-Client-Desktop-Required-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-Client-Desktop-Required-WOW64-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Win4-Feature" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Win4-WOW64-Feature" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-Client-Features-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-Client-Features-WOW64-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-EditionPack-Core-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-EditionPack-Core-WOW64-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-RegulatedPackages-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-RegulatedPackages-WOW64-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-Not-Supported-On-LTSB-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-Not-Supported-On-LTSB-WOW64-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-Required-ShellExperiences-Desktop-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-Required-ShellExperiences-Desktop-WOW64-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-EditionSpecific-EnterpriseG-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-EditionPack-Professional-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-EditionPack-Professional-WOW64-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-EditionSpecific-EnterpriseEval-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-EditionSpecific-Core-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-EditionSpecific-Professional-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-EditionSpecific-Professional-WOW64-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-EditionSpecific-EnterpriseGN-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-EditionSpecific-EnterpriseNEval-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-EditionSpecific-CoreN-Package" PackageType="FeaturePackage" />
+        <Package ID="Microsoft-Windows-EditionSpecific-ProfessionalN-Package" PackageType="FeaturePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OptionalFeature" FeatureID="FodMetadataServicing-Desktop-Metadata" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-FodMetadataServicing-Desktop-Metadata-Package" PackageType="FeaturePackage" />
+      </Packages>
+    </Feature>
+    <Feature Type="OptionalFeature" FeatureID="FodMetadataServicing-Desktop-CompDB" FMID="MSDN" Group="Microsoft">
+      <Packages>
+        <Package ID="Microsoft-Windows-FodMetadataServicing-Desktop-CompDB-Package" PackageType="FeaturePackage" />
+      </Packages>
+    </Feature>
+  </Features>
+  <Packages>
+    <Package ID="Microsoft-Windows-Foundation-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="Ap6f0HFiHWNOtx/ooKh/4dHCxJB8gK1x1zokz2b44NU=" PayloadSize="24238" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-Foundation-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-EditionSpecific-CoreCountrySpecific-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="wXHWPKykUsmjzkYlJkJDPd6YwrN8ZIOAtYxvWGR8N38=" PayloadSize="56347241" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-EditionSpecific-CoreCountrySpecific-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-Client-Desktop-Required-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="ZwsIuEHvIrYM7e/uP721IBDI1oS8CKw1DoMzfKL6fZA=" PayloadSize="814894129" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-Client-Desktop-Required-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-Client-Desktop-Required-WOW64-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="S9QI5jsqxDRpX10mmhzGfICyUo0NfF0Vky1q1LZxmks=" PayloadSize="196084750" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-Client-Desktop-Required-WOW64-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Win4-Feature" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="xXrzbJ84WBwFdXOUF9CBfeOAfbSq5AbpkL4T5ibK3mo=" PayloadSize="169257884" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Win4-Feature.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Win4-WOW64-Feature" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="uJ8TMBf5Wk4kHRp5nyMoBZPGybYWF169T83eZ7+aTJg=" PayloadSize="43467782" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Win4-WOW64-Feature.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-Client-Features-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="M2kMVZYA1bTWKEYNnoybnarXv+L8FyEaXuBwBSXoBSM=" PayloadSize="262234048" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-Client-Features-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-Client-Features-WOW64-Package" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <DeclareInfo>
+          <Declare Type="arch" Value="wow64" />
+        </DeclareInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="wfeSxh/98I9yUPECN0OxlYXO9/hl20+EgFfdIyhLyAA=" PayloadSize="85948360" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-Client-Features-WOW64-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-EditionPack-Core-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="2wRBHcLsoIYbg7UkelQ4KmlynKStxph6jlLDx7Xa0jM=" PayloadSize="95811107" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-EditionPack-Core-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-EditionPack-Core-WOW64-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="o6bsjYxNyll4N6C6TDbdWrdVirsExJOtfTziF90Km0E=" PayloadSize="4170465" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-EditionPack-Core-WOW64-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-RegulatedPackages-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="Ld79NdRzl6JCSMprvPOxlhfJ8u/txKJxwqbgvneOkJs=" PayloadSize="24731254" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-RegulatedPackages-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-RegulatedPackages-WOW64-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="hUtGzozRcjSJCmXPlNeIahv+RfMpQYHpqBE0sSN3gIE=" PayloadSize="20029489" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-RegulatedPackages-WOW64-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-Not-Supported-On-LTSB-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="tGGhpYeS/I3pJhpYrpHXCaDTJu0DxiVXCCnI/5/UnRg=" PayloadSize="56595052" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-Not-Supported-On-LTSB-WOW64-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="NhtZR16MewuXwZtA/K6HJvME1Nq0fjSdXoaufWdJe4E=" PayloadSize="24302" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-Not-Supported-On-LTSB-WOW64-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-Required-ShellExperiences-Desktop-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="6VL9IGj9fo72/XqZxbBX2gtKe6NmN/hecUI0oQawoMA=" PayloadSize="8187174" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-Required-ShellExperiences-Desktop-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-Required-ShellExperiences-Desktop-WOW64-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="TpIhxHnovleRE09cVE42pBMEEg9yXvY/FqbNNpfQdPU=" PayloadSize="1653068" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-Required-ShellExperiences-Desktop-WOW64-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-EditionSpecific-EnterpriseG-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="kX5768NdCoF/rqJcMMh212iVSAuOWBonKPWMmcMV7js=" PayloadSize="56999346" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-EditionSpecific-EnterpriseG-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-EditionPack-Professional-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="pZzrZchukxkS6wLTQFKI043K8/HhyzSsaIoMYAoYTbc=" PayloadSize="154687954" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-EditionPack-Professional-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-EditionPack-Professional-WOW64-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="EYH9OwPLY7F7KiyxSJyMeFYYzoyImICQjMeqluHOJa4=" PayloadSize="7818450" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-EditionPack-Professional-WOW64-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-EditionSpecific-EnterpriseEval-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="KrpZIf8U20QUGfj1nyKwit3rWxZY0UKVTCj6h199lz4=" PayloadSize="57124975" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-EditionSpecific-EnterpriseEval-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-EditionSpecific-Core-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="2QBnzu8/dQoeAfao6A0dJHD/gsdZ7w0SFHVQXse+CSQ=" PayloadSize="56399502" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-EditionSpecific-Core-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-EditionSpecific-Professional-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="Ga9Zz0oEeb/SOzWSMnhr+RJMDWbjnsMA59eAf6N/LVQ=" PayloadSize="57745203" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-EditionSpecific-Professional-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-EditionSpecific-Professional-WOW64-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="BT77/F3A4bNybjNTRlCLKEWc2z4ueKSaJ1vQ6Q0AmUE=" PayloadSize="62934" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-EditionSpecific-Professional-WOW64-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-EditionSpecific-EnterpriseGN-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="+J3gskvBjL3gtjgXwlJfspQCz+oD1RxfCOZeG0CMY+A=" PayloadSize="57099225" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-EditionSpecific-EnterpriseGN-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-EditionSpecific-EnterpriseNEval-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="LYMz3sq/5drQjKaHZdMEWdzMSgj+EX7pkIg1m+aORqw=" PayloadSize="57124119" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-EditionSpecific-EnterpriseNEval-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-EditionSpecific-CoreN-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="ThQYjioYy/T8i7T9OcvMcS0iMF8ihsAr4jNpifT2HL8=" PayloadSize="56344132" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-EditionSpecific-CoreN-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-EditionSpecific-ProfessionalN-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="YPM5zCGUBmitob+5tqSWn3ErKTBPURvYR5DSQH7shds=" PayloadSize="57616710" Path="UUP\Desktop\editionPackages\neutral\Microsoft-Windows-EditionSpecific-ProfessionalN-Package.ESD" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-FodMetadataServicing-Desktop-Metadata-Package" Version="10.0.26100.1">
+      <Payload>
+        <PayloadItem PayloadHash="J0AIkiK5arHa/z3XBnxji9HAELC4GkEVlJA5XLRTlHA=" PayloadSize="461137" Path="UUP\Desktop\MetadataCompDBPackages\Desktop\neutral\Microsoft-Windows-FodMetadataServicing-Desktop-Metadata-Package.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+    <Package ID="Microsoft-Windows-FodMetadataServicing-Desktop-CompDB-Package" Version="10.0.26100.1">
+      <SatelliteInfo>
+        <DeclareInfo>
+          <Declare Type="language" Value="*" />
+        </DeclareInfo>
+      </SatelliteInfo>
+      <Payload>
+        <PayloadItem PayloadHash="OclSfYhHenOJVtvOC1hUOOhj7/iWlwJPo2jfp9J7Fwk=" PayloadSize="190093" Path="UUP\Desktop\MetadataCompDBPackages\Desktop\neutral\Microsoft-Windows-FodMetadataServicing-Desktop-CompDB-Package.cab" PayloadType="Canonical" />
+      </Payload>
+    </Package>
+  </Packages>
+</CompDB>

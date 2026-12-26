@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Optical character recognition for Dutch" displayName="Dutch optical character recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-nl-nl-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="283" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تعرّف بصري على الحروف الهولندية" description="تعرّف بصري على الحروف الهولندية" />
+      <string language="bg-BG" displayName="Оптично разпознаване на знаци за нидерландски" description="Оптично разпознаване на знаци за нидерландски" />
+      <string language="cs-CZ" displayName="Technologie OCR pro holandštinu" description="Optické rozpoznávání znaků pro holandštinu" />
+      <string language="da-DK" displayName="Nederlandsk optisk tegngenkendelse" description="Optisk tegngenkendelse for nederlandsk" />
+      <string language="de-DE" displayName="optische Zeichenerkennung für Niederländisch" description="Optische Zeichenerkennung für Niederländisch" />
+      <string language="el-GR" displayName="Οπτική αναγνώριση χαρακτήρων Ολλανδικών" description="Οπτική αναγνώριση χαρακτήρων για Ολλανδικά" />
+      <string language="en-GB" displayName="Dutch optical character recognition" description="Optical character recognition for Dutch" />
+      <string language="en-US" displayName="Dutch optical character recognition" description="Optical character recognition for Dutch" />
+      <string language="es-ES" displayName="Reconocimiento óptico de caracteres del neerlandés" description="Reconocimiento óptico de caracteres para neerlandés" />
+      <string language="es-MX" displayName="Reconocimiento óptico de caracteres en neerlandés" description="Reconocimiento óptico de caracteres para neerlandés" />
+      <string language="et-EE" displayName="Hollandi keele optiline märgituvastus" description="Optiline märgituvastus hollandi keele jaoks" />
+      <string language="fi-FI" displayName="Hollannin optinen merkkien tunnistus" description="Hollannin optinen merkkien tunnistus" />
+      <string language="fr-CA" displayName="Reconnaissance optique des caractères néerlandais" description="Reconnaissance optique de caractères pour le néerlandais" />
+      <string language="fr-FR" displayName="Reconnaissance optique des caractères néerlandais" description="Reconnaissance optique de caractères pour le néerlandais" />
+      <string language="he-IL" displayName="זיהוי אופטי של תווים הולנדיים" description="זיהוי תווים אופטי בהולנדית" />
+      <string language="hr-HR" displayName="Optičko prepoznavanje znakova na nizozemskom" description="Optičko prepoznavanje znakova za nizozemski" />
+      <string language="hu-HU" displayName="Holland optikai karakterfelismerés" description="Optikai karakterfelismerés holland nyelven" />
+      <string language="it-IT" displayName="Olandese, riconoscimento ottico dei caratteri" description="Riconoscimento ottico dei caratteri per olandese" />
+      <string language="ja-JP" displayName="オランダ語の光学式文字認識" description="オランダ語の光学式文字認識" />
+      <string language="ko-KR" displayName="네덜란드어 광학 인식" description="네덜란드어 광학 인식" />
+      <string language="lt-LT" displayName="Olandų kalbos optinis ženklų atpažinimas" description="Olandų kalbos optinis ženklų atpažinimas" />
+      <string language="lv-LV" displayName="Holandiešu valodas optiskā rakstzīmju pazīšana" description="Optiskā rakstzīmju pazīšana holandiešu valodai" />
+      <string language="nb-NO" displayName="Optisk tegngjenkjenning for nederlandsk" description="Optisk tegngjenkjenning for nederlandsk" />
+      <string language="nl-NL" displayName="Nederlands, optische tekenherkenning" description="Optische tekenherkenning voor Nederlands" />
+      <string language="pl-PL" displayName="Optyczne rozpoznawanie znaków w języku holenderskim" description="Optyczne rozpoznawanie znaków dla języka holenderskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Dutch optical character recognition]לף" description="‏‏أبع[Optical character recognition for Dutch]לף" />
+      <string language="qps-ploc" displayName="[PwUUq][Ðυтĉн óφţїçάℓ ćĥдґǻ¢ťêг ґέčōĝŉĩťϊόп !!! !!! !]" description="[A7YPN][Ωрţí¢дł ¢ћάřáςťеŗ гεçõġйìŧíõй ƒöг Ďúŧĉĥ !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Reconhecimento óptico de caracteres em holandês" description="Reconhecimento óptico de caracteres para holandês" />
+      <string language="pt-PT" displayName="Reconhecimento ótico de carateres para neerlandês" description="Reconhecimento ótico de carateres para neerlandês" />
+      <string language="ro-RO" displayName="Recunoașterea optică a caracterelor pentru olandeză" description="Recunoașterea optică a caracterelor pentru olandeză" />
+      <string language="ru-RU" displayName="Распознавание текста для нидерландского языка" description="Распознавание текста для нидерландского языка" />
+      <string language="sk-SK" displayName="Optické rozpoznávanie znakov OCR pre holandčinu" description="Optické rozpoznávanie znakov OCR pre holandčinu" />
+      <string language="sl-SI" displayName="Optično prepoznavanje znakov za nizozemščino" description="Optično prepoznavanje znakov za nizozemščino" />
+      <string language="sr-Latn-RS" displayName="holandski – optičko prepoznavanje znakova" description="Optičko prepoznavanje znakova za holandski" />
+      <string language="sv-SE" displayName="Optisk teckenläsning för nederländska" description="Optisk teckenläsning för nederländska" />
+      <string language="th-TH" displayName="การรู้จำอักขระด้วยแสงสำหรับภาษาดัตช์" description="การรู้จำอักขระด้วยแสงสำหรับภาษาดัตช์" />
+      <string language="tr-TR" displayName="Hollanda dili optik karakter tanıma" description="Hollanda dili için optik karakter tanıma" />
+      <string language="uk-UA" displayName="Оптичне розпізнавання символів: нідерландська мова" description="Оптичне розпізнавання символів для нідерландської мови" />
+      <string language="zh-CN" displayName="荷兰语光学字符识别" description="荷兰语光学字符识别" />
+      <string language="zh-TW" displayName="荷蘭文光學字元辨識" description="適用於荷蘭文的光學字元辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.OCR" version="1.0" language="nl-nl" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="nl-nl" />
+      </dependency>
+    </declareCapability>
+    <update name="4c23e679a0ba4a56c00397d5b1d5647b">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-nl-nl-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="249284" />
+  </package>
+</assembly>

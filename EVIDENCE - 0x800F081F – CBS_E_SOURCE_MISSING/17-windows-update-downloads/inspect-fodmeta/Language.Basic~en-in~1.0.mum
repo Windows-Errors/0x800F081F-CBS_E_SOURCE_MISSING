@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling, text prediction, and document searching for English (India)" displayName="English (India) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-en-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="54" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الإنجليزية (الهند)" description="التدقيق الإملائي وتوقع النص والبحث في المستند للغة الإنجليزية (الهند)" />
+      <string language="bg-BG" displayName="Въвеждане на английски (Индия)" description="Правописна проверка, предсказване на текст и търсене в документи за английски (Индия)" />
+      <string language="cs-CZ" displayName="Psaní v angličtině (Indie)" description="Kontrola pravopisu, prediktivní vkládání textu a hledání v dokumentech pro angličtinu (Indie)" />
+      <string language="da-DK" displayName="Engelsk (Indien) indtastning" description="Stavekontrol, tekstfuldførelse og dokumentsøgning til engelsk (Indien)" />
+      <string language="de-DE" displayName="Eingabe Englisch (Indien)" description="Rechtschreibprüfung, Textvorhersage und Dokumentsuche für Englisch (Indien)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Αγγλικά (Ινδίας)" description="Ορθογραφία, πρόβλεψη κειμένου και αναζήτηση εγγράφων για Αγγλικά (Ινδίας)" />
+      <string language="en-GB" displayName="English (India) typing" description="Spelling, text prediction and document searching for English (India)" />
+      <string language="en-US" displayName="English (India) typing" description="Spelling, text prediction, and document searching for English (India)" />
+      <string language="es-ES" displayName="Escritura de inglés (India)" description="Ortografía, predicción de texto y búsqueda de documentos para inglés (India)" />
+      <string language="es-MX" displayName="Escritura de inglés (India)" description="Ortografía, predicción de texto y búsqueda de documentos para inglés (India)" />
+      <string language="et-EE" displayName="Tippimine inglise (India) keeles" description="Õigekiri, tekstiennustus ja dokumendiotsing inglise (India) keele jaoks" />
+      <string language="fi-FI" displayName="Englannin (Intia) kirjoitus" description="Oikeinkirjoitus, ennakoiva tekstinsyöttö ja asiakirjahaku englannille (Intia)" />
+      <string language="fr-CA" displayName="Saisie en anglais (Inde)" description="Orthographe, accélérateur de saisie et recherche de document pour l'anglais (Inde)" />
+      <string language="fr-FR" displayName="Frappe en anglais (Inde)" description="Vérification d'orthographe, accélérateur de saisie et recherche de documents en anglais (Inde)" />
+      <string language="he-IL" displayName="הקלדה עבור אנגלית (הודו)" description="איות, חיזוי טקסט וחיפוש מסמכים לאנגלית (הודו)" />
+      <string language="hr-HR" displayName="Engleski (Indija) - tipkanje" description="Pravopis, predviđanje teksta i pretraživanje dokumenata za engleski (Indija)" />
+      <string language="hu-HU" displayName="Angol (India) gépelés" description="Helyesírás-ellenőrzés, prediktív szövegbevitel és keresés a dokumentumokban (indiai) angol nyelven" />
+      <string language="it-IT" displayName="Digitazione inglese (India)" description="Controllo ortografia, Vocabolario e ricerca di documenti per inglese (India)" />
+      <string language="ja-JP" displayName="英語 (インド) 入力" description="英語 (インド) のスペルチェック、予測入力、ドキュメント検索" />
+      <string language="ko-KR" displayName="영어(인도) 입력" description="영어(인도) 맞춤법, 텍스트 예측 및 문서 검색" />
+      <string language="lt-LT" displayName="Anglų (Indija) rašymas klaviatūra" description="Rašyba, teksto numatymas ir dokumentų paieška anglų kalba (Indija)" />
+      <string language="lv-LV" displayName="Angļu valodas (Indija) rakstīšana" description="Pareizrakstība, teksta paredzēšana un dokumentu meklēšana angļu valodai (Indija)" />
+      <string language="nb-NO" displayName="Engelsk (India) inntasting" description="Stavekontroll, tekstforutsigelse og dokumentsøk for engelsk (India)" />
+      <string language="nl-NL" displayName="Engels (India) typen" description="Spelling, tekstvoorspelling en documenten zoeken voor Engels (India)" />
+      <string language="pl-PL" displayName="Pisanie w języku angielskim (Indie)" description="Pisownia, podpowiadanie tekstu i przeszukiwanie dokumentów dla języka angielskiego (Indie)" />
+      <string language="qps-plocm" displayName="‏‏أبع[English (India) typing]לף" description="‏‏أبع[Spelling, text prediction, and document searching for English (India)]לף" />
+      <string language="qps-ploc" displayName="[wzk7Q][Έйģłϊşĥ (Ĩŋđîå) туφīηĝ !!! !!]" description="[72Bo1][Şφέłĺïŋģ, ţэжτ φяěďі¢ťισň, àпđ ðόсúmєηţ ѕèâѓсĥιňģ ƒòя Ëпġℓιśĥ (Ìŋđϊª) !!! !!! !!! !!! !!! ]" />
+      <string language="pt-BR" displayName="Digitação em inglês (Índia)" description="Ortografia, previsão de texto e pesquisa de documento para inglês (Índia)" />
+      <string language="pt-PT" displayName="Escrita em inglês (Índia)" description="Ortografia, predição de texto e pesquisa de documentos em inglês (Índia)" />
+      <string language="ro-RO" displayName="Tastare pentru engleză (India)" description="Ortografie, predicție text și căutare în documente pentru engleză (India)" />
+      <string language="ru-RU" displayName="Ввод с клавиатуры для английского языка (Индия)" description="Проверка орфографии, прогнозирование текста и поиск в документе для английского языка (Индия)" />
+      <string language="sk-SK" displayName="Písanie v angličtine (India)" description="Kontrola pravopisu, dokončovanie textu a vyhľadávanie v dokumentoch pre angličtinu (India)" />
+      <string language="sl-SI" displayName="Vnašanje za angleščino (Indija)" description="Črkovanje, predvidevanje besedila in iskanje po dokumentu za angleščino (Indija)" />
+      <string language="sr-Latn-RS" displayName="Kucanje za engleski (Indija)" description="Pravopis, predviđanje teksta i pretraživanje dokumenata za engleski (Indija)" />
+      <string language="sv-SE" displayName="Skriva på engelska (Indien)" description="Stavning, textförutsägelse och dokumentsökning för engelska (Indien)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาอังกฤษ (อินเดีย)" description="การสะกด การคาดเดาข้อความ และการค้นหาเอกสารสำหรับภาษาอังกฤษ (อินเดีย)" />
+      <string language="tr-TR" displayName="İngilizce (Hindistan) yazma" description="İngilizce (Hindistan) için yazım denetimi, metin tahmini ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту: англійська (Індія)" description="Правопис, прогнозування тексту та пошук у документі: англійська (Індія)" />
+      <string language="zh-CN" displayName="英语（印度）输入法" description="英语（印度）拼写、文本预测和文档搜索" />
+      <string language="zh-TW" displayName="英文 (印度) 輸入" description="英文 (印度) 拼字、文字預測和文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="en-in" />
+      </capability>
+    </declareCapability>
+    <update name="80f5d69d36c04a4e59a14816b2187106">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-en-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="321b221576d4dbaf2706d9976215523b">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-en-legacy-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="3c9f50a28cd36be5ce2e1b5b4d74bda6">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Hyphenation-Dictionaries-en-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="907adffc53ea28f9ac876557ef40b935">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-en-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="965917c6c2a96ee9a8c4caa0a1b7d3a7">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-TextPrediction-Dictionaries-en-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="5adc2e087b040ab9c982b384c81b6f50">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-en-in-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="38453882" />
+  </package>
+</assembly>

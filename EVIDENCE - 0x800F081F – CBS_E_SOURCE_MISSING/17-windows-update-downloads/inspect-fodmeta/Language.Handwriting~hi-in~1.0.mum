@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Hindi" displayName="Hindi handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-hi-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="208" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="كتابة اللغة الهندية بخط اليد" description="الكتابة بخط اليد والقلم للغة الهندية" />
+      <string language="bg-BG" displayName="Ръкописен текст на хинди" description="Ръкописен текст и въвеждане с перо за хинди" />
+      <string language="cs-CZ" displayName="Rukopis pro hindštinu" description="Funkce pro rukopis [Beta] a pero pro hindštinu" />
+      <string language="da-DK" displayName="Hindi håndskrift" description="Håndskrift og pen til hindi" />
+      <string language="de-DE" displayName="Handschrift Hindi" description="Handschrift und Stift für Hindi" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Χίντι" description="Χειρόγραφο κείμενο και πένα για Χίντι" />
+      <string language="en-GB" displayName="Hindi handwriting" description="Handwriting and pen for Hindi" />
+      <string language="en-US" displayName="Hindi handwriting" description="Handwriting and pen for Hindi" />
+      <string language="es-ES" displayName="Escritura a mano en hindi" description="Escritura a mano y lápiz para Hindi" />
+      <string language="es-MX" displayName="Escritura manual en hindi" description="Escritura manual y lápiz para hindi" />
+      <string language="et-EE" displayName="Hindi käsitsikiri" description="Käsitsikiri ja pliiatsi hindi keele jaoks" />
+      <string language="fi-FI" displayName="Hindin käsinkirjoitus" description="Hindin käsinkirjoitus ja kynä" />
+      <string language="fr-CA" displayName="Écriture manuscrite pour le hindi" description="Écriture manuscrite et au stylet pour le hindi" />
+      <string language="fr-FR" displayName="Écriture manuscrite en hindi" description="Écriture manuscrite et au stylet pour l’hindi" />
+      <string language="he-IL" displayName="כתב יד בהינדי" description="כתב יד ועט עבור הינדי" />
+      <string language="hr-HR" displayName="Rukopis za hindski" description="Rukopis i olovka za hindski" />
+      <string language="hu-HU" displayName="Hindi kézírás-felismerés" description="Kézírás-felismerés és tollkezelés hindi nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale hindi" description="Scrittura manuale e penna per hindi" />
+      <string language="ja-JP" displayName="ヒンディー語手書き入力" description="ヒンディー語の手書き入力とペン" />
+      <string language="ko-KR" displayName="힌디어 필기" description="힌디어 필기 및 펜" />
+      <string language="lt-LT" displayName="Hindi rankraštis" description="Rankraštis ir rašiklis hindi kalba" />
+      <string language="lv-LV" displayName="Rakstīšana ar roku hindi valodā" description="Rakstīšana ar roku un pildspalvu hindi valodā" />
+      <string language="nb-NO" displayName="Hindi håndskrift" description="Håndskrift og penn for hindi" />
+      <string language="nl-NL" displayName="Handgeschreven tekst in het Hindi" description="Handgeschreven tekst en pen voor het Hindi" />
+      <string language="pl-PL" displayName="Pismo ręczne w języku hindi" description="Pismo ręczne i pióro dla języka hindi" />
+      <string language="qps-plocm" displayName="‏‏أبع[Hindi handwriting]לף" description="‏‏أبع[Handwriting and pen for Hindi]לף" />
+      <string language="qps-ploc" displayName="[fqkLp][Ηíŉðі ђâπðŵŕітîиğ !!! ]" description="[Cjbww][Ηäήðẃгīтįйģ âηď ρэŋ ƒόŗ Ħίηďĭ !!! !!! ]" />
+      <string language="pt-BR" displayName="Manuscrito em híndi" description="Manuscrito e caneta para híndi" />
+      <string language="pt-PT" displayName="Escrita manual em hindi" description="Escrita manual e com caneta para hindi" />
+      <string language="ro-RO" displayName="Scriere de mână pentru hindi" description="Scriere de mână și stilou pentru hindi" />
+      <string language="ru-RU" displayName="Рукописный ввод: хинди" description="Рукописный ввод и ввод с помощью пера на языке хинди" />
+      <string language="sk-SK" displayName="Písanie rukou v hindčine" description="Písanie rukou a perom pre hindčinu" />
+      <string language="sl-SI" displayName="Rokopis v hindijščini" description="Rokopis in pero za hindijščino" />
+      <string language="sr-Latn-RS" displayName="Rukopis za hindi" description="Rukopis i olovka za hindi" />
+      <string language="sv-SE" displayName="Handskrift för hindi" description="Handskrift och penna för hindi" />
+      <string language="th-TH" displayName="ลายมือภาษาฮินดี" description="ลายมือและปากกาสำหรับภาษาฮินดี" />
+      <string language="tr-TR" displayName="Hintçe el yazısı" description="Hintçe için el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: хінді" description="Рукописний текст та перо: хінді" />
+      <string language="zh-CN" displayName="印地语手写" description="印地语手写和手写笔" />
+      <string language="zh-TW" displayName="印度文手寫" description="適用於印度文的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="hi-in" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="hi-in" />
+      </dependency>
+    </declareCapability>
+    <update name="40e74d0d36fb968abbcdc43c47d291e9">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-hi-in-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="2c5b03ea9b603e7ae33ad3b5721d7537">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-hi-in-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="3759032" />
+  </package>
+</assembly>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Russian" displayName="Russian handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-ru-ru-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="236" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة الروسية" description="الكتابة باليد والقلم للغة الروسية" />
+      <string language="bg-BG" displayName="Ръкопис на руски език" description="Ръкопис и перо за руски език" />
+      <string language="cs-CZ" displayName="Rukopis pro ruštinu" description="Rukopis a pero pro ruštinu" />
+      <string language="da-DK" displayName="Russisk håndskrift" description="Håndskrift og pen til russisk" />
+      <string language="de-DE" displayName="Handschrift Russisch" description="Handschrift und Stift für Russisch" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Ρωσικών" description="Χειρόγραφο κείμενο και πένα για Ρωσικά" />
+      <string language="en-GB" displayName="Russian handwriting" description="Handwriting and pen for Russian" />
+      <string language="en-US" displayName="Russian handwriting" description="Handwriting and pen for Russian" />
+      <string language="es-ES" displayName="Escritura a mano en ruso" description="Escritura a mano y a lápiz en ruso" />
+      <string language="es-MX" displayName="Escritura manual en ruso" description="Escritura manual y lápiz para ruso" />
+      <string language="et-EE" displayName="Käsitsikiri vene keeles" description="Käsitsikiri ja pliiats vene keele jaoks" />
+      <string language="fi-FI" displayName="Venäjän käsinkirjoitus" description="Käsinkirjoitus ja kynä venäjälle" />
+      <string language="fr-CA" displayName="Écriture manuscrite pour le russe" description="Écriture manuscrite et stylet pour le russe" />
+      <string language="fr-FR" displayName="Écriture manuscrite en russe" description="Écriture manuscrite et stylet pour le russe" />
+      <string language="he-IL" displayName="כתב יד עבור רוסית" description="כתב יד ועט עבור רוסית" />
+      <string language="hr-HR" displayName="Ruski rukopis" description="Rukopis i olovka za ruski" />
+      <string language="hu-HU" displayName="Orosz kézírás-felismerés" description="Kézírás-felismerés és tollkezelés orosz nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale russo" description="Scrittura manuale e penna per russo" />
+      <string language="ja-JP" displayName="ロシア語の手書き" description="ロシア語の手書きとペン" />
+      <string language="ko-KR" displayName="러시아어 필기" description="러시아어 필기 및 펜" />
+      <string language="lt-LT" displayName="Rusų rankraštis" description="Rusų rankraštis ir liestukas" />
+      <string language="lv-LV" displayName="Krievu valodas rokraksts" description="Rokraksts un pildspalva krievu valodai" />
+      <string language="nb-NO" displayName="Russisk håndskrift" description="Håndskrift og penn for russisk" />
+      <string language="nl-NL" displayName="Handgeschreven tekst in het Russisch" description="Handgeschreven tekst en pen voor Russisch" />
+      <string language="pl-PL" displayName="Pismo ręczne dla języka rosyjskiego" description="Pismo ręczne i pióro dla języka rosyjskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Russian handwriting]לף" description="‏‏أبع[Handwriting and pen for Russian]לף" />
+      <string language="qps-ploc" displayName="[7ZXD1][Γџśşίåη ĥàńðẃřϊţіиģ !!! !]" description="[9Yj3n][Ήâηďŵřīţíήğ дńδ φ℮ⁿ ƒоя Ŕϋššϊáⁿ !!! !!! ]" />
+      <string language="pt-BR" displayName="Manuscrito Russo" description="Manuscrito e caneta para Russo" />
+      <string language="pt-PT" displayName="Escrita manual em russo" description="Escrita manual e caneta para russo" />
+      <string language="ro-RO" displayName="Scriere de mână pentru rusă" description="Scriere de mână și stilou pentru rusă" />
+      <string language="ru-RU" displayName="Рукописный ввод для русского языка" description="Рукописный ввод и перо для русского языка" />
+      <string language="sk-SK" displayName="Písanie rukou – ruština" description="Písanie rukou a perom pre ruštinu" />
+      <string language="sl-SI" displayName="Rokopis za ruščino" description="Rokopis in pero za ruščino" />
+      <string language="sr-Latn-RS" displayName="Pisanje rukom za ruski" description="Pisanje rukom i olovka za ruski" />
+      <string language="sv-SE" displayName="Handskrift för ryska" description="Handskrift och penna för ryska" />
+      <string language="th-TH" displayName="ลายมือภาษารัสเซีย" description="ลายมือและปากกาสำหรับรัสเซีย" />
+      <string language="tr-TR" displayName="Rusça el yazısı" description="Rusça el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: російська" description="Рукописний текст і перо: російська" />
+      <string language="zh-CN" displayName="俄语手写" description="俄语的手写和笔" />
+      <string language="zh-TW" displayName="俄文手寫" description="適用於俄文的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="ru-ru" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="ru-ru" />
+      </dependency>
+    </declareCapability>
+    <update name="c8c052a75c707aad09ae1363658c9804">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-ru-ru-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="f0577f171c74a6109e2efb59c6202a25">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-ru-ru-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="6585654" />
+  </package>
+</assembly>

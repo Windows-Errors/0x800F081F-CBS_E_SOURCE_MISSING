@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling, text prediction, and document searching for Polish" displayName="Polish typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-pl-pl-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="114" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة البولندية" description="التدقيق الإملائي والبحث في المستند للبولندية" />
+      <string language="bg-BG" displayName="Въвеждане на полски език" description="Правописна проверка, предсказване на текст и търсене в документи за полски език" />
+      <string language="cs-CZ" displayName="Psaní v polštině" description="Kontrola pravopisu, prediktivní vkládání textu a hledání v dokumentech pro polštinu" />
+      <string language="da-DK" displayName="Polsk indtastning" description="Stavekontrol, tekstfuldførelse og dokumentsøgning til polsk" />
+      <string language="de-DE" displayName="Eingabe Polnisch" description="Rechtschreibprüfung, Textvorhersage und Dokumentsuche für Polnisch" />
+      <string language="el-GR" displayName="Πληκτρολόγηση Πολωνικών" description="Ορθογραφία, πρόβλεψη κειμένου και αναζήτηση εγγράφων για Πολωνικά" />
+      <string language="en-GB" displayName="Polish typing" description="Spelling, text prediction and document searching for Polish" />
+      <string language="en-US" displayName="Polish typing" description="Spelling, text prediction, and document searching for Polish" />
+      <string language="es-ES" displayName="Escritura en polaco" description="Ortografía, predicción de texto y búsqueda de documentos para polaco" />
+      <string language="es-MX" displayName="Escritura en polaco" description="Ortografía, predicción de texto y búsqueda de documentos para polaco" />
+      <string language="et-EE" displayName="Tippimine poola keeles" description="Õigekirjakontroll, tekstiennustus ja dokumentidest otsimine poola keele jaoks" />
+      <string language="fi-FI" displayName="Puolan kirjoitus" description="Oikeinkirjoitus, ennakoiva tekstinsyöttö ja asiakirjahaku puolalle" />
+      <string language="fr-CA" displayName="Saisie en polonais" description="Orthographe, accélérateur de saisie et recherche de document pour le polonais" />
+      <string language="fr-FR" displayName="Frappe en polonais" description="Vérification d'orthographe, accélérateur de saisie et recherche de documents en polonais" />
+      <string language="he-IL" displayName="הקלדה עבור פולנית" description="איות, חיזוי טקסט וחיפוש מסמכים לפולנית" />
+      <string language="hr-HR" displayName="Tipkanje na poljskom" description="Provjera pravopisa, predviđanje teksta i pretraživanje dokumenata za poljski" />
+      <string language="hu-HU" displayName="Lengyel gépelés" description="Helyesírás-ellenőrzés, prediktív szövegbevitel és keresés a dokumentumokban lengyel nyelven" />
+      <string language="it-IT" displayName="Digitazione polacco" description="Controllo ortografia, completamento del testo e ricerca di documenti per polacco" />
+      <string language="ja-JP" displayName="ポーランド語入力" description="ポーランド語のスペル チェック、予測入力、およびドキュメント検索" />
+      <string language="ko-KR" displayName="폴란드어 입력" description="폴란드어 맞춤법, 텍스트 자동 완성 및 문서 검색" />
+      <string language="lt-LT" displayName="Lenkų rašymas klaviatūra" description="Rašyba, teksto numatymas ir dokumento ieška lenkų kalba" />
+      <string language="lv-LV" displayName="Poļu valoda, rakstīšana" description="Pareizrakstība, teksta paredzēšana un dokumentu meklēšana poļu valodai" />
+      <string language="nb-NO" displayName="Polsk innskriving" description="Stavekontroll, tekstforutsigelse og dokumentsøk for polsk" />
+      <string language="nl-NL" displayName="Pools typen" description="Spelling, tekstvoorspelling en documenten doorzoeken voor Pools" />
+      <string language="pl-PL" displayName="Pisanie w języku polskim" description="Pisownia, podpowiadanie tekstu i przeszukiwanie dokumentów dla języka polskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Polish typing]לף" description="‏‏أبع[Spelling, text prediction, and document searching for Polish]לף" />
+      <string language="qps-ploc" displayName="[307MJ][Рôŀïѕћ ťўрîпģ !!!]" description="[HMAJT][Śрèļłїñģ, тëжτ φѓėδΐĉтĭôπ, åпδ δôćμмėηţ ѕэăгċĥĩиğ ƒσя Рбļïşћ !!! !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Digitação em polonês" description="Ortografia, previsão de texto e pesquisa de documento para polonês" />
+      <string language="pt-PT" displayName="Escrita em polaco" description="Ortografia, predição de texto e pesquisa de documentos para Polaco" />
+      <string language="ro-RO" displayName="Tastare pentru poloneză" description="Ortografie, predicție text și căutare în documente pentru poloneză" />
+      <string language="ru-RU" displayName="Ввод с клавиатуры для польского языка" description="Проверка орфографии, прогнозирование текста и поиск в документе для польского языка" />
+      <string language="sk-SK" displayName="Písanie – poľština" description="Kontrola pravopisu, dokončovanie textu a vyhľadávanie v dokumentoch pre poľštinu" />
+      <string language="sl-SI" displayName="Tipkanje za poljščino" description="Črkovanje, predvidevanje besedila in iskanje po dokumentu za poljščino" />
+      <string language="sr-Latn-RS" displayName="Kucanje za poljski" description="Pravopis, predviđanje teksta i pretraživanje dokumenata za poljski" />
+      <string language="sv-SE" displayName="Skriva på polska" description="Stavning, textförutsägelse och dokumentsökning för polska" />
+      <string language="th-TH" displayName="พิมพ์โปแลนด์" description="การสะกด การคาดเดาข้อความ และการค้นหาเอกสารโปแลนด์" />
+      <string language="tr-TR" displayName="Lehçe yazma" description="Lehçe için yazım denetimi, metin tahmini ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту: польська" description="Перевірка правопису, завбачливий ввід тексту та пошук у документі: польська" />
+      <string language="zh-CN" displayName="波兰语键入" description="波兰语拼写、文本预测和文档搜索" />
+      <string language="zh-TW" displayName="波蘭文輸入" description="適用於波蘭文的拼字檢查、文字預測與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="pl-pl" />
+      </capability>
+    </declareCapability>
+    <update name="df7694d4e5790c313dfbe772b9335dab">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-pl-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="365ee037a3274734b2fcbe4dcfb60353">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Hyphenation-Dictionaries-pl-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="23fab171d080edfe980395cefa8af287">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-pl-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="fc793ff1fc8c983dcf9fb2fc8106eb76">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-TextPrediction-Dictionaries-pl-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="8486d2287180f7ac872d5f18b8bd35e0">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-pl-pl-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="22961799" />
+  </package>
+</assembly>

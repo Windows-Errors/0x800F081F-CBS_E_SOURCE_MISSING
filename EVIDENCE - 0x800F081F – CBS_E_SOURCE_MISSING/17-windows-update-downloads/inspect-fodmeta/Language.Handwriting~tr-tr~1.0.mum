@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Turkish" displayName="Turkish handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-tr-tr-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="253" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName=" الكتابة باليد للغة التركية" description="الكتابة باليد والقلم للغة التركية" />
+      <string language="bg-BG" displayName="Ръкопис на турски език" description="Ръкопис и перо за турски език" />
+      <string language="cs-CZ" displayName="Rukopis pro turečtinu" description="Rukopis a pero pro turečtinu" />
+      <string language="da-DK" displayName="Tyrkisk håndskrift" description="Håndskrift og pen til tyrkisk" />
+      <string language="de-DE" displayName="Handschrift Türkisch" description="Handschrift und Stift für Türkisch" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Τουρκικών" description="Χειρόγραφο κείμενο και πένα για Τουρκικά" />
+      <string language="en-GB" displayName="Turkish handwriting" description="Handwriting and pen for Turkish" />
+      <string language="en-US" displayName="Turkish handwriting" description="Handwriting and pen for Turkish" />
+      <string language="es-ES" displayName="Escritura a mano en turco" description="Escritura a mano y a lápiz en turco" />
+      <string language="es-MX" displayName="Escritura manual en turco" description="Escritura manual y lápiz para turco" />
+      <string language="et-EE" displayName="Käsitsikiri türgi keeles" description="Käsitsikiri ja pliiats türgi keele jaoks" />
+      <string language="fi-FI" displayName="Turkin käsinkirjoitus" description="Käsinkirjoitus ja kynä turkille" />
+      <string language="fr-CA" displayName="Écriture manuscrite pour le turc" description="Écriture manuscrite et stylet pour le turc" />
+      <string language="fr-FR" displayName="Écriture manuscrite en turc" description="Écriture manuscrite et stylet pour le turc" />
+      <string language="he-IL" displayName="כתב יד עבור טורקית" description="כתב יד ועט עבור טורקית" />
+      <string language="hr-HR" displayName="Turski rukopis" description="Rukopis i olovka za turski" />
+      <string language="hu-HU" displayName="Török kézírás-felismerés" description="Kézírás-felismerés és tollkezelés török nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale turco" description="Scrittura manuale e penna per turco" />
+      <string language="ja-JP" displayName="トルコ語の手書き" description="トルコ語の手書きとペン" />
+      <string language="ko-KR" displayName="터키어 필기" description="터키어 필기 및 펜" />
+      <string language="lt-LT" displayName="Turkų rankraštis" description="Turkų rankraštis ir liestukas" />
+      <string language="lv-LV" displayName="Turku valodas rokraksts" description="Rokraksts un pildspalva turku valodai" />
+      <string language="nb-NO" displayName="Tyrkisk håndskrift" description="Håndskrift og penn for tyrkisk" />
+      <string language="nl-NL" displayName="Handgeschreven tekst in het Turks" description="Handgeschreven tekst en pen voor Turks" />
+      <string language="pl-PL" displayName="Pismo ręczne dla języka tureckiego" description="Pismo ręczne i pióro dla języka tureckiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Turkish handwriting]לף" description="‏‏أبع[Handwriting and pen for Turkish]לף" />
+      <string language="qps-ploc" displayName="[nvW7S][Ŧџŗкíśђ ћáйďẃříτїŉĝ !!! !]" description="[GidqX][Ήдηďшřïŧĩήģ αŋð рзņ ƒσѓ Ťµґќîśн !!! !!! ]" />
+      <string language="pt-BR" displayName="Manuscrito turco" description="Manuscrito e caneta para Turco" />
+      <string language="pt-PT" displayName="Escrita manual em turco" description="Escrita manual e caneta para turco" />
+      <string language="ro-RO" displayName="Scriere de mână pentru turcă" description="Scriere de mână și stilou pentru turcă" />
+      <string language="ru-RU" displayName="Рукописный ввод для турецкого языка" description="Рукописный ввод и перо для турецкого языка" />
+      <string language="sk-SK" displayName="Písanie rukou – turečtina" description="Písanie rukou a perom pre turečtinu" />
+      <string language="sl-SI" displayName="Rokopis za turščino" description="Rokopis in pero za turščino" />
+      <string language="sr-Latn-RS" displayName="Pisanje rukom za turski" description="Pisanje rukom i olovka za turski" />
+      <string language="sv-SE" displayName="Handskrift för turkiska" description="Handskrift och penna för turkiska" />
+      <string language="th-TH" displayName="ลายมือภาษาตุรกี" description="ลายมือและปากกาสำหรับตุรกี" />
+      <string language="tr-TR" displayName="Türkçe el yazısı" description="Türkçe el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: турецька" description="Рукописний текст і перо: турецька" />
+      <string language="zh-CN" displayName="土耳其语手写" description="土耳其语的手写和笔" />
+      <string language="zh-TW" displayName="土耳其文手寫" description="適用於土耳其文的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="tr-tr" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="tr-tr" />
+      </dependency>
+    </declareCapability>
+    <update name="d4b8a85dcb741d2a630856d8ad1f2c30">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-tr-tr-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="2eb0607b106730a15aa6371198e4b1de">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-tr-tr-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="5939578" />
+  </package>
+</assembly>

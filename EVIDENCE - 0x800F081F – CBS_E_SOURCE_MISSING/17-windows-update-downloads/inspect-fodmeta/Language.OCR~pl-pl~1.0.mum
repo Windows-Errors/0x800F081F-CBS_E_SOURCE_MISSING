@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Optical character recognition for Polish" displayName="Polish optical character recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-pl-pl-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="284" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تعرّف بصري على الحروف البولندية" description="تعرّف بصري على الحروف البولندية" />
+      <string language="bg-BG" displayName="Оптично разпознаване на знаци за полски" description="Оптично разпознаване на знаци за полски" />
+      <string language="cs-CZ" displayName="Technologie OCR pro polštinu" description="Optické rozpoznávání znaků pro polštinu" />
+      <string language="da-DK" displayName="Polsk optisk tegngenkendelse" description="Optisk tegngenkendelse for polsk" />
+      <string language="de-DE" displayName="optische Zeichenerkennung für Polnisch" description="Optische Zeichenerkennung für Polnisch" />
+      <string language="el-GR" displayName="Οπτική αναγνώριση χαρακτήρων Πολωνικών" description="Οπτική αναγνώριση χαρακτήρων για Πολωνικά" />
+      <string language="en-GB" displayName="Polish optical character recognition" description="Optical character recognition for Polish" />
+      <string language="en-US" displayName="Polish optical character recognition" description="Optical character recognition for Polish" />
+      <string language="es-ES" displayName="Reconocimiento óptico de caracteres del polaco" description="Reconocimiento óptico de caracteres para polaco" />
+      <string language="es-MX" displayName="Reconocimiento óptico de caracteres en polaco" description="Reconocimiento óptico de caracteres para polaco" />
+      <string language="et-EE" displayName="Poola keele optiline märgituvastus" description="Optiline märgituvastus poola keele jaoks" />
+      <string language="fi-FI" displayName="Puolan optinen merkkien tunnistus" description="Puolan optinen merkkien tunnistus" />
+      <string language="fr-CA" displayName="Reconnaissance optique des caractères polonais" description="Reconnaissance optique de caractères pour le polonais" />
+      <string language="fr-FR" displayName="Reconnaissance optique des caractères polonais" description="Reconnaissance optique de caractères pour le polonais" />
+      <string language="he-IL" displayName="זיהוי אופטי של תווים פולניים" description="זיהוי תווים אופטי בפולנית" />
+      <string language="hr-HR" displayName="Optičko prepoznavanje znakova na poljskom" description="Optičko prepoznavanje znakova za poljski" />
+      <string language="hu-HU" displayName="Lengyel optikai karakterfelismerés" description="Optikai karakterfelismerés lengyel nyelven" />
+      <string language="it-IT" displayName="Polacco, riconoscimento ottico dei caratteri" description="Riconoscimento ottico dei caratteri per polacco" />
+      <string language="ja-JP" displayName="ポーランド語の光学式文字認識" description="ポーランド語の光学式文字認識" />
+      <string language="ko-KR" displayName="폴란드어 광학 인식" description="폴란드어 광학 인식" />
+      <string language="lt-LT" displayName="Lenkų kalbos optinis ženklų atpažinimas" description="Lenkų kalbos optinis ženklų atpažinimas" />
+      <string language="lv-LV" displayName="Poļu valodas optiskā rakstzīmju pazīšana" description="Optiskā rakstzīmju pazīšana poļu valodai" />
+      <string language="nb-NO" displayName="Optisk tegngjenkjenning for polsk" description="Optisk tegngjenkjenning for polsk" />
+      <string language="nl-NL" displayName="Pools, optische tekenherkenning" description="Optische tekenherkenning voor Pools" />
+      <string language="pl-PL" displayName="Optyczne rozpoznawanie znaków w języku polskim" description="Optyczne rozpoznawanie znaków dla języka polskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Polish optical character recognition]לף" description="‏‏أبع[Optical character recognition for Polish]לף" />
+      <string language="qps-ploc" displayName="[GB8W8][Ρóļîŝĥ σрτíćªℓ ĉħāřаćτэř ŗё¢όġⁿįťîǿπ !!! !!! !!]" description="[gI8tf][Ωρţîсāł čћāґâсťĕř ѓéсòģήĭтίôņ ƒōř Ρθľίśђ !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Reconhecimento óptico de caracteres em polonês" description="Reconhecimento óptico de caracteres para polonês" />
+      <string language="pt-PT" displayName="Reconhecimento ótico de carateres para polaco" description="Reconhecimento ótico de carateres para polaco" />
+      <string language="ro-RO" displayName="Recunoașterea optică a caracterelor pentru poloneză" description="Recunoașterea optică a caracterelor pentru poloneză" />
+      <string language="ru-RU" displayName="Распознавание текста для польского языка" description="Распознавание текста для польского языка" />
+      <string language="sk-SK" displayName="Optické rozpoznávanie znakov OCR pre poľštinu" description="Optické rozpoznávanie znakov OCR pre poľštinu" />
+      <string language="sl-SI" displayName="Optično prepoznavanje znakov za poljščino" description="Optično prepoznavanje znakov za poljščino" />
+      <string language="sr-Latn-RS" displayName="poljski – optičko prepoznavanje znakova" description="Optičko prepoznavanje znakova za poljski" />
+      <string language="sv-SE" displayName="Optisk teckenläsning för polska" description="Optisk teckenläsning för polska" />
+      <string language="th-TH" displayName="การรู้จำอักขระด้วยแสงสำหรับภาษาโปแลนด์" description="การรู้จำอักขระด้วยแสงสำหรับภาษาโปแลนด์" />
+      <string language="tr-TR" displayName="Lehçe optik karakter tanıma" description="Lehçe için optik karakter tanıma" />
+      <string language="uk-UA" displayName="Оптичне розпізнавання символів: польська мова" description="Оптичне розпізнавання символів для польської мови" />
+      <string language="zh-CN" displayName="波兰语光学字符识别" description="波兰语光学字符识别" />
+      <string language="zh-TW" displayName="波蘭文光學字元辨識" description="適用於波蘭文的光學字元辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.OCR" version="1.0" language="pl-pl" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="pl-pl" />
+      </dependency>
+    </declareCapability>
+    <update name="11d1551763f06eb5eed4bdef5c2c11f2">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-pl-pl-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="320288" />
+  </package>
+</assembly>

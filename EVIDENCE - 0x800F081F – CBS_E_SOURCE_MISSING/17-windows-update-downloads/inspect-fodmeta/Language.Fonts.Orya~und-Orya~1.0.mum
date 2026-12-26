@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Additional fonts: Kalinga, Kalinga Bold" displayName="Odia Supplemental Fonts" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Orya-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="172" />
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="خطوط ‏‏لغة أوديا التكميلية" description="خطوط إضافية: Kalinga, Kalinga Bold" />
+      <string language="bg-BG" displayName="Допълнителни шрифтове за одийски" description="Допълнителни шрифтове: Kalinga, Kalinga Bold" />
+      <string language="cs-CZ" displayName="Udijština – dodatečná písma" description="Další písma: Kalinga, Kalinga Bold" />
+      <string language="da-DK" displayName="Supplerende skrifttyper til odia" description="Ekstra skrifttyper: Kalinga, Kalinga Bold" />
+      <string language="de-DE" displayName="Zusätzliche Schriftarten für Odia" description="Zusätzliche Schriftarten: Kalinga, Kalinga Bold" />
+      <string language="el-GR" displayName="Συμπληρωματικές γραμματοσειρές για Όντια" description="Πρόσθετες γραμματοσειρές: Kalinga, Kalinga Bold" />
+      <string language="en-GB" displayName="Odia Supplemental Fonts" description="Additional fonts: Kalinga, Kalinga Bold" />
+      <string language="en-US" displayName="Odia Supplemental Fonts" description="Additional fonts: Kalinga, Kalinga Bold" />
+      <string language="es-ES" displayName="Fuentes complementarias de odia" description="Fuentes adicionales: Kalinga, Kalinga Bold" />
+      <string language="es-MX" displayName="Fuentes complementarias de odia" description="Fuentes adicionales: Kalinga, Kalinga Bold" />
+      <string language="et-EE" displayName="Lisafondid oria keele jaoks" description="Lisafondid: Kalinga, Kalinga Bold" />
+      <string language="fi-FI" displayName="Orijan lisäfontit" description="Lisäfontit: Kalinga, Kalinga Bold" />
+      <string language="fr-CA" displayName="Polices supplémentaires de l’odia" description="Polices supplémentaires : Kalinga, Kalinga Bold" />
+      <string language="fr-FR" displayName="Polices supplémentaires Odia" description="Polices supplémentaires : Kalinga, Kalinga Bold" />
+      <string language="he-IL" displayName="גופנים נוספים באודיה" description="גופנים נוספים: Kalinga, Kalinga Bold" />
+      <string language="hr-HR" displayName="Dodatni fontovi za orijski" description="Dodatni fontovi: Kalinga, Kalinga Bold" />
+      <string language="hu-HU" displayName="Odia kiegészítő betűtípusok" description="További betűtípusok: Kalinga, Kalinga Bold" />
+      <string language="it-IT" displayName="Tipi di carattere supplementari odia" description="Tipi di carattere aggiuntivi: Kalinga, Kalinga Bold" />
+      <string language="ja-JP" displayName="オディア語追加フォント" description="追加フォント: Kalinga, Kalinga Bold" />
+      <string language="ko-KR" displayName="오디아어 추가 글꼴" description="추가 글꼴: Kalinga, Kalinga Bold" />
+      <string language="lt-LT" displayName="Odijų papildomi šriftai" description="Papildomi šriftai: Kalinga, Kalinga Bold" />
+      <string language="lv-LV" displayName="Oriju valodas papildinošie fonti" description="Papildu fonti: Kalinga, Kalinga Bold" />
+      <string language="nb-NO" displayName="Odia tilleggsskrifter" description="Tilleggsskrifter: Kalinga, Kalinga Bold" />
+      <string language="nl-NL" displayName="Aanvullende lettertypen voor Odia" description="Aanvullende lettertypen: Kalinga, Kalinga Bold" />
+      <string language="pl-PL" displayName="Orija — czcionki dodatkowe" description="Dodatkowe czcionki: Kalinga, Kalinga Bold" />
+      <string language="qps-plocm" displayName="‏‏أبع[Odia Supplemental Fonts]לף" description="‏‏أبع[Additional fonts: Kalinga, Kalinga Bold]לף" />
+      <string language="qps-ploc" displayName="[vFHJ7][Ωđίª Ŝΰρрłĕмεиτάł ₣òηťŝ !!! !!]" description="[xewGW][Âďðϊтíόηǻℓ ƒôŋťŝ: Ќдĺîňĝå, Κăľĭлġâ Βòŀð !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Fontes Complementares de Odia" description="Fontes adicionais: Kalinga, Kalinga Bold" />
+      <string language="pt-PT" displayName="Tipos de Letra Suplementares para Odia" description="Tipos de letra adicionais: Kalinga, Kalinga Bold" />
+      <string language="ro-RO" displayName="Fonturi suplimentare pentru odia" description="Fonturi suplimentare: Kalinga, Kalinga Bold" />
+      <string language="ru-RU" displayName="Дополнительные шрифты для языка ория" description="Дополнительные шрифты: Kalinga, Kalinga Bold" />
+      <string language="sk-SK" displayName="Doplnkové uríjske písmo" description="Ďalšie písma: Kalinga, Kalinga Bold" />
+      <string language="sl-SI" displayName="Dodatne pisave za odijščino" description="Dodatni pisavi: Kalinga, Kalinga Bold" />
+      <string language="sr-Latn-RS" displayName="Dodatni fontovi za odiju" description="Dodatni fontovi: Kalinga, Kalinga Bold" />
+      <string language="sv-SE" displayName="Tilläggsteckensnitt för odia" description="Ytterligare teckensnitt: Kalinga, Kalinga Bold" />
+      <string language="th-TH" displayName="แบบอักษรเสริมโอเดีย" description="แบบอักษรเพิ่มเติม: Kalinga, Kalinga Bold" />
+      <string language="tr-TR" displayName="Odia Tamamlayıcı Yazı Tipleri" description="Ek yazı tipleri: Kalinga, Kalinga Bold" />
+      <string language="uk-UA" displayName="Додаткові шрифти для мови орія" description="Додаткові шрифти: Kalinga, Kalinga Bold" />
+      <string language="zh-CN" displayName="奥里亚语补充字体" description="附加字体: Kalinga, Kalinga Bold" />
+      <string language="zh-TW" displayName="歐迪亞文增補字型" description="其他字型: Kalinga, Kalinga Bold" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Fonts.Orya" version="1.0" language="und-Orya" />
+      </capability>
+    </declareCapability>
+    <update name="84dc41671275cb4b42e303f71bb38d50">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Orya-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="423315" />
+  </package>
+</assembly>

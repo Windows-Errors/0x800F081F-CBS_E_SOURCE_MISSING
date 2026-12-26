@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana for Italian" displayName="Italian speech recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-it-it-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="309" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="التعرف على الكلام للغة الإيطالية" description="Cortana للغة الإيطالية" />
+      <string language="bg-BG" displayName="Разпознаване на говор за италиански език" description="Cortana за италиански език" />
+      <string language="cs-CZ" displayName="Rozpoznávání řeči pro italštinu" description="Cortana pro italštinu" />
+      <string language="da-DK" displayName="Italiensk talegenkendelse" description="Cortana til italiensk" />
+      <string language="de-DE" displayName="Spracherkennung Italienisch" description="Cortana für Italienisch" />
+      <string language="el-GR" displayName="Αναγνώριση ομιλίας Ιταλικών" description="Cortana για τα Ιταλικά" />
+      <string language="en-GB" displayName="Italian speech recognition" description="Cortana for Italian" />
+      <string language="en-US" displayName="Italian speech recognition" description="Cortana for Italian" />
+      <string language="es-ES" displayName="Reconocimiento de voz en italiano" description="Cortana para italiano" />
+      <string language="es-MX" displayName="Reconocimiento de voz en italiano" description="Cortana para italiano" />
+      <string language="et-EE" displayName="Itaalia keele kõnetuvastus" description="Cortana itaalia keele jaoks" />
+      <string language="fi-FI" displayName="Italian puheentunnistus" description="Cortana italialle" />
+      <string language="fr-CA" displayName="Reconnaissance vocale de l'italien" description="Cortana pour l’italien" />
+      <string language="fr-FR" displayName="Reconnaissance vocale pour l’italien" description="Cortana pour l’italien" />
+      <string language="he-IL" displayName="זיהוי דיבור לאיטלקית" description="Cortana לאיטלקית" />
+      <string language="hr-HR" displayName="Prepoznavanje govora za talijanski" description="Cortana za talijanski" />
+      <string language="hu-HU" displayName="Olasz beszédfelismerés" description="Cortana olasz nyelven" />
+      <string language="it-IT" displayName="Riconoscimento vocale italiano" description="Cortana per italiano" />
+      <string language="ja-JP" displayName="イタリア語の音声認識" description="イタリア語の Cortana" />
+      <string language="ko-KR" displayName="이탈리아어 음성 인식" description="이탈리아어 Cortana" />
+      <string language="lt-LT" displayName="Italų kalbos atpažinimas" description="„Cortana“ italų k." />
+      <string language="lv-LV" displayName="Itāliešu valodas runas atpazīšana" description="Cortana itāliešu valodai" />
+      <string language="nb-NO" displayName="Italiensk talegjenkjenning" description="Cortana for italiensk" />
+      <string language="nl-NL" displayName="Italiaanse spraakherkenning" description="Cortana voor Italiaans" />
+      <string language="pl-PL" displayName="Rozpoznawanie mowy dla języka włoskiego" description="Cortana dla języka włoskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Italian speech recognition]לף" description="‏‏أبع[Cortana for Italian]לף" />
+      <string language="qps-ploc" displayName="[iaPWj][Ìťªļιăń ѕφёзсн ѓэ¢óğŋíтїǿή !!! !!!]" description="[E99Kw][Ĉòřτăиа ƒόř Íтáľΐªŋ !!! !]" />
+      <string language="pt-BR" displayName="Reconhecimento de fala em italiano" description="Cortana para italiano" />
+      <string language="pt-PT" displayName="Reconhecimento de voz para italiano" description="Cortana para italiano" />
+      <string language="ro-RO" displayName="Recunoașterea vorbirii pentru italiană" description="Cortana pentru italiană" />
+      <string language="ru-RU" displayName="Распознавание речи для итальянского языка" description="Кортана для итальянского языка" />
+      <string language="sk-SK" displayName="Rozpoznávanie reči - taliančina" description="Cortana pre taliančinu" />
+      <string language="sl-SI" displayName="Prepoznavanje govora za italijanščino" description="Cortana za italijanščino" />
+      <string language="sr-Latn-RS" displayName="Prepoznavanje govora za italijanski" description="Cortana za italijanski" />
+      <string language="sv-SE" displayName="Taligenkänning för italienska" description="Cortana för italienska" />
+      <string language="th-TH" displayName="การรู้จำเสียงภาษาอิตาลี" description="Cortana สำหรับภาษาอิตาลี" />
+      <string language="tr-TR" displayName="İtalyanca konuşma tanıma" description="İtalyanca için Cortana" />
+      <string language="uk-UA" displayName="Розпізнавання мовлення: італійська мова" description="Cortana: італійська мова" />
+      <string language="zh-CN" displayName="意大利语语音识别" description="意大利语 Cortana" />
+      <string language="zh-TW" displayName="義大利文語音辨識" description="適用於義大利文的 Cortana" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Speech" version="1.0" language="it-it" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="it-it" />
+      </dependency>
+    </declareCapability>
+    <update name="abc2a7f4c5d7e9f59673ee4a5adfbeda">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-it-it-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="c09f3f4596a21167953102116c0766f9">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-it-it-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="7432431" />
+  </package>
+</assembly>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Additional fonts: Gautami, Vani" displayName="Telugu Supplemental Fonts" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Telu-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="177" />
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="خطوط ‏‏لغة تيلوغو التكميلية" description="خطوط إضافة: Gautami, Vani" />
+      <string language="bg-BG" displayName="Допълнителни шрифтове за телугу" description="Допълнителни шрифтове: Gautami, Vani" />
+      <string language="cs-CZ" displayName="Telugština – dodatečná písma" description="Další písma: Gautami, Vani" />
+      <string language="da-DK" displayName="Supplerende skrifttyper til telugu" description="Ekstra skrifttyper: Gautami, Vani" />
+      <string language="de-DE" displayName="Zusätzliche Schriftarten für Telugu" description="Zusätzliche Schriftarten: Gautami, Vani" />
+      <string language="el-GR" displayName="Συμπληρωματικές γραμματοσειρές για Τελουγκουϊκά" description="Πρόσθετες γραμματοσειρές: Gautami, Vani" />
+      <string language="en-GB" displayName="Telugu Supplemental Fonts" description="Additional fonts: Gautami, Vani" />
+      <string language="en-US" displayName="Telugu Supplemental Fonts" description="Additional fonts: Gautami, Vani" />
+      <string language="es-ES" displayName="Fuentes complementarias de telugu" description="Fuentes adicionales: Gautami, Vani" />
+      <string language="es-MX" displayName="Fuentes complementarias de telugu" description="Fuentes adicionales: Gautami, Vani" />
+      <string language="et-EE" displayName="Lisafondid telugu keele jaoks" description="Lisafondid: Gautami, Vani" />
+      <string language="fi-FI" displayName="Telugun lisäfontit" description="Lisäfontit: Gautami, Vani" />
+      <string language="fr-CA" displayName="Polices supplémentaires du telugu" description="Polices supplémentaires : Gautami, Vani" />
+      <string language="fr-FR" displayName="Polices supplémentaires Télougou" description="Polices supplémentaires : Gautami, Vani" />
+      <string language="he-IL" displayName="גופנים נוספים בטלוגו" description="גופנים נוספים: Gautami, Vani" />
+      <string language="hr-HR" displayName="Dodatni fontovi za teluški" description="Dodatni fontovi: Gautami, Vani" />
+      <string language="hu-HU" displayName="Telugu kiegészítő betűtípusok" description="További betűtípusok: Gautami, Vani" />
+      <string language="it-IT" displayName="Tipi di carattere supplementari telugu" description="Tipi di carattere aggiuntivi: Gautami, Vani" />
+      <string language="ja-JP" displayName="テルグ語追加フォント" description="追加フォント: Gautami, Vani" />
+      <string language="ko-KR" displayName="텔루구어 추가 글꼴" description="추가 글꼴: Gautami, Vani" />
+      <string language="lt-LT" displayName="Telugų papildomi šriftai" description="Papildomi šriftai: Gautami, Vani" />
+      <string language="lv-LV" displayName="Telugu valodas papildinošie fonti" description="Papildu fonti: Gautami, Vani" />
+      <string language="nb-NO" displayName="Telugu tilleggsskrifter" description="Tilleggsskrifter: Gautami, Vani" />
+      <string language="nl-NL" displayName="Aanvullende lettertypen voor Telugu" description="Aanvullende lettertypen: Gautami, Vani" />
+      <string language="pl-PL" displayName="Telugu — czcionki dodatkowe" description="Dodatkowe czcionki: Gautami, Vani" />
+      <string language="qps-plocm" displayName="‏‏أبع[Telugu Supplemental Fonts]לף" description="‏‏أبع[Additional fonts: Gautami, Vani]לף" />
+      <string language="qps-ploc" displayName="[q0ca4][Ťęłџġμ Şџφрĺëмέńŧáľ ₣оηтѕ !!! !!!]" description="[2SF5l][Àđδϊţіõпǻļ ƒǿйтѕ: Ģäũŧāmī, Vàлĩ !!! !!! ]" />
+      <string language="pt-BR" displayName="Fontes Complementares de Télugo" description="Fontes adicionais: Gautami, Vani" />
+      <string language="pt-PT" displayName="Tipos de Letra Suplementares para Télego" description="Tipos de letra adicionais: Gautami, Vani" />
+      <string language="ro-RO" displayName="Fonturi suplimentare pentru telugu" description="Fonturi suplimentare: Gautami, Vani" />
+      <string language="ru-RU" displayName="Дополнительные шрифты для языка телугу" description="Дополнительные шрифты: Gautami, Vani" />
+      <string language="sk-SK" displayName="Doplnkové telugské písma" description="Ďalšie písma: Gautami, Vani" />
+      <string language="sl-SI" displayName="Dodatne pisave za teluščino" description="Dodatni pisavi: Gautami, Vani" />
+      <string language="sr-Latn-RS" displayName="Dodatni fontovi za telugu" description="Dodatni fontovi: Gautami, Vani" />
+      <string language="sv-SE" displayName="Tilläggsteckensnitt för telugo" description="Ytterligare teckensnitt: Gautami, Vani" />
+      <string language="th-TH" displayName="แบบอักษรเสริมเตลุคู" description="แบบอักษรเพิ่มเติม: Gautami, Vani" />
+      <string language="tr-TR" displayName="Telugu Dili Tamamlayıcı Yazı Tipleri" description="Ek yazı tipleri: Gautami, Vani" />
+      <string language="uk-UA" displayName="Додаткові шрифти для мови телугу" description="Додаткові шрифти: Gautami, Vani" />
+      <string language="zh-CN" displayName="泰卢固语补充字体" description="附加字体: Gautami, Vani" />
+      <string language="zh-TW" displayName="特拉古文增補字型" description="其他字型: Gautami, Vani" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Fonts.Telu" version="1.0" language="und-Telu" />
+      </capability>
+    </declareCapability>
+    <update name="08fec94bf3de64066b3e2cfaec1ebb85">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Telu-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="1263087" />
+  </package>
+</assembly>

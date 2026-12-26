@@ -1,0 +1,44 @@
+# Large payload references
+
+Large payloads are referenced by source path rather than duplicated into the Feedback Hub dossier. The original files remain in place. The dossier contains the extracted official metadata, WIM inspections, logs, and hashes needed to reproduce the finding.
+
+## KB5127842 / 26340.9750
+
+Clean full MSU:
+`H:\_working\WindowsUpdate\UUP-26340.10013-EnterpriseClientSync\Windows11.0-KB5127842-x64.clean.msu`
+
+Recorded size: 4,932,355,196 bytes
+Recorded UUP SHA-1: `e0bcfbcf03d24e5a757917bc3187c65309939ba2`
+Computed source SHA-256: `0ED1A4CBCB5B8402370408860C23B4B7983CB8FD5CCF3A917AB27CAEC999D5A5`
+
+Internal WIM used for the decisive inspection:
+`H:\_working\WindowsUpdate\UUP-26340.9750-EnterpriseClientSync\msu-wim-inspect\Windows11.0-KB5127842-x64.wim`
+
+Collection MUMX evidence:
+`H:\_working\WindowsUpdate\UUP-26340.10013-EnterpriseClientSync\KB5127842-collection.mumx`
+
+Collection MUMX size: 137,309,195 bytes
+Collection MUMX SHA-256: `5D54C98F08B33EDD6ACE21B46B57B51F9D61146E97DE292B4C9B5F26BBC6809E`
+
+## KB5132193 / 26340.10013
+
+Target full MSU:
+`H:\_working\WindowsUpdate\UUP-26340.10013-EnterpriseClientSync\Windows11.0-KB5132193-x64.msu`
+
+Recorded size: 4,878,567,815 bytes
+Recorded UUP SHA-1: `04661C81D3CB2F2D0EA64A91B7C6C712446858C3`
+Computed source SHA-256: `86893A25A4A88B082FD586C7492A0C59C396F26EE9531DB08704B27FEC7B0FB7`
+
+## Dossier copies and overflow
+
+The dossier contains the smaller package-evidence trees and extracted MUMs. During collection, two redundant ~4.93 GB duplicates were moved (not deleted) to:
+
+`H:\_working\WindowsUpdate\feedback-dossier-overflow-20261119`
+
+The original workbench sources remain preserved. No source payload was deleted.
+
+## Official staged MUM hashes
+
+See `00-summary\detailed-timeline.md` and `04-package-evidence\official-9750-metadata`. The four official MUM SHA-256 values are also included in the executive summary and final SHA-256 manifest.
+
+The extracted internal WIM source hash is recorded in `payload-reference-sha256.csv`: `2606E4603C96A038477B3377A9F949D4C7DCA07465407A5C1ABE6CE1CE059340` (130,612,662 bytes).

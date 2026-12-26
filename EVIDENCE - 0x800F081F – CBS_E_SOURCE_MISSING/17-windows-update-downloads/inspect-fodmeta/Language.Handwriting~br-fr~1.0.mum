@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Breton" displayName="Breton handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-br-fr-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="185" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة البريتونية" description="الكتابة باليد والقلم للغة البريتونية" />
+      <string language="bg-BG" displayName="Ръкописен текст на бретонски" description="Ръкописен текст и перо за бретонски" />
+      <string language="cs-CZ" displayName="Bretonský rukopis" description="Rukopis a pero pro Breton" />
+      <string language="da-DK" displayName="Bretonsk håndskrift" description="Håndskrift og pen til bretonsk" />
+      <string language="de-DE" displayName="Bretonische Handschrift" description="Handschrift und Stift für Bretonisch" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Βρετονικών" description="Χειρόγραφο κείμενο και πένα για Βρετονικά" />
+      <string language="en-GB" displayName="Breton handwriting" description="Handwriting and pen for Breton" />
+      <string language="en-US" displayName="Breton handwriting" description="Handwriting and pen for Breton" />
+      <string language="es-ES" displayName="Escritura a mano en bretón" description="Escritura a mano y a lápiz en bretón" />
+      <string language="es-MX" displayName="Escritura a mano en bretón" description="Escritura a mano y a lápiz en bretón" />
+      <string language="et-EE" displayName="Käsitsikiri bretooni keeles" description="Käsitsikiri ja pliiats bretooni keele jaoks" />
+      <string language="fi-FI" displayName="Bretonin käsinkirjoitus" description="Käsinkirjoitus ja kynä bretonille" />
+      <string language="fr-CA" displayName="Écriture manuscrite en breton" description="Écriture manuscrite et stylet pour le breton" />
+      <string language="fr-FR" displayName="Écriture manuscrite en breton" description="Écriture manuscrite et stylet pour le breton" />
+      <string language="he-IL" displayName="כתב יד בברטון" description="כתב יד ועט עבור ברטון" />
+      <string language="hr-HR" displayName="Bretonski rukopis" description="Rukopis i olovka za bretonski" />
+      <string language="hu-HU" displayName="Breton kézírás-felismerés" description="Kézírás-felismerés és tollkezelés breton nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale bretone" description="Scrittura manuale e penna per bretone" />
+      <string language="ja-JP" displayName="ブルトン語の手書き" description="ブルトン語の手書きとペン" />
+      <string language="ko-KR" displayName="브르타뉴어 필기" description="브르타뉴어 필기 및 펜" />
+      <string language="lt-LT" displayName="Rankraštis bretonų kalba" description="Rankraštis ir liestukas bretonų kalba" />
+      <string language="lv-LV" displayName="Rokraksts bretoņu valodā" description="Rakstīšana ar roku un pildspalvu bretoņu valodā" />
+      <string language="nb-NO" displayName="Bretonsk håndskrift" description="Håndskrift og penn for bretonsk" />
+      <string language="nl-NL" displayName="Bretons handschrift" description="Handschrift en pen voor Bretons" />
+      <string language="pl-PL" displayName="Pismo ręczne w języku bretońskim" description="Pismo ręczne i pióro dla języka bretońskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Breton handwriting]לף" description="‏‏أبع[Handwriting and pen for Breton]לף" />
+      <string language="qps-ploc" displayName="[RlePZ][Ъřèтøй ћäňđωřĭţīπĝ !!! ]" description="[4365R][Ĥáйďẅґĩτїⁿġ αŋď рêη ƒòг Ьґεţòň !!! !!! ]" />
+      <string language="pt-BR" displayName="Manuscrito Bretão" description="Manuscrito e caneta para Bretão" />
+      <string language="pt-PT" displayName="Escrita manual para bretão" description="Escrita manual e caneta para bretão" />
+      <string language="ro-RO" displayName="Scris de mână în bretonă" description="Scris de mână și stilou pentru bretonă" />
+      <string language="ru-RU" displayName="Рукописный ввод для бретонского языка" description="Рукописный ввод и перо для бретонского языка" />
+      <string language="sk-SK" displayName="Písanie rukou – bretónčina" description="Písanie rukou a perom pre bretónčinu" />
+      <string language="sl-SI" displayName="Rokopis za bretonščino" description="Rokopis in pero za bretonščino" />
+      <string language="sr-Latn-RS" displayName="Bretonski rukopis" description="Rukopis i olovka za bretonski jezik" />
+      <string language="sv-SE" displayName="Handskrift för bretonska" description="Handskrift och penna för bretonska" />
+      <string language="th-TH" displayName="ลายมือภาษาเบรตัน" description="ลายมือและปากกาสําหรับภาษาเบรตัน" />
+      <string language="tr-TR" displayName="Bretonca el yazısı" description="Bretonca için el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: бретонська" description="Рукописний текст і перо: бретонська" />
+      <string language="zh-CN" displayName="布列塔尼语手写" description="布列塔尼语手写和手写笔" />
+      <string language="zh-TW" displayName="布列塔尼文手寫" description="適用於布列塔尼文的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="br-fr" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="br-fr" />
+      </dependency>
+    </declareCapability>
+    <update name="97a2c4da796dac0309781e106b8effe3">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-br-fr-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="65109d1d2ebebda5f0bb2d7fb5acab2d">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-br-fr-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="5606017" />
+  </package>
+</assembly>

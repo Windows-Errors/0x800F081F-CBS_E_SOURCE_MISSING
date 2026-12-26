@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling for Tajik (Tajikistan)" displayName="Tajik (Tajikistan) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-tg-cyrl-tj-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="137" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الطاجيكية (طاجيكستان)" description="التدقيق الإملائي للغة الطاجيكية (طاجيكستان)" />
+      <string language="bg-BG" displayName="Въвеждане на таджикски (Таджикистан)" description="Правопис за таджикски (Таджикистан)" />
+      <string language="cs-CZ" displayName="Psaní v tádžičtině (Tádžikistán)" description="Kontrola pravopisu pro tádžičtinu (Tádžikistán)" />
+      <string language="da-DK" displayName="Indtastning på tadsjikisk (Tadsjikistan)" description="Stavekontrol til tadsjikisk (Tadsjikistan)" />
+      <string language="de-DE" displayName="Eingabe Tadschikisch (Tadschikistan)" description="Rechtschreibprüfung für Tadschikisch (Tadschikistan)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Τατζικιστανικά (Τατζικιστάν)" description="Ορθογραφία για Τατζικιστανικά (Τατζικιστάν)" />
+      <string language="en-GB" displayName="Tajik (Tajikistan) typing" description="Spelling for Tajik (Tajikistan)" />
+      <string language="en-US" displayName="Tajik (Tajikistan) typing" description="Spelling for Tajik (Tajikistan)" />
+      <string language="es-ES" displayName="Escritura en tajik (Tayikistán)" description="Ortografía para tajik (Tayikistán)" />
+      <string language="es-MX" displayName="Escritura en tayiko (Tayikistán)" description="Ortografía para tayiko (Tayikistán)" />
+      <string language="et-EE" displayName="Tippimine tadžiki (Tadžikistan) keeles" description="Õigekirjakontroll tadžiki (Tadžikistan) keele jaoks" />
+      <string language="fi-FI" displayName="Tadžikin (Tadžikistan) kirjoitus" description="Tadžikin (Tadžikistan) oikeinkirjoitus" />
+      <string language="fr-CA" displayName="Saisie en tadjik (Tadjikistan)" description="Orthographe du tadjik (Tadjikistan)" />
+      <string language="fr-FR" displayName="Saisie en tadjik (Tadjikistan)" description="Vérification de l’orthographe pour le tadjik (Tadjikistan)" />
+      <string language="he-IL" displayName="הקלדה בטאג'יקית (טג'יקיסטן)" description="איות עבור טאג'יקית (טג'יקיסטן)" />
+      <string language="hr-HR" displayName="Tadžički (Tadžikistan), unos teksta" description="Provjera pravopisa za tadžički (Tadžikistan)" />
+      <string language="hu-HU" displayName="Tadzsik (Tádzsikisztán) gépelés" description="Helyesírás ellenőrzés tadzsik (Tádzsikisztán) nyelven" />
+      <string language="it-IT" displayName="Digitazione tagico (Tagikistan)" description="Controllo ortografia per tagico (Tagikistan)" />
+      <string language="ja-JP" displayName="タジク語 (タジキスタン) 入力" description="タジク語 (タジキスタン) のスペル チェック" />
+      <string language="ko-KR" displayName="타지키스탄어(타지키스탄) 입력" description="타지키스탄어(타지키스탄) 맞춤법" />
+      <string language="lt-LT" displayName="Rašymas tadžikų (Tadžikistanas) kalba" description="Tadžikų (Tadžikistanas) kalbos rašybos taisymas" />
+      <string language="lv-LV" displayName="Rakstīšana tadžiku valodā (Tadžikistāna)" description="Pareizrakstība tadžiku valodā (Tadžikistāna)" />
+      <string language="nb-NO" displayName="Tadsjikisk innskriving (Tadsjikistan)" description="Stavekontroll for tadsjikisk (Tadsjikistan)" />
+      <string language="nl-NL" displayName="Tadzjieks (Tadzjikistan) typen" description="Spelling voor Tadzjieks (Tadzjikistan)" />
+      <string language="pl-PL" displayName="Pisanie w języku tadżyckim (Tadżykistan)" description="Pisownia dla języka tadżyckiego (Tadżykistan)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Tajik (Tajikistan) typing]לף" description="‏‏أبع[Spelling for Tajik (Tajikistan)]לף" />
+      <string language="qps-ploc" displayName="[5cXZR][Тäјíк (Тąĵϊќіѕŧāπ) τýφíпģ !!! !!!]" description="[3Aqp0][Şφ℮ĺľϊиģ ƒоя Ţǻĵīк (Ŧαĵίќĭşťдή) !!! !!! ]" />
+      <string language="pt-BR" displayName="Digitação em tadjique (Tadjiquistão)" description="Ortografia para tadjique (Tadjiquistão)" />
+      <string language="pt-PT" displayName="Escrita em tajique (Tajiquistão)" description="Ortografia para tajique (Tajiquistão)" />
+      <string language="ro-RO" displayName="Tastare pentru tadjică (Tadjikistan)" description="Ortografie pentru tadjică (Tadjikistan)" />
+      <string language="ru-RU" displayName="Ввод: таджикский (Таджикистан)" description="Проверка орфографии для таджикского (Таджикистан)" />
+      <string language="sk-SK" displayName="Písanie v tadžičtine (Tadžikistan)" description="Kontrola pravopisu pre tadžičtinu (Tadžikistan)" />
+      <string language="sl-SI" displayName="Tipkanje v tadžiščini (Tadžikistan)" description="Črkovanje za tadžiščino (Tadžikistan)" />
+      <string language="sr-Latn-RS" displayName="Kucanje za tadžički (Tadžikistan)" description="Pravopis za tadžički (Tadžikistan)" />
+      <string language="sv-SE" displayName="Skriva på tadzjikiska (Tadzjikistan)" description="Stavning för tadzjikiska (Tadzjikistan)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาทาจิก (ทาจิกิสถาน)" description="การสะกดภาษาทาจิก (ทาจิกิสถาน)" />
+      <string language="tr-TR" displayName="Tacik dili (Tacikistan) yazı" description="Tacik dili (Tacikistan) için yazım denetimi" />
+      <string language="uk-UA" displayName="Введення тексту: таджицька (Таджикистан)" description="Перевірка правопису: таджицька (Таджикистан)" />
+      <string language="zh-CN" displayName="塔吉克语(塔吉克斯坦)键入" description="塔吉克语(塔吉克斯坦)拼写" />
+      <string language="zh-TW" displayName="塔吉克文 (塔吉克) 輸入" description="適用於塔吉克文 (塔吉克) 的拼字檢查" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="tg-cyrl-tj" />
+      </capability>
+    </declareCapability>
+    <update name="4858c889ec53e63635e8981cac877d72">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-tg-cyrl-tj-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="2200796" />
+  </package>
+</assembly>

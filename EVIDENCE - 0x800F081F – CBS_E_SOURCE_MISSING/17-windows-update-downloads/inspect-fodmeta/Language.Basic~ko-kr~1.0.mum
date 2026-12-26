@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Document searching for Korean" displayName="Korean typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-ko-kr-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="90" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الكورية" description="البحث في المستند للكورية" />
+      <string language="bg-BG" displayName="Въвеждане на корейски език" description="Търсене в документи за корейски език" />
+      <string language="cs-CZ" displayName="Psaní v korejštině" description="Hledání v dokumentech pro korejštinu" />
+      <string language="da-DK" displayName="Koreansk indtastning" description="Dokumentsøgning til koreansk" />
+      <string language="de-DE" displayName="Eingabe Koreanisch" description="Dokumentsuche für Koreanisch" />
+      <string language="el-GR" displayName="Πληκτρολόγηση Κορεατικών" description="Αναζήτηση εγγράφων για Κορεατικά" />
+      <string language="en-GB" displayName="Korean typing" description="Document searching for Korean" />
+      <string language="en-US" displayName="Korean typing" description="Document searching for Korean" />
+      <string language="es-ES" displayName="Escritura en coreano" description="Búsqueda de documentos para coreano" />
+      <string language="es-MX" displayName="Escritura en coreano" description="Búsqueda de documentos para coreano" />
+      <string language="et-EE" displayName="Tippimine korea keeles" description="Dokumentidest otsimine korea keele jaoks" />
+      <string language="fi-FI" displayName="Korean kirjoitus" description="Asiakirjahaku korealle" />
+      <string language="fr-CA" displayName="Saisie en coréen" description="Recherche de document pour le coréen" />
+      <string language="fr-FR" displayName="Frappe en coréen" description="Recherche de documents en coréen" />
+      <string language="he-IL" displayName="הקלדה עבור קוריאנית" description="חיפוש מסמכים לקוריאנית" />
+      <string language="hr-HR" displayName="Tipkanje na korejskom" description="Pretraživanje dokumenata za korejski" />
+      <string language="hu-HU" displayName="Koreai gépelés" description="Keresés a dokumentumokban koreai nyelven" />
+      <string language="it-IT" displayName="Digitazione coreano" description="Ricerca di documenti per coreano" />
+      <string language="ja-JP" displayName="韓国語入力" description="韓国語のドキュメント検索" />
+      <string language="ko-KR" displayName="한국어 입력" description="한국어 문서 검색" />
+      <string language="lt-LT" displayName="Korėjiečių rašymas klaviatūra" description="Dokumento ieška korėjiečių kalba" />
+      <string language="lv-LV" displayName="Korejiešu valoda, rakstīšana" description="Dokumentu meklēšana korejiešu valodai" />
+      <string language="nb-NO" displayName="Koreansk innskriving" description="Dokumentsøk for koreansk" />
+      <string language="nl-NL" displayName="Koreaans typen" description="Documenten doorzoeken voor Koreaans" />
+      <string language="pl-PL" displayName="Pisanie w języku koreańskim" description="Przeszukiwanie dokumentów dla języka koreańskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Korean typing]לף" description="‏‏أبع[Document searching for Korean]לף" />
+      <string language="qps-ploc" displayName="[2qBrS][Ќőřэǻπ ťурīиĝ !!!]" description="[6qw7e][Đóćµмёπŧ šэãŗčђĭηġ ƒοя Κоґĕåи !!! !!! ]" />
+      <string language="pt-BR" displayName="Digitação em coreano" description="Pesquisa de documento para coreano" />
+      <string language="pt-PT" displayName="Escrita em coreano" description="Pesquisa de documentos para Coreano" />
+      <string language="ro-RO" displayName="Tastare pentru coreeană" description="Căutare în documente pentru coreeană" />
+      <string language="ru-RU" displayName="Ввод с клавиатуры для корейского языка" description="Поиск в документе для корейского языка" />
+      <string language="sk-SK" displayName="Písanie – kórejčina" description="Vyhľadávanie v dokumentoch pre kórejčinu" />
+      <string language="sl-SI" displayName="Tipkanje za korejščino" description="Iskanje po dokumentu za korejščino" />
+      <string language="sr-Latn-RS" displayName="Kucanje za koreanski" description="Pretraživanje dokumenata za korejski" />
+      <string language="sv-SE" displayName="Skriva på koreanska" description="Dokumentsökning för koreanska" />
+      <string language="th-TH" displayName="พิมพ์ภาษาเกาหลี" description="การค้นหาเอกสารเกาหลี" />
+      <string language="tr-TR" displayName="Korece yazma" description="Kore dili için belge arama" />
+      <string language="uk-UA" displayName="Введення тексту: корейська" description="Пошук у документі: корейська" />
+      <string language="zh-CN" displayName="朝鲜语键入" description="朝鲜语文档搜索" />
+      <string language="zh-TW" displayName="韓文輸入" description="適用於韓文的文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="ko-kr" />
+      </capability>
+    </declareCapability>
+    <update name="e1ed9a971bf7924e3f0182f8df339de1">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-ko-kr-merged-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="eafad03a1f1976df29757869e0c09211">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-TextInput-ko-kr-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="76eeff25cfb81845b7c2731fb079defa">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-ko-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="181210ae77f348e44bad1db439cad2d6">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-ko-kr-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="23356181" />
+  </package>
+</assembly>

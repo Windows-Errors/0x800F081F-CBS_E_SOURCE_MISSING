@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling and document searching for Bangla (Bangladesh)" displayName="Bangla (Bangladesh) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-bn-bd-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="40" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة البنغالية (بنغلاديش)" description="التدقيق الإملائي والبحث في المستند باللغة البنغالية (بنجلاديش)" />
+      <string language="bg-BG" displayName="Въвеждане на бангла (Бангладеш)" description="Правописна проверка и търсене на документ за бангла (Бангладеш)" />
+      <string language="cs-CZ" displayName="Psaní v bengálštině (Bangladéš)" description="Kontrola pravopisu a hledání v dokumentech pro bengálštinu (Bangladéš)" />
+      <string language="da-DK" displayName="Indtastning på bangla (Bangladesh)" description="Stavekontrol og dokumentsøgning til bangla (Bangladesh)" />
+      <string language="de-DE" displayName="Eingabe Bangla (Bangladesch)" description="Rechtschreibprüfung und Dokumentsuche für Bangla (Bangladesch)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Βεγγαλικά (Μπαγκλαντές)" description="Ορθογραφία και αναζήτηση εγγράφου για Βεγγαλικά (Μπαγκλαντές)" />
+      <string language="en-GB" displayName="Bangla (Bangladesh) typing" description="Spelling and document searching for Bangla (Bangladesh)" />
+      <string language="en-US" displayName="Bangla (Bangladesh) typing" description="Spelling and document searching for Bangla (Bangladesh)" />
+      <string language="es-ES" displayName="Escritura de bangla (Bangladesh)" description="Ortografía y búsqueda de documentos en bangla (Bangladesh)" />
+      <string language="es-MX" displayName="Escritura en bangla (Bangladesh)" description="Ortografía y búsqueda de documentos en bangla (Bangladesh)" />
+      <string language="et-EE" displayName="Tippimine bengali (Bangladesh) keeles" description="Õigekirjakontroll ja dokumentidest otsimine bengali (Bangladesh) keele jaoks" />
+      <string language="fi-FI" displayName="Banglan (Bangladesh) kirjoittaminen" description="Bengalin (Bangladesh) oikeinkirjoitus ja asiakirjahaku" />
+      <string language="fr-CA" displayName="Écriture bengalie (Bangladesh)" description="Orthographe et recherche de document en bengali (Bangladesh)" />
+      <string language="fr-FR" displayName="Saisie en bangla (Bangladesh)" description="Orthographe et recherche de document pour Bangla (Bangladesh)" />
+      <string language="he-IL" displayName="הקלדה בבנגלית (בנגלדש)" description="איות וחיפוש מסמכים לבנגלית (בנגלדש)" />
+      <string language="hr-HR" displayName="Bengalski (Bangladeš) - tipkanje" description="Provjera pravopisa i pretraživanje dokumenata za bengalski (Bangladeš)" />
+      <string language="hu-HU" displayName="Bangla (bangladesi) gépelés" description="Helyesírás-ellenőrzés és keresés a dokumentumokban bangla (Banglades) nyelven" />
+      <string language="it-IT" displayName="Digitazione bengalese (Bangladesh)" description="Controllo ortografia e ricerca di documenti per bengalese (Bangladesh)" />
+      <string language="ja-JP" displayName="バングラ語 (バングラデシュ) 入力" description="バングラ語 (バングラデシュ) のスペル チェックとドキュメント検索" />
+      <string language="ko-KR" displayName="벵골어(방글라데시) 입력" description="벵골어(방글라데시) 맞춤법 및 문서 검색" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra bengalų (Bangladešas) kalba" description="Rašyba ir dokumento ieška bengalų (Bangladešas) kalba" />
+      <string language="lv-LV" displayName="Bengāļu (Bangladeša) valodas mašīnrakstīšana" description="Pareizrakstība un dokumentu meklēšana bengāļu valodai (Bangladeša)" />
+      <string language="nb-NO" displayName="Bangla (Bangladesh) inntasting" description="Stavekontroll og dokumentsøk for Bengali (Bangladesh)" />
+      <string language="nl-NL" displayName="Bengalees (Bangladesh) typen" description="Spelling en documenten doorzoeken voor Bengalees (Bangladesh)" />
+      <string language="pl-PL" displayName="Pisanie w języku bengalskim (Bangladesz)" description="Pisownia i przeszukiwanie dokumentów dla języka bengalskiego (Bangladesz)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Bangla (Bangladesh) typing]לף" description="‏‏أبع[Spelling and document searching for Bangla (Bangladesh)]לף" />
+      <string language="qps-ploc" displayName="[519w7][Βǻŉğĺǻ (Ъäņģŀåð℮śħ) ţўρїиĝ !!! !!!]" description="[6CRdf][Šрёłľΐňģ ªлđ đöċŭmеňт šεāŗсћĩņĝ ƒõя Бāŋġĺā (Вãńġℓаď℮ŝн) !!! !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Digitação de bangla (Bangladesh)" description="Ortografia e pesquisa em documento para bangla (Bangladesh)" />
+      <string language="pt-PT" displayName="Escrita em bangla (Bangladesh)" description="Ortografia e pesquisa de documentos para bangla (Bangladeche)" />
+      <string language="ro-RO" displayName="Tastare pentru bangla (Bangladesh)" description="Ortografie și căutare în documente pentru bangla (Bangladesh)" />
+      <string language="ru-RU" displayName="Ввод на бенгальском языке (Бангладеш)" description="Проверка орфографии и поиск в документе для бенгальского языка (Бангладеш)" />
+      <string language="sk-SK" displayName="Písanie v bengálčine (Bangladéš)" description="Kontrola pravopisu a vyhľadávanie v dokumentoch pre bengálčinu (Bangladéš)" />
+      <string language="sl-SI" displayName="Vnašanje v bangladeščini (Bangladeš)" description="Črkovanje in iskanje po dokumentu za bangladeščino (Bangladeš)" />
+      <string language="sr-Latn-RS" displayName="Bangla (Bangladeš): kucanje" description="Pravopis i pretraživanje dokumenata za jezik bangla (Bangladeš)" />
+      <string language="sv-SE" displayName="Skriva på bangla (Bangladesh)" description="Stavning och dokumentsökning för bangla (Bangladesh)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาบังกลา (บังกลาเทศ)" description="การสะกดและการค้นหาเอกสารภาษาบังคลา (บังคลาเทศ)" />
+      <string language="tr-TR" displayName="Bangla (Bangladeş) yazısı" description="Bangla (Hindistan) için yazım denetimi ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту мовою бангла (Бангладеш)" description="Перевірка орфографії та пошук у документах: банґла (Банґладеш)" />
+      <string language="zh-CN" displayName="孟加拉语(孟加拉国)输入法" description="孟加拉语(孟加拉国)拼写和文档搜索" />
+      <string language="zh-TW" displayName="孟加拉文 (孟加拉) 輸入" description="適用於孟加拉文 (孟加拉) 的拼字檢查與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="bn-bd" />
+      </capability>
+    </declareCapability>
+    <update name="6e1cfff218863cd3b7548ec4ca36ac57">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-bn-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="8346673d060c1c7f1b6e1fd730f1d69a">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-Common-bn-gu-kn-ml-etc-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="22531dd3cf4029a9871b469ca57e6eaf">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-bn-bd-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="1bf161d249e33a3fc6a362cc026f426a">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-bn-bd-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="13365148" />
+  </package>
+</assembly>

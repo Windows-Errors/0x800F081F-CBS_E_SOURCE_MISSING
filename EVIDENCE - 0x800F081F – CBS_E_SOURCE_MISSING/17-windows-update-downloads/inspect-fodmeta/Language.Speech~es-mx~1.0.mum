@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana and speech recognition for Spanish (Mexico)" displayName="Spanish (Mexico) speech recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-es-mx-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="306" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="التعرف على الكلام للغة الأسبانية (المكسيك)" description="Cortana والتعرف على الصوت للغة الأسبانية (المكسيك)" />
+      <string language="bg-BG" displayName="Разпознаване на говор за испански (Мексико)" description="Cortana и разпознаване на говор за испански (Мексико)" />
+      <string language="cs-CZ" displayName="Rozpoznávání řeči pro španělštinu (Mexiko)" description="Cortana a rozpoznávání řeči pro španělštinu (Mexiko)" />
+      <string language="da-DK" displayName="Spansk (Mexico) talegenkendelse" description="Cortana og talegenkendelse til spansk (Mexico)" />
+      <string language="de-DE" displayName="Spanisch (Mexiko) Spracherkennung" description="Cortana und Spracherkennung für Spanisch (Mexiko)" />
+      <string language="el-GR" displayName="Αναγνώριση ομιλίας για Ισπανικά (Μεξικού)" description="Cortana και αναγνώριση ομιλίας για Ισπανικά (Μεξικού)" />
+      <string language="en-GB" displayName="Spanish (Mexico) speech recognition" description="Cortana and speech recognition for Spanish (Mexico)" />
+      <string language="en-US" displayName="Spanish (Mexico) speech recognition" description="Cortana and speech recognition for Spanish (Mexico)" />
+      <string language="es-ES" displayName="Reconocimiento de voz en español (México)" description="Cortana y reconocimiento de voz para español (México)" />
+      <string language="es-MX" displayName="Reconocimiento de voz en español (México)" description="Cortana y reconocimiento de voz para español (México)" />
+      <string language="et-EE" displayName="Hispaania keele (Mehhiko) kõnetuvastus" description="Cortana ja kõnetuvastus hispaania keele jaoks (Mehhiko)" />
+      <string language="fi-FI" displayName="Espanjan (Meksiko) puheentunnistus" description="Cortana ja puheentunnistus espanjalle (Meksiko)" />
+      <string language="fr-CA" displayName="Reconnaissance vocale pour l'espagnol (Mexique)" description="Cortana et reconnaissance vocale en espagnol (Mexique)" />
+      <string language="fr-FR" displayName="Reconnaissance vocale en espagnol (Mexique)" description="Cortana et reconnaissance vocale en espagnol (Mexique)" />
+      <string language="he-IL" displayName="זיהוי דיבור לספרדית (מקסיקו)" description="Cortana וזיהוי דיבור לספרדית (מקסיקו)" />
+      <string language="hr-HR" displayName="Prepoznavanje govora na španjolskom (Meksiko)" description="Cortana i prepoznavanje govora za španjolski (Meksiko)" />
+      <string language="hu-HU" displayName="Spanyol (Mexikó) beszédfelismerés" description="Cortana és beszédfelismerés (mexikói) spanyol nyelven" />
+      <string language="it-IT" displayName="Spagnolo (Messico), riconoscimento vocale" description="Cortana e riconoscimento vocale per spagnolo (Messico)" />
+      <string language="ja-JP" displayName="スペイン語 (メキシコ) の音声認識" description="スペイン語 (メキシコ) の Cortana と音声認識" />
+      <string language="ko-KR" displayName="스페인어(멕시코) 음성 인식" description="스페인어(멕시코) Cortana 및 음성 인식" />
+      <string language="lt-LT" displayName="Kalbėjimo ispanų kalba (Meksika) atpažinimas" description="„Cortana“ ir kalbėjimo atpažinimas ispanų kalba (Meksika)" />
+      <string language="lv-LV" displayName="Runas atpazīšana spāņu (Meksika) valodai" description="Cortana un runas atpazīšana spāņu (Meksika) valodai" />
+      <string language="nb-NO" displayName="Spansk (Mexico) – talegjenkjenning" description="Cortana og talegjenkjenning for spansk (Mexico)" />
+      <string language="nl-NL" displayName="Spaans (Mexico), spraakherkenning" description="Cortana en spraakherkenning voor Spaans (Mexico)" />
+      <string language="pl-PL" displayName="Rozpoznawanie mowy dla języka hiszpańskiego (Meksyk)" description="Cortana i rozpoznawanie mowy dla języka hiszpańskiego (Meksyk)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Spanish (Mexico) speech recognition]לף" description="‏‏أبع[Cortana and speech recognition for Spanish (Mexico)]לף" />
+      <string language="qps-ploc" displayName="[2ghvY][Ѕρăⁿïŝђ (Μêжïĉо) ѕφě℮çħ гĕĉόĝñïтιθń !!! !!! !]" description="[qZtQD][Сθřťдŉá аņď śφєèςћ гèċοġліţíöň ƒöŕ Ŝφâηíŝн (Μёхĩςŏ) !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Reconhecimento de fala em espanhol (México)" description="Cortana e reconhecimento de fala para espanhol (México)" />
+      <string language="pt-PT" displayName="Reconhecimento de voz para espanhol (México)" description="Cortana e reconhecimento de voz para espanhol (México)" />
+      <string language="ro-RO" displayName="Recunoașterea vorbirii pentru spaniolă (Mexic)" description="Cortana și recunoașterea vorbirii pentru spaniolă (Mexic)" />
+      <string language="ru-RU" displayName="Распознавание речи для испанского языка (Мексика)" description="Кортана и распознавание речи для испанского языка (Мексика)" />
+      <string language="sk-SK" displayName="Rozpoznávanie reči – španielčina (Mexiko)" description="Cortana a rozpoznávanie reči pre španielčinu (Mexiko)" />
+      <string language="sl-SI" displayName="Prepoznavanje govora za španščino (Mehika)" description="Cortana in prepoznavanje govora za španščino (Mehika)" />
+      <string language="sr-Latn-RS" displayName="Prepoznavanje govora za španski (Meksiko)" description="Cortana i prepoznavanje govora za španski (Meksiko)" />
+      <string language="sv-SE" displayName="Taligenkänning för spanska (Mexiko)" description="Cortana och taligenkänning för spanska (Mexiko)" />
+      <string language="th-TH" displayName="การรู้จำเสียงภาษาสเปน (เม็กซิโก)" description="Cortana และการรู้จำเสียงสำหรับภาษาสเปน (เม็กซิโก)" />
+      <string language="tr-TR" displayName="İspanyolca (Meksika) konuşma tanıma" description="İspanyolca (Meksika) için Cortana ve konuşma tanıma" />
+      <string language="uk-UA" displayName="Розпізнавання мовлення: іспанська мова (Мексика)" description="Cortana та розпізнавання мовлення: іспанська мова (Мексика)" />
+      <string language="zh-CN" displayName="西班牙语(墨西哥)语音识别" description="西班牙语(墨西哥) Cortana 和语音识别" />
+      <string language="zh-TW" displayName="西班牙文 (墨西哥) 語音辨識" description="適用於西班牙文 (墨西哥) 的 Cortana 與語音辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Speech" version="1.0" language="es-mx" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="es-mx" />
+      </dependency>
+    </declareCapability>
+    <update name="b6e873074314f74a2bf959a861b932a6">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-es-mx-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="2e4574853e0c40c85c5643db8b83b1ae">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-es-mx-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="6093078" />
+  </package>
+</assembly>

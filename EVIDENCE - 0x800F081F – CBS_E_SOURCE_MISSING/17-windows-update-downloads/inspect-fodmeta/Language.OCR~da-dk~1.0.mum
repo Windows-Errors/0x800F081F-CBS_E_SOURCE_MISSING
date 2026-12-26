@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Optical character recognition for Danish" displayName="Danish optical character recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-da-dk-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="267" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تعرّف بصري على الحروف الدانمركية" description="تعرّف بصري على الحروف الدانماركية" />
+      <string language="bg-BG" displayName="Оптично разпознаване на знаци за датски" description="Оптично разпознаване на знаци за датски" />
+      <string language="cs-CZ" displayName="Technologie OCR pro dánštinu" description="Optické rozpoznávání znaků pro dánštinu" />
+      <string language="da-DK" displayName="Dansk optisk tegngenkendelse" description="Optisk tegngenkendelse for dansk" />
+      <string language="de-DE" displayName="optische Zeichenerkennung für Dänisch" description="Optische Zeichenerkennung für Dänisch" />
+      <string language="el-GR" displayName="Οπτική αναγνώριση χαρακτήρων Δανικών" description="Οπτική αναγνώριση χαρακτήρων για Δανικά" />
+      <string language="en-GB" displayName="Danish optical character recognition" description="Optical character recognition for Danish" />
+      <string language="en-US" displayName="Danish optical character recognition" description="Optical character recognition for Danish" />
+      <string language="es-ES" displayName="Reconocimiento óptico de caracteres del danés" description="Reconocimiento óptico de caracteres para danés" />
+      <string language="es-MX" displayName="Reconocimiento óptico de caracteres en danés" description="Reconocimiento óptico de caracteres para danés" />
+      <string language="et-EE" displayName="Taani keele optiline märgituvastus" description="Optiline märgituvastus taani keele jaoks" />
+      <string language="fi-FI" displayName="Tanskan optinen merkkien tunnistus" description="Tanskan optinen merkkien tunnistus" />
+      <string language="fr-CA" displayName="Reconnaissance optique des caractères danois" description="Reconnaissance optique de caractères pour le danois" />
+      <string language="fr-FR" displayName="Reconnaissance optique des caractères danois" description="Reconnaissance optique de caractères pour le danois" />
+      <string language="he-IL" displayName="זיהוי אופטי של תווים דניים" description="זיהוי תווים אופטי בדנית" />
+      <string language="hr-HR" displayName="Optičko prepoznavanje znakova na danskom" description="Optičko prepoznavanje znakova za danski" />
+      <string language="hu-HU" displayName="Dán optikai karakterfelismerés" description="Optikai karakterfelismerés dán nyelven" />
+      <string language="it-IT" displayName="Danese, riconoscimento ottico dei caratteri" description="Riconoscimento ottico dei caratteri per danese" />
+      <string language="ja-JP" displayName="デンマーク語の光学式文字認識" description="デンマーク語の光学式文字認識" />
+      <string language="ko-KR" displayName="덴마크어 광학 인식" description="덴마크어 광학 인식" />
+      <string language="lt-LT" displayName="Danų kalbos optinis ženklų atpažinimas" description="Danų kalbos optinis ženklų atpažinimas" />
+      <string language="lv-LV" displayName="Dāņu valodas optiskā rakstzīmju pazīšana" description="Optiskā rakstzīmju pazīšana dāņu valodai" />
+      <string language="nb-NO" displayName="Dansk, optisk tegngjenkjenning" description="Optisk tegngjenkjenning for dansk" />
+      <string language="nl-NL" displayName="Deens, optische tekenherkenning" description="Optische tekenherkenning voor Deens" />
+      <string language="pl-PL" displayName="Optyczne rozpoznawanie znaków w języku duńskim" description="Optyczne rozpoznawanie znaków dla języka duńskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Danish optical character recognition]לף" description="‏‏أبع[Optical character recognition for Danish]לף" />
+      <string language="qps-ploc" displayName="[rwqeo][Đǻήĭŝђ οрťíςąŀ çђâřāčτèѓ ґėćόġиΐŧΐôй !!! !!! !!]" description="[21e4g][Орţĩĉãℓ çĥâŗäсťëŗ яĕ¢ŏĝņïţíôń ƒοř Đáňįѕħ !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Reconhecimento óptico de caracteres em dinamarquês" description="Reconhecimento óptico de caracteres para dinamarquês" />
+      <string language="pt-PT" displayName="Reconhecimento ótico de carateres para dinamarquês" description="Reconhecimento ótico de carateres para dinamarquês" />
+      <string language="ro-RO" displayName="Recunoașterea optică a caracterelor pentru daneză" description="Recunoașterea optică a caracterelor pentru daneză" />
+      <string language="ru-RU" displayName="Распознавание текста для датского языка" description="Распознавание текста для датского языка" />
+      <string language="sk-SK" displayName="Optické rozpoznávanie znakov OCR pre dánčinu" description="Optické rozpoznávanie znakov OCR pre dánčinu" />
+      <string language="sl-SI" displayName="Optično prepoznavanje znakov za danščino" description="Optično prepoznavanje znakov za danščino" />
+      <string language="sr-Latn-RS" displayName="danski – optičko prepoznavanje znakova" description="Optičko prepoznavanje znakova za danski" />
+      <string language="sv-SE" displayName="Optisk teckenläsning för danska" description="Optisk teckenläsning för danska" />
+      <string language="th-TH" displayName="การรู้จำอักขระด้วยแสงสำหรับภาษาเดนมาร์ก" description="การรู้จำอักขระด้วยแสงสำหรับภาษาเดนมาร์ก" />
+      <string language="tr-TR" displayName="Danca optik karakter tanıma" description="Danca için optik karakter tanıma" />
+      <string language="uk-UA" displayName="Оптичне розпізнавання символів: данська мова" description="Оптичне розпізнавання символів для данської мови" />
+      <string language="zh-CN" displayName="丹麦语光学字符识别" description="丹麦语光学字符识别" />
+      <string language="zh-TW" displayName="丹麥文光學字元辨識" description="適用於丹麥文的光學字元辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.OCR" version="1.0" language="da-dk" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="da-dk" />
+      </dependency>
+    </declareCapability>
+    <update name="d284f5927686bbe29f9c22c629dd7b3f">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-da-dk-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="219107" />
+  </package>
+</assembly>

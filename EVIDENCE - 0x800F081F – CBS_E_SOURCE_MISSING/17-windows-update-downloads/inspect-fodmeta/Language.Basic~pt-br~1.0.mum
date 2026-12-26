@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling, text prediction, and document searching for Portuguese (Brazil)" displayName="Portuguese (Brazil) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-pt-br-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="116" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة البرتغالية (البرازيل)" description="التدقيق الإملائي وتوقع النص والبحث في المستند للبرتغالية (البرازيل)" />
+      <string language="bg-BG" displayName="Въвеждане на португалски език (Бразилия)" description="Правописна проверка, предсказване на текст и търсене в документи за португалски език (Бразилия)" />
+      <string language="cs-CZ" displayName="Psaní v portugalštině (Brazílie)" description="Kontrola pravopisu, prediktivní vkládání textu a hledání v dokumentech pro portugalštinu (Brazílie)" />
+      <string language="da-DK" displayName="Portugisisk (Brasilien) indtastning" description="Stavekontrol, tekstfuldførelse og dokumentsøgning til portugisisk (Brasilien)" />
+      <string language="de-DE" displayName="Eingabe Portugiesisch (Brasilien)" description="Rechtschreibprüfung, Textvorhersage und Dokumentsuche für Portugiesisch (Brasilien)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση Πορτογαλικών (Βραζιλίας)" description="Ορθογραφία, πρόβλεψη κειμένου και αναζήτηση εγγράφων για Πορτογαλικά (Βραζιλίας)" />
+      <string language="en-GB" displayName="Portuguese (Brazil) typing" description="Spelling, text prediction and document searching for Portuguese (Brazil)" />
+      <string language="en-US" displayName="Portuguese (Brazil) typing" description="Spelling, text prediction, and document searching for Portuguese (Brazil)" />
+      <string language="es-ES" displayName="Escritura en portugués (Brasil)" description="Ortografía, predicción de texto y búsqueda de documentos para portugués (Brasil)" />
+      <string language="es-MX" displayName="Escritura en portugués (Brasil)" description="Ortografía, predicción de texto y búsqueda de documentos para portugués (Brasil)" />
+      <string language="et-EE" displayName="Tippimine portugali keeles (Brasiilia)" description="Õigekirjakontroll, tekstiennustus ja dokumentidest otsimine portugali keele jaoks (Brasiilia)" />
+      <string language="fi-FI" displayName="Portugalin (Brasilia) kirjoitus" description="Oikeinkirjoitus, ennakoiva tekstinsyöttö ja asiakirjahaku portugalille (Brasilia)" />
+      <string language="fr-CA" displayName="Saisie en portugais (Brésil)" description="Orthographe, accélérateur de saisie et recherche de document pour le portugais (Brésil)" />
+      <string language="fr-FR" displayName="Frappe en portugais (Brésil)" description="Vérification d'orthographe, accélérateur de saisie et recherche de documents en portugais (Brésil)" />
+      <string language="he-IL" displayName="הקלדה עבור פורטוגזית (ברזילאית)" description="איות, חיזוי טקסט וחיפוש מסמכים לפורטוגזית (ברזיל)" />
+      <string language="hr-HR" displayName="Tipkanje na portugalskom (Brazil)" description="Provjera pravopisa, predviđanje teksta i pretraživanje dokumenata za portugalski (Brazil)" />
+      <string language="hu-HU" displayName="Portugál (brazíliai) gépelés" description="Helyesírás-ellenőrzés, prediktív szövegbevitel és keresés a dokumentumokban (brazíliai) portugál nyelven" />
+      <string language="it-IT" displayName="Digitazione portoghese (Brasile)" description="Controllo ortografia, completamento del testo e ricerca di documenti per portoghese (Brasile)" />
+      <string language="ja-JP" displayName="ポルトガル語 (ブラジル) 入力" description="ポルトガル語 (ブラジル) のスペル チェック、予測入力、およびドキュメント検索" />
+      <string language="ko-KR" displayName="포르투갈어(브라질) 입력" description="포르투갈어(브라질) 맞춤법, 텍스트 자동 완성 및 문서 검색" />
+      <string language="lt-LT" displayName="Portugalų (Brazilija) rašymas klaviatūra" description="Rašyba, teksto numatymas ir dokumento ieška portugalų kalba (Brazilija)" />
+      <string language="lv-LV" displayName="Portugāļu (Brazīlija) valoda, rakstīšana" description="Pareizrakstība, teksta paredzēšana un dokumentu meklēšana portugāļu valodai (Brazīlija)" />
+      <string language="nb-NO" displayName="Portugisisk innskriving (Brasil)" description="Stavekontroll, tekstforutsigelse og dokumentsøk for portugisisk (Brasil)" />
+      <string language="nl-NL" displayName="Portugees (Brazilië) typen" description="Spelling, tekstvoorspelling en documenten doorzoeken voor Portugees (Brazilië)" />
+      <string language="pl-PL" displayName="Pisanie w języku portugalskim (Brazylia)" description="Pisownia, podpowiadanie tekstu i przeszukiwanie dokumentów dla języka portugalskiego (Brazylia)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Portuguese (Brazil) typing]לף" description="‏‏أبع[Spelling, text prediction, and document searching for Portuguese (Brazil)]לף" />
+      <string language="qps-ploc" displayName="[YP9pC][Рòяŧųģϋёŝе (Вяáżίł) τγφíπġ !!! !!!]" description="[2qw3u][Şр℮łĺϊņģ, ťëхŧ рŕëđįсτιоη, ąⁿδ ďб¢ųмэйτ ŝέāґсђΐиğ ƒöг Рοѓŧûĝũĕѕ℮ (Бřăžϊł) !!! !!! !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Digitação em português (Brasil)" description="Ortografia, previsão de texto e pesquisa de documento para português (Brasil)" />
+      <string language="pt-PT" displayName="Escrita em português (Brasil)" description="Ortografia, predição de texto e pesquisa de documentos para Português (Brasil)" />
+      <string language="ro-RO" displayName="Tastare pentru portugheză (Brazilia)" description="Ortografie, predicție text și căutare în documente pentru portugheză (Brazilia)" />
+      <string language="ru-RU" displayName="Ввод с клавиатуры для португальского языка (Бразилия)" description="Проверка орфографии, прогнозирование текста и поиск в документе для португальского языка (Бразилия)" />
+      <string language="sk-SK" displayName="Písanie – portugalčina (Brazília)" description="Kontrola pravopisu, dokončovanie textu a vyhľadávanie v dokumentoch pre portugalčinu (Brazília)" />
+      <string language="sl-SI" displayName="Tipkanje za portugalščino (Brazilija)" description="Črkovanje, predvidevanje besedila in iskanje po dokumentu za portugalščino (Brazilija)" />
+      <string language="sr-Latn-RS" displayName="Kucanje za portugalski (Brazil)" description="Pravopis, predviđanje teksta i pretraživanje dokumenata za portugalski (Brazil)" />
+      <string language="sv-SE" displayName="Skriva på portugisiska (Brasilien)" description="Stavning, textförutsägelse och dokumentsökning för portugisiska (Brasilien)" />
+      <string language="th-TH" displayName="พิมพ์ภาษาโปรตุเกส (บราซิล)" description="การสะกด การคาดเดาข้อความ และการค้นหาเอกสารโปรตุเกส (บราซิล)" />
+      <string language="tr-TR" displayName="Portekizce (Brezilya) yazma" description="Portekizce (Brezilya) için yazım denetimi, metin tahmini ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту: португальська (Бразилія)" description="Перевірка правопису, завбачливий ввід тексту та пошук у документі: португальська (Бразилія)" />
+      <string language="zh-CN" displayName="巴西葡萄牙语键入" description="葡萄牙语(巴西)拼写、文本预测和文档搜索" />
+      <string language="zh-TW" displayName="葡萄牙文 (巴西) 輸入" description="適用於葡萄牙文 (巴西) 的拼字檢查、文字預測與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="pt-br" />
+      </capability>
+    </declareCapability>
+    <update name="ad40cdcbd5c1706cb5d354d0c580cee7">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-Common-hi-it-nb-pt-sv-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="11f3528c9d2f14dd8900d1ef7396ffe8">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-pt-br-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="134aeaf054ad4bb3ed0973de26f82d32">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Hyphenation-Dictionaries-pt-br-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="075db2dcb7c6343e81f3354100f6bd7e">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-pt-br-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="6fbc5ff4d157edc1f169c10dc3c5f256">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-TextPrediction-Dictionaries-pt-br-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="048eb9add2b1086aa64a6f0f93e05fb2">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-pt-br-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="29509261" />
+  </package>
+</assembly>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana, text-to-speech, and Narrator for Portuguese (Portugal)" displayName="Portuguese (Portugal) text-to-speech" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-pt-pt-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="351" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تحويل النص إلى كلام باللغة البرتغالية (البرتغال)" description="Cortana وتحويل النص إلى كلام والراوي للبرتغالية (البرتغال)" />
+      <string language="bg-BG" displayName="Функция „от текст към говор“ за португалски (Португалия)" description="Cortana, функция „от текст към говор“ и „Разказвач“ за португалски (Португалия)" />
+      <string language="cs-CZ" displayName="Převod textu na řeč pro portugalštinu (Portugalsko)" description="Cortana, převod textu na řeč a Předčítání pro portugalštinu (Portugalsko)" />
+      <string language="da-DK" displayName="Tekst-til-tale portugisisk (Portugal)" description="Cortana, tekst-til-tale og Oplæser til portugisisk (Portugal)" />
+      <string language="de-DE" displayName="Portugiesisch (Portugal) Text-zu-Sprache" description="Cortana, Text-zu-Sprache und Sprachausgabe für Portugiesisch (Portugal)" />
+      <string language="el-GR" displayName="Μετατροπή κειμένου σε ομιλία για Πορτογαλικά (Πορτογαλίας)" description="Cortana, μετατροπή κειμένου σε ομιλία και Αφηγητής για Πορτογαλικά (Πορτογαλίας)" />
+      <string language="en-GB" displayName="Portuguese (Portugal) text-to-speech" description="Cortana, text-to-speech and Narrator for Portuguese (Portugal)" />
+      <string language="en-US" displayName="Portuguese (Portugal) text-to-speech" description="Cortana, text-to-speech, and Narrator for Portuguese (Portugal)" />
+      <string language="es-ES" displayName="Texto a voz en portugués (Portugal)" description="Cortana, texto a voz y Narrador para portugués (Portugal)" />
+      <string language="es-MX" displayName="Texto a voz en portugués (Portugal)" description="Cortana, texto a voz y Narrador para portugués (Portugal)" />
+      <string language="et-EE" displayName="Portugali keele (Portugal) kõnesüntees" description="Cortana, kõnesüntees ja jutustaja portugali keele jaoks (Portugal)" />
+      <string language="fi-FI" displayName="Portugalin (Portugali) teksti puheeksi" description="Cortana, teksti puheeksi ja Lukija portugalille (Portugali)" />
+      <string language="fr-CA" displayName="Conversion de texte par synthèse vocale pour le portugais (Portugal)" description="Cortana, conversion de texte par synthèse vocale et Narrateur pour le portugais (Portugal)" />
+      <string language="fr-FR" displayName="Conversion de texte portugais (Portugal) par synthèse vocale" description="Cortana, conversion de texte par synthèse vocale et Narrateur en portugais (Portugal)" />
+      <string language="he-IL" displayName="טקסט לדיבור לפורטוגזית (פורטוגל)" description="Cortana, טקסט לדיבור וקורא טקסטים לפורטוגזית (פורטוגל)" />
+      <string language="hr-HR" displayName="Portugalski (Portugal) tekst u govor" description="Cortana, tekst u govor i Pripovjedač za portugalski (Portugal)" />
+      <string language="hu-HU" displayName="Portugál (Portugália) szövegfelolvasás" description="Cortana, szövegfelolvasás és Narrátor (portugáliai) portugál nyelven" />
+      <string language="it-IT" displayName="Sintesi vocale portoghese (Portogallo)" description="Cortana, sintesi vocale e Assistente vocale per portoghese (Portogallo)" />
+      <string language="ja-JP" displayName="ポルトガル語 (ポルトガル) の音声合成" description="ポルトガル語 (ポルトガル) の Cortana、音声合成、およびナレーター" />
+      <string language="ko-KR" displayName="포르투갈어(포르투갈) 텍스트 음성 변환" description="포르투갈어(포르투갈) Cortana, 텍스트 음성 변환 및 내레이터" />
+      <string language="lt-LT" displayName="Portugalų (Portugalija) k. modulis „tekstas į kalbą“" description="„Cortana“, „tekstas į kalbą“ ir diktorius portugalų kalbai (Portugalija)" />
+      <string language="lv-LV" displayName="Portugāļu (Portugāle) valodas teksta pārveidošana runā" description="Cortana, teksta-runas pārveidotājs un diktors portugāļu (Portugāle) valodai" />
+      <string language="nb-NO" displayName="Portugisisk (Portugal) tekst-til-tale" description="Cortana, tekst-til-tale og Skjermleser for portugisisk (Portugal)" />
+      <string language="nl-NL" displayName="Portugees (Portugal), tekst-naar-spraak" description="Cortana, tekst-naar-spraak en Verteller voor Portugees (Portugal)" />
+      <string language="pl-PL" displayName="Zamiana tekstu na mowę dla języka portugalskiego (Portugalia)" description="Cortana, zamiana tekstu na mowę i Narrator dla języka portugalskiego (Portugalia)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Portuguese (Portugal) text-to-speech]לף" description="‏‏أبع[Cortana, text-to-speech, and Narrator for Portuguese (Portugal)]לף" />
+      <string language="qps-ploc" displayName="[WKieJ][Рőятùġΰèšę (Рθŕŧŭģäļ) тéхť-тθ-ѕρë℮çĥ !!! !!! !!]" description="[rCPmv][€òґťâňā, т℮хŧ-τό-śрéëċħ, ªпđ ∏άŗѓǻŧøґ ƒǿř Рőѓţμĝΰēşė (Ρσгτϋĝāļ) !!! !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Conversão de texto em fala em português (Portugal)" description="Cortana, conversão de texto em fala e Narrador para português (Portugal)" />
+      <string language="pt-PT" displayName="Conversão de texto em voz para português (Portugal)" description="Cortana, conversão de texto em voz e Narrador para português (Portugal)" />
+      <string language="ro-RO" displayName="Text transformat în vorbire pentru portugheză (Portugalia)" description="Cortana, text transformat în vorbire și Narator pentru portugheză (Portugalia)" />
+      <string language="ru-RU" displayName="Преобразование текста в речь для португальского языка (Португалия)" description="Кортана, преобразование текста в речь и экранный диктор для португальского языка (Португалия)" />
+      <string language="sk-SK" displayName="Prevod textu na reč – portugalčina (Portugalsko)" description="Cortana, prevod textu na reč a Moderátor pre portugalčinu (Portugalsko)" />
+      <string language="sl-SI" displayName="Pretvarjanje besedila v govor za portugalščino (Portugalska)" description="Cortana, pretvarjanje besedila v govor in Pripovedovalec za portugalščino (Portugalska)" />
+      <string language="sr-Latn-RS" displayName="portugalski (Portugalija) – tekst u govor" description="Cortana, tekst u govor i Narator za portugalski (Portugalija)" />
+      <string language="sv-SE" displayName="Text till tal för portugisiska (Portugal)" description="Cortana, text till tal och Skärmläsaren för portugisiska (Portugal)" />
+      <string language="th-TH" displayName="การแปลงข้อความเป็นคำพูดภาษาโปรตุเกส (โปรตุเกส)" description="Cortana, การแปลงข้อความเป็นคำพูด และโปรแกรมผู้บรรยายสำหรับภาษาโปรตุเกส (โปรตุเกส)" />
+      <string language="tr-TR" displayName="Portekizce (Portekiz) metin okuma" description="Portekizce (Portekiz) için Cortana, metin okuma ve Ekran Okuyucusu" />
+      <string language="uk-UA" displayName="Синтез мовлення: портуґальська мова (Портуґалія)" description="Cortana, синтез мовлення та Екранний диктор: портуґальська мова (Портуґалія)" />
+      <string language="zh-CN" displayName="葡萄牙语(葡萄牙)文本到语音转换" description="葡萄牙语(葡萄牙) Cortana、文本到语音转换和讲述人" />
+      <string language="zh-TW" displayName="葡萄牙文 (葡萄牙) 文字轉換語音" description="適用於葡萄牙文 (葡萄牙) 的 Cortana、文字轉換語音與朗讀程式" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="pt-pt" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="pt-pt" />
+      </dependency>
+    </declareCapability>
+    <update name="27a5fc2fae62d96d26e65b6eda2f86b1">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-pt-pt-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="7847639b5d64f0792d29fad5948fb098">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-pt-pt-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="10891574" />
+  </package>
+</assembly>

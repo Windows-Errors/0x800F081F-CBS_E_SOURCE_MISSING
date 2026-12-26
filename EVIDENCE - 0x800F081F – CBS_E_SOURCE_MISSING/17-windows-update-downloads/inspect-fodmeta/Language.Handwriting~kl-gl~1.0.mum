@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Kalaallisut" displayName="Kalaallisut handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-kl-gl-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="215" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة الكالاليسوت" description="الكتابة باليد والقلم للغة الكلاليسوت" />
+      <string language="bg-BG" displayName="Ръкописен текст на гренландски" description="Ръкописен текст и перо за гренландски" />
+      <string language="cs-CZ" displayName="Kalaallisut rukopis" description="Rukopis a pero pro Kalaallisut" />
+      <string language="da-DK" displayName="Kalaallisut håndskrift" description="Håndskrift og pen til kalaallisut" />
+      <string language="de-DE" displayName="Kalaallisut-Handschrift" description="Handschrift und Stift für Kalaallisut" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Kalaallisut" description="Χειρόγραφο κείμενο και πένα για Kalaallisut" />
+      <string language="en-GB" displayName="Kalaallisut handwriting" description="Handwriting and pen for Kalaallisut" />
+      <string language="en-US" displayName="Kalaallisut handwriting" description="Handwriting and pen for Kalaallisut" />
+      <string language="es-ES" displayName="Escritura a mano en groenlandés" description="Escritura a mano y a lápiz en groenlandés" />
+      <string language="es-MX" displayName="Escritura a mano en groenlandés" description="Escritura a mano y a lápiz en groenlandés" />
+      <string language="et-EE" displayName="Käsitsikiri grööni keeles" description="Käsitsikiri ja pliiats grööni keele jaoks" />
+      <string language="fi-FI" displayName="Kalaallisutin käsinkirjoitus" description="Käsinkirjoitus ja kynä kalaallisutille" />
+      <string language="fr-CA" displayName="Écriture manuscrite en groenlandais" description="Écriture manuscrite et stylet pour le groenlandais" />
+      <string language="fr-FR" displayName="Écriture manuscrite en groenlandais" description="Écriture manuscrite et stylet pour le groenlandais" />
+      <string language="he-IL" displayName="כתב יד עבור קלאליסוט" description="כתב יד ועט עבור קלאליסוט" />
+      <string language="hr-HR" displayName="Rukopis za Kalaallisut" description="Rukopis i olovka za Kalaallisut" />
+      <string language="hu-HU" displayName="Kalaallisut kézírás-felismerés" description="Kézírás-felismerés és tollkezelés kalaallisut nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale groenlandese" description="Scrittura manuale e penna per groenlandese" />
+      <string language="ja-JP" displayName="カラーリット語の手書き" description="カラーリット語の手書きとペン" />
+      <string language="ko-KR" displayName="칼랄리수트어 필기" description="칼랄리수트어 필기 및 펜" />
+      <string language="lt-LT" displayName="Rankraštis grenlandų kalba" description="Rankraštis ir liestukas grenlandų kalba" />
+      <string language="lv-LV" displayName="Rokraksts koliziešu valodā" description="Rokraksts un pildspalva kalaallisut valodā" />
+      <string language="nb-NO" displayName="Kalaallisut håndskrift" description="Håndskrift og penn for kalaallisut" />
+      <string language="nl-NL" displayName="Kalaallisut handschrift" description="Handschrift en pen voor Kalaallisut" />
+      <string language="pl-PL" displayName="Pismo ręczne w języku Kalaallisut" description="Pismo ręczne i pióro dla języka Kalaallisut" />
+      <string language="qps-plocm" displayName="‏‏أبع[Kalaallisut handwriting]לף" description="‏‏أبع[Handwriting and pen for Kalaallisut]לף" />
+      <string language="qps-ploc" displayName="[D4V52][Кãĺǻªļℓιšųτ ħãⁿđẅříτιņġ !!! !!]" description="[Md2Si][Ήªйđẃŗіťϊńģ āпδ рëл ƒōя Ќàĺаăℓľϊśüţ !!! !!! !]" />
+      <string language="pt-BR" displayName="Manuscrito Groenlandês" description="Manuscrito e caneta para Groenlandês" />
+      <string language="pt-PT" displayName="Escrita manual para kalaallisut" description="Escrita manual e caneta para kalaallisut" />
+      <string language="ro-RO" displayName="Scris de mână în Kalaallisut" description="Scris de mână și stilou pentru Kalaallisut" />
+      <string language="ru-RU" displayName="Рукописный ввод для гренландского языка" description="Рукописный ввод и перо для гренландского языка" />
+      <string language="sk-SK" displayName="Písanie rukou – západná grónčina" description="Písanie rukou a perom pre západnú grónčinu" />
+      <string language="sl-SI" displayName="Rokopis za grenlandščino" description="Rokopis in pero za grenlandščino" />
+      <string language="sr-Latn-RS" displayName="Grenlandski rukopis" description="Rukopis i olovka za grenlandski jezik" />
+      <string language="sv-SE" displayName="Handskrift för kalaallisut" description="Handskrift och penna för kalaallisut" />
+      <string language="th-TH" displayName="ลายมือภาษากรีนแลนด์" description="ลายมือและปากกาสําหรับภาษาภาษา" />
+      <string language="tr-TR" displayName="Kalaallisut el yazısı" description="Kalaallisut dili için el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: гренландська" description="Рукописний текст і перо: гренландська" />
+      <string language="zh-CN" displayName="格陵兰语手写" description="格陵兰语手写和触笔" />
+      <string language="zh-TW" displayName="格陵蘭文手寫" description="適用於格陵蘭文的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="kl-gl" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="kl-gl" />
+      </dependency>
+    </declareCapability>
+    <update name="becb8f9fcb5726193c5f7eaa85dc2094">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-kl-gl-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="c5a826a222fe15cc193c988bf6662ff0">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-kl-gl-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="5393701" />
+  </package>
+</assembly>

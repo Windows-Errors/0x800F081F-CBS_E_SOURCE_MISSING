@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling and document searching for Serbian (Latin)" displayName="Serbian (Latin) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-sr-latn-rs-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="132" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الصربية (اللاتينية)" description="التدقيق الإملائي والبحث في المستند للصربية (اللاتينية)" />
+      <string language="bg-BG" displayName="Въвеждане на сръбски (латиница)" description="Правописна проверка и търсене в документи за сръбски език (латиница)" />
+      <string language="cs-CZ" displayName="Psaní ve srbštině (latinka)" description="Kontrola pravopisu a hledání v dokumentech pro srbštinu (latinka)" />
+      <string language="da-DK" displayName="Indtastning på serbisk (latinsk)" description="Stavekontrol og dokumentsøgning til serbisk (latinsk)" />
+      <string language="de-DE" displayName="Eingabe Serbisch (Lateinisch)" description="Rechtschreibprüfung und Dokumentsuche für Serbisch (Lateinisch)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Σερβικά (Λατινικά)" description="Ορθογραφία και αναζήτηση εγγράφων για Σερβικά (Λατινικά)" />
+      <string language="en-GB" displayName="Serbian (Latin) typing" description="Spelling and document searching for Serbian (Latin)" />
+      <string language="en-US" displayName="Serbian (Latin) typing" description="Spelling and document searching for Serbian (Latin)" />
+      <string language="es-ES" displayName="Escritura de serbio (latino)" description="Ortografía y búsqueda de documentos para serbio (latino)" />
+      <string language="es-MX" displayName="Escritura en serbio (latino)" description="Ortografía y búsqueda de documentos para serbio (latín)" />
+      <string language="et-EE" displayName="Tippimine serbia (ladina) keeles" description="Õigekirjakontroll ja dokumentidest otsimine serbia keele (ladina tähestik) jaoks" />
+      <string language="fi-FI" displayName="Serbian (latinalainen) kirjoittaminen" description="Oikeinkirjoitus ja asiakirjahaku serbialle (latinalainen)" />
+      <string language="fr-CA" displayName="Écriture serbe (latine)" description="Orthographe et recherche de document pour le serbe (latin)" />
+      <string language="fr-FR" displayName="Saisie en serbe (Latin)" description="Vérification d'orthographe et recherche de documents en serbe (Latin)" />
+      <string language="he-IL" displayName="הקלדה בסרבית (לטינית)" description="איות וחיפוש מסמכים לסרבית (לטינית)" />
+      <string language="hr-HR" displayName="Srpski (latinica) - tipkanje" description="Provjera pravopisa i pretraživanje dokumenata za srpski (latinica)" />
+      <string language="hu-HU" displayName="Szerb (latin betűs) gépelés" description="Helyesírás-ellenőrzés és keresés a dokumentumokban (latin betűs) szerb nyelven" />
+      <string language="it-IT" displayName="Digitazione serbo (alfabeto latino)" description="Controllo ortografia e ricerca di documenti per serbo (alfabeto latino)" />
+      <string language="ja-JP" displayName="セルビア語 (ラテン) 入力" description="セルビア語 (ラテン) のスペル チェックとドキュメント検索" />
+      <string language="ko-KR" displayName="세르비아어(라틴 문자) 입력" description="세르비아어(라틴 문자) 맞춤법 및 문서 검색" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra serbų (lotynų) kalba" description="Rašyba ir dokumento ieška serbų kalba (lotynų)" />
+      <string language="lv-LV" displayName="Serbu (latīņu alfabēts) valodas mašīnrakstīšana" description="Pareizrakstība un dokumentu meklēšana serbu valodai (latīņu alfabēts)" />
+      <string language="nb-NO" displayName="Serbisk (latin) inntasting" description="Stavekontroll og dokumentsøk for serbisk (latinsk)" />
+      <string language="nl-NL" displayName="Servisch (Latijn) typen" description="Spelling en documenten doorzoeken voor Servisch (Latijn)" />
+      <string language="pl-PL" displayName="Pisanie w języku serbskim (łacińskim)" description="Pisownia i przeszukiwanie dokumentów dla języka serbskiego (łaciński)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Serbian (Latin) typing]לף" description="‏‏أبع[Spelling and document searching for Serbian (Latin)]לף" />
+      <string language="qps-ploc" displayName="[JSs08][Ŝėґвιãñ (£ǻťίŉ) ťýφϊпğ !!! !!]" description="[2HPRc][Śφэŀŀιⁿģ άⁿδ δõçΰmелţ śзãŗсħïⁿģ ƒőř Šęѓъіаń (Łàтїη) !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Digitação de sérvio (latino)" description="Ortografia e pesquisa de documento para sérvio (latino)" />
+      <string language="pt-PT" displayName="Escrita em sérvio (latim)" description="Ortografia e pesquisa de documentos para Sérvio (Latino)" />
+      <string language="ro-RO" displayName="Tastare pentru sârbă (latin)" description="Ortografie și căutare în documente pentru sârbă (latin)" />
+      <string language="ru-RU" displayName="Ввод на сербском языке (латиница)" description="Проверка орфографии и поиск в документе для сербского языка (латиница)" />
+      <string language="sk-SK" displayName="Písanie v srbčine (latinka)" description="Kontrola pravopisu a vyhľadávanie v dokumentoch pre srbčinu (latinka)" />
+      <string language="sl-SI" displayName="Vnašanje v srbščini (latinica)" description="Črkovanje in iskanje po dokumentu za srbščino (latinica)" />
+      <string language="sr-Latn-RS" displayName="Srpski (latinica): kucanje" description="Pravopis i pretraživanje dokumenata za srpski (latinica)" />
+      <string language="sv-SE" displayName="Skriva på serbiska (latinsk)" description="Stavning och dokumentsökning för serbiska (latinsk)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาเซอร์เบีย (ละติน)" description="การสะกดและการค้นหาเอกสารเซอร์เบีย (ละติน)" />
+      <string language="tr-TR" displayName="Sırpça (Latin) yazı" description="Sırpça (Latin) için yazım denetimi ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту сербською мовою (латиниця)" description="Перевірка правопису та пошук у документі: сербська (латиниця)" />
+      <string language="zh-CN" displayName="塞尔维亚语(拉丁语)输入法" description="塞尔维亚语(拉丁语)拼写和文档搜索" />
+      <string language="zh-TW" displayName="塞爾維亞文 (拉丁) 輸入" description="適用於塞爾維亞文 (拉丁) 的拼字檢查與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="sr-latn-rs" />
+      </capability>
+    </declareCapability>
+    <update name="c0c10a1eb9dc9a59e77ccd675e6ff1b0">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-Common-bg-ca-hr-is-etc-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="e540a4d24257c381f513d872e9cc886b">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-sr-Latn-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="5a11eff730ebf72edc23990fe01d90e7">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-sr-latn-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="45e4c812558d19193e60cf4d6525781b">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-sr-latn-rs-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="20703944" />
+  </package>
+</assembly>

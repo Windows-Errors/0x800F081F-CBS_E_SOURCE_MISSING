@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Optical character recognition for Bulgarian" displayName="Bulgarian optical character recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-bg-bg-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="264" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تعرّف بصري على الحروف البلغارية" description="تعرّف بصري على الحروف البلغارية" />
+      <string language="bg-BG" displayName="Оптично разпознаване на знаци за български" description="Оптично разпознаване на знаци за български" />
+      <string language="cs-CZ" displayName="Technologie OCR pro bulharštinu" description="Optické rozpoznávání znaků pro bulharštinu" />
+      <string language="da-DK" displayName="Bulgarsk optisk tegngenkendelse" description="Optisk tegngenkendelse for bulgarsk" />
+      <string language="de-DE" displayName="optische Zeichenerkennung für Bulgarisch" description="Optische Zeichenerkennung für Bulgarisch" />
+      <string language="el-GR" displayName="Οπτική αναγνώριση χαρακτήρων Βουλγαρικών" description="Οπτική αναγνώριση χαρακτήρων για Βουλγαρικά" />
+      <string language="en-GB" displayName="Bulgarian optical character recognition" description="Optical character recognition for Bulgarian" />
+      <string language="en-US" displayName="Bulgarian optical character recognition" description="Optical character recognition for Bulgarian" />
+      <string language="es-ES" displayName="Reconocimiento óptico de caracteres del búlgaro" description="Reconocimiento óptico de caracteres para búlgaro" />
+      <string language="es-MX" displayName="Reconocimiento óptico de caracteres en búlgaro" description="Reconocimiento óptico de caracteres para búlgaro" />
+      <string language="et-EE" displayName="Bulgaaria keele optiline märgituvastus" description="Optiline märgituvastus bulgaaria keele jaoks" />
+      <string language="fi-FI" displayName="Bulgarian optinen merkkien tunnistus" description="Bulgarian optinen merkkien tunnistus" />
+      <string language="fr-CA" displayName="Reconnaissance optique des caractères bulgares" description="Reconnaissance optique de caractères pour le bulgare" />
+      <string language="fr-FR" displayName="Reconnaissance optique des caractères bulgares" description="Reconnaissance optique de caractères pour le bulgare" />
+      <string language="he-IL" displayName="זיהוי אופטי של תווים בולגריים" description="זיהוי תווים אופטי בבולגרית" />
+      <string language="hr-HR" displayName="Optičko prepoznavanje znakova na bugarskom" description="Optičko prepoznavanje znakova za bugarski" />
+      <string language="hu-HU" displayName="Bolgár optikai karakterfelismerés" description="Optikai karakterfelismerés bolgár nyelven" />
+      <string language="it-IT" displayName="Bulgaro, riconoscimento ottico dei caratteri" description="Riconoscimento ottico dei caratteri per bulgaro" />
+      <string language="ja-JP" displayName="ブルガリア語の光学式文字認識" description="ブルガリア語の光学式文字認識" />
+      <string language="ko-KR" displayName="불가리아어 광학 인식" description="불가리아어 광학 인식" />
+      <string language="lt-LT" displayName="Bulgarų kalbos optinis ženklų atpažinimas" description="Bulgarų kalbos optinis ženklų atpažinimas" />
+      <string language="lv-LV" displayName="Bulgāru valodas optiskā rakstzīmju pazīšana" description="Optiskā rakstzīmju pazīšana bulgāru valodai" />
+      <string language="nb-NO" displayName="Bulgarsk – optisk tegngjenkjenning" description="Optisk tegngjenkjenning for bulgarsk" />
+      <string language="nl-NL" displayName="Bulgaars, optische tekenherkenning" description="Optische tekenherkenning voor Bulgaars" />
+      <string language="pl-PL" displayName="Optyczne rozpoznawanie znaków w języku bułgarskim" description="Optyczne rozpoznawanie znaków dla języka bułgarskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Bulgarian optical character recognition]לף" description="‏‏أبع[Optical character recognition for Bulgarian]לף" />
+      <string language="qps-ploc" displayName="[rgHng][Ьΰłģαяίªŉ őрţίčáŀ čђаѓǻĉτея ř℮сбģηîτіóŉ !!! !!! !!!]" description="[BEcmx][Óрŧіčåŀ ċħǻѓåстèѓ ŕзċōģйįŧίǿи ƒòґ βϋŀğåґīàň !!! !!! !!! ]" />
+      <string language="pt-BR" displayName="Reconhecimento óptico de caracteres em búlgaro" description="Reconhecimento óptico de caracteres para búlgaro" />
+      <string language="pt-PT" displayName="Reconhecimento ótico de carateres para búlgaro" description="Reconhecimento ótico de carateres para búlgaro" />
+      <string language="ro-RO" displayName="Recunoașterea optică a caracterelor pentru bulgară" description="Recunoașterea optică a caracterelor pentru bulgară" />
+      <string language="ru-RU" displayName="Распознавание текста для болгарского языка" description="Распознавание текста для болгарского языка" />
+      <string language="sk-SK" displayName="Optické rozpoznávanie znakov OCR pre bulharčinu" description="Optické rozpoznávanie znakov OCR pre bulharčinu" />
+      <string language="sl-SI" displayName="Optično prepoznavanje znakov za bolgarščino" description="Optično prepoznavanje znakov za bolgarščino" />
+      <string language="sr-Latn-RS" displayName="bugarski – optičko prepoznavanje znakova" description="Optičko prepoznavanje znakova za bugarski" />
+      <string language="sv-SE" displayName="Optisk teckenläsning för bulgariska" description="Optisk teckenläsning för bulgariska" />
+      <string language="th-TH" displayName="การรู้จำอักขระด้วยแสงสำหรับภาษาบัลแกเรีย" description="การรู้จำอักขระด้วยแสงสำหรับภาษาบัลแกเรีย" />
+      <string language="tr-TR" displayName="Bulgarca optik karakter tanıma" description="Bulgarca için optik karakter tanıma" />
+      <string language="uk-UA" displayName="Оптичне розпізнавання символів: болгарська мова" description="Оптичне розпізнавання символів для болгарської мови" />
+      <string language="zh-CN" displayName="保加利亚语光学字符识别" description="保加利亚语光学字符识别" />
+      <string language="zh-TW" displayName="保加利亞文光學字元辨識" description="適用於保加利亞文的光學字元辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.OCR" version="1.0" language="bg-bg" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="bg-bg" />
+      </dependency>
+    </declareCapability>
+    <update name="bb8c9f5b93afff97bff2d0660f153cb9">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-bg-bg-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="230444" />
+  </package>
+</assembly>

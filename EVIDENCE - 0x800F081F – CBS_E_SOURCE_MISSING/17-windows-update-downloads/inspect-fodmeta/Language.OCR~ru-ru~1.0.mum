@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Optical character recognition for Russian" displayName="Russian optical character recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-ru-ru-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="288" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تعرّف بصري على الحروف الروسية" description="تعرّف بصري على الحروف الروسية" />
+      <string language="bg-BG" displayName="Оптично разпознаване на знаци за руски" description="Оптично разпознаване на знаци за руски" />
+      <string language="cs-CZ" displayName="Technologie OCR pro ruštinu" description="Optické rozpoznávání znaků pro ruštinu" />
+      <string language="da-DK" displayName="Russisk optisk tegngenkendelse" description="Optisk tegngenkendelse for russisk" />
+      <string language="de-DE" displayName="Russisch optische Zeichenerkennung" description="Optische Zeichenerkennung für Russisch" />
+      <string language="el-GR" displayName="Οπτική αναγνώριση χαρακτήρων Ρωσικών" description="Οπτική αναγνώριση χαρακτήρων για Ρωσικά" />
+      <string language="en-GB" displayName="Russian optical character recognition" description="Optical character recognition for Russian" />
+      <string language="en-US" displayName="Russian optical character recognition" description="Optical character recognition for Russian" />
+      <string language="es-ES" displayName="Reconocimiento óptico de caracteres del ruso" description="Reconocimiento óptico de caracteres para ruso" />
+      <string language="es-MX" displayName="Reconocimiento óptico de caracteres para ruso" description="Reconocimiento óptico de caracteres para ruso" />
+      <string language="et-EE" displayName="Vene keele optiline märgituvastus" description="Optiline märgituvastus vene keele jaoks" />
+      <string language="fi-FI" displayName="Venäjän optinen merkkien tunnistus" description="Venäjän optinen merkkien tunnistus" />
+      <string language="fr-CA" displayName="Reconnaissance optique des caractères russes" description="Reconnaissance optique de caractères pour le russe" />
+      <string language="fr-FR" displayName="Reconnaissance optique des caractères russes" description="Reconnaissance optique de caractères pour le russe" />
+      <string language="he-IL" displayName="זיהוי אופטי של תווים רוסיים" description="זיהוי תווים אופטי ברוסית" />
+      <string language="hr-HR" displayName="Optičko prepoznavanje znakova na ruskom" description="Optičko prepoznavanje znakova za ruski" />
+      <string language="hu-HU" displayName="Orosz optikai karakterfelismerés" description="Optikai karakterfelismerés orosz nyelven" />
+      <string language="it-IT" displayName="Russo, riconoscimento ottico dei caratteri" description="Riconoscimento ottico dei caratteri per russo" />
+      <string language="ja-JP" displayName="ロシア語の光学式文字認識" description="ロシア語の光学式文字認識" />
+      <string language="ko-KR" displayName="러시아어 광학 인식" description="러시아어 광학 인식" />
+      <string language="lt-LT" displayName="Rusų kalbos optinis ženklų atpažinimas" description="Rusų kalbos optinis ženklų atpažinimas" />
+      <string language="lv-LV" displayName="Krievu valodas optiskā rakstzīmju pazīšana" description="Optiskā rakstzīmju pazīšana krievu valodai" />
+      <string language="nb-NO" displayName="Russisk, optisk tegngjenkjenning" description="Optisk tegngjenkjenning for russisk" />
+      <string language="nl-NL" displayName="Russisch, optische tekenherkenning" description="Optische tekenherkenning voor Russisch" />
+      <string language="pl-PL" displayName="Optyczne rozpoznawanie znaków w języku rosyjskim" description="Optyczne rozpoznawanie znaków dla języka rosyjskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Russian optical character recognition]לף" description="‏‏أبع[Optical character recognition for Russian]לף" />
+      <string language="qps-ploc" displayName="[H1iXD][Яŭśŝîąņ ορτĭċåℓ çћãŕǻ¢τèŕ ŗēċσğňїťīοñ !!! !!! !!]" description="[KWBp1][Θрŧίçãľ сħáѓāсťзŗ ґεςóģπīтìσñ ƒǿя Яµśşīåл !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Reconhecimento óptico de caracteres em russo" description="Reconhecimento óptico de caracteres para russo" />
+      <string language="pt-PT" displayName="Reconhecimento ótico de carateres para russo" description="Reconhecimento ótico de carateres para russo" />
+      <string language="ro-RO" displayName="Recunoașterea optică a caracterelor pentru rusă" description="Recunoașterea optică a caracterelor pentru rusă" />
+      <string language="ru-RU" displayName="Распознавание текста для русского языка" description="Распознавание текста для русского языка" />
+      <string language="sk-SK" displayName="Optické rozpoznávanie znakov OCR pre ruštinu" description="Optické rozpoznávanie znakov OCR pre ruštinu" />
+      <string language="sl-SI" displayName="Optično prepoznavanje znakov za ruščino" description="Optično prepoznavanje znakov za ruščino" />
+      <string language="sr-Latn-RS" displayName="ruski – optičko prepoznavanje znakova" description="Optičko prepoznavanje znakova za ruski" />
+      <string language="sv-SE" displayName="Optisk teckenläsning för ryska" description="Optisk teckenläsning för ryska" />
+      <string language="th-TH" displayName="การรู้จำอักขระด้วยแสงสำหรับภาษารัสเซีย" description="การรู้จำอักขระด้วยแสงสำหรับภาษารัสเซีย" />
+      <string language="tr-TR" displayName="Rusça optik karakter tanıma" description="Rusça için optik karakter tanıma" />
+      <string language="uk-UA" displayName="Оптичне розпізнавання символів: російська мова" description="Оптичне розпізнавання символів для російської мови" />
+      <string language="zh-CN" displayName="俄语光学字符识别" description="俄语光学字符识别" />
+      <string language="zh-TW" displayName="俄文光學字元辨識" description="適用於俄文的光學字元辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.OCR" version="1.0" language="ru-ru" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="ru-ru" />
+      </dependency>
+    </declareCapability>
+    <update name="38e79eee2453b042fbf5049f4412b615">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-ru-ru-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="255428" />
+  </package>
+</assembly>

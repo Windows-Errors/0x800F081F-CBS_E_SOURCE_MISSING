@@ -1,0 +1,44 @@
+﻿
+
+SystemRoot                : C:\WINDOWS
+BaseBuildRevisionNumber   : 6
+BuildBranch               : ge_release_flt
+BuildGUID                 : ffffffff-ffff-ffff-ffff-ffffffffffff
+BuildLab                  : 26100.ge_release_flt.260716-1700
+BuildLabEx                : 26100.6.amd64fre.ge_release_flt.260716-1700
+CompositionEditionID      : Enterprise
+CurrentBuild              : 26340
+CurrentBuildNumber        : 26340
+CurrentMajorVersionNumber : 10
+CurrentMinorVersionNumber : 0
+CurrentType               : Multiprocessor Free
+CurrentVersion            : 6.3
+DisplayVersion            : 26H2
+EditionID                 : Professional
+EditionSubManufacturer    : 
+EditionSubstring          : 
+EditionSubVersion         : 
+InstallationType          : Client
+InstallDate               : 1788280035
+LCUVer                    : 10.0.26100.9767
+ProductName               : Windows 10 Pro
+ReleaseId                 : 2009
+SoftwareType              : System
+UBR                       : 9767
+PathName                  : C:\Windows
+PendingInstall            : 0
+ProductId                 : 00330-81486-01648-AA162
+DigitalProductId          : {164, 0, 0, 0...}
+DigitalProductId4         : {248, 4, 0, 0...}
+RegisteredOwner           : Owner
+InstallTime               : 134327536350042704
+BuildGUIDEx               : {179, 96, 198, 109...}
+PSPath                    : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows 
+                            NT\CurrentVersion
+PSParentPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT
+PSChildName               : CurrentVersion
+PSDrive                   : HKLM
+PSProvider                : Microsoft.PowerShell.Core\Registry
+
+
+

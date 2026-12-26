@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Chinese (PRC)" displayName="Chinese (PRC) handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-zh-cn-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="259" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة الصينية (جمهورية الصين الشعبية)" description="الكتابة باليد والقلم للغة الصينية (جمهورية الصين الشعبية)" />
+      <string language="bg-BG" displayName="Ръкопис на китайски език (КНР)" description="Ръкопис и перо за китайски език (КНР)" />
+      <string language="cs-CZ" displayName="Rukopis pro čínštinu (ČLR)" description="Rukopis a pero pro čínštinu (ČLR)" />
+      <string language="da-DK" displayName="Kinesisk (Folkerepublikken Kina) håndskrift" description="Håndskrift og pen til kinesisk (Folkerepublikken Kina)" />
+      <string language="de-DE" displayName="Handschrift Chinesisch (China)" description="Handschrift und Stift für Chinesisch (China)" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Κινεζικών (ΛΔΚ)" description="Χειρόγραφο κείμενο και πένα για Κινεζικά (ΛΔΚ)" />
+      <string language="en-GB" displayName="Chinese (PRC) handwriting" description="Handwriting and pen for Chinese (PRC)" />
+      <string language="en-US" displayName="Chinese (PRC) handwriting" description="Handwriting and pen for Chinese (PRC)" />
+      <string language="es-ES" displayName="Escritura a mano en chino (RPC)" description="Escritura a mano y a lápiz en chino (RPC)" />
+      <string language="es-MX" displayName="Escritura manual en chino (RPC)" description="Escritura manual y lápiz para chino (RPC)" />
+      <string language="et-EE" displayName="Käsitsikiri hiina keeles (Hiina RV)" description="Käsitsikiri ja pliiats hiina keele jaoks (Hiina RV)" />
+      <string language="fi-FI" displayName="Kiinan (Kiinan kansantasavalta) käsikirjoitus" description="Käsinkirjoitus ja kynä kiinalle (Kiinan kansantasavalta)" />
+      <string language="fr-CA" displayName="Écriture manuscrite pour le chinois (RPC)" description="Écriture manuscrite et stylet pour chinois (RPC)" />
+      <string language="fr-FR" displayName="Écriture manuscrite en chinois (République populaire de Chine)" description="Écriture manuscrite et stylet pour le chinois (République populaire de Chine)" />
+      <string language="he-IL" displayName="כתב יד עבור סינית (סין)" description="כתב יד ועט עבור סינית (סין)" />
+      <string language="hr-HR" displayName="KIneski (NRK) rukopis" description="Rukopis i olovka za kineski (NRK)" />
+      <string language="hu-HU" displayName="Kínai (KNK) kézírás-felismerés" description="Kézírás-felismerés és tollkezelés (KNK-beli) kínai nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale cinese (RPC)" description="Scrittura manuale e penna per cinese (RPC)" />
+      <string language="ja-JP" displayName="中国語 (中国) の手書き" description="中国語 (中国) の手書きとペン" />
+      <string language="ko-KR" displayName="중국어(PRC) 필기" description="중국어(PRC) 필기 및 펜" />
+      <string language="lt-LT" displayName="Kinų (KLR) rankraštis" description="Kinų (KLR) rankraštis ir liestukas" />
+      <string language="lv-LV" displayName="Ķīniešu (ĶTR) valodas rokraksts" description="Rokraksts un pildspalva ķīniešu (ĶTR) valodai" />
+      <string language="nb-NO" displayName="Kinesisk håndskrift" description="Håndskrift og penn for kinesisk (Folkerepublikken Kina)" />
+      <string language="nl-NL" displayName="Handgeschreven tekst in het Chinees (Volksrepubliek China)" description="Handgeschreven tekst en pen voor Chinees (Volksrepubliek China)" />
+      <string language="pl-PL" displayName="Pismo ręczne dla języka chińskiego (ChRL)" description="Pismo ręczne i pióro dla języka chińskiego (ChRL)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Chinese (PRC) handwriting]לף" description="‏‏أبع[Handwriting and pen for Chinese (PRC)]לף" />
+      <string language="qps-ploc" displayName="[cHmyw][Сђĩņęśè (РЃČ) нáŉδŵяìτίñġ !!! !!!]" description="[h5OOs][Ħǻⁿδẃгϊţïñğ àήđ рєп ƒοř Ćћĩπεşė (ΡЯČ) !!! !!! !!]" />
+      <string language="pt-BR" displayName="Manuscrito chinês (PRC)" description="Manuscrito e caneta para chinês (PRC)" />
+      <string language="pt-PT" displayName="Escrita manual em chinês (RPC)" description="Escrita manual e caneta para chinês (RPC)" />
+      <string language="ro-RO" displayName="Scriere de mână pentru chineză (RPC)" description="Scriere de mână și stilou pentru chineză (RPC)" />
+      <string language="ru-RU" displayName="Рукописный ввод для китайского языка (КНР)" description="Рукописный ввод и перо для китайского языка (КНР)" />
+      <string language="sk-SK" displayName="Písanie rukou – čínština (ČĽR)" description="Písanie rukou a perom pre čínštinu (ČĽR)" />
+      <string language="sl-SI" displayName="Rokopis za kitajščino (LRK)" description="Rokopis in pero za kitajščino (LRK)" />
+      <string language="sr-Latn-RS" displayName="Pisanje rukom za kineski (NRK)" description="Pisanje rukom i olovka za kineski (NRK)" />
+      <string language="sv-SE" displayName="Handskrift för kinesiska (Kina)" description="Handskrift och penna för kinesiska (Kina)" />
+      <string language="th-TH" displayName="ลายมือภาษาจีน (สาธารณรัฐประชาชนจีน)" description="ลายมือและปากกาสำหรับภาษาจีน (สาธารณรัฐประชาชนจีน)" />
+      <string language="tr-TR" displayName="Çince (ÇHC) el yazısı" description="Çince (ÇHC) el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: китайська (КНР)" description="Рукописний текст і перо: китайська (КНР)" />
+      <string language="zh-CN" displayName="简体中文手写" description="简体中文的手写和笔" />
+      <string language="zh-TW" displayName="中文 (中國) 手寫" description="適用於中文 (中國) 的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="zh-cn" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="zh-cn" />
+      </dependency>
+    </declareCapability>
+    <update name="a627ed64e9abe1a53c4078ad1f0f4c63">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-zh-cn-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="d98a6d3c1f1170ba6649d3a178fe0d8c">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-zh-cn-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="11387194" />
+  </package>
+</assembly>

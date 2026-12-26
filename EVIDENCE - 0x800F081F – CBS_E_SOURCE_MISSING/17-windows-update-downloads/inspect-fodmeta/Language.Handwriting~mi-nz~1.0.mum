@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting [Beta] and pen for Maori" displayName="Maori handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-mi-nz-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="222" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="كتابة اللغة الماورية بخط اليد" description="الكتابة بخط اليد [Beta] والقلم للغة الماورية" />
+      <string language="bg-BG" displayName="Ръкописен текст на маорски" description="Ръкописен текст [бета-версия] и въвеждане с перо за маорски" />
+      <string language="cs-CZ" displayName="Rukopis pro maorštinu" description="Funkce pro rukopis [Beta] a pero pro maorštinu" />
+      <string language="da-DK" displayName="Maori håndskrift" description="Håndskrift [beta] og pen til maori" />
+      <string language="de-DE" displayName="Handschrift Maori" description="Handschrift [Beta] und Stift für Maori" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Μαορί" description="Χειρόγραφο κείμενο [Beta] και πένα για Μαορί" />
+      <string language="en-GB" displayName="Maori handwriting" description="Handwriting [Beta] and pen for Maori" />
+      <string language="en-US" displayName="Maori handwriting" description="Handwriting [Beta] and pen for Maori" />
+      <string language="es-ES" displayName="Escritura a mano en maorí" description="Escritura a mano [beta] y lápiz para maorí" />
+      <string language="es-MX" displayName="Escritura manual en maorí" description="Escritura manual [beta] y lápiz para maorí" />
+      <string language="et-EE" displayName="Maoori käsitsikirja" description="Käsitsikiri [beetaversioon] ja pliiats maoori keele jaoks" />
+      <string language="fi-FI" displayName="Maorin käsinkirjoitus" description="Maorin käsinkirjoitus [Beta] ja kynä" />
+      <string language="fr-CA" displayName="Écriture manuscrite pour le maori" description="Écriture manuscrite [bêta] et au stylet pour le maori" />
+      <string language="fr-FR" displayName="Écriture manuscrite en maori" description="Écriture manuscrite [bêta] et au stylet pour le maori" />
+      <string language="he-IL" displayName="כתב יד במאורית" description="כתב יד [ביתא] ועט במאורית" />
+      <string language="hr-HR" displayName="Rukopis za maorski" description="Rukopis [Beta] i olovka za maorski" />
+      <string language="hu-HU" displayName="Maori kézírás-felismerés" description="Kézírás-felismerés [bétaverzió] és tollkezelés maori nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale maori" description="Scrittura manuale [Beta] e penna per maori" />
+      <string language="ja-JP" displayName="マオリ語手書き入力" description="マオリ語の手書き入力 [ベータ] とペン" />
+      <string language="ko-KR" displayName="마오리어 필기" description="마오리어 필기 [베타] 및 펜" />
+      <string language="lt-LT" displayName="Maorių rankraštis" description="Rankraštis [Beta] ir rašiklis maorių kalba" />
+      <string language="lv-LV" displayName="Rakstīšana ar roku maoru valodā" description="Rakstīšana ar roku [Beta] un pildspalvu maoru valodā" />
+      <string language="nb-NO" displayName="Maori håndskrift" description="Håndskrift [beta] og penn for maori" />
+      <string language="nl-NL" displayName="Handgeschreven tekst in het Maori" description="Handgeschreven tekst [bèta] en pen voor het Maori" />
+      <string language="pl-PL" displayName="Pismo ręczne w języku maoryjskim" description="Pismo ręczne [Beta] i pióro dla języka maoryjskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Maori handwriting]לף" description="‏‏أبع[Handwriting [Beta] and pen for Maori]לף" />
+      <string language="qps-ploc" displayName="[4TlSO][Μąôѓί ħäñđώŗϊτĭňğ !!! ]" description="[dAxuf][Ħάиďŵґіťĭⁿğ [Ьέťа] āйδ рёņ ƒöґ Мăòѓĩ !!! !!! !!]" />
+      <string language="pt-BR" displayName="Manuscrito em maori" description="Manuscrito [beta] e caneta para maori" />
+      <string language="pt-PT" displayName="Escrita manual em maori" description="Escrita manual [Beta] e com caneta para maori" />
+      <string language="ro-RO" displayName="Scriere de mână pentru maori" description="Scriere de mână [Beta] și stilou pentru maori" />
+      <string language="ru-RU" displayName="Рукописный ввод: маори" description="Рукописный ввод (бета-версия) и ввод с помощью пера на языке маори" />
+      <string language="sk-SK" displayName="Písanie rukou v maorijčine" description="Písanie rukou [Beta] a perom pre maorijčinu" />
+      <string language="sl-SI" displayName="Rokopis v maorščini" description="Rokopis [beta] in pero za maorščino" />
+      <string language="sr-Latn-RS" displayName="Rukopis za maorski" description="Rukopis [Beta] i olovka za maorski" />
+      <string language="sv-SE" displayName="Handskrift för maori" description="Handskrift [Beta] och penna för maori" />
+      <string language="th-TH" displayName="ลายมือภาษาเมารี" description="ลายมือ [รุ่นเบต้า] และปากกาสำหรับภาษาเมารี" />
+      <string language="tr-TR" displayName="Maori dili el yazısı" description="Maori dili için el yazısı [Beta] ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: маорі" description="Рукописний текст та перо [Beta]: маорі" />
+      <string language="zh-CN" displayName="毛利语手写" description="毛利语手写 [Beta] 和手写笔" />
+      <string language="zh-TW" displayName="毛利文手寫" description="適用於毛利文的手寫 [搶鮮版] [Beta] 與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="mi-nz" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="mi-nz" />
+      </dependency>
+    </declareCapability>
+    <update name="f490cc02eefa841080930a977efe0ced">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-mi-nz-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="95f07a49a93e4b2cd5bef298f9582422">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-mi-nz-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="6005309" />
+  </package>
+</assembly>

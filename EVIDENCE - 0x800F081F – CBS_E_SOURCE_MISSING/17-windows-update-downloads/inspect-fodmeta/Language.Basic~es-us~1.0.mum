@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling, text prediction, and document searching for Spanish (United States)" displayName="Spanish (United States) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-es-us-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="58" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الإسبانية (الولايات المتحدة)" description="التدقيق الإملائي وتوقع النص والبحث في المستندات للغة الإسبانية (الولايات المتحدة)" />
+      <string language="bg-BG" displayName="Въвеждане на испански език (САЩ)" description="Правописна проверка, предсказване на текст и търсене в документи за испански език (САЩ)" />
+      <string language="cs-CZ" displayName="Psaní ve španělštině (USA)" description="Kontrola pravopisu, prediktivní vkládání textu a hledání v dokumentech pro španělštinu (USA)" />
+      <string language="da-DK" displayName="Indtastning på spansk (USA)" description="Stavekontrol, tekstfuldførelse og dokumentsøgning til spansk (USA)" />
+      <string language="de-DE" displayName="Eingabe Spanisch (Vereinigte Staaten)" description="Rechtschreibprüfung, Textvorhersage und Dokumentsuche für Spanisch (Vereinigte Staaten)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Ισπανικά (Ηνωμένων Πολιτειών)" description="Ορθογραφία, πρόβλεψη κειμένου και αναζήτηση εγγράφων για Ισπανικά (Ηνωμένων Πολιτειών)" />
+      <string language="en-GB" displayName="Spanish (United States) typing" description="Spelling, text prediction and document searching for Spanish (United States)" />
+      <string language="en-US" displayName="Spanish (United States) typing" description="Spelling, text prediction, and document searching for Spanish (United States)" />
+      <string language="es-ES" displayName="Escritura en español (Estados Unidos)" description="Ortografía, predicción de texto y búsqueda de documentos para español (Estados Unidos)" />
+      <string language="es-MX" displayName="Escritura en español (Estados Unidos)" description="Ortografía, predicción de texto y búsqueda de documentos para español (Estados Unidos)" />
+      <string language="et-EE" displayName="Tippimine hispaania (USA) keeles" description="Õigekiri, tekstiennustus ja dokumendiotsing hispaania (USA) keele jaoks" />
+      <string language="fi-FI" displayName="Espanjan (Yhdysvallat) kirjoitus" description="Oikeinkirjoitus, ennakoiva tekstinsyöttö ja asiakirjahaku espanjalle (Yhdysvallat)" />
+      <string language="fr-CA" displayName="Saisie en espagnol (États-Unis)" description="Orthographe, accélérateur de saisie et recherche de document pour l’espagnol (États-Unis)" />
+      <string language="fr-FR" displayName="Frappe en espagnol (États-Unis)" description="Vérification d'orthographe, accélérateur de saisie et recherche de documents en espagnol (États-Unis)" />
+      <string language="he-IL" displayName="הקלדה עבור ספרדית (ארצות הברית)" description="איות, חיזוי טקסט וחיפוש מסמכים לספרדית (ארצות הברית)" />
+      <string language="hr-HR" displayName="Španjolski (Sjedinjene Države) - tipkanje" description="Pravopis, predviđanje teksta i pretraživanje dokumenata za španjolski (Sjedinjene Države)" />
+      <string language="hu-HU" displayName="Spanyol (Egyesült Államok) gépelés" description="Helyesírás-ellenőrzés, prediktív szövegbevitel és keresés a dokumentumokban (egyesült államokbeli) spanyol nyelven" />
+      <string language="it-IT" displayName="Digitazione spagnolo (Stati Uniti)" description="Controllo ortografia, Vocabolario e ricerca di documenti per spagnolo (Stati Uniti)" />
+      <string language="ja-JP" displayName="スペイン語 (米国) 入力" description="スペイン語 (米国) のスペルチェック、予測入力、ドキュメント検索" />
+      <string language="ko-KR" displayName="스페인어(미국) 입력" description="스페인어(미국) 맞춤법, 텍스트 예측 및 문서 검색" />
+      <string language="lt-LT" displayName="Ispanų (JAV) rašymas klaviatūra" description="Rašyba, teksto numatymas ir dokumento paieška ispanų kalba (JAV)" />
+      <string language="lv-LV" displayName="Spāņu valodas (Amerikas Savienotās Valstis) rakstīšana" description="Pareizrakstība, teksta paredzēšana un dokumentu meklēšana spāņu valodai (Amerikas Savienotās Valstis)" />
+      <string language="nb-NO" displayName="Spansk (USA) inntasting" description="Stavekontroll, tekstforutsigelse og dokumentsøk for spansk (USA)" />
+      <string language="nl-NL" displayName="Spaans (Verenigde Staten) typen" description="Spelling, tekstvoorspelling en documenten zoeken voor Spaans (Verenigde Staten)" />
+      <string language="pl-PL" displayName="Pisanie w języku hiszpańskim (Stany Zjednoczone)" description="Pisownia, podpowiadanie tekstu i przeszukiwanie dokumentów dla języka hiszpańskiego (Stany Zjednoczone)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Spanish (United States) typing]לף" description="‏‏أبع[Spelling, text prediction, and document searching for Spanish (United States)]לף" />
+      <string language="qps-ploc" displayName="[qOXA2][Šрãńìśĥ (Ųńїťэð Ŝтαтєš) тýρíпģ !!! !!! ]" description="[s3kx6][Şреĺļΐήğ, ţêхт φŗέđїćťíòп, àńď ðσсυмěŉт šěåяčħΐňġ ƒôя Šρăпĩśĥ (Џлϊţεð Ѕţãŧеŝ) !!! !!! !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Digitação em espanhol (Estados Unidos)" description="Ortografia, previsão de texto e pesquisa de documento para espanhol (Estados Unidos)" />
+      <string language="pt-PT" displayName="Escrita em espanhol (Estados Unidos)" description="Ortografia, predição de texto e pesquisa de documentos em espanhol (Estados Unidos)" />
+      <string language="ro-RO" displayName="Tastare pentru spaniolă (Statele Unite ale Americii)" description="Ortografie, predicție text și căutare în documente pentru spaniolă (Statele Unite ale Americii)" />
+      <string language="ru-RU" displayName="Ввод с клавиатуры для испанского языка (США)" description="Проверка орфографии, прогнозирование текста и поиск в документе для испанского языка (США)" />
+      <string language="sk-SK" displayName="Písanie v španielčine (USA)" description="Kontrola pravopisu, dokončovanie textu a vyhľadávanie v dokumentoch pre španielčinu (Spojené štáty)" />
+      <string language="sl-SI" displayName="Vnašanje za španščino (Združene države)" description="Črkovanje, predvidevanje besedila in iskanje po dokumentu za španščino (Združene države)" />
+      <string language="sr-Latn-RS" displayName="Kucanje za španski (SAD)" description="Pravopis, predviđanje teksta i pretraživanje dokumenata za španski (SAD)" />
+      <string language="sv-SE" displayName="Skriva på spanska (USA)" description="Stavning, textförutsägelse och dokumentsökning för spanska (USA)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาสเปน (สหรัฐอเมริกา)" description="การสะกด การคาดเดาข้อความ และการค้นหาเอกสารสำหรับภาษาสเปน (สหรัฐอเมริกา)" />
+      <string language="tr-TR" displayName="İspanyolca (ABD) yazma" description="İspanyolca (ABD) için yazım denetimi, metin tahmini ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту: іспанська (Сполучені Штати)" description="Правопис, прогнозування тексту та пошук у документі: іспанська (Сполучені Штати)" />
+      <string language="zh-CN" displayName="西班牙语 （美国） 输入法" description="西班牙语 (美国) 拼写、文本预测和文档搜索" />
+      <string language="zh-TW" displayName="西班牙文 (美國) 輸入" description="西班牙文 (美國) 的拼字、文字預測和文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="es-us" />
+      </capability>
+    </declareCapability>
+    <update name="4033f4211971a5838c7f9389e88d9eb7">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-es-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="19fe874c25605eacd184dd70556285f4">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Hyphenation-Dictionaries-es-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="5c95178921c8bb8d981f97df8809b3a7">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-es-us-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="f9156cc71f619d9dbf2282247ab76a9e">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-TextPrediction-Dictionaries-es-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="0a83e11d54aa8b0c1a436708fda04c57">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-es-us-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="44916750" />
+  </package>
+</assembly>

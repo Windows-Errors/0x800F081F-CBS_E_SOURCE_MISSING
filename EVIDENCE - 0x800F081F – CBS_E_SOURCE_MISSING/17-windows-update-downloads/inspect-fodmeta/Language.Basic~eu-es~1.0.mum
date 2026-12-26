@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling for Basque" displayName="Basque typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-eu-es-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="60" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة بلغة الباسك" description="التدقيق الإملائي للباسكية" />
+      <string language="bg-BG" displayName="Въвеждане на баски" description="Правописна проверка за баски език" />
+      <string language="cs-CZ" displayName="Psaní v baskičtině" description="Kontrola pravopisu pro baskičtinu" />
+      <string language="da-DK" displayName="Indtastning på baskisk" description="Stavekontrol til baskisk" />
+      <string language="de-DE" displayName="Eingabe Baskisch" description="Rechtschreibprüfung für Baskisch" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Βασκικά" description="Ορθογραφία για Βασκικά" />
+      <string language="en-GB" displayName="Basque typing" description="Spelling for Basque" />
+      <string language="en-US" displayName="Basque typing" description="Spelling for Basque" />
+      <string language="es-ES" displayName="Escritura de euskera" description="Ortografía para euskera" />
+      <string language="es-MX" displayName="Escritura en euskera" description="Ortografía para euskera" />
+      <string language="et-EE" displayName="Tippimine baski keeles" description="Õigekirjakontroll baski keele jaoks" />
+      <string language="fi-FI" displayName="Baskin kirjoittaminen" description="Oikeinkirjoitus baskille" />
+      <string language="fr-CA" displayName="Écriture basque" description="Orthographe pour le basque" />
+      <string language="fr-FR" displayName="Saisie en basque" description="Vérification d'orthographe en basque" />
+      <string language="he-IL" displayName="הקלדה בבסקית" description="איות לבאסקית" />
+      <string language="hr-HR" displayName="Baskijski - tipkanje" description="Provjera pravopisa za baskijski" />
+      <string language="hu-HU" displayName="Baszk gépelés" description="Helyesírás-ellenőrzés baszk nyelven" />
+      <string language="it-IT" displayName="Digitazione basco" description="Controllo ortografia per basco" />
+      <string language="ja-JP" displayName="バスク語入力" description="バスク語のスペル チェック" />
+      <string language="ko-KR" displayName="바스크어 입력" description="바스크어 맞춤법" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra baskų kalba" description="Rašyba baskų kalba" />
+      <string language="lv-LV" displayName="Basku valodas mašīnrakstīšana" description="Pareizrakstība basku valodai" />
+      <string language="nb-NO" displayName="Baskisk inntasting" description="Stavekontroll for baskisk" />
+      <string language="nl-NL" displayName="Baskisch typen" description="Spelling voor Baskisch" />
+      <string language="pl-PL" displayName="Pisanie w języku baskijskim" description="Pisownia dla języka baskijskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Basque typing]לף" description="‏‏أبع[Spelling for Basque]לף" />
+      <string language="qps-ploc" displayName="[SPNDf][βдšqцě ţÿρìňĝ !!!]" description="[YmJdb][Śφëľŀϊπğ ƒбѓ Вαѕqųε !!! !]" />
+      <string language="pt-BR" displayName="Digitação de basco" description="Ortografia para basco" />
+      <string language="pt-PT" displayName="Escrita em basco" description="Ortografia para Basco" />
+      <string language="ro-RO" displayName="Tastare pentru bască" description="Ortografie pentru bască" />
+      <string language="ru-RU" displayName="Ввод на баскском языке" description="Проверка орфографии для баскского языка" />
+      <string language="sk-SK" displayName="Písanie v baskičtine" description="Kontrola pravopisu pre baskičtinu" />
+      <string language="sl-SI" displayName="Vnašanje v baskovščini" description="Črkovanje za baskovščino" />
+      <string language="sr-Latn-RS" displayName="Baskijski: kucanje" description="Pravopis za baskijski" />
+      <string language="sv-SE" displayName="Skriva på baskiska" description="Stavning för baskiska" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาบาสก์" description="การสะกดบาสก์" />
+      <string language="tr-TR" displayName="Bask dili yazısı" description="Bask dili için yazım denetimi" />
+      <string language="uk-UA" displayName="Введення тексту баскською мовою" description="Перевірка правопису: баскська" />
+      <string language="zh-CN" displayName="巴斯克语输入法" description="巴斯克语拼写" />
+      <string language="zh-TW" displayName="巴斯克文輸入" description="適用於巴斯克文的拼字檢查" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="eu-es" />
+      </capability>
+    </declareCapability>
+    <update name="8b4d6f37403823f03cea559a30538d24">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-eu-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="3825951" />
+  </package>
+</assembly>

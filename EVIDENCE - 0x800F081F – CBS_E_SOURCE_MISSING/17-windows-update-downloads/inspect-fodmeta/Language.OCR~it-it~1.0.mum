@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Optical character recognition for Italian" displayName="Italian optical character recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-it-it-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="279" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تعرّف بصري على الحروف الإيطالية" description="تعرّف بصري على الحروف الإيطالية" />
+      <string language="bg-BG" displayName="Оптично разпознаване на знаци за италиански" description="Оптично разпознаване на знаци за италиански" />
+      <string language="cs-CZ" displayName="Technologie OCR pro italštinu" description="Optické rozpoznávání znaků pro italštinu" />
+      <string language="da-DK" displayName="Italiensk optisk tegngenkendelse" description="Optisk tegngenkendelse for italiensk" />
+      <string language="de-DE" displayName="Italienisch optische Zeichenerkennung" description="Optische Zeichenerkennung für Italienisch" />
+      <string language="el-GR" displayName="Οπτική αναγνώριση χαρακτήρων Ιταλικών" description="Οπτική αναγνώριση χαρακτήρων για Ιταλικά" />
+      <string language="en-GB" displayName="Italian optical character recognition" description="Optical character recognition for Italian" />
+      <string language="en-US" displayName="Italian optical character recognition" description="Optical character recognition for Italian" />
+      <string language="es-ES" displayName="Reconocimiento óptico de caracteres del italiano" description="Reconocimiento óptico de caracteres para italiano" />
+      <string language="es-MX" displayName="Reconocimiento óptico de caracteres en italiano" description="Reconocimiento óptico de caracteres para italiano" />
+      <string language="et-EE" displayName="Itaalia keele optiline märgituvastus" description="Optiline märgituvastus itaalia keele jaoks" />
+      <string language="fi-FI" displayName="Italian optinen merkkien tunnistus" description="Italian optinen merkkien tunnistus" />
+      <string language="fr-CA" displayName="Reconnaissance optique des caractères italiens" description="Reconnaissance optique de caractères pour l'italien" />
+      <string language="fr-FR" displayName="Reconnaissance optique des caractères italiens" description="Reconnaissance optique de caractères pour l’italien" />
+      <string language="he-IL" displayName="זיהוי אופטי של תווים איטלקיים" description="זיהוי תווים אופטי באיטלקית" />
+      <string language="hr-HR" displayName="Optičko prepoznavanje znakova na talijanskom" description="Optičko prepoznavanje znakova za talijanski" />
+      <string language="hu-HU" displayName="Olasz optikai karakterfelismerés" description="Optikai karakterfelismerés olasz nyelven" />
+      <string language="it-IT" displayName="Italiano, riconoscimento ottico dei caratteri" description="Riconoscimento ottico dei caratteri per italiano" />
+      <string language="ja-JP" displayName="イタリア語の光学式文字認識" description="イタリア語の光学式文字認識" />
+      <string language="ko-KR" displayName="이탈리아어 광학 인식" description="이탈리아어 광학 인식" />
+      <string language="lt-LT" displayName="Italų kalbos optinis ženklų atpažinimas" description="Italų kalbos optinis ženklų atpažinimas" />
+      <string language="lv-LV" displayName="Itāliešu valodas optiskā rakstzīmju pazīšana" description="Optiskā rakstzīmju pazīšana itāliešu valodai" />
+      <string language="nb-NO" displayName="Italiensk, optisk tegngjenkjenning" description="Optisk tegngjenkjenning for italiensk" />
+      <string language="nl-NL" displayName="Italiaans, optische tekenherkenning" description="Optische tekenherkenning voor Italiaans" />
+      <string language="pl-PL" displayName="Optyczne rozpoznawanie znaków w języku włoskim" description="Optyczne rozpoznawanie znaków dla języka włoskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Italian optical character recognition]לף" description="‏‏أبع[Optical character recognition for Italian]לף" />
+      <string language="qps-ploc" displayName="[mz7kw][İŧαľίªņ όφτįсäĺ çнáŗāςţ℮ř řėĉоĝñιŧĭőň !!! !!! !!]" description="[Iwse7][Θρţї¢âℓ сћâґàćτéř řêċοģňίтìôⁿ ƒоř Ĩţâŀįąή !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Reconhecimento óptico de caracteres em italiano" description="Reconhecimento óptico de caracteres para italiano" />
+      <string language="pt-PT" displayName="Reconhecimento ótico de carateres para italiano" description="Reconhecimento ótico de carateres para italiano" />
+      <string language="ro-RO" displayName="Recunoașterea optică a caracterelor pentru italiană" description="Recunoașterea optică a caracterelor pentru italiană" />
+      <string language="ru-RU" displayName="Распознавание текста для итальянского языка" description="Распознавание текста для итальянского языка" />
+      <string language="sk-SK" displayName="Optické rozpoznávanie znakov OCR pre taliančinu" description="Optické rozpoznávanie znakov OCR pre taliančinu" />
+      <string language="sl-SI" displayName="Optično prepoznavanje znakov za italijanščino" description="Optično prepoznavanje znakov za italijanščino" />
+      <string language="sr-Latn-RS" displayName="italijanski – optičko prepoznavanje znakova" description="Optičko prepoznavanje znakova za italijanski" />
+      <string language="sv-SE" displayName="Optisk teckenläsning för italienska" description="Optisk teckenläsning för italienska" />
+      <string language="th-TH" displayName="การรู้จำอักขระด้วยแสงสำหรับภาษาอิตาลี" description="การรู้จำอักขระด้วยแสงสำหรับภาษาอิตาลี" />
+      <string language="tr-TR" displayName="İtalyanca optik karakter tanıma" description="İtalyanca için optik karakter tanıma" />
+      <string language="uk-UA" displayName="Оптичне розпізнавання символів: італійська мова" description="Оптичне розпізнавання символів для італійської мови" />
+      <string language="zh-CN" displayName="意大利语光学字符识别" description="意大利语光学字符识别" />
+      <string language="zh-TW" displayName="義大利文光學字元辨識" description="適用於義大利文的光學字元辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.OCR" version="1.0" language="it-it" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="it-it" />
+      </dependency>
+    </declareCapability>
+    <update name="cbd3067f81339eb858e5121d649000e3">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-OCR-it-it-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="241909" />
+  </package>
+</assembly>

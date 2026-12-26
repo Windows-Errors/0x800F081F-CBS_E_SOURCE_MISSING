@@ -1,0 +1,23 @@
+Windows Update EnterpriseClientSync feedback dossier
+Collection date: 2026-11-19
+Collection root: H:\WindowsUpdate-EnterpriseClientSync-Feedback-2026-11-19
+Machine state: Windows 11 build 26340.9767 (underlying 26100.9767) before reboot
+Last boot observed: 2026-11-18 16:49:02 local system time
+Pending target: 26340.10013 / underlying 26100.10013 / KB5132193
+Successful stage log: 01-servicing-logs\workbench-logs\add-target-msu-online-after-9750-metadata.log
+CBS state at collection: CBS_RebootPending=True
+Target LCU state: Install Pending
+Previous LCU state: Uninstall Pending
+Owner profile: C:\Users\Owner (SID S-1-5-21-136053933-1584102153-216078596-1001)
+Owner.000 present: False
+Owner.001 present: False
+Reboot performed during collection: False
+WinRE/offline servicing performed: False
+SFC command run: sfc.exe /verifyonly only; exit code 1 because reboot is pending
+SFC /scannow run: False
+Total dossier files at final capture: 1,218 (including manifests and hash log)
+SHA-256 manifest entries: 1,215
+Manifest exclusions: SHA256SUMS.tsv, SHA256SUMS.csv, hash-run.log
+Approximate dossier size: 3,655,054,266 bytes
+Large payloads are referenced outside the dossier and have computed SHA-256 values in 09-large-payload-references\payload-reference-sha256.csv.
+No redaction was performed, per the user's explicit request.

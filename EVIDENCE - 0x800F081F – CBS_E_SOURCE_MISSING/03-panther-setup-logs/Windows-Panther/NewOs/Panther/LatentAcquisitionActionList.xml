@@ -1,0 +1,849 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ActionList xmlns="urn:schemas-microsoft-com:os-update-actionlist" SessionId="2026-11-05T19:29:01" Revision="1" SessionData="DesktopInplaceUpgrade" BuildInfo="ge_release_flt.26100.6.260716-1700" CorrelationVector="e7WZDlzJZk+y2fIw.7.1.5.1" Operation="DesktopInplaceUpgrade">
+    <Downloads>
+        <Package Id="HyperV-OptionalFeature-VirtualMachinePlatform-Client-Disabled-FOD-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="Windows.HyperV.OptionalFeature.VirtualMachinePlatform.Client.Disabled~" CapabilityId="Windows.HyperV.OptionalFeature.VirtualMachinePlatform.Client.Disabled~~~en-US~">
+            <Payload PayloadType="Canonical" Hash="D65AE7HkxzaCVY4dDfXIH/ODoQtguuWBGg/rlWJPpw0=" DownloadSize="312392" SourceName="HyperV-OptionalFeature-VirtualMachinePlatform-Client-Disabled-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="HyperV-OptionalFeature-VirtualMachinePlatform-Client-Disabled-FOD-Package~31bf3856ad364e35~amd64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="ZAGnyyUhcneKPVWlyPefxYShYds/cx+/2UzpYkmKQ9s=" DownloadSize="28663707" SourceName="HyperV-OptionalFeature-VirtualMachinePlatform-Client-Disabled-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Edge-WebView-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="u5q8fXLdIYKJWv/C3bz17z4f6DgDb+E9tEjv8fIcY60=" DownloadSize="203339021" SourceName="Microsoft-Edge-WebView-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-OneCore-ApplicationModel-Sync-Desktop-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="Jsru84o2zTqAgl6pLEvQPDGEkykb5xIeHDXbsQiUuS0=" DownloadSize="3920427" SourceName="Microsoft-OneCore-ApplicationModel-Sync-Desktop-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-OneCore-DeveloperMode-Desktop-Package" Reason="OnDemand" FeatureId="Tools.DeveloperMode.Core~~1.0" CapabilityId="Tools.DeveloperMode.Core~~~~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="68+ySKzycIEykaI/7huP72P6kVULr1MJm5+j2zrlYUQ=" DownloadSize="4192447" SourceName="Microsoft-OneCore-DeveloperMode-Desktop-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-OneCore-DirectX-Database-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="VFGqlXpH1sRTqOxtjzivS7bB1JgSVmh6gKElGe1lAuI=" DownloadSize="544740" SourceName="Microsoft-OneCore-DirectX-Database-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-OneCore-Graphics-Tools-Package" Reason="OnDemand" FeatureId="Tools.Graphics.DirectX~~1.0" CapabilityId="Tools.Graphics.DirectX~~~~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="R1oXbdCndiCsjyeDY+0rzttTzWh8gtCmfkm8KGdFiOM=" DownloadSize="16462951" SourceName="Microsoft-OneCore-Graphics-Tools-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Server-AzureArcSetup-FoD-Package" Reason="OnDemand" FeatureId="AzureArcSetup~" CapabilityId="AzureArcSetup~~~~">
+            <Payload PayloadType="Canonical" Hash="jYas6n/3W3k2s+dqkOJNKxpHdCROPb8JZv1zd5K8mqM=" DownloadSize="1221603" SourceName="Microsoft-Server-AzureArcSetup-FoD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-WebDriver-Package" Reason="OnDemand" FeatureId="Microsoft.WebDriver~~1.0" CapabilityId="Microsoft.WebDriver~~~~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="+134CLCdQnrVhyRDJgsaRMxdeb9NUZCYYnywbk9gC2E=" DownloadSize="182842" SourceName="Microsoft-WebDriver-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Win4-Feature" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="c2ezH99Z12neFvPw756if+UWGNoqayrsrTyzwNzo8B8=" DownloadSize="169322892" SourceName="Microsoft-Win4-Feature.ESD" SourcePath="UUP\Desktop\editionPackages\neutral"/>
+        </Package>
+        <Package Id="Microsoft-Win4-WOW64-Feature" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="NRyqrJ5unG7KMCeuohLEb2En2T8DTihjuvfO8Hb8d/Y=" DownloadSize="43491397" SourceName="Microsoft-Win4-WOW64-Feature.ESD" SourcePath="UUP\Desktop\editionPackages\neutral"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Client-Desktop-Required-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="fmTAY4PaR2L9oF1h7KfYErJDCvXu6J07XYzJYWz6SWg=" DownloadSize="814858673" SourceName="Microsoft-Windows-Client-Desktop-Required-Package.ESD" SourcePath="UUP\Desktop\editionPackages\neutral"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Client-Desktop-Required-WOW64-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="J+mbJaeRhGNAK9Z8jD/akBsdReZelrA2wz7OGqpy3JM=" DownloadSize="196090662" SourceName="Microsoft-Windows-Client-Desktop-Required-WOW64-Package.ESD" SourcePath="UUP\Desktop\editionPackages\neutral"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Client-Features-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="K+hQExEEZkCnxvyqRW05IgfTNp7yEsz5DifoUkdrw04=" DownloadSize="262408312" SourceName="Microsoft-Windows-Client-Features-Package.ESD" SourcePath="UUP\Desktop\editionPackages\neutral"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Client-Features-WOW64-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="QYXJZA3qQQGoPvhUq5HS6YwSAptOpYlDe34HUg93Bnw=" DownloadSize="85979628" SourceName="Microsoft-Windows-Client-Features-WOW64-Package.ESD" SourcePath="UUP\Desktop\editionPackages\neutral"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~en-us~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="30FPCEj9dlUpGh+khXpcoQvp60azgb2t0FmMMiFPSHs=" DownloadSize="19465824" SourceName="Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~en-us~.esd" SourcePath="UUP\Desktop\editionpackages\en-us\Client"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Console-Host-Legacy-FoD-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="Microsoft.Windows.Console.Legacy~" CapabilityId="Microsoft.Windows.Console.Legacy~~~en-US~">
+            <Payload PayloadType="Canonical" Hash="owVwzbYvXqW0eo9255Kp0gMabqZC6DZcpRqVHndlu2c=" DownloadSize="25603" SourceName="Microsoft-Windows-Console-Host-Legacy-FoD-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Console-Host-Legacy-FoD-Package~31bf3856ad364e35~amd64~~" Reason="OnDemand" FeatureId="Microsoft.Windows.Console.Legacy~" CapabilityId="Microsoft.Windows.Console.Legacy~~~~">
+            <Payload PayloadType="Canonical" Hash="xeXpddpnFBOdSyW9bAdKSonXjqa0jSYp1hb0w3qsqyg=" DownloadSize="178384" SourceName="Microsoft-Windows-Console-Host-Legacy-FoD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="Windows.DirectoryServices.ADAM.Client.Content~" CapabilityId="Windows.DirectoryServices.ADAM.Client.Content~~~en-US~">
+            <Payload PayloadType="Canonical" Hash="C96y5NVIXQ6IHUjz4Sdcy4MnoZYKEaKYa+yUIVTVJSs=" DownloadSize="456455" SourceName="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~amd64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="MWEqFsGhw49MfcQX4FE0UE4EwXGUFkQqxZ66tq1SFbk=" DownloadSize="5563153" SourceName="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~wow64~en-us~" Reason="Satellite" FeatureId="Windows.DirectoryServices.ADAM.Client.Content~" CapabilityId="Windows.DirectoryServices.ADAM.Client.Content~~~en-US~">
+            <Payload PayloadType="Canonical" Hash="6eiX9Q86AJuerMVNn08UY0Cr+ScBZ1SccxNzG+SbGs4=" DownloadSize="111536" SourceName="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~wow64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~wow64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="A2gu4Xcq93NIkC603AcvlqpJvYJWWWrQ3my58e6R15k=" DownloadSize="517270" SourceName="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~wow64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-EditionPack-Professional-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="DSIsb/UftnmTRzlUVlIUtYwtQlt7sc7FNpWMQUD71Os=" DownloadSize="154630094" SourceName="Microsoft-Windows-EditionPack-Professional-Package.ESD" SourcePath="UUP\Desktop\editionPackages\neutral"/>
+        </Package>
+        <Package Id="Microsoft-Windows-EditionPack-Professional-WOW64-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="nn5hizKGLGLk2V2O1ZXlL4nUjMsKIzS49FU7tjH5M3k=" DownloadSize="7820063" SourceName="Microsoft-Windows-EditionPack-Professional-WOW64-Package.ESD" SourcePath="UUP\Desktop\editionPackages\neutral"/>
+        </Package>
+        <Package Id="Microsoft-Windows-EditionSpecific-Professional-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="vrXMKes8dTep6Jjn3TgiAHhuqrkFu8iYfda6Rh1ToPQ=" DownloadSize="57947896" SourceName="Microsoft-Windows-EditionSpecific-Professional-Package.ESD" SourcePath="UUP\Desktop\editionPackages\neutral"/>
+        </Package>
+        <Package Id="Microsoft-Windows-EditionSpecific-Professional-WOW64-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="hUzgkioR4g8RIWADaSUfGo706siRwYctGameBMyDRaA=" DownloadSize="63790" SourceName="Microsoft-Windows-EditionSpecific-Professional-WOW64-Package.ESD" SourcePath="UUP\Desktop\editionPackages\neutral"/>
+        </Package>
+        <Package Id="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="Windows.WorkFolders.Client~" CapabilityId="Windows.WorkFolders.Client~~~en-US~">
+            <Payload PayloadType="Canonical" Hash="xYpVH7KyKnxCumkj63uB3Y1TI4VaQ9OWTpCVW2gcos8=" DownloadSize="44513" SourceName="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~amd64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="98pcWAhwPQF/RnYTHOPyi6coQB6/SZfLf1HYDqM2rGg=" DownloadSize="954909" SourceName="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~wow64~en-us~" Reason="Satellite" FeatureId="Windows.WorkFolders.Client~" CapabilityId="Windows.WorkFolders.Client~~~en-US~">
+            <Payload PayloadType="Canonical" Hash="HCGM5TUh/ABolowGEprDk9p3SxMwZ3VoB3QPhCVAB8g=" DownloadSize="23414" SourceName="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~wow64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~wow64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="1ybXEZaARJaj3PA4ZsOkx818GgobnVolQyaPMB/XHEI=" DownloadSize="50571" SourceName="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~wow64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Ethernet-Client-Intel-E1i68x64-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="1R9EOUVux22PDSSZlY9Se9in+IJanUKHh2DryS88d/4=" DownloadSize="288194" SourceName="Microsoft-Windows-Ethernet-Client-Intel-E1i68x64-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Ethernet-Client-Intel-E2f68-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="Lpy9iQXEvMTd5WHZr2C2Yjkd46rkeQAWdVb8priZ5Us=" DownloadSize="239501" SourceName="Microsoft-Windows-Ethernet-Client-Intel-E2f68-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Ethernet-Client-Realtek-Rtcx21x64-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="Okpl3NCkvW7pJsuHHv108lLZvfpf/XRsEdHS1Ya5BSI=" DownloadSize="250873" SourceName="Microsoft-Windows-Ethernet-Client-Realtek-Rtcx21x64-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Ethernet-Client-Vmware-Vmxnet3-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="P2sN6pUxnnpOvFnB1PSKUSUqrxzlcTrJbEVdBp65YHg=" DownloadSize="70835" SourceName="Microsoft-Windows-Ethernet-Client-Vmware-Vmxnet3-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-FoDMetadata-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="R2ltKUF/2uAT7nqYPwZe7NeTUyW05qtVj4BntoLNHTQ=" DownloadSize="577466" SourceName="Microsoft-Windows-FoDMetadata-Package.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Foundation-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="A/jeKuG/lO/K1jAoEhmHDvKiHu6YbkEj6B49XcLgAyE=" DownloadSize="25588" SourceName="Microsoft-Windows-Foundation-Package.ESD" SourcePath="UUP\Desktop\editionPackages\neutral"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Hello-Face-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="NbBsJCWEpqPdEvROBp7831rOcw0QK9soJpPRMFJowWs=" DownloadSize="60025035" SourceName="Microsoft-Windows-Hello-Face-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="Browser.InternetExplorer~~11.0" CapabilityId="Browser.InternetExplorer~~~en-US~0.0.11.0">
+            <Payload PayloadType="Canonical" Hash="PrFHgMNegY4cFDpTMwSae8Fo/829Arm0+NMGc+jmIfg=" DownloadSize="33499" SourceName="Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="rO/e203AvHVLOfBnNU36XeH1q7k6KQ/LAJQa4X11rEI=" DownloadSize="307443" SourceName="Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Kernel-LA57-FoD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="AZaVmadAZzN7rgBVmYYw/EUre4S9bJHA6X7ZTMqRCzw=" DownloadSize="5351777" SourceName="Microsoft-Windows-Kernel-LA57-FoD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-LanguageFeatures-Basic-en-us-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="0GZNkEH9PRHiWO4vxooxSixQVs3XpDNYrwUjUq1Evgc=" DownloadSize="22323706" SourceName="Microsoft-Windows-LanguageFeatures-Basic-en-us-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-LanguageFeatures-Handwriting-en-us-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="IxakZ1MhmJsy2N+azt2BVxK/7IWzGPlRQCGV6W6hOgY=" DownloadSize="12583551" SourceName="Microsoft-Windows-LanguageFeatures-Handwriting-en-us-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-LanguageFeatures-OCR-en-us-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="71Dlnqgf7veYkdasuYc/D2xeqVwbSZKpvUzLrhT3jck=" DownloadSize="159632" SourceName="Microsoft-Windows-LanguageFeatures-OCR-en-us-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-LanguageFeatures-Speech-en-us-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="3d6//REhgARKeE1awq7pIWOsPt+6BeDaOQH29anW2js=" DownloadSize="64382197" SourceName="Microsoft-Windows-LanguageFeatures-Speech-en-us-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="YA2R3R6KIleMfPMHy3cFb2nr7D7ZZBMrC9Rtua9vdFQ=" DownloadSize="50173672" SourceName="Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="Media.WindowsMediaPlayer~~12.0" CapabilityId="Media.WindowsMediaPlayer~~~en-US~0.0.12.0">
+            <Payload PayloadType="Canonical" Hash="mZgJZ1I76GHmIyUBFxi5BZpI7aflo2Dz9AEl3KpX5ic=" DownloadSize="162388" SourceName="Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="eZt7AWsP/4rJQXk1cF0RZL73B1AvbJARZO6nJIAwmKw=" DownloadSize="9741261" SourceName="Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~wow64~en-us~" Reason="Satellite" FeatureId="Media.WindowsMediaPlayer~~12.0" CapabilityId="Media.WindowsMediaPlayer~~~en-US~0.0.12.0">
+            <Payload PayloadType="Canonical" Hash="WCiElS7PSM6YMb5KfZcUbMIxqlRcIEnp3QRlj62KPig=" DownloadSize="56962" SourceName="Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~wow64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~wow64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="/4XjjVNqRCjJuSQZDkdCPZTz5/vOw7tdbkjv71yILRM=" DownloadSize="4628793" SourceName="Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~wow64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-NetFx3-OnDemand-Package" Reason="OnDemand" FeatureId="NetFX3~" CapabilityId="NetFX3~~~~">
+            <Payload PayloadType="Canonical" Hash="HlDFXZiudmlOD4DP5CGpmQhVI3mzpuYK3O5jsBXqyys=" DownloadSize="71313182" SourceName="Microsoft-Windows-NetFx3-OnDemand-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Not-Supported-On-LTSB-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="0SJd9IzLZNtRfCKIu5GyT+yvH5+H1xVzBiMBdng6TPo=" DownloadSize="56596397" SourceName="Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD" SourcePath="UUP\Desktop\editionPackages\neutral"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Not-Supported-On-LTSB-WOW64-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="19/twmMoqCyykGz2ZcZrjwiCdva1UaLG9fl5F7O4F4w=" DownloadSize="25492" SourceName="Microsoft-Windows-Not-Supported-On-LTSB-WOW64-Package.ESD" SourcePath="UUP\Desktop\editionPackages\neutral"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="Microsoft.Windows.Notepad.System~~1.0" CapabilityId="Microsoft.Windows.Notepad.System~~~en-US~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="F++BMKzqQ7rCm9ej+QMgmsr8qU0+CjjxWDmgxp9Nh/I=" DownloadSize="25103" SourceName="Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="qVgNXgUPQcecc7kDQMo1wyhjHCu+vWIWbZ/4DvZmdVQ=" DownloadSize="213037" SourceName="Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~wow64~en-us~" Reason="Satellite" FeatureId="Microsoft.Windows.Notepad.System~~1.0" CapabilityId="Microsoft.Windows.Notepad.System~~~en-US~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="CHLXtQ1e6yrw+0GJtty8z6d6PIge5kNOk+XlQpXLtgk=" DownloadSize="19924" SourceName="Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~wow64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~wow64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="Zmh/EjbWC2tFDPXk05s40ueaaXkYD3hYwEmPHin+aVg=" DownloadSize="200246" SourceName="Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~wow64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="Microsoft.Windows.PowerShell.ISE~~1.0" CapabilityId="Microsoft.Windows.PowerShell.ISE~~~en-US~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="7vulOXKj/SxTQWPdwir/j5kZlERBSXK+9yl031p83i8=" DownloadSize="306515" SourceName="Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="SfNf6pz0FALfazv6Y2tNexwLN33CKUlbecxhTYghpuc=" DownloadSize="1119164" SourceName="Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~wow64~en-us~" Reason="Satellite" FeatureId="Microsoft.Windows.PowerShell.ISE~~1.0" CapabilityId="Microsoft.Windows.PowerShell.ISE~~~en-US~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="FW0F2Hj2vXPp1fPv8TNCp5X+YAYzSxMyPTkxFvQS5BI=" DownloadSize="39694" SourceName="Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~wow64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~wow64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="3ADMRpOQgb07bHn1f5WmqaQdH3eouyUDlEKLtLOxqec=" DownloadSize="115777" SourceName="Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~wow64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Printing-PMCPPC-FoD-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="Print.Management.Console~~1.0" CapabilityId="Print.Management.Console~~~en-US~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="A+tnui7l9vc8RJMt1zSFY5n/mtsJujCjfZcWOSm528Q=" DownloadSize="50347" SourceName="Microsoft-Windows-Printing-PMCPPC-FoD-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Printing-PMCPPC-FoD-Package~31bf3856ad364e35~amd64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="V5An8GyVzhYAa6Qgizg+V1GQAeCe9p8DSfXM/VXZZKw=" DownloadSize="392664" SourceName="Microsoft-Windows-Printing-PMCPPC-FoD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-ProjFS-OptionalFeature-FOD-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="Windows.Client.ProjFS~" CapabilityId="Windows.Client.ProjFS~~~en-US~">
+            <Payload PayloadType="Canonical" Hash="/rzVrmtXXgpx/MV9jotEHIin/y+0gezKtiKVeLwDAd0=" DownloadSize="23218" SourceName="Microsoft-Windows-ProjFS-OptionalFeature-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-ProjFS-OptionalFeature-FOD-Package~31bf3856ad364e35~amd64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="PXbuDGTClDZMNgzuHxT7lQqBTPKzPuIz7jA0KWcVqDA=" DownloadSize="175434" SourceName="Microsoft-Windows-ProjFS-OptionalFeature-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-RegulatedPackages-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="+a6NapsGw0Rr7qMYzzCggrFbCKGjIHBMtu1la6UAGV8=" DownloadSize="24734958" SourceName="Microsoft-Windows-RegulatedPackages-Package.ESD" SourcePath="UUP\Desktop\editionPackages\neutral"/>
+        </Package>
+        <Package Id="Microsoft-Windows-RegulatedPackages-WOW64-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="Js83J5fFoYixShn+M4UG1S2d4GsGalCEAWWUmr2utM8=" DownloadSize="20036252" SourceName="Microsoft-Windows-RegulatedPackages-WOW64-Package.ESD" SourcePath="UUP\Desktop\editionPackages\neutral"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Required-ShellExperiences-Desktop-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="tzAO6yhW9P6wBQcfiLNNefgdM81v/YrLQgyEaPU22/k=" DownloadSize="8184033" SourceName="Microsoft-Windows-Required-ShellExperiences-Desktop-Package.ESD" SourcePath="UUP\Desktop\editionPackages\neutral"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Required-ShellExperiences-Desktop-WOW64-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="Tsv1A9zWTSGDJYrDui1eS0aMgrq/TKsSe9PTl8/iJzo=" DownloadSize="1656536" SourceName="Microsoft-Windows-Required-ShellExperiences-Desktop-WOW64-Package.ESD" SourcePath="UUP\Desktop\editionPackages\neutral"/>
+        </Package>
+        <Package Id="Microsoft-Windows-SenseClient-FoD-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="Microsoft.Windows.Sense.Client~" CapabilityId="Microsoft.Windows.Sense.Client~~~en-US~">
+            <Payload PayloadType="Canonical" Hash="LurMlQRPEysoJgWgClOFK/5zH1119/eijUl/fmmsLWs=" DownloadSize="32942" SourceName="Microsoft-Windows-SenseClient-FoD-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-SenseClient-FoD-Package~31bf3856ad364e35~amd64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="5Jh+POYzh2V0kN7fiCG19fBfxV+rYBSmgPchTY6ExG0=" DownloadSize="49606373" SourceName="Microsoft-Windows-SenseClient-FoD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-SimpleTCP-FOD-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="Windows.SimpleTCP.Content~" CapabilityId="Windows.SimpleTCP.Content~~~en-US~">
+            <Payload PayloadType="Canonical" Hash="3QyR0VWeeWAhHNg/cycZsUNbfT2Bdy1YAJ2mf8CtYgg=" DownloadSize="25741" SourceName="Microsoft-Windows-SimpleTCP-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-SimpleTCP-FOD-Package~31bf3856ad364e35~amd64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="MPt3H/hwWSRA6nIC3av1DCDwcWajpOU/a9otKRJSr88=" DownloadSize="37079" SourceName="Microsoft-Windows-SimpleTCP-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-SmbDirect-FOD-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="Windows.SmbDirect~" CapabilityId="Windows.SmbDirect~~~en-US~">
+            <Payload PayloadType="Canonical" Hash="qtQrNXr9Iul541ChTuuUSuEwHh9NdUgaD9B67dGW7pE=" DownloadSize="30047" SourceName="Microsoft-Windows-SmbDirect-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-SmbDirect-FOD-Package~31bf3856ad364e35~amd64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="pbrTZ6gI20/yHMiSCy2ktJ2cy5xoROLcmBUJw0KZ14Q=" DownloadSize="104766" SourceName="Microsoft-Windows-SmbDirect-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="SNMP.Client~~1.0" CapabilityId="SNMP.Client~~~en-US~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="FKIMUgfTiD+4Jc2EJti8R3tS6Uwy0ymClePKjy0MGic=" DownloadSize="46849" SourceName="Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~amd64~~" Reason="OnDemand" FeatureId="SNMP.Client~~1.0" CapabilityId="SNMP.Client~~~~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="3JfCCsIQWNjgJfYg7WXf3y2zjnodH4tokMS9Ejup0tA=" DownloadSize="322783" SourceName="Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~wow64~en-us~" Reason="Satellite" FeatureId="SNMP.Client~~1.0" CapabilityId="SNMP.Client~~~en-US~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="H6v3MygRCBVCHlFIvBp8Kh4PMdpcNSw3CcJAju+eE9U=" DownloadSize="47667" SourceName="Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~wow64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~wow64~~" Reason="Satellite" FeatureId="SNMP.Client~~1.0" CapabilityId="SNMP.Client~~~~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="uk6FzTEAOyzOr8aViwVppmo8ixxGGHgIY6t6hnuqGAg=" DownloadSize="293949" SourceName="Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~wow64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="App.StepsRecorder~~1.0" CapabilityId="App.StepsRecorder~~~en-US~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="POWnpto4BHyhY1JhDFgRPGQc2s7dRLnoe5wMTnRf12M=" DownloadSize="24001" SourceName="Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="efvCwa4PsehpvL/1ZIVARHfzMeAs3zxjQwK0CEm5S3g=" DownloadSize="208527" SourceName="Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~wow64~en-us~" Reason="Satellite" FeatureId="App.StepsRecorder~~1.0" CapabilityId="App.StepsRecorder~~~en-US~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="X7B9uTdBWJY+N6oobwS4prDGf+wbz4H/sy9NRLifTeM=" DownloadSize="19918" SourceName="Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~wow64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~wow64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="msuAW8Jw88Oul5OT/Ei2hzAaQyoCRB2XpGOo671Eqys=" DownloadSize="132584" SourceName="Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~wow64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="Microsoft.Windows.StorageManagement~~1.0" CapabilityId="Microsoft.Windows.StorageManagement~~~en-US~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="n/3W22IQhXc400Y26L4yJ0obmKIfV5rhwyFHb5386MM=" DownloadSize="128528" SourceName="Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~amd64~~" Reason="OnDemand" FeatureId="Microsoft.Windows.StorageManagement~~1.0" CapabilityId="Microsoft.Windows.StorageManagement~~~~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="V+7OYpPuli2gcoPcDSt8F2DnKeMmwfmrxNs0D9k2CAo=" DownloadSize="2831716" SourceName="Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~wow64~en-us~" Reason="Satellite" FeatureId="Microsoft.Windows.StorageManagement~~1.0" CapabilityId="Microsoft.Windows.StorageManagement~~~en-US~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="H0ZOaTLd0knwH1H6+0FyydtllkvHJErzxRIK8sJ2HKA=" DownloadSize="87716" SourceName="Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~wow64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~wow64~~" Reason="Satellite" FeatureId="Microsoft.Windows.StorageManagement~~1.0" CapabilityId="Microsoft.Windows.StorageManagement~~~~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="AFFeZz2UAmMQJpCV3f7KNYh91Y0nXoQR2+5WrmYVnOA=" DownloadSize="2280260" SourceName="Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~wow64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-TabletPCMath-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="QhZwwz6Bjs90ksS4FG8DLelBybPCu0hmIe8jAIb97VM=" DownloadSize="5882735" SourceName="Microsoft-Windows-TabletPCMath-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Telnet-Client-FOD-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="Windows.Telnet.Client~" CapabilityId="Windows.Telnet.Client~~~en-US~">
+            <Payload PayloadType="Canonical" Hash="Vwz34cnWiXY2rZPw1VuQaU2wkAaWT1T0Xw0+2BIC4jA=" DownloadSize="27712" SourceName="Microsoft-Windows-Telnet-Client-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Telnet-Client-FOD-Package~31bf3856ad364e35~amd64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="NszUrIIF6VNpjf0P/1VLZqUI/EUePydt/YKEIg786rE=" DownloadSize="93571" SourceName="Microsoft-Windows-Telnet-Client-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="Windows.TerminalServices.AppServerClient~" CapabilityId="Windows.TerminalServices.AppServerClient~~~en-US~">
+            <Payload PayloadType="Canonical" Hash="SfQD03edIH5Kz9Y40i5AM5aI5+NvNWiCLi8q1kb+8Xk=" DownloadSize="97066" SourceName="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~amd64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="z6lyNmznZXhY/Ex+ePEvhQTMxn5FtRa5QZvPgwQOpoo=" DownloadSize="953046" SourceName="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~wow64~en-us~" Reason="Satellite" FeatureId="Windows.TerminalServices.AppServerClient~" CapabilityId="Windows.TerminalServices.AppServerClient~~~en-US~">
+            <Payload PayloadType="Canonical" Hash="m6Qvrk575oVGzFVkoAUVfIscG5PH8MdotvD3HqS3nsA=" DownloadSize="48589" SourceName="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~wow64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~wow64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="hUEZzfJ2OIxoKyNLsl51GOR0CzrTmIGF2JpACcYooso=" DownloadSize="244959" SourceName="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~wow64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-TFTP-Client-FOD-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="Windows.TFTP.Client~" CapabilityId="Windows.TFTP.Client~~~en-US~">
+            <Payload PayloadType="Canonical" Hash="0Ia4ib/FHEL18KM0bFinn4CVnhWYFCdqj80CSCm+nrk=" DownloadSize="25892" SourceName="Microsoft-Windows-TFTP-Client-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-TFTP-Client-FOD-Package~31bf3856ad364e35~amd64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="GS+WfOJWFHzK11kifKQA6JiOFWmjVqvp6wZ9kOE+Rpw=" DownloadSize="38621" SourceName="Microsoft-Windows-TFTP-Client-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="Tpm.TpmDiagnostics~~1.0" CapabilityId="Tpm.TpmDiagnostics~~~en-US~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="yIZTG/7EO15nq8ndhWV9aBkovskbWFBjOUMBskO3y6Q=" DownloadSize="32888" SourceName="Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~amd64~~" Reason="OnDemand" FeatureId="Tpm.TpmDiagnostics~~1.0" CapabilityId="Tpm.TpmDiagnostics~~~~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="ITBwMnoaQvN674VdZD3Vrw2wNHNL5MRMa45EdgId6J0=" DownloadSize="213041" SourceName="Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~wow64~en-us~" Reason="Satellite" FeatureId="Tpm.TpmDiagnostics~~1.0" CapabilityId="Tpm.TpmDiagnostics~~~en-US~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="VkmR7Go4QRZFtx1DuFwAKRwsXp5u4M3KkT+hzNyWsNo=" DownloadSize="19896" SourceName="Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~wow64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~wow64~~" Reason="Satellite" FeatureId="Tpm.TpmDiagnostics~~1.0" CapabilityId="Tpm.TpmDiagnostics~~~~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="PcnFH31+keUvPpFfZb2QvHz9X0czxsJ9WImYEhp7gW4=" DownloadSize="183555" SourceName="Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~wow64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="VBSCRIPT~" CapabilityId="VBSCRIPT~~~en-US~">
+            <Payload PayloadType="Canonical" Hash="sq70WWOrz4mHa1fd3jitdoQLFP1UwZl7089VoUm2aS4=" DownloadSize="27298" SourceName="Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="u6EMVVzlENpTeC5/Z7/uoFB0Y5v/E5jyZGieChlbLF8=" DownloadSize="298896" SourceName="Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~wow64~en-us~" Reason="Satellite" FeatureId="VBSCRIPT~" CapabilityId="VBSCRIPT~~~en-US~">
+            <Payload PayloadType="Canonical" Hash="UvxbKJZHmaTVfq7OcE+jxWEnGGcB2s8QNNVugGZ2Hyk=" DownloadSize="23170" SourceName="Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~wow64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~wow64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="ILAu0pehc+JfzXkYIGNAM1NAIAkgoYbDllM8gyIei6Y=" DownloadSize="260211" SourceName="Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~wow64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wallpaper-Content-Extended-FoD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="xYltgGsDdNC4I8myCP96LOZ3w+jjDabw9I7HNxg/xjY=" DownloadSize="25942" SourceName="Microsoft-Windows-Wallpaper-Content-Extended-FoD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Broadcom-Bcmpciedhd63-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="LwiUATOvUJ9U2wbf6GL273FuExvcFo+f5MgnBYtoRRk=" DownloadSize="1044015" SourceName="Microsoft-Windows-Wifi-Client-Broadcom-Bcmpciedhd63-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Broadcom-Bcmwl63a-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="9Nv4WsjcXBKrXoDyLtSW5HjrEBw0KIeo26ruPQkvUKc=" DownloadSize="2078468" SourceName="Microsoft-Windows-Wifi-Client-Broadcom-Bcmwl63a-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Broadcom-Bcmwl63al-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="Gg9Yy+EWa7QuAMxP+wwSN1ldXwm51loPZ/KnVGxbcXs=" DownloadSize="1212873" SourceName="Microsoft-Windows-Wifi-Client-Broadcom-Bcmwl63al-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwbw02-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="+HjoHQ+doW1ppEMz5y1eLIb/nF/HgHKzCk+dkrLHBJU=" DownloadSize="1810445" SourceName="Microsoft-Windows-Wifi-Client-Intel-Netwbw02-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwew00-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="pzdJDfRezDBVZhvLabwj8ViGQ80qZfj8oDnMLj8p0P4=" DownloadSize="2277091" SourceName="Microsoft-Windows-Wifi-Client-Intel-Netwew00-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwew01-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="WYBy6CNcJ6eGn9UE1pDAmyT9YoBvB4EN6Mz6MRUhx0E=" DownloadSize="2287083" SourceName="Microsoft-Windows-Wifi-Client-Intel-Netwew01-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwlv64-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="5yqqTS2N42iEebeYwYo4cQuzquwTZlk+FkuXvyaig2Q=" DownloadSize="1855882" SourceName="Microsoft-Windows-Wifi-Client-Intel-Netwlv64-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwns64-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="jprh212NNojufnYWX65SK+v1YPDVOu3PqGum6SAydoA=" DownloadSize="2003822" SourceName="Microsoft-Windows-Wifi-Client-Intel-Netwns64-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwsw00-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="wwbZD84k7/p9c1K5tYHfBBCf5Qn0oWzJmg0qcZgBHTk=" DownloadSize="2344262" SourceName="Microsoft-Windows-Wifi-Client-Intel-Netwsw00-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwtw02-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="zPiGeihBDkfvb1R+IrKIZV+PpMjYcxBjQhnsHvk7BNY=" DownloadSize="3200913" SourceName="Microsoft-Windows-Wifi-Client-Intel-Netwtw02-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwtw04-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="HFvY8mmkRCDovl8RKPW2vOviZXx2OHCVKt6brN3qFwI=" DownloadSize="2562304" SourceName="Microsoft-Windows-Wifi-Client-Intel-Netwtw04-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwtw06-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="H61m/rLmkWMkVge3sINWhVfiVYnNs+0jf9LOhDk7nu4=" DownloadSize="2695568" SourceName="Microsoft-Windows-Wifi-Client-Intel-Netwtw06-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwtw08-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="MIiUnsW9AC8cp8KsO6qEKRX3fpmg53Ra7IZ/s6K+pB0=" DownloadSize="2913320" SourceName="Microsoft-Windows-Wifi-Client-Intel-Netwtw08-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwtw10-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="b4IvsZDH0Dudv32UeJP8fEscMNTEFIDxGKbJsSo1HRE=" DownloadSize="3463384" SourceName="Microsoft-Windows-Wifi-Client-Intel-Netwtw10-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Marvel-Mrvlpcie8897-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="a8GDzwosdJlzTD1Qb7AD4Pn3O7zvGoaeTcycJZTUq8Y=" DownloadSize="622996" SourceName="Microsoft-Windows-Wifi-Client-Marvel-Mrvlpcie8897-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Qualcomm-Athw8x-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="etPyno4F6YT4dHE6zoR7j2V6uktPQNKXi8MXtNKVlu8=" DownloadSize="1031860" SourceName="Microsoft-Windows-Wifi-Client-Qualcomm-Athw8x-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Qualcomm-Athwnx-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="EqUEp5hSG1AJzI04m9AOsHwhm1oFT0Sz2QNb9aBUVv8=" DownloadSize="1044928" SourceName="Microsoft-Windows-Wifi-Client-Qualcomm-Athwnx-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Qualcomm-Qcamain10x64-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="pGtaBBtnHmqsmllA81XKd1KpWG7enQmnU7OgcyCsDZI=" DownloadSize="1705675" SourceName="Microsoft-Windows-Wifi-Client-Qualcomm-Qcamain10x64-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Ralink-Netr28x-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="346l3JkgbTPmGfYxgViLAPFIAMQIh6w950HvHL1SVLQ=" DownloadSize="1150045" SourceName="Microsoft-Windows-Wifi-Client-Ralink-Netr28x-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Realtek-Rtl8192se-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="qnwZQat8cVosrJrlNcnummuuh4PDQTrb0xpIzgcgoDI=" DownloadSize="522411" SourceName="Microsoft-Windows-Wifi-Client-Realtek-Rtl8192se-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Realtek-Rtwlane-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="xZrOHyGXypY4vN5FceoW1+ujXCbxXg15ycV7qMkjKmI=" DownloadSize="2638087" SourceName="Microsoft-Windows-Wifi-Client-Realtek-Rtwlane-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Realtek-Rtwlane01-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="EACB0ROtlNrsXD9ZPnT+87WaYFbRgs7LkGD0000LWSI=" DownloadSize="2084363" SourceName="Microsoft-Windows-Wifi-Client-Realtek-Rtwlane01-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-Wifi-Client-Realtek-Rtwlane13-FOD-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="gA7XDSEIbvu62M4fIQDhsNYf4eCP1uWfB2bTFihI6gQ=" DownloadSize="1212118" SourceName="Microsoft-Windows-Wifi-Client-Realtek-Rtwlane13-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="Windows.WinOcr~" CapabilityId="Windows.WinOcr~~~en-US~">
+            <Payload PayloadType="Canonical" Hash="LVxF1N62sxaQc2LNqVSoDyyn7jTMgEc6ImOHuI03Mhc=" DownloadSize="26554" SourceName="Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~amd64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="z5GM9k2rzIfIGGuBizhPCVB/BOj1OiTsYSVkl3/WVSk=" DownloadSize="122322" SourceName="Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~wow64~en-us~" Reason="Satellite" FeatureId="Windows.WinOcr~" CapabilityId="Windows.WinOcr~~~en-US~">
+            <Payload PayloadType="Canonical" Hash="ZB+6NL9R+cOzfRi7Z9B0qKrAw0KfcLlaFCV+8fuioAQ=" DownloadSize="23384" SourceName="Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~wow64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~wow64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="pIOO64GZWZJBASiN6R+iXHHpa5cR5EiLRkFDKchJy9M=" DownloadSize="109235" SourceName="Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~wow64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-WirelessDisplay-FOD-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="App.WirelessDisplay.Connect~~1.0" CapabilityId="App.WirelessDisplay.Connect~~~en-US~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="8PfjuJ83ksq3CGsSeFKzQqDRsG9b0PquH8DGNUfZeyA=" DownloadSize="28757" SourceName="Microsoft-Windows-WirelessDisplay-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-WirelessDisplay-FOD-Package~31bf3856ad364e35~amd64~~" Reason="OnDemand" FeatureId="App.WirelessDisplay.Connect~~1.0" CapabilityId="App.WirelessDisplay.Connect~~~~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="KbjHSvRamsuBrcJtJgNb/1cOC7935bNyb0B3IWqODxo=" DownloadSize="1538718" SourceName="Microsoft-Windows-WirelessDisplay-FOD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~amd64~en-us~" Reason="Satellite" FeatureId="WMI-SNMP-Provider.Client~~1.0" CapabilityId="WMI-SNMP-Provider.Client~~~en-US~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="wRtlS8Uotzj5NPRRhdQx1f5ZyTBtnLs6ztrGCbrJ/M8=" DownloadSize="30577" SourceName="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~amd64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~amd64~~" Reason="OnDemand" FeatureId="WMI-SNMP-Provider.Client~~1.0" CapabilityId="WMI-SNMP-Provider.Client~~~~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="+FWxC5ZL7aZvC1w2I1i5tOIY9ftNu8RPEm7lEzDmfPE=" DownloadSize="417553" SourceName="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~wow64~en-us~" Reason="Satellite" FeatureId="WMI-SNMP-Provider.Client~~1.0" CapabilityId="WMI-SNMP-Provider.Client~~~en-US~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="rJgVmnhlmI5KsFf+2U2vXE6q0jkZ34Og9LLio00LeQM=" DownloadSize="30495" SourceName="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~wow64~en-us~.cab" SourcePath="FeaturesOnDemand\en-us\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~wow64~~" Reason="Satellite" FeatureId="WMI-SNMP-Provider.Client~~1.0" CapabilityId="WMI-SNMP-Provider.Client~~~~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="A/OzmS0XPsjiHtZyIe4UPE9P86fx7E89u5yi8yhKdxA=" DownloadSize="394421" SourceName="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~wow64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~amd64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="DkvGCV3tNh1fwG+mgsz1l6p/MdmOf6KVjoXepWPDqrg=" DownloadSize="319871" SourceName="Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~wow64~~" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="yv8LzXLM+vi7wt3/6/lxkoiLKp+7Dnflcw0p7J6GRhk=" DownloadSize="315191" SourceName="Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~wow64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Msix-PackagingTool-Driver-Package" Reason="OnDemand" FeatureId="Msix.PackagingTool.Driver~~1.0" CapabilityId="Msix.PackagingTool.Driver~~~~0.0.1.0">
+            <Payload PayloadType="Canonical" Hash="uSUgrTdbLqD3Xs9YvQdz6c9zAE7wsQCENl8goa6v3xo=" DownloadSize="36661" SourceName="Msix-PackagingTool-Driver-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="OpenSSH-Client-Package" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="qAulfwa4GVTic1lpTrixYnh8CZKcG6d/9LJ/4vRsg7o=" DownloadSize="2015758" SourceName="OpenSSH-Client-Package~31bf3856ad364e35~amd64~~.cab" SourcePath="FeaturesOnDemand\neutral\cabs"/>
+        </Package>
+        <Package Id="Package_for_KB5122776" Reason="GDR" FeatureId="GDR_KB5122776">
+            <Payload PayloadType="PSFX" Hash="/PEQHMxt4mPIlHaBYODwJpVSaSSgp2ZZM8XphD9k5zc=" DownloadSize="25866" SourceName="Windows11.0-KB5122776-x64.cab"/>
+        </Package>
+        <Package Id="Package_for_RollupFix~~amd64~~26100.9843.1.2" Reason="CumulativeUpdate" FeatureId="CumulativeUpdate_KB5127930" PackagePath="Package_for_RollupFix~~amd64~~26100.9843.1.2" ExpressPackagePath="metadata\Windows11.0-KB5127930-x64">
+            <Payload PayloadType="Express" Hash="p0HOc4cmNHoF1mPQtfkcstOHFZo5gvvXwoN/xNUnJIU=" DownloadSize="124183435" SourceName="Windows11.0-KB5122055-x64.wim" AltSourceName="Windows11.0-KB5122055-x64.msu" AltSourceCiXPath="Windows11.0-KB5122055-x64.msu.cix.xml" AltSourceHash="Hvp99tLXM1M+XZEr/3XbgXFWsq8W6Spn0WZo/9aVv+8=" ExpressHash="kBdAPLg1xEVXzt9VjrJEnSg9B2cFvVMZhZtlw3dijfs=" ExpressSourceName="Windows11.0-KB5122055-x64.psf" ExpressTargetName="Windows11.0-KB5122055-x64_psf.rng" CiXPath="Windows11.0-KB5122055-x64\express.psf.cix.xml" ExpressPackagePath="metadata\Windows11.0-KB5122055-x64" ExpressPackageTargetPath="Windows11.0-KB5122055-x64"/>
+            <Payload PayloadType="Express" Hash="USupWwYq24soqo25EusuF6k5Mt2c4AwsCmv1tFrSMBA=" DownloadSize="136647215" SourceName="Windows11.0-KB5127930-x64.mumx.esd" AltSourceName="Windows11.0-KB5127930-x64.msu" AltSourceCiXPath="Windows11.0-KB5127930-x64.msu.cix.xml" AltSourceHash="vj8uGfT5M8kqV38s6Y2zkQtZCXeV/VXLZV8O/T2ZIsM=" ExpressHash="HjM/54JzEoaiO7U6kacIE/pI83k+7atQ3+Gn4PtKQPA=" ExpressSourceName="Windows11.0-KB5127930-x64.psf" ExpressTargetName="Windows11.0-KB5127930-x64_psf.rng" CiXPath="Windows11.0-KB5127930-x64\express.psf.cix.xml" ExpressPackagePath="metadata\Windows11.0-KB5127930-x64"/>
+        </Package>
+        <Package Id="Package_for_SafeOSDU" Reason="SafeOSDU" FeatureId="SafeOSUpdate_KB5133929">
+            <Payload PayloadType="Canonical" Hash="ZUkmbc9CFKsP1MGsfrIaBYaTHKVZfvo+m7BcqPCJCog=" DownloadSize="411685820" SourceName="Windows11.0-KB5133929-x64.cab"/>
+        </Package>
+        <Package Id="Package_for_ServicingStack_9843" Reason="ServicingStackUpdate" FeatureId="ServicingStackUpdate_KB5127952">
+            <Payload PayloadType="Canonical" Hash="Om+Xy0iE5/W0FupQBH0pY0VY9dl840NNm0s1AKbhBEo=" DownloadSize="20695279" SourceName="SSU-26100.9843-x64.cab" AltSourceName="Windows11.0-KB5127930-x64.msu" AltSourceCiXPath="Windows11.0-KB5127930-x64.msu.cix.xml" AltSourceHash="vj8uGfT5M8kqV38s6Y2zkQtZCXeV/VXLZV8O/T2ZIsM="/>
+        </Package>
+        <Package Id="professional_en-us_esd" Reason="Media" FeatureId="professional_en-us" FeatureFamilyType="Client">
+            <Payload PayloadType="Canonical" Hash="SpsJktEFQTJYPNbYEz62hIEFTDk7wxKg1hKGiRpHm70=" DownloadSize="553887085" SourceName="professional_en-us.esd" SourcePath="MetadataESD"/>
+        </Package>
+        <Package Id="WindowsUpdateBox" Reason="Tool" FeatureId="WindowsUpdateBox">
+            <Payload PayloadType="Canonical" Hash="tENrlVC0Lst/ItLV+jdJfkxvbu0fVlQzFvLor9H/3XQ=" DownloadSize="26327320" SourceName="WindowsUpdateBox.exe" SourcePath="WindowsUpdateBox"/>
+        </Package>
+    </Downloads>
+    <Media Id="professional_en-us" Path="MetadataESD" Name="professional_en-us.esd" FeatureFamilyType="Client" InstalledSize="8110142210">
+        <Package Id="HyperV-OptionalFeature-VirtualMachinePlatform-Client-Disabled-FOD-Package~31bf3856ad364e35~amd64~~" PackagePath="HyperV-OptionalFeature-VirtualMachinePlatform-Client-Disabled-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Edge-WebView-FOD-Package" PackagePath="Microsoft-Edge-WebView-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-OneCore-ApplicationModel-Sync-Desktop-FOD-Package" PackagePath="Microsoft-OneCore-ApplicationModel-Sync-Desktop-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-OneCore-DirectX-Database-FOD-Package" PackagePath="Microsoft-OneCore-DirectX-Database-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Win4-Feature" PackagePath="Microsoft-Win4-Feature.ESD" PackageType="Cab"/>
+        <Package Id="Microsoft-Win4-WOW64-Feature" PackagePath="Microsoft-Win4-WOW64-Feature.ESD" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Client-Desktop-Required-Package" PackagePath="Microsoft-Windows-Client-Desktop-Required-Package.ESD" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Client-Desktop-Required-WOW64-Package" PackagePath="Microsoft-Windows-Client-Desktop-Required-WOW64-Package.ESD" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Client-Features-Package" PackagePath="Microsoft-Windows-Client-Features-Package.ESD" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Client-Features-WOW64-Package" PackagePath="Microsoft-Windows-Client-Features-WOW64-Package.ESD" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~en-us~" PackagePath="Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~en-us~.esd" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~amd64~~" PackagePath="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~wow64~~" PackagePath="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~wow64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-EditionPack-Professional-Package" PackagePath="Microsoft-Windows-EditionPack-Professional-Package.ESD" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-EditionPack-Professional-WOW64-Package" PackagePath="Microsoft-Windows-EditionPack-Professional-WOW64-Package.ESD" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-EditionSpecific-Professional-Package" PackagePath="Microsoft-Windows-EditionSpecific-Professional-Package.ESD" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-EditionSpecific-Professional-WOW64-Package" PackagePath="Microsoft-Windows-EditionSpecific-Professional-WOW64-Package.ESD" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~amd64~~" PackagePath="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~wow64~~" PackagePath="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~wow64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Ethernet-Client-Intel-E1i68x64-FOD-Package" PackagePath="Microsoft-Windows-Ethernet-Client-Intel-E1i68x64-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Ethernet-Client-Intel-E2f68-FOD-Package" PackagePath="Microsoft-Windows-Ethernet-Client-Intel-E2f68-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Ethernet-Client-Realtek-Rtcx21x64-FOD-Package" PackagePath="Microsoft-Windows-Ethernet-Client-Realtek-Rtcx21x64-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Ethernet-Client-Vmware-Vmxnet3-FOD-Package" PackagePath="Microsoft-Windows-Ethernet-Client-Vmware-Vmxnet3-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-FoDMetadata-Package" PackagePath="Microsoft-Windows-FoDMetadata-Package.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Foundation-Package" PackagePath="Microsoft-Windows-Foundation-Package.ESD" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Hello-Face-Package" PackagePath="Microsoft-Windows-Hello-Face-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~~" PackagePath="Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Kernel-LA57-FoD-Package" PackagePath="Microsoft-Windows-Kernel-LA57-FoD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-LanguageFeatures-Basic-en-us-Package" PackagePath="Microsoft-Windows-LanguageFeatures-Basic-en-us-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-LanguageFeatures-Handwriting-en-us-Package" PackagePath="Microsoft-Windows-LanguageFeatures-Handwriting-en-us-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-LanguageFeatures-OCR-en-us-Package" PackagePath="Microsoft-Windows-LanguageFeatures-OCR-en-us-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-LanguageFeatures-Speech-en-us-Package" PackagePath="Microsoft-Windows-LanguageFeatures-Speech-en-us-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package" PackagePath="Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~~" PackagePath="Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~wow64~~" PackagePath="Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~wow64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Not-Supported-On-LTSB-Package" PackagePath="Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Not-Supported-On-LTSB-WOW64-Package" PackagePath="Microsoft-Windows-Not-Supported-On-LTSB-WOW64-Package.ESD" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~~" PackagePath="Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~wow64~~" PackagePath="Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~wow64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~~" PackagePath="Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~wow64~~" PackagePath="Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~wow64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Printing-PMCPPC-FoD-Package~31bf3856ad364e35~amd64~~" PackagePath="Microsoft-Windows-Printing-PMCPPC-FoD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-ProjFS-OptionalFeature-FOD-Package~31bf3856ad364e35~amd64~~" PackagePath="Microsoft-Windows-ProjFS-OptionalFeature-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-RegulatedPackages-Package" PackagePath="Microsoft-Windows-RegulatedPackages-Package.ESD" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-RegulatedPackages-WOW64-Package" PackagePath="Microsoft-Windows-RegulatedPackages-WOW64-Package.ESD" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Required-ShellExperiences-Desktop-Package" PackagePath="Microsoft-Windows-Required-ShellExperiences-Desktop-Package.ESD" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Required-ShellExperiences-Desktop-WOW64-Package" PackagePath="Microsoft-Windows-Required-ShellExperiences-Desktop-WOW64-Package.ESD" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-SenseClient-FoD-Package~31bf3856ad364e35~amd64~~" PackagePath="Microsoft-Windows-SenseClient-FoD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-SimpleTCP-FOD-Package~31bf3856ad364e35~amd64~~" PackagePath="Microsoft-Windows-SimpleTCP-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-SmbDirect-FOD-Package~31bf3856ad364e35~amd64~~" PackagePath="Microsoft-Windows-SmbDirect-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~~" PackagePath="Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~wow64~~" PackagePath="Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~wow64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-TabletPCMath-Package" PackagePath="Microsoft-Windows-TabletPCMath-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Telnet-Client-FOD-Package~31bf3856ad364e35~amd64~~" PackagePath="Microsoft-Windows-Telnet-Client-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~amd64~~" PackagePath="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~wow64~~" PackagePath="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~wow64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-TFTP-Client-FOD-Package~31bf3856ad364e35~amd64~~" PackagePath="Microsoft-Windows-TFTP-Client-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~~" PackagePath="Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~wow64~~" PackagePath="Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~wow64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wallpaper-Content-Extended-FoD-Package" PackagePath="Microsoft-Windows-Wallpaper-Content-Extended-FoD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Broadcom-Bcmpciedhd63-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Broadcom-Bcmpciedhd63-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Broadcom-Bcmwl63a-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Broadcom-Bcmwl63a-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Broadcom-Bcmwl63al-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Broadcom-Bcmwl63al-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwbw02-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Intel-Netwbw02-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwew00-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Intel-Netwew00-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwew01-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Intel-Netwew01-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwlv64-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Intel-Netwlv64-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwns64-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Intel-Netwns64-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwsw00-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Intel-Netwsw00-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwtw02-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Intel-Netwtw02-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwtw04-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Intel-Netwtw04-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwtw06-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Intel-Netwtw06-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwtw08-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Intel-Netwtw08-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Intel-Netwtw10-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Intel-Netwtw10-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Marvel-Mrvlpcie8897-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Marvel-Mrvlpcie8897-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Qualcomm-Athw8x-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Qualcomm-Athw8x-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Qualcomm-Athwnx-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Qualcomm-Athwnx-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Qualcomm-Qcamain10x64-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Qualcomm-Qcamain10x64-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Ralink-Netr28x-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Ralink-Netr28x-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Realtek-Rtl8192se-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Realtek-Rtl8192se-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Realtek-Rtwlane-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Realtek-Rtwlane-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Realtek-Rtwlane01-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Realtek-Rtwlane01-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-Wifi-Client-Realtek-Rtwlane13-FOD-Package" PackagePath="Microsoft-Windows-Wifi-Client-Realtek-Rtwlane13-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~amd64~~" PackagePath="Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~wow64~~" PackagePath="Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~wow64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~amd64~~" PackagePath="Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+        <Package Id="Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~wow64~~" PackagePath="Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~wow64~~.cab" PackageType="Cab"/>
+        <Package Id="OpenSSH-Client-Package" PackagePath="OpenSSH-Client-Package~31bf3856ad364e35~amd64~~.cab" PackageType="Cab"/>
+    </Media>
+    <Plan>
+        <InstallFeature Id="App.StepsRecorder~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="App.WirelessDisplay.Connect~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="AzureArcSetup~" Group="Microsoft"/>
+        <InstallFeature Id="Browser.InternetExplorer~~11.0" Group="Microsoft"/>
+        <InstallFeature Id="CumulativeUpdate_KB5122055" Group="Microsoft"/>
+        <InstallFeature Id="CumulativeUpdate_KB5127930" Group="Microsoft"/>
+        <InstallFeature Id="DirectX.Configuration.Database~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Edge.Webview2.Platform~" Group="Microsoft"/>
+        <InstallFeature Id="GDR_KB5122776" Group="Microsoft"/>
+        <InstallFeature Id="Hello.Face.20134~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Language.Basic~en-us~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Language.Handwriting~en-us~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Language.OCR~en-us~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Language.Speech~en-us~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Language.TextToSpeech~en-us~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Language.UI.Client~en-us" Group="Microsoft"/>
+        <InstallFeature Id="MathRecognizer~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Media.WindowsMediaPlayer~~12.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Wallpapers.Extended~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.WebDriver~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Console.Legacy~" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Ethernet.Client.Intel.E1i68x64~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Ethernet.Client.Intel.E2f68~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Ethernet.Client.Realtek.Rtcx21x64~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Ethernet.Client.Vmware.Vmxnet3~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Notepad.System~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.PowerShell.ISE~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Sense.Client~" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.StorageManagement~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Broadcom.Bcmpciedhd63~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Broadcom.Bcmwl63al~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Broadcom.Bcmwl63a~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Intel.Netwbw02~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Intel.Netwew00~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Intel.Netwew01~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Intel.Netwlv64~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Intel.Netwns64~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Intel.Netwsw00~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Intel.Netwtw02~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Intel.Netwtw04~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Intel.Netwtw06~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Intel.Netwtw08~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Intel.Netwtw10~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Marvel.Mrvlpcie8897~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Qualcomm.Athw8x~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Qualcomm.Athwnx~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Qualcomm.Qcamain10x64~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Ralink.Netr28x~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Realtek.Rtl8192se~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Realtek.Rtwlane01~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Realtek.Rtwlane13~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Microsoft.Windows.Wifi.Client.Realtek.Rtwlane~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Msix.PackagingTool.Driver~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="NetFX3~" Group="Microsoft"/>
+        <InstallFeature Id="OneCoreUAP.OneSync~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="OpenSSH.Client~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Print.Management.Console~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="SafeOSUpdate_KB5133929" Group="Microsoft"/>
+        <InstallFeature Id="ServicingStackUpdate_KB5127952" Group="Microsoft"/>
+        <InstallFeature Id="SNMP.Client~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Tools.DeveloperMode.Core~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Tools.Graphics.DirectX~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="Tpm.TpmDiagnostics~~1.0" Group="Microsoft"/>
+        <InstallFeature Id="VBSCRIPT~" Group="Microsoft"/>
+        <InstallFeature Id="Windows.Client.ProjFS~" Group="Microsoft"/>
+        <InstallFeature Id="Windows.DirectoryServices.ADAM.Client.Content~" Group="Microsoft"/>
+        <InstallFeature Id="Windows.HyperV.OptionalFeature.VirtualMachinePlatform.Client.Disabled~" Group="Microsoft"/>
+        <InstallFeature Id="Windows.SimpleTCP.Content~" Group="Microsoft"/>
+        <InstallFeature Id="Windows.SmbDirect~" Group="Microsoft"/>
+        <InstallFeature Id="Windows.Telnet.Client~" Group="Microsoft"/>
+        <InstallFeature Id="Windows.TerminalServices.AppServerClient~" Group="Microsoft"/>
+        <InstallFeature Id="Windows.TFTP.Client~" Group="Microsoft"/>
+        <InstallFeature Id="Windows.WinOcr~" Group="Microsoft"/>
+        <InstallFeature Id="Windows.WorkFolders.Client~" Group="Microsoft"/>
+        <InstallFeature Id="WindowsUpdateBox" Group="Microsoft"/>
+        <InstallFeature Id="WMI-SNMP-Provider.Client~~1.0" Group="Microsoft"/>
+        <RemoveFeature Id="Recall"/>
+    </Plan>
+    <Actions>
+        <RemoveFeature Id="Recall">
+            <Intent value="USER"/>
+        </RemoveFeature>
+        <InstallPackage Keyform="HyperV-OptionalFeature-VirtualMachinePlatform-Client-Disabled-FOD-Package~~amd64~en-US~10.0.26100.6" InstalledSize="2055412" StagedSize="0" FilePath="HyperV-OptionalFeature-VirtualMachinePlatform-Client-Disabled-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="Windows.HyperV.OptionalFeature.VirtualMachinePlatform.Client.Disabled~" CapabilityId="Windows.HyperV.OptionalFeature.VirtualMachinePlatform.Client.Disabled~~~en-US~" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="HyperV-OptionalFeature-VirtualMachinePlatform-Client-Disabled-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-OneCore-DeveloperMode-Desktop-Package~~amd64~~10.0.26100.6" InstalledSize="15901592" StagedSize="0" FilePath="Microsoft-OneCore-DeveloperMode-Desktop-Package~31bf3856ad364e35~amd64~~.cab" Reason="OnDemand" FeatureId="Tools.DeveloperMode.Core~~1.0" CapabilityId="Tools.DeveloperMode.Core~~~~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-OneCore-DeveloperMode-Desktop-Package~31bf3856ad364e35~amd64~~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-OneCore-Graphics-Tools-Package~~amd64~~10.0.26100.6" InstalledSize="75368734" StagedSize="0" FilePath="Microsoft-OneCore-Graphics-Tools-Package~31bf3856ad364e35~amd64~~.cab" Reason="OnDemand" FeatureId="Tools.Graphics.DirectX~~1.0" CapabilityId="Tools.Graphics.DirectX~~~~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-OneCore-Graphics-Tools-Package~31bf3856ad364e35~amd64~~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Server-AzureArcSetup-FoD-Package~~amd64~~10.0.26100.6" InstalledSize="6370018" StagedSize="0" FilePath="Microsoft-Server-AzureArcSetup-FoD-Package~31bf3856ad364e35~amd64~~.cab" Reason="OnDemand" FeatureId="AzureArcSetup~" CapabilityId="AzureArcSetup~~~~" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Server-AzureArcSetup-FoD-Package~31bf3856ad364e35~amd64~~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-WebDriver-Package~~amd64~~10.0.26100.6" InstalledSize="492924" StagedSize="0" FilePath="Microsoft-WebDriver-Package~31bf3856ad364e35~amd64~~.cab" Reason="OnDemand" FeatureId="Microsoft.WebDriver~~1.0" CapabilityId="Microsoft.WebDriver~~~~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-WebDriver-Package~31bf3856ad364e35~amd64~~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-Console-Host-Legacy-FoD-Package~~amd64~en-US~10.0.26100.6" InstalledSize="29490" StagedSize="0" FilePath="Microsoft-Windows-Console-Host-Legacy-FoD-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="Microsoft.Windows.Console.Legacy~" CapabilityId="Microsoft.Windows.Console.Legacy~~~en-US~" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-Console-Host-Legacy-FoD-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-Console-Host-Legacy-FoD-Package~~amd64~~10.0.26100.6" InstalledSize="385715" StagedSize="0" FilePath="Microsoft-Windows-Console-Host-Legacy-FoD-Package~31bf3856ad364e35~amd64~~.cab" Reason="OnDemand" FeatureId="Microsoft.Windows.Console.Legacy~" CapabilityId="Microsoft.Windows.Console.Legacy~~~~" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-Console-Host-Legacy-FoD-Package~31bf3856ad364e35~amd64~~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~~amd64~en-US~10.0.26100.6" InstalledSize="3990317" StagedSize="0" FilePath="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="Windows.DirectoryServices.ADAM.Client.Content~" CapabilityId="Windows.DirectoryServices.ADAM.Client.Content~~~en-US~" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~~wow64~en-US~10.0.26100.6" InstalledSize="723496" StagedSize="0" FilePath="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~wow64~en-us~.cab" Reason="Satellite" FeatureId="Windows.DirectoryServices.ADAM.Client.Content~" CapabilityId="Windows.DirectoryServices.ADAM.Client.Content~~~en-US~" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package~31bf3856ad364e35~wow64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~~amd64~en-US~10.0.26100.6" InstalledSize="131481" StagedSize="0" FilePath="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="Windows.WorkFolders.Client~" CapabilityId="Windows.WorkFolders.Client~~~en-US~" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~~wow64~en-US~10.0.26100.6" InstalledSize="25491" StagedSize="0" FilePath="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~wow64~en-us~.cab" Reason="Satellite" FeatureId="Windows.WorkFolders.Client~" CapabilityId="Windows.WorkFolders.Client~~~en-US~" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package~31bf3856ad364e35~wow64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-InternetExplorer-Optional-Package~~amd64~en-US~11.0.26100.6" InstalledSize="62446" StagedSize="0" FilePath="Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="Browser.InternetExplorer~~11.0" CapabilityId="Browser.InternetExplorer~~~en-US~0.0.11.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-MediaPlayer-Package~~amd64~en-US~10.0.26100.6" InstalledSize="868394" StagedSize="0" FilePath="Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="Media.WindowsMediaPlayer~~12.0" CapabilityId="Media.WindowsMediaPlayer~~~en-US~0.0.12.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-MediaPlayer-Package~~wow64~en-US~10.0.26100.6" InstalledSize="166529" StagedSize="0" FilePath="Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~wow64~en-us~.cab" Reason="Satellite" FeatureId="Media.WindowsMediaPlayer~~12.0" CapabilityId="Media.WindowsMediaPlayer~~~en-US~0.0.12.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~wow64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-NetFx3-OnDemand-Package~~amd64~~10.0.26100.6" InstalledSize="243859133" StagedSize="0" FilePath="Microsoft-Windows-NetFx3-OnDemand-Package~31bf3856ad364e35~amd64~~.cab" Reason="OnDemand" FeatureId="NetFX3~" CapabilityId="NetFX3~~~~" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-NetFx3-OnDemand-Package~31bf3856ad364e35~amd64~~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-Notepad-System-FoD-Package~~amd64~en-US~10.0.26100.6" InstalledSize="27723" StagedSize="0" FilePath="Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="Microsoft.Windows.Notepad.System~~1.0" CapabilityId="Microsoft.Windows.Notepad.System~~~en-US~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-Notepad-System-FoD-Package~~wow64~en-US~10.0.26100.6" InstalledSize="12738" StagedSize="0" FilePath="Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~wow64~en-us~.cab" Reason="Satellite" FeatureId="Microsoft.Windows.Notepad.System~~1.0" CapabilityId="Microsoft.Windows.Notepad.System~~~en-US~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~wow64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-PowerShell-ISE-FOD-Package~~amd64~en-US~10.0.26100.6" InstalledSize="868711" StagedSize="0" FilePath="Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="Microsoft.Windows.PowerShell.ISE~~1.0" CapabilityId="Microsoft.Windows.PowerShell.ISE~~~en-US~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-PowerShell-ISE-FOD-Package~~wow64~en-US~10.0.26100.6" InstalledSize="72041" StagedSize="0" FilePath="Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~wow64~en-us~.cab" Reason="Satellite" FeatureId="Microsoft.Windows.PowerShell.ISE~~1.0" CapabilityId="Microsoft.Windows.PowerShell.ISE~~~en-US~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~wow64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-Printing-PMCPPC-FoD-Package~~amd64~en-US~10.0.26100.6" InstalledSize="223325" StagedSize="0" FilePath="Microsoft-Windows-Printing-PMCPPC-FoD-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="Print.Management.Console~~1.0" CapabilityId="Print.Management.Console~~~en-US~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-Printing-PMCPPC-FoD-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-ProjFS-OptionalFeature-FOD-Package~~amd64~en-US~10.0.26100.6" InstalledSize="25104" StagedSize="0" FilePath="Microsoft-Windows-ProjFS-OptionalFeature-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="Windows.Client.ProjFS~" CapabilityId="Windows.Client.ProjFS~~~en-US~" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-ProjFS-OptionalFeature-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-SenseClient-FoD-Package~~amd64~en-US~10.0.26100.6" InstalledSize="74002" StagedSize="0" FilePath="Microsoft-Windows-SenseClient-FoD-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="Microsoft.Windows.Sense.Client~" CapabilityId="Microsoft.Windows.Sense.Client~~~en-US~" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-SenseClient-FoD-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-SimpleTCP-FOD-Package~~amd64~en-US~10.0.26100.6" InstalledSize="34034" StagedSize="0" FilePath="Microsoft-Windows-SimpleTCP-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="Windows.SimpleTCP.Content~" CapabilityId="Windows.SimpleTCP.Content~~~en-US~" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-SimpleTCP-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-SmbDirect-FOD-Package~~amd64~en-US~10.0.26100.6" InstalledSize="64732" StagedSize="0" FilePath="Microsoft-Windows-SmbDirect-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="Windows.SmbDirect~" CapabilityId="Windows.SmbDirect~~~en-US~" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-SmbDirect-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-SNMP-Client-Package~~amd64~en-US~10.0.26100.6" InstalledSize="126064" StagedSize="0" FilePath="Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="SNMP.Client~~1.0" CapabilityId="SNMP.Client~~~en-US~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-SNMP-Client-Package~~amd64~~10.0.26100.6" InstalledSize="1347377" StagedSize="0" FilePath="Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~amd64~~.cab" Reason="OnDemand" FeatureId="SNMP.Client~~1.0" CapabilityId="SNMP.Client~~~~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~amd64~~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-SNMP-Client-Package~~wow64~en-US~10.0.26100.6" InstalledSize="126392" StagedSize="0" FilePath="Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~wow64~en-us~.cab" Reason="Satellite" FeatureId="SNMP.Client~~1.0" CapabilityId="SNMP.Client~~~en-US~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~wow64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-SNMP-Client-Package~~wow64~~10.0.26100.6" InstalledSize="1014429" StagedSize="0" FilePath="Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~wow64~~.cab" Reason="Satellite" FeatureId="SNMP.Client~~1.0" CapabilityId="SNMP.Client~~~~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~wow64~~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-StepsRecorder-Package~~amd64~en-US~10.0.26100.6" InstalledSize="25741" StagedSize="0" FilePath="Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="App.StepsRecorder~~1.0" CapabilityId="App.StepsRecorder~~~en-US~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-StepsRecorder-Package~~wow64~en-US~10.0.26100.6" InstalledSize="12815" StagedSize="0" FilePath="Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~wow64~en-us~.cab" Reason="Satellite" FeatureId="App.StepsRecorder~~1.0" CapabilityId="App.StepsRecorder~~~en-US~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~wow64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-StorageManagement-FoD-Package~~amd64~en-US~10.0.26100.6" InstalledSize="1676674" StagedSize="0" FilePath="Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="Microsoft.Windows.StorageManagement~~1.0" CapabilityId="Microsoft.Windows.StorageManagement~~~en-US~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-StorageManagement-FoD-Package~~amd64~~10.0.26100.6" InstalledSize="15248562" StagedSize="0" FilePath="Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~amd64~~.cab" Reason="OnDemand" FeatureId="Microsoft.Windows.StorageManagement~~1.0" CapabilityId="Microsoft.Windows.StorageManagement~~~~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~amd64~~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-StorageManagement-FoD-Package~~wow64~en-US~10.0.26100.6" InstalledSize="1103796" StagedSize="0" FilePath="Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~wow64~en-us~.cab" Reason="Satellite" FeatureId="Microsoft.Windows.StorageManagement~~1.0" CapabilityId="Microsoft.Windows.StorageManagement~~~en-US~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~wow64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-StorageManagement-FoD-Package~~wow64~~10.0.26100.6" InstalledSize="12583922" StagedSize="0" FilePath="Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~wow64~~.cab" Reason="Satellite" FeatureId="Microsoft.Windows.StorageManagement~~1.0" CapabilityId="Microsoft.Windows.StorageManagement~~~~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-StorageManagement-FoD-Package~31bf3856ad364e35~wow64~~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-Telnet-Client-FOD-Package~~amd64~en-US~10.0.26100.6" InstalledSize="40777" StagedSize="0" FilePath="Microsoft-Windows-Telnet-Client-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="Windows.Telnet.Client~" CapabilityId="Windows.Telnet.Client~~~en-US~" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-Telnet-Client-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~~amd64~en-US~10.0.26100.6" InstalledSize="378192" StagedSize="0" FilePath="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="Windows.TerminalServices.AppServerClient~" CapabilityId="Windows.TerminalServices.AppServerClient~~~en-US~" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~~wow64~en-US~10.0.26100.6" InstalledSize="144495" StagedSize="0" FilePath="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~wow64~en-us~.cab" Reason="Satellite" FeatureId="Windows.TerminalServices.AppServerClient~" CapabilityId="Windows.TerminalServices.AppServerClient~~~en-US~" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-TerminalServices-AppServer-Client-FOD-Package~31bf3856ad364e35~wow64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-TFTP-Client-FOD-Package~~amd64~en-US~10.0.26100.6" InstalledSize="31466" StagedSize="0" FilePath="Microsoft-Windows-TFTP-Client-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="Windows.TFTP.Client~" CapabilityId="Windows.TFTP.Client~~~en-US~" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-TFTP-Client-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-TPM-Diagnostics-FOD-Package~~amd64~en-US~10.0.26100.6" InstalledSize="73777" StagedSize="0" FilePath="Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="Tpm.TpmDiagnostics~~1.0" CapabilityId="Tpm.TpmDiagnostics~~~en-US~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-TPM-Diagnostics-FOD-Package~~amd64~~10.0.26100.6" InstalledSize="648407" StagedSize="0" FilePath="Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~amd64~~.cab" Reason="OnDemand" FeatureId="Tpm.TpmDiagnostics~~1.0" CapabilityId="Tpm.TpmDiagnostics~~~~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~amd64~~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-TPM-Diagnostics-FOD-Package~~wow64~en-US~10.0.26100.6" InstalledSize="12693" StagedSize="0" FilePath="Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~wow64~en-us~.cab" Reason="Satellite" FeatureId="Tpm.TpmDiagnostics~~1.0" CapabilityId="Tpm.TpmDiagnostics~~~en-US~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~wow64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-TPM-Diagnostics-FOD-Package~~wow64~~10.0.26100.6" InstalledSize="486063" StagedSize="0" FilePath="Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~wow64~~.cab" Reason="Satellite" FeatureId="Tpm.TpmDiagnostics~~1.0" CapabilityId="Tpm.TpmDiagnostics~~~~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-TPM-Diagnostics-FOD-Package~31bf3856ad364e35~wow64~~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-VBSCRIPT-FoD-Package~~amd64~en-US~10.0.26100.6" InstalledSize="36404" StagedSize="0" FilePath="Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="VBSCRIPT~" CapabilityId="VBSCRIPT~~~en-US~" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-VBSCRIPT-FoD-Package~~wow64~en-US~10.0.26100.6" InstalledSize="24532" StagedSize="0" FilePath="Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~wow64~en-us~.cab" Reason="Satellite" FeatureId="VBSCRIPT~" CapabilityId="VBSCRIPT~~~en-US~" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~wow64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-WinOcr-FOD-Package~~amd64~en-US~10.0.26100.6" InstalledSize="35948" StagedSize="0" FilePath="Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="Windows.WinOcr~" CapabilityId="Windows.WinOcr~~~en-US~" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-WinOcr-FOD-Package~~wow64~en-US~10.0.26100.6" InstalledSize="25229" StagedSize="0" FilePath="Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~wow64~en-us~.cab" Reason="Satellite" FeatureId="Windows.WinOcr~" CapabilityId="Windows.WinOcr~~~en-US~" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-WinOcr-FOD-Package~31bf3856ad364e35~wow64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-WirelessDisplay-FOD-Package~~amd64~en-US~10.0.26100.6" InstalledSize="36363" StagedSize="0" FilePath="Microsoft-Windows-WirelessDisplay-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="App.WirelessDisplay.Connect~~1.0" CapabilityId="App.WirelessDisplay.Connect~~~en-US~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-WirelessDisplay-FOD-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-WirelessDisplay-FOD-Package~~amd64~~10.0.26100.6" InstalledSize="2867815" StagedSize="0" FilePath="Microsoft-Windows-WirelessDisplay-FOD-Package~31bf3856ad364e35~amd64~~.cab" Reason="OnDemand" FeatureId="App.WirelessDisplay.Connect~~1.0" CapabilityId="App.WirelessDisplay.Connect~~~~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-WirelessDisplay-FOD-Package~31bf3856ad364e35~amd64~~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~~amd64~en-US~10.0.26100.6" InstalledSize="56244" StagedSize="0" FilePath="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~amd64~en-us~.cab" Reason="Satellite" FeatureId="WMI-SNMP-Provider.Client~~1.0" CapabilityId="WMI-SNMP-Provider.Client~~~en-US~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~amd64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~~amd64~~10.0.26100.6" InstalledSize="1557060" StagedSize="0" FilePath="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~amd64~~.cab" Reason="OnDemand" FeatureId="WMI-SNMP-Provider.Client~~1.0" CapabilityId="WMI-SNMP-Provider.Client~~~~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~amd64~~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~~wow64~en-US~10.0.26100.6" InstalledSize="56348" StagedSize="0" FilePath="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~wow64~en-us~.cab" Reason="Satellite" FeatureId="WMI-SNMP-Provider.Client~~1.0" CapabilityId="WMI-SNMP-Provider.Client~~~en-US~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~wow64~en-us~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~~wow64~~10.0.26100.6" InstalledSize="1314846" StagedSize="0" FilePath="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~wow64~~.cab" Reason="Satellite" FeatureId="WMI-SNMP-Provider.Client~~1.0" CapabilityId="WMI-SNMP-Provider.Client~~~~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Microsoft-Windows-WMI-SNMP-Provider-Client-Package~31bf3856ad364e35~wow64~~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Msix-PackagingTool-Driver-Package~~amd64~~10.0.26100.6" InstalledSize="79028" StagedSize="0" FilePath="Msix-PackagingTool-Driver-Package~31bf3856ad364e35~amd64~~.cab" Reason="OnDemand" FeatureId="Msix.PackagingTool.Driver~~1.0" CapabilityId="Msix.PackagingTool.Driver~~~~0.0.1.0" Partition="MainOS" BinaryPartition="false">
+            <Token value="PROVISIONAL"/>
+            <InstallPayload FilePath="Msix-PackagingTool-Driver-Package~31bf3856ad364e35~amd64~~.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Package_for_KB5122776~~amd64~~26100.9071.1.0" InstalledSize="39881" StagedSize="0" FilePath="Windows11.0-KB5122776-x64.cab" Reason="GDR" FeatureId="GDR_KB5122776" Partition="MainOS" BinaryPartition="false">
+            <InstallPayload FilePath="Windows11.0-KB5122776-x64.cab" PayloadType="PSFX"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Package_for_RollupFix~~amd64~~26100.1746.1.3" InstalledSize="9999999999" StagedSize="0" PayloadType="Express" FilePath="Package_for_RollupFix~~amd64~~26100.1746.1.3" Action="StagePartial" ExpressPackagePath="metadata\Windows11.0-KB5122055-x64" Reason="CumulativeUpdate" FeatureId="CumulativeUpdate_KB5122055" Partition="MainOS" BinaryPartition="false">
+            <InstallPayload FilePath="Windows11.0-KB5122055-x64.wim" ExpressPackagePath="metadata\Windows11.0-KB5122055-x64" PayloadType="Express"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Package_for_RollupFix~~amd64~~26100.9843.1.2" InstalledSize="9999999999" StagedSize="0" PayloadType="Express" FilePath="Package_for_RollupFix~~amd64~~26100.9843.1.2" ExpressPackagePath="metadata\Windows11.0-KB5127930-x64" Reason="CumulativeUpdate" FeatureId="CumulativeUpdate_KB5127930" Partition="MainOS" BinaryPartition="false">
+            <InstallPayload FilePath="Windows11.0-KB5122055-x64.wim" ExpressPackagePath="metadata\Windows11.0-KB5122055-x64" PayloadType="Express"/>
+            <InstallPayload FilePath="Windows11.0-KB5127930-x64.mumx.esd" ExpressPackagePath="metadata\Windows11.0-KB5127930-x64" PayloadType="Express"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Package_for_SafeOSDU~~amd64~~26100.9843.1.2" InstalledSize="1292760238" StagedSize="0" FilePath="Windows11.0-KB5133929-x64.cab" Reason="SafeOSDU" FeatureId="SafeOSUpdate_KB5133929" Partition="MainOS" BinaryPartition="false">
+            <InstallPayload FilePath="Windows11.0-KB5133929-x64.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+        <InstallPackage Keyform="Package_for_ServicingStack_9843~~amd64~~26100.9843.1.2" InstalledSize="74087254" StagedSize="0" FilePath="SSU-26100.9843-x64.cab" Reason="ServicingStackUpdate" FeatureId="ServicingStackUpdate_KB5127952" Partition="MainOS" BinaryPartition="false">
+            <InstallPayload FilePath="SSU-26100.9843-x64.cab" PayloadType="Canonical"/>
+        </InstallPackage>
+    </Actions>
+</ActionList>

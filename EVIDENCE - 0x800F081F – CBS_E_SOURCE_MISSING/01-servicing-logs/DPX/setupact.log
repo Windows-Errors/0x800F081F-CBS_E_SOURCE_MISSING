@@ -1,0 +1,595 @@
+﻿2026-11-18 19:37:37, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 19:37:37, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 19:37:37, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 19:37:37, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 19:37:37, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 19:37:37, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 19:37:37, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 19:37:37, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 19:37:37, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 19:37:37, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 19:37:37, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 19:37:37, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 19:37:37, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 19:37:37, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 19:37:37, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 19:37:37, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 19:37:37, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 19:37:37, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 19:37:37, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 19:37:37, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:37, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 19:37:37, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 19:37:37, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 19:37:37, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:38, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 19:37:38, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 19:37:38, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 20:56:19, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 20:56:19, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 20:56:19, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 20:56:19, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 20:56:19, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 20:56:19, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 20:56:19, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 20:56:19, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 20:56:19, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 20:56:19, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 20:56:19, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 20:56:19, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 20:56:19, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 20:56:19, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 20:56:19, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 20:56:19, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 20:56:19, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 20:56:19, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 20:56:19, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 20:56:19, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 20:56:19, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 20:56:19, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 20:56:19, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 20:56:19, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 20:56:19, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:02:59, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:02:59, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:02:59, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:02:59, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:02:59, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:02:59, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:02:59, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:02:59, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:02:59, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:02:59, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:02:59, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:02:59, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:02:59, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:02:59, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:02:59, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:02:59, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:02:59, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:02:59, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:02:59, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:02:59, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:02:59, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:02:59, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:02:59, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:02:59, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:02:59, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:03:06, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:03:06, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:03:06, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:03:06, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:03:06, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:03:06, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:03:06, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:03:06, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:03:06, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:03:06, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:03:06, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:03:06, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:03:06, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:03:06, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:03:06, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:03:06, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:03:06, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:03:06, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:03:06, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:03:06, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:03:06, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:03:06, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:03:06, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:06, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:03:06, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:03:56, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:03:56, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:03:56, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:03:56, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:03:56, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:03:56, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:03:56, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:03:56, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:03:56, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:03:56, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:03:56, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:03:56, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:03:56, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:03:56, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:03:56, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:03:56, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:03:56, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:03:56, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:03:56, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:03:56, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:03:56, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:03:56, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:03:56, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:03:56, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:03:56, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:04:12, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:04:12, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:04:12, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:04:12, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:04:12, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:04:12, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:04:12, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:04:12, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:04:12, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:04:12, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:04:12, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:04:12, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:04:12, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:04:12, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:04:12, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:04:12, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:04:12, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:04:12, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:04:12, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:04:12, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:04:12, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:04:12, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:04:12, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:04:12, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:04:12, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:08:21, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:08:21, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:08:21, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:08:21, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:08:21, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:08:21, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:08:21, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:08:21, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:08:21, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:08:21, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:08:21, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:08:21, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:08:21, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:08:21, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:08:21, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:08:21, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:08:21, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:08:21, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:08:21, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:08:21, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:08:21, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:08:21, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:08:21, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:08:21, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:08:21, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:47:25, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:47:25, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:47:25, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:47:25, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:47:25, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:47:25, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:47:25, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:47:25, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:47:25, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:47:25, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:47:25, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:47:25, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:50:16, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:50:16, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:50:16, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:50:16, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:50:16, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:50:16, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:50:16, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:50:27, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:50:27, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:50:27, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:50:27, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:50:28, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:50:28, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:50:28, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:59:07, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:59:07, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:59:07, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:59:07, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:59:07, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:59:07, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:59:07, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 21:59:07, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 21:59:07, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 21:59:07, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 21:59:07, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 21:59:07, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 22:17:04, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 22:17:04, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 22:17:04, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 22:17:04, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 22:17:04, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 22:17:04, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 22:17:04, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 22:18:12, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 22:18:12, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 22:18:12, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 22:18:12, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 22:18:12, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 22:18:12, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 22:18:12, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 22:18:12, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 22:18:12, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 22:18:12, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 22:18:12, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 22:18:12, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 22:20:11, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 22:20:11, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 22:20:11, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 22:20:11, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 22:20:11, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 22:20:11, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 22:20:11, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 22:23:39, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 22:23:39, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 22:23:39, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 22:23:39, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 22:23:39, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 22:23:39, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 22:23:39, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 22:30:46, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 22:30:46, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 22:30:46, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 22:30:46, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 22:30:46, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 22:30:46, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 22:30:46, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-18 22:30:46, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-18 22:30:46, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-18 22:30:46, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-18 22:30:46, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-18 22:30:46, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 00:30:27, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 00:30:27, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 00:30:27, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 00:30:27, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 00:30:27, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 00:30:27, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 00:30:27, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 00:30:27, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 00:30:27, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 00:30:27, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 00:30:27, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 00:30:27, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 00:30:37, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 00:30:37, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 00:30:37, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 00:30:37, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 00:30:37, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 00:30:37, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 00:30:37, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 00:30:37, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 00:30:37, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 00:30:37, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 00:30:37, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 00:30:37, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:17:58, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:17:58, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:17:58, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:17:58, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:17:58, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:17:58, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:17:58, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:17:59, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:17:59, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:17:59, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:17:59, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:17:59, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:17:59, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:17:59, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:17:59, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:17:59, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:17:59, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:17:59, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:17:59, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:17:59, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:17:59, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:18:42, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:18:42, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:18:42, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:18:42, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:18:42, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:18:42, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:18:42, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:18:42, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:18:42, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:18:42, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:18:42, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:18:42, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:18:42, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:18:42, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:18:42, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:18:42, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:18:42, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:18:42, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:18:42, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:18:42, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:18:42, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:18:42, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:18:42, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:18:42, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:18:42, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:35, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:19:35, Info                  DPX    Ended DPX phase: Resume and Download Job
+2026-11-19 04:19:52, Info                  DPX    Started DPX phase: Resume and Download Job
+2026-11-19 04:19:52, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:52, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:52, Info                  DPX    Started DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:52, Info                  DPX    Ended DPX phase: Apply Deltas Provided In File
+2026-11-19 04:19:52, Info                  DPX    CJob::Resume completed with status: 0x0
+2026-11-19 04:19:52, Info                  DPX    Ended DPX phase: Resume and Download Job

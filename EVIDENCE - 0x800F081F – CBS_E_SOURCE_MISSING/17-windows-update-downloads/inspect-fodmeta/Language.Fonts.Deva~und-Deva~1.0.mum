@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Additional fonts: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" displayName="Devanagari Supplemental Fonts" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Deva-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="159" />
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="خطوط ديفنغارية تكميلية" description="خطوط إضافية: Aparajita، Kokila، Mangal، Sanskrit Text، Utsaah" />
+      <string language="bg-BG" displayName="Допълнителни шрифтове за деваганари" description="Допълнителни шрифтове: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="cs-CZ" displayName="Doplňková písma pro Dévanágarí" description="Další písma: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="da-DK" displayName="Supplerende Devanagari-skrifttyper" description="Flere skrifttyper: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="de-DE" displayName="Zusätzliche Schriftarten für Devanagari" description="Zusätzliche Schriftarten: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="el-GR" displayName="Συμπληρωματικές γραμματοσειρές Ντεβαναγκάρι" description="Επιπλέον γραμματοσειρές: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="en-GB" displayName="Devanagari Supplemental Fonts" description="Additional fonts: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="en-US" displayName="Devanagari Supplemental Fonts" description="Additional fonts: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="es-ES" displayName="Fuentes adicionales devanagari" description="Fuentes adicionales: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="es-MX" displayName="Fuentes adicionales Devanagari" description="Fuentes adicionales: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="et-EE" displayName="Lisafondid devanaagari kirja jaoks" description="Lisafondid: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="fi-FI" displayName="Devanagarin lisäfontit" description="Lisäfontit: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="fr-CA" displayName="Polices supplémentaires Devanagari" description="Polices supplémentaires : Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="fr-FR" displayName="Polices supplémentaires du dévanâgarî" description="Polices supplémentaires : Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="he-IL" displayName="גופנים משלימים של Devanagari" description="גופנים נוספים: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="hr-HR" displayName="Dodatni fontovi za devanagari" description="Dodatni fontovi za: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="hu-HU" displayName="Devanagári kiegészítő betűkészletek" description="További betűkészletek: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="it-IT" displayName="Tipi di carattere supplementari devanagari" description="Tipi di carattere aggiuntivi: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="ja-JP" displayName="デーバナーガリー文字追加フォント" description="追加フォント: Aparajita、Kokila、Mangal、Sanskrit テキスト、Utsaah" />
+      <string language="ko-KR" displayName="데바나가리어 추가 글꼴" description="추가 글꼴: Aparajita, Kokila, Mangal, Sanskrit 텍스트, Utsaah" />
+      <string language="lt-LT" displayName="„Devanagari“ papildomi šriftai" description="Papildomi šriftai: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="lv-LV" displayName="Papildu devanāgarī fonti" description="Papildu fonti: Aparajita, Kokila, Mangal, Sanskrit teksts, Utsaah" />
+      <string language="nb-NO" displayName="Devanagari tilleggsskrifter" description="Tilleggsskrifter: Aparajita, Kokila, Mangal, Sanskrit-tekst, Utsaah" />
+      <string language="nl-NL" displayName="Extra lettertypen: Devanagari" description="Extra lettertypen: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="pl-PL" displayName="Devanagari — czcionki dodatkowe" description="Dodatkowe czcionki: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="qps-plocm" displayName="‏‏أبع[Devanagari Supplemental Fonts]לף" description="‏‏أبع[Additional fonts: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah]לף" />
+      <string language="qps-ploc" displayName="[lDbDM][Đëνáйªġářї Ŝųрρļëmєņтǻļ ₣óńţś !!! !!! ]" description="[3D9Qe][Āδðîŧîбñдĺ ƒθлτŝ: Λрǻяàјїŧå, Ķöĸĭľá, Μăиģãľ, Ѕάņşќґĩţ Ţ℮хť, Ũŧŝäàђ !!! !!! !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Fontes Complementares de Devanágari" description="Fontes adicionais: Aparajita, Kokila, Mangal, Texto em Sanskrit, Utsaah" />
+      <string language="pt-PT" displayName="Tipos de Letra Suplementares para Devanágari" description="Tipos de letra adicionais: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="ro-RO" displayName="Fonturi suplimentare Devanagari" description="Fonturi suplimentare: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="ru-RU" displayName="Дополнительные шрифты деванагари" description="Дополнительные шрифты: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="sk-SK" displayName="Doplnkové písma Devanagari" description="Ďalšie písma: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="sl-SI" displayName="Dodatne pisave za devangarsko pisavo" description="Dodatne pisave: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="sr-Latn-RS" displayName="Dodatni fontovi za devanagari" description="Dodatni fontovi: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="sv-SE" displayName="Tilläggsteckensnitt för devanagariska" description="Ytterligare teckensnitt: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="th-TH" displayName="แบบอักษรเสริม Devanagari" description="แบบอักษรเพิ่มเติม: Aparajita, Kokila, Mangal, ข้อความภาษาสันสกฤต, Utsaah" />
+      <string language="tr-TR" displayName="Devanagari Tamamlayıcı Yazı Tipleri" description="Ek yazı tipleri: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="uk-UA" displayName="Додаткові шрифти для мови деванагарі" description="Додаткові шрифти: Aparajita, Kokila, Mangal, Sanskrit Text, Utsaah" />
+      <string language="zh-CN" displayName="梵文补充字体" description="附加字体: Aparajita、Kokila、Mangal、梵语文本、Utsaah" />
+      <string language="zh-TW" displayName="梵文字母補充字型" description="其他字型: Aparajita、Kokila、Mangal、Sanskrit Text、Utsaah" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Fonts.Deva" version="1.0" language="und-Deva" />
+      </capability>
+    </declareCapability>
+    <update name="70633776d4deafacdff12f1cebd25629">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Deva-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="3297774" />
+  </package>
+</assembly>

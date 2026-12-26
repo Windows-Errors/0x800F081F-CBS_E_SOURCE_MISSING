@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Malagasy" displayName="Malagasy handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-mg-mg-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="221" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة المالاغاسية" description="الكتابة باليد والقلم للغة المالاغاسية" />
+      <string language="bg-BG" displayName="Ръкописен текст на малгашки" description="Ръкописен текст и перо за малгашки" />
+      <string language="cs-CZ" displayName="Rukopis malgaštiny" description="Rukopis a pero pro malgaštinu" />
+      <string language="da-DK" displayName="Malagassisk håndskrift" description="Håndskrift og pen til malagassisk" />
+      <string language="de-DE" displayName="Madagassische Handschrift" description="Handschrift und Stift für Malagasy" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Μαλαγασικών" description="Χειρόγραφο κείμενο και πένα για Μαλαγασικά" />
+      <string language="en-GB" displayName="Malagasy handwriting" description="Handwriting and pen for Malagasy" />
+      <string language="en-US" displayName="Malagasy handwriting" description="Handwriting and pen for Malagasy" />
+      <string language="es-ES" displayName="Escritura a mano en malgache" description="Escritura a mano y a lápiz en malgache" />
+      <string language="es-MX" displayName="Escritura a mano en malgache" description="Escritura a mano y a lápiz en malgache" />
+      <string language="et-EE" displayName="Käsitsikiri malagassi keeles" description="Käsitsikiri ja pliiats malagassi keele jaoks" />
+      <string language="fi-FI" displayName="Malagassin käsinkirjoitus" description="Käsinkirjoitus ja kynä malagassille" />
+      <string language="fr-CA" displayName="Écriture manuscrite en malgache" description="Écriture manuscrite et au stylet pour le malgache" />
+      <string language="fr-FR" displayName="Écriture manuscrite en malgache" description="Écriture manuscrite et au stylet pour le malgache" />
+      <string language="he-IL" displayName="כתב יד במלגזית" description="כתב יד ועט עבור מלגזית" />
+      <string language="hr-HR" displayName="Malgaški rukopis" description="Rukopis i olovka za malgaški" />
+      <string language="hu-HU" displayName="Malgas kézírás-felismerés" description="Kézírás-felismerés és tollkezelés malgas nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale malgascia" description="Scrittura manuale e penna per malgascio" />
+      <string language="ja-JP" displayName="マダガスカル語の手書き" description="マダガスカル語の手書きとペン" />
+      <string language="ko-KR" displayName="말라가시어 필기" description="말라가시어 필기 및 펜" />
+      <string language="lt-LT" displayName="Rankraštis malagasių kalba" description="Rankraštis ir liestukas malagasių kalba" />
+      <string language="lv-LV" displayName="Rokraksts malagasu valodā" description="Rokraksts un pildspalva malagasu valodā" />
+      <string language="nb-NO" displayName="Gassisk håndskrift" description="Håndskrift og penn for gassisk" />
+      <string language="nl-NL" displayName="Malagassisch handschrift" description="Handschrift en pen voor Malagassisch" />
+      <string language="pl-PL" displayName="Pismo ręczne w języku malgaskim" description="Pismo ręczne i pióro dla języka malgaskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Malagasy handwriting]לף" description="‏‏أبع[Handwriting and pen for Malagasy]לף" />
+      <string language="qps-ploc" displayName="[2P4aP][Мăℓдĝдŝў ĥªⁿðẁяìτιиġ !!! !]" description="[h6e4A][Ήáηðщгįтìиģ åňδ φел ƒôѓ Μąℓàģåѕу !!! !!! !]" />
+      <string language="pt-BR" displayName="Manuscrito Malgaxe" description="Manuscrito e caneta para Malgaxe" />
+      <string language="pt-PT" displayName="Escrita manual para malgaxe" description="Escrita manual e caneta para malgaxe" />
+      <string language="ro-RO" displayName="Scris de mână în malgașă" description="Scris de mână și stilou pentru malgașă" />
+      <string language="ru-RU" displayName="Рукописный ввод для малагасийского языка" description="Рукописный ввод и перо для малагасийского языка" />
+      <string language="sk-SK" displayName="Písanie rukou – malgaština" description="Písanie rukou a perom pre malgaštinu" />
+      <string language="sl-SI" displayName="Rokopis za malgaščino" description="Rokopis in pero za malgaščino" />
+      <string language="sr-Latn-RS" displayName="Malgaški rukopis" description="Rukopis i olovka za malgaški jezik" />
+      <string language="sv-SE" displayName="Handskrift för madagaskiska" description="Handskrift och penna för madagaskiska" />
+      <string language="th-TH" displayName="ลายมือภาษามาลากาซี" description="ลายมือและปากกาสําหรับภาษามาลากาซี" />
+      <string language="tr-TR" displayName="Malgaşça el yazısı" description="Malgaşça için el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: малагасійська" description="Рукописний текст і перо: малагасійська" />
+      <string language="zh-CN" displayName="马拉加斯语手写" description="马拉加斯语手写和触笔" />
+      <string language="zh-TW" displayName="馬達加斯加文手寫" description="適用於馬達加斯加文的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="mg-mg" />
+      </capability>
+    </declareCapability>
+    <update name="f545d221c725533a292c768aa9dabed2">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-mg-mg-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="a4ef09d215cf1646fb86ce0f41edb754">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-mg-mg-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="5669210" />
+  </package>
+</assembly>

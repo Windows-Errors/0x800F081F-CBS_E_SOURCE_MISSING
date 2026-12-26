@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Corsican" displayName="Corsican handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-co-fr-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="188" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة الكورسيكية" description="الكتابة باليد والقلم للكورسيكية" />
+      <string language="bg-BG" displayName="Ръкописен текст на корсикански" description="Ръкописен текст и перо за корсикански" />
+      <string language="cs-CZ" displayName="Korsický rukopis" description="Rukopis a pero pro korsičtinu" />
+      <string language="da-DK" displayName="Korsikansk håndskrift" description="Håndskrift og pen til korsikansk" />
+      <string language="de-DE" displayName="Korsische Handschrift" description="Handschrift und Stift für Korsisch" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Κορσικανικών" description="Χειρόγραφο κείμενο και πένα για Κορσικανικά" />
+      <string language="en-GB" displayName="Corsican handwriting" description="Handwriting and pen for Corsican" />
+      <string language="en-US" displayName="Corsican handwriting" description="Handwriting and pen for Corsican" />
+      <string language="es-ES" displayName="Escritura a mano en corso" description="Escritura a mano y a lápiz en corso" />
+      <string language="es-MX" displayName="Escritura a mano en corso" description="Escritura a mano y a lápiz en corso" />
+      <string language="et-EE" displayName="Käsitsikiri korsika keeles" description="Käsitsikiri ja pliiats korsika keele jaoks" />
+      <string language="fi-FI" displayName="Korsikan käsinkirjoitus" description="Käsinkirjoitus ja kynä korsikalle" />
+      <string language="fr-CA" displayName="Écriture manuscrite en corse" description="Écriture manuscrite et stylet pour le corse" />
+      <string language="fr-FR" displayName="Écriture manuscrite en corse" description="Écriture manuscrite et stylet pour le corse" />
+      <string language="he-IL" displayName="כתב יד בקורסיקנית" description="כתב יד ועט עבור קורסיקנית" />
+      <string language="hr-HR" displayName="Korzički rukopis" description="Rukopis i olovka za korzički" />
+      <string language="hu-HU" displayName="Korzikai kézírás-felismerés" description="Kézírás-felismerés és tollkezelés korzikai nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale corsa" description="Scrittura manuale e penna per corso" />
+      <string language="ja-JP" displayName="コルシカ語の手書き" description="コルシカ語の手書きとペン" />
+      <string language="ko-KR" displayName="코르시카어 필기" description="코르시카어 필기 및 펜" />
+      <string language="lt-LT" displayName="Rankraštis korsikiečių kalba" description="Rankraštis ir liestukas korsikiečių kalba" />
+      <string language="lv-LV" displayName="Rokraksts korsikāņu valodā" description="Rokraksts un pildspalva korsikāņu valodā" />
+      <string language="nb-NO" displayName="Korsikansk håndskrift" description="Håndskrift og penn for korsikansk" />
+      <string language="nl-NL" displayName="Corsicaans handschrift" description="Handschrift en pen voor Corsicaans" />
+      <string language="pl-PL" displayName="Pismo ręczne w języku korsykańskim" description="Pismo ręczne i pióro dla języka korsykańskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Corsican handwriting]לף" description="‏‏أبع[Handwriting and pen for Corsican]לף" />
+      <string language="qps-ploc" displayName="[ZRfQv][Ċθѓŝї¢àη ħǻηðẅгįţιñģ !!! !]" description="[TcS3G][Ηāлđẃґίŧіŋĝ āиδ ρзŉ ƒθř Ĉõŗşΐćαń !!! !!! !]" />
+      <string language="pt-BR" displayName="Manuscrito Corso" description="Manuscrito e caneta para Corso" />
+      <string language="pt-PT" displayName="Escrita manual para córsico" description="Escrita manual e caneta para córsico" />
+      <string language="ro-RO" displayName="Scris de mână în corsicană" description="Scris de mână și stilou pentru corsicană" />
+      <string language="ru-RU" displayName="Рукописный ввод для корсиканского языка" description="Рукописный ввод и перо для корсиканского языка" />
+      <string language="sk-SK" displayName="Písanie rukou – korzičtina" description="Písanie rukou a perom pre korzičtinu" />
+      <string language="sl-SI" displayName="Rokopis za korziščino" description="Rokopis in pero za korziščino" />
+      <string language="sr-Latn-RS" displayName="Korzikanski rukopis" description="Rukopis i olovka za korzikanski jezik" />
+      <string language="sv-SE" displayName="Handskrift för korsikanska" description="Handskrift och penna för korsikanska" />
+      <string language="th-TH" displayName="ลายมือภาษาคอร์ซิกา" description="ลายมือและปากกาสำหรับภาษาคอร์ซิกา" />
+      <string language="tr-TR" displayName="Korsikaca el yazısı" description="Korsikaca için el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: корсиканська" description="Рукописний текст і перо: корсиканська" />
+      <string language="zh-CN" displayName="科西嘉语手写" description="科西嘉语手写和触笔" />
+      <string language="zh-TW" displayName="科西嘉文手寫" description="適用於科西嘉文的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="co-fr" />
+      </capability>
+    </declareCapability>
+    <update name="03704ee7e1fab6f5e518059e446f072c">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-co-fr-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="af60ecebfe6bbb5cc828fd589b18d121">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-co-fr-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="5470743" />
+  </package>
+</assembly>

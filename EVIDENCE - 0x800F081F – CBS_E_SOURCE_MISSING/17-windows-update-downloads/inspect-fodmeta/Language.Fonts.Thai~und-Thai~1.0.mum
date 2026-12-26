@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="54 additional fonts" displayName="Thai Supplemental Fonts" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Thai-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="178" />
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="خطوط تايلاندية تكميلية" description="54  خطاً إضافياً" />
+      <string language="bg-BG" displayName="Тайландски – допълнителни шрифтове" description="54 допълнителни шрифта" />
+      <string language="cs-CZ" displayName="Doplňková thajská písma" description="Dalších 54 písem" />
+      <string language="da-DK" displayName="Thai – supplerende skrifttyper" description="54 ekstra skrifttyper" />
+      <string language="de-DE" displayName="Zusätzliche Schriftarten für Thai" description="54 zusätzliche Schriftarten" />
+      <string language="el-GR" displayName="Συμπληρωματικές γραμματοσειρές για Ταϊλανδικά" description="54 επιπλέον γραμματοσειρές" />
+      <string language="en-GB" displayName="Thai Supplemental Fonts" description="54 additional fonts" />
+      <string language="en-US" displayName="Thai Supplemental Fonts" description="54 additional fonts" />
+      <string language="es-ES" displayName="Fuentes complementarias tailandesas" description="54 fuentes adicionales" />
+      <string language="es-MX" displayName="Fuentes adicionales de tailandés" description="54 fuentes adicionales" />
+      <string language="et-EE" displayName="Lisafondid tai keele jaoks" description="54 lisafonti" />
+      <string language="fi-FI" displayName="Thain täydennysfontit" description="54 lisäfonttia" />
+      <string language="fr-CA" displayName="Polices thaïlandaises supplémentaires" description="54 polices supplémentaires" />
+      <string language="fr-FR" displayName="Polices thaï supplémentaires" description="54 polices supplémentaires" />
+      <string language="he-IL" displayName="גופנים נוספים עבור תאילנדית" description="54 גופנים נוספים" />
+      <string language="hr-HR" displayName="Dodatni fontovi za tajlandski" description="54 dodatna fonta" />
+      <string language="hu-HU" displayName="Thai kiegészítő betűtípusok" description="54 további betűtípus" />
+      <string language="it-IT" displayName="Tipi di carattere aggiuntivi per thai" description="54 tipi di carattere aggiuntivi" />
+      <string language="ja-JP" displayName="タイ語補助フォント" description="54 個の追加フォント" />
+      <string language="ko-KR" displayName="태국어 추가 글꼴" description="54개 추가 글꼴" />
+      <string language="lt-LT" displayName="Tailandiečių kalbos papildomi šriftai" description="54 papildomi šriftai" />
+      <string language="lv-LV" displayName="Papildu taju valodas fonti" description="54 papildu fonti" />
+      <string language="nb-NO" displayName="Thai supplerende skrifter" description="54 tilleggsskrifter" />
+      <string language="nl-NL" displayName="Extra lettertypen voor het Thais" description="54 aanvullende lettertypen" />
+      <string language="pl-PL" displayName="Tajski — czcionki dodatkowe" description="54 dodatkowe czcionki" />
+      <string language="qps-plocm" displayName="‏‏أبع[Thai Supplemental Fonts]לף" description="‏‏أبع[54 additional fonts]לף" />
+      <string language="qps-ploc" displayName="[nb4hX][Ţнªí Şŭφφłеmзŋŧåℓ ₣σπťś !!! !!]" description="[N6zKB][54 ăđđíтĩоņáļ ƒσⁿŧş !!! !]" />
+      <string language="pt-BR" displayName="Fontes Tailandesas Complementares" description="54 fontes adicionais" />
+      <string language="pt-PT" displayName="Tipos de letra suplementares de tailandês" description="54 tipos de letra adicionais" />
+      <string language="ro-RO" displayName="Fonturi suplimentare thai" description="54 de fonturi suplimentare" />
+      <string language="ru-RU" displayName="Дополнительные шрифты для тайского языка" description="54 дополнительных шрифта" />
+      <string language="sk-SK" displayName="Thajské doplnkové písma" description="54 ďalších písiem" />
+      <string language="sl-SI" displayName="Dodatne pisave za tajščino" description="54 dodatnih pisav" />
+      <string language="sr-Latn-RS" displayName="Dodatni fontovi za tajski" description="54 dodatna fonta" />
+      <string language="sv-SE" displayName="Tilläggsteckensnitt för thailändska" description="54 tilläggsteckensnitt" />
+      <string language="th-TH" displayName="แบบอักษรเพิ่มเติมภาษาไทย" description="แบบอักษรเพิ่มเติม 54 แบบ" />
+      <string language="tr-TR" displayName="Tay Dili Ek Yazı Tipleri" description="54 ek yazı tipi" />
+      <string language="uk-UA" displayName="Додаткові шрифти для тайської" description="54 додаткових шрифти" />
+      <string language="zh-CN" displayName="泰语补充字体" description="54 种附加字体" />
+      <string language="zh-TW" displayName="泰文補充字型" description="54 個其他字型" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Fonts.Thai" version="1.0" language="und-Thai" />
+      </capability>
+    </declareCapability>
+    <update name="8fcbd85e4a6d36859b19d0bebdec35fe">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Thai-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="3271951" />
+  </package>
+</assembly>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Additional fonts: Latha, Vijaya" displayName="Tamil Supplemental Fonts" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Taml-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="176" />
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="خطوط ‏‏لغة التاميل التكميلية" description="‏‏خطوط إضافية: Latha, Vijaya" />
+      <string language="bg-BG" displayName="Допълнителни шрифтове за тамилски" description="Допълнителни шрифтове: Latha, Vijaya" />
+      <string language="cs-CZ" displayName="Tamilština – dodatečná písma" description="Další písma: Latha, Vijaya" />
+      <string language="da-DK" displayName="Supplerende skrifttyper til tamilsk" description="Ekstra skrifttyper: Latha, Vijaya" />
+      <string language="de-DE" displayName="Zusätzliche Schriftarten für Tamil" description="Zusätzliche Schriftarten: Latha, Vijaya" />
+      <string language="el-GR" displayName="Συμπληρωματικές γραμματοσειρές για Ταμιλικά" description="Πρόσθετες γραμματοσειρές: Latha, Vijaya" />
+      <string language="en-GB" displayName="Tamil Supplemental Fonts" description="Additional fonts: Latha, Vijaya" />
+      <string language="en-US" displayName="Tamil Supplemental Fonts" description="Additional fonts: Latha, Vijaya" />
+      <string language="es-ES" displayName="Fuentes complementarias de tamil" description="Fuentes adicionales: Latha, Vijaya" />
+      <string language="es-MX" displayName="Fuentes complementarias de tamil" description="Fuentes adicionales: Latha, Vijaya" />
+      <string language="et-EE" displayName="Lisafondid tamili keele jaoks" description="Lisafondid: Latha, Vijaya" />
+      <string language="fi-FI" displayName="Tamilin lisäfontit" description="Lisäfontit: Latha, Vijaya" />
+      <string language="fr-CA" displayName="Polices supplémentaires du tamoul" description="Polices supplémentaires : Latha, Vijaya" />
+      <string language="fr-FR" displayName="Polices supplémentaires Tamoul" description="Polices supplémentaires : Latha, Vijaya" />
+      <string language="he-IL" displayName="גופנים נוספים בטמילית" description="גופנים נוספים: Latha, Vijaya" />
+      <string language="hr-HR" displayName="Dodatni fontovi za tamilski" description="Dodatni fontovi: Latha, Vijaya" />
+      <string language="hu-HU" displayName="Tamil kiegészítő betűtípusok" description="További betűtípusok: Latha, Vijaya" />
+      <string language="it-IT" displayName="Tipi di carattere supplementari tamil" description="Tipi di carattere aggiuntivi: Latha, Vijaya" />
+      <string language="ja-JP" displayName="タミール語追加フォント" description="追加フォント: Latha, Vijaya" />
+      <string language="ko-KR" displayName="타밀어 추가 글꼴" description="추가 글꼴: Latha, Vijaya" />
+      <string language="lt-LT" displayName="Tamilų papildomi šriftai" description="Papildomi šriftai: Latha, Vijaya" />
+      <string language="lv-LV" displayName="Tamilu valodas papildinošie fonti" description="Papildu fonti: Latha, Vijaya" />
+      <string language="nb-NO" displayName="Tamil tilleggsskrifter" description="Tilleggsskrifter: Latha, Vijaya" />
+      <string language="nl-NL" displayName="Aanvullende lettertypen voor Tamil" description="Aanvullende lettertypen: Latha, Vijaya" />
+      <string language="pl-PL" displayName="Tamilski — czcionki dodatkowe" description="Dodatkowe czcionki: Latha, Vijaya" />
+      <string language="qps-plocm" displayName="‏‏أبع[Tamil Supplemental Fonts]לף" description="‏‏أبع[Additional fonts: Latha, Vijaya]לף" />
+      <string language="qps-ploc" displayName="[WFeTB][Ťămïł Śµрρŀèмзйťαĺ ₣οпťş !!! !!]" description="[Luoc0][Âďðіţïбŋåľ ƒŏпţѕ: Łâťħǻ, Vίјªўä !!! !!! ]" />
+      <string language="pt-BR" displayName="Fontes Complementares de Tâmil" description="Fontes adicionais: Latha, Vijaya" />
+      <string language="pt-PT" displayName="Tipos de Letra Suplementares para Tamil" description="Tipos de letra adicionais: Latha, Vijaya" />
+      <string language="ro-RO" displayName="Fonturi suplimentare pentru tamilă" description="Fonturi suplimentare: Latha, Vijaya" />
+      <string language="ru-RU" displayName="Дополнительные шрифты для тамильского языка" description="Дополнительные шрифты: Latha, Vijaya" />
+      <string language="sk-SK" displayName="Doplnkové tamilské písma" description="Ďalšie písma: Latha, Vijaya" />
+      <string language="sl-SI" displayName="Dodatne pisave za tamilščino" description="Dodatni pisavi: Latha, Vijaya" />
+      <string language="sr-Latn-RS" displayName="Dodatni fontovi za tamilski" description="Dodatni fontovi: Latha, Vijaya" />
+      <string language="sv-SE" displayName="Tilläggsteckensnitt för tamil" description="Ytterligare teckensnitt: Latha, Vijaya" />
+      <string language="th-TH" displayName="แบบอักษรเสริมทมิฬ" description="แบบอักษรเพิ่มเติม: Latha, Vijaya" />
+      <string language="tr-TR" displayName="Tamil Dili Tamamlayıcı Yazı Tipleri" description="Ek yazı tipleri: Latha, Vijaya" />
+      <string language="uk-UA" displayName="Додаткові шрифти для тамільської мови" description="Додаткові шрифти: Latha, Vijaya" />
+      <string language="zh-CN" displayName="泰米尔语补充字体" description="附加字体: Latha, Vijaya" />
+      <string language="zh-TW" displayName="坦米爾文增補字型" description="其他字型: Latha, Vijaya" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Fonts.Taml" version="1.0" language="und-Taml" />
+      </capability>
+    </declareCapability>
+    <update name="888dcdb321a772a35171547f643d3b16">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Taml-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="549238" />
+  </package>
+</assembly>

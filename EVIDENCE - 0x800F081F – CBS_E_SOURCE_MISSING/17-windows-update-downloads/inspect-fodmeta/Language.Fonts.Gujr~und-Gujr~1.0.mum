@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Additional fonts: Shruti, Shruti Bold" displayName="Gujarati Supplemental Fonts" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Gujr-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="161" />
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="خطوط ‏‏لغة غوجاراتي التكميلية" description="خطوط إضافية: Shruti, Shruti Bold" />
+      <string language="bg-BG" displayName="Допълнителни шрифтове за гуджарати" description="Допълнителни шрифтове: Shruti, Shruti Bold" />
+      <string language="cs-CZ" displayName="Gudžarátština – dodatečná písma" description="Další písma: Shruti, Shruti Bold" />
+      <string language="da-DK" displayName="Supplerende skrifttyper til gujarati" description="Ekstra skrifttyper: Shruti, Shruti Bold" />
+      <string language="de-DE" displayName="Zusätzliche Schriftarten für Gujarati" description="Zusätzliche Schriftarten: Shruti, Shruti Bold" />
+      <string language="el-GR" displayName="Συμπληρωματικές γραμματοσειρές για Γκουτζαρατικά" description="Πρόσθετες γραμματοσειρές: Shruti, Shruti Bold" />
+      <string language="en-GB" displayName="Gujarati Supplemental Fonts" description="Additional fonts: Shruti, Shruti Bold" />
+      <string language="en-US" displayName="Gujarati Supplemental Fonts" description="Additional fonts: Shruti, Shruti Bold" />
+      <string language="es-ES" displayName="Fuentes complementarias de gujarati" description="Fuentes adicionales: Shruti, Shruti Bold" />
+      <string language="es-MX" displayName="Fuentes complementarias de gujarati" description="Fuentes adicionales: Shruti, Shruti Bold" />
+      <string language="et-EE" displayName="Lisafondid gudžarati keele jaoks" description="Lisafondid: Shruti, Shruti Bold" />
+      <string language="fi-FI" displayName="Gudžaratin lisäfontit" description="Lisäfontit: Shruti, Shruti Bold" />
+      <string language="fr-CA" displayName="Polices supplémentaires du gujarati" description="Polices supplémentaires : Shruti, Shruti Bold" />
+      <string language="fr-FR" displayName="Polices supplémentaires Gujarati" description="Polices supplémentaires : Shruti, Shruti Bold" />
+      <string language="he-IL" displayName="גופנים נוספים בגוג'ארטי" description="גופנים נוספים: Shruti, Shruti Bold" />
+      <string language="hr-HR" displayName="Dodati fontovi za gudžaratski" description="Dodatni fontovi: Shruti, Shruti Bold" />
+      <string language="hu-HU" displayName="Gudzsaráti kiegészítő betűtípusok" description="További betűtípusok: Shruti, Shruti Bold" />
+      <string language="it-IT" displayName="Tipi di carattere supplementari gujarati" description="Tipi di carattere aggiuntivi: Shruti, Shruti Bold" />
+      <string language="ja-JP" displayName="グジャラート語追加フォント" description="追加フォント: Shruti, Shruti Bold" />
+      <string language="ko-KR" displayName="구자라트어 추가 글꼴" description="추가 글꼴: Shruti, Shruti Bold" />
+      <string language="lt-LT" displayName="Gudžaratų papildomi šriftai" description="Papildomi šriftai: Shruti, Shruti Bold" />
+      <string language="lv-LV" displayName="Gudžaratu valodas papildinošie fonti" description="Papildu fonti: Shruti, Shruti Bold" />
+      <string language="nb-NO" displayName="Gujarati tilleggsskrifter" description="Tilleggsskrifter: Shruti, Shruti Bold" />
+      <string language="nl-NL" displayName="Aanvullende lettertypen voor Gujarati" description="Aanvullende lettertypen: Shruti, Shruti Bold" />
+      <string language="pl-PL" displayName="Gudżarati — czcionki dodatkowe" description="Dodatkowe czcionki: Shruti, Shruti Bold" />
+      <string language="qps-plocm" displayName="‏‏أبع[Gujarati Supplemental Fonts]לף" description="‏‏أبع[Additional fonts: Shruti, Shruti Bold]לף" />
+      <string language="qps-ploc" displayName="[r6EYv][Ģύĵαřąŧі Śûррłємëŉţǻľ ₣оπŧś !!! !!!]" description="[x4yLc][∆ďďίŧīóŉªľ ƒōŉтś: Šĥгůţί, Ѕнѓùŧï Ьбŀð !!! !!! !!]" />
+      <string language="pt-BR" displayName="Fontes Complementares de Guzerate" description="Fontes adicionais: Shruti, Shruti Bold" />
+      <string language="pt-PT" displayName="Tipos de Letra Suplementares para Guzarate" description="Tipos de letra adicionais: Shruti, Shruti Bold" />
+      <string language="ro-RO" displayName="Fonturi suplimentare pentru gujarati" description="Fonturi suplimentare: Shruti, Shruti Bold" />
+      <string language="ru-RU" displayName="Дополнительные шрифты для языка гуджарати" description="Дополнительные шрифты: Shruti, Shruti Bold" />
+      <string language="sk-SK" displayName="Doplnkové gudžarátske písma" description="Ďalšie písma: Shruti, Shruti Bold" />
+      <string language="sl-SI" displayName="Dodatne pisave za gudžaratščino" description="Dodatni pisavi: Shruti, Shruti Bold" />
+      <string language="sr-Latn-RS" displayName="Dodatni fontovi za gudžarati" description="Dodatni fontovi: Shruti, Shruti Bold" />
+      <string language="sv-SE" displayName="Tilläggsteckensnitt för gujarati" description="Ytterligare teckensnitt: Shruti, Shruti Bold" />
+      <string language="th-TH" displayName="แบบอักษรเสริมคุชราตี" description="แบบอักษรเพิ่มเติม: Shruti, Shruti Bold" />
+      <string language="tr-TR" displayName="Gucerat Dili Tamamlayıcı Yazı Tipleri" description="Ek yazı tipleri: Shruti, Shruti Bold" />
+      <string language="uk-UA" displayName="Додаткові шрифти для мови гуджараті" description="Додаткові шрифти: Shruti, Shruti Bold" />
+      <string language="zh-CN" displayName="古吉拉特语补充字体" description="附加字体: Shruti, Shruti Bold" />
+      <string language="zh-TW" displayName="古吉拉特文增補字型" description="其他字型: Shruti, Shruti Bold" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Fonts.Gujr" version="1.0" language="und-Gujr" />
+      </capability>
+    </declareCapability>
+    <update name="75116e3533af20f18e5f50fa3028b11f">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Gujr-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="491768" />
+  </package>
+</assembly>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Bangla (Bangladesh)" displayName="Bangla (Bangladesh) handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-bn-bd-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="183" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة البنغالية (بنغلاديش)" description="الكتابة باليد والقلم للغة البنغالية (بنغلاديش)" />
+      <string language="bg-BG" displayName="Ръкописен текст на бангла (Бангладеш)" description="Ръкописен текст и перо за бангла (Бангладеш)" />
+      <string language="cs-CZ" displayName="Bangla (Bangladéš) rukopis" description="Rukopis a pero pro Bangla (Bangladéš)" />
+      <string language="da-DK" displayName="Bangla (Bangladesh) håndskrift" description="Håndskrift og pen til bangla (Bangladesh)" />
+      <string language="de-DE" displayName="Bangla-Handschrift (Bangladesch)" description="Handschrift und Stift für Bangla (Bangladesch)" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Βεγγαλικών (Μπαγκλαντές)" description="Χειρόγραφο κείμενο και πένα για Βεγγαλικά (Μπαγκλαντές)" />
+      <string language="en-GB" displayName="Bangla (Bangladesh) handwriting" description="Handwriting and pen for Bangla (Bangladesh)" />
+      <string language="en-US" displayName="Bangla (Bangladesh) handwriting" description="Handwriting and pen for Bangla (Bangladesh)" />
+      <string language="es-ES" displayName="Escritura a mano en bangla (Bangladesh)" description="Escritura a mano y a lápiz en bangla (Bangladés)" />
+      <string language="es-MX" displayName="Escritura a mano en bangla (Bangladesh)" description="Escritura a mano y a lápiz en bangla (Bangladés)" />
+      <string language="et-EE" displayName="Käsitsikiri bengali (Bangladesh) keeles" description="Käsitsikiri ja pliiats bengali (Bangladesh) keele jaoks" />
+      <string language="fi-FI" displayName="Banglan (Bangladesh) käsinkirjoitus" description="Käsinkirjoitus ja kynä banglalle (Bangladesh)" />
+      <string language="fr-CA" displayName="Écriture manuscrite en Bangla (Bangladesh)" description="Écriture manuscrite et stylet pour Bangla (Bangladesh)" />
+      <string language="fr-FR" displayName="Écriture manuscrite en bangla (Bangladesh)" description="Écriture manuscrite et stylet pour le bangla (Bangladesh)" />
+      <string language="he-IL" displayName="כתב יד בבנגלית (בנגלדש)" description="כתב יד ועט עבור בנגלית (בנגלדש)" />
+      <string language="hr-HR" displayName="Bengalski rukopis (Bangladeš)" description="Rukopis i olovka za bengalski (Bangladeš)" />
+      <string language="hu-HU" displayName="Bangla (Banglades) kézírás-felismerés" description="Kézírás-felismerés és tollkezelés bangla (Banglades) nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale bengali (Bangladesh)" description="Scrittura manuale e penna per bengali (Bangladesh)" />
+      <string language="ja-JP" displayName="ベンガル語 (バングラデシュ) の手書き" description="ベンガル語 (バングラデシュ) の手書きとペン" />
+      <string language="ko-KR" displayName="벵골어(방글라데시) 필기" description="벵골어(방글라데시) 필기 및 펜" />
+      <string language="lt-LT" displayName="Rankraštis bengalų (Bangladešas) kalba" description="Rankraštis ir liestukas bengalų (Bangladešas) kalba" />
+      <string language="lv-LV" displayName="Rokraksts bengāļu (Bangladeša) valodā" description="Rokraksts un pildspalva bengāļu valodā (Bangladeša)" />
+      <string language="nb-NO" displayName="Bengali-håndskrift (Bangladesh)" description="Håndskrift og penn for bengali (Bangladesh)" />
+      <string language="nl-NL" displayName="Bengalees (Bangladesh) handschrift" description="Handschrift en pen voor Bengalees (Bangladesh)" />
+      <string language="pl-PL" displayName="Pismo ręczne w języku bengalskim (Bangladesz)" description="Pismo ręczne i pióro dla języka bengalskiego (Bangladesz)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Bangla (Bangladesh) handwriting]לף" description="‏‏أبع[Handwriting and pen for Bangla (Bangladesh)]לף" />
+      <string language="qps-ploc" displayName="[ao8xd][βăπġŀǻ (Вāηĝℓаðеŝћ) ĥдπđшґïŧïⁿĝ !!! !!! ]" description="[Fwa1U][Нáńδωŕϊτίпģ ăňð рεй ƒōř Βăňģļä (Вăňğłāďěѕħ) !!! !!! !!! ]" />
+      <string language="pt-BR" displayName="Manuscrito Bangla (Bangladesh)" description="Manuscrito e caneta para Bangla (Bangladesh)" />
+      <string language="pt-PT" displayName="Escrita manual para bangla (Bangladeche)" description="Escrita manual e caneta para bangla (Bangladeche)" />
+      <string language="ro-RO" displayName="Scris de mână în bangla (Bangladesh)" description="Scris de mână și stilou pentru bangla (Bangladesh)" />
+      <string language="ru-RU" displayName="Рукописный ввод для бенгальского языка (Бангладеш)" description="Рукописный ввод и перо для бенгальского языка (Бангладеш)" />
+      <string language="sk-SK" displayName="Písanie rukou – bengálčina (Bangladéš)" description="Písanie rukou a perom pre bengálčinu (Bangladéš)" />
+      <string language="sl-SI" displayName="Rokopis za bengalščino (Bangladeš)" description="Rokopis in pero za bengalščino (Bangladeš)" />
+      <string language="sr-Latn-RS" displayName="Bangla jezik (Bangladeš) rukopis" description="Rukopis i olovka za bangla jezik (Bangladeš)" />
+      <string language="sv-SE" displayName="Handskrift för bangla (Bangladesh)" description="Handskrift och penna för bangla (Bangladesh)" />
+      <string language="th-TH" displayName="ลายมือภาษาบังกลา (บังกลาเทศ)" description="ลายมือและปากกาสําหรับภาษาบังกลา (บังกลาเทศ)" />
+      <string language="tr-TR" displayName="Bangla (Bangladeş) el yazısı" description="Bangla (Bangladeş) için el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: банґла (Банґладеш)" description="Рукописний текст і перо: банґла (Банґладеш)" />
+      <string language="zh-CN" displayName="孟加拉语(孟加拉)手写" description="孟加拉语(孟加拉)手写和触笔" />
+      <string language="zh-TW" displayName="孟加拉文 (孟加拉) 手寫" description="適用於孟加拉文 (孟加拉) 的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="bn-bd" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="bn-bd" />
+      </dependency>
+    </declareCapability>
+    <update name="f5feede9dd432a60afdf931c720a330f">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-bn-bd-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="f9088aa372796e203a5a4df4819c1c99">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-bn-bd-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="5651543" />
+  </package>
+</assembly>

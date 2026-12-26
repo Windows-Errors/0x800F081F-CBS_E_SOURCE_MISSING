@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="This adds support for braille accessibility features." displayName="Accessibility - Braille support" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-Accessibility-Braille-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="1" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="default" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="en-US" displayName="Accessibility - Braille support" description="This adds support for braille accessibility features." />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Accessibility.Braille" version="1.0" />
+      </capability>
+    </declareCapability>
+    <update name="eae01a6c145e8517e73a0185c665d6a5">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Accessibility-Braille-merged-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="c28820f5b7287d729a1cdcb92f031261">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Accessibility-Braille-Drivers-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="17833791" />
+  </package>
+</assembly>

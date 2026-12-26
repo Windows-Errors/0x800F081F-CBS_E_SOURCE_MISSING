@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting [Beta] and pen for Irish" displayName="Irish handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-ga-ie-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="204" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة الأيرلندية" description="الكتابة باليد [بيتا] والقلم للغة الأيرلندية" />
+      <string language="bg-BG" displayName="Ръкописен текст на ирландски" description="Ръкописен текст [бета-версия] и писалка за ирландски" />
+      <string language="cs-CZ" displayName="Rukopis v irštině" description="Funkce pro rukopis [Beta] a pero pro irštinu" />
+      <string language="da-DK" displayName="Irsk håndskrift" description="Håndskrift [beta] og pen til irsk" />
+      <string language="de-DE" displayName="Handschrift Irisch" description="Handschrift [Beta] und Stift für Irisch" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Ιρλανδικών" description="Χειρόγραφο κείμενο [Beta] και πένα για Ιρλανδικά" />
+      <string language="en-GB" displayName="Irish handwriting" description="Handwriting [Beta] and pen for Irish" />
+      <string language="en-US" displayName="Irish handwriting" description="Handwriting [Beta] and pen for Irish" />
+      <string language="es-ES" displayName="Escritura a mano en irlandés" description="Escritura a mano [beta] y lápiz para irlandés" />
+      <string language="es-MX" displayName="Escritura manual en irlandés" description="Escritura manual [beta] y lápiz para irlandés" />
+      <string language="et-EE" displayName="Käsitsikiri iiri keeles" description="Käsitsikiri [beetaversioon] ja pliiats iiri keele jaoks" />
+      <string language="fi-FI" displayName="Iirin käsinkirjoitus" description="Käsinkirjoitus [beetaversio] ja kynä iirille" />
+      <string language="fr-CA" displayName="Écriture manuscrite en irlandais" description="Écriture manuscrite [bêta] et stylet en irlandais" />
+      <string language="fr-FR" displayName="Écriture manuscrite Irlandais" description="Écriture manuscrite [Bêta] et stylet pour Irlandais" />
+      <string language="he-IL" displayName="כתב יד עבור אירית" description="כתב יד [ביתא] ועט עבור אירית" />
+      <string language="hr-HR" displayName="Rukopis za irski" description="Rukopis [beta-verzija] i olovka za irski" />
+      <string language="hu-HU" displayName="Ír kézírás-felismerés" description="Kézírás-felismerés [bétaverzió] és tollkezelés ír nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale irlandese" description="Scrittura manuale [Beta] e penna per irlandese" />
+      <string language="ja-JP" displayName="アイルランド語手書き入力" description="アイルランド語の手書き入力 [ベータ版] とペン" />
+      <string language="ko-KR" displayName="아일랜드어 필기" description="아일랜드어 필기 [베타] 및 펜" />
+      <string language="lt-LT" displayName="Airių rankraštis" description="Airių rankraštis [beta versija] ir liestukas" />
+      <string language="lv-LV" displayName="Īru valodas rokraksts" description="Rokraksts [Beta] un pildspalva īru valodai" />
+      <string language="nb-NO" displayName="Irsk håndskrift" description="Håndskrift [Beta] og penn for irsk" />
+      <string language="nl-NL" displayName="Handgeschreven tekst in het Iers" description="Handgeschreven tekst [Bèta] en pen voor het Iers" />
+      <string language="pl-PL" displayName="Pismo ręczne dla języka irlandzkiego" description="Pismo ręczne [Beta] i pióro dla języka irlandzkiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Irish handwriting]לף" description="‏‏أبع[Handwriting [Beta] and pen for Irish]לף" />
+      <string language="qps-ploc" displayName="[Pa774][Ίгїśĥ ћāŉđωгìţίήġ !!! ]" description="[kG9lF][Ĥàńðщŕīτīŋğ [βěтá] āлď рεņ ƒøř Іřĭŝђ !!! !!! !!]" />
+      <string language="pt-BR" displayName="Manuscrito em irlandês" description="Manuscrito [beta] e caneta para irlandês" />
+      <string language="pt-PT" displayName="Escrita manual em irlandês" description="Escrita manual [Beta] e com caneta para irlandês" />
+      <string language="ro-RO" displayName="Scriere de mână pentru irlandeză" description="Scriere de mână [Beta] și stilou pentru irlandeză" />
+      <string language="ru-RU" displayName="Рукописный ввод на ирландском языке" description="Рукописный ввод (бета-версия) и ввод с помощью пера на ирландском языке" />
+      <string language="sk-SK" displayName="Písanie rukou pre írčinu" description="Písanie rukou [Beta] a perom pre írčinu" />
+      <string language="sl-SI" displayName="Rokopis za irščino" description="Rokopis [beta] in pero za irščino" />
+      <string language="sr-Latn-RS" displayName="Rukopis za irski" description="Rukopis [Beta] i olovka za irski" />
+      <string language="sv-SE" displayName="Handskrift för iriska" description="Handskrift [Beta] och penna för iriska" />
+      <string language="th-TH" displayName="ลายมือไอริช" description="ลายมือ [เบต้า] และปากกาสำหรับไอริช" />
+      <string language="tr-TR" displayName="İrlanda dili el yazısı" description="İrlanda dili için el yazısı [Beta] ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: ірландська" description="Рукописний текст (бета-версія) і перо: ірландська" />
+      <string language="zh-CN" displayName="爱尔兰语手写" description="爱尔兰语的手写 [Beta] 和笔" />
+      <string language="zh-TW" displayName="愛爾蘭文手寫" description="適用於愛爾蘭文的手寫 [搶鮮版 (Beta)] 與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="ga-ie" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="ga-ie" />
+      </dependency>
+    </declareCapability>
+    <update name="c44a5e1c5fec94f88e9fa2d19eac0023">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-ga-ie-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="e5218f88aa1b37f42d9a509b71a86857">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-ga-ie-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="6565686" />
+  </package>
+</assembly>

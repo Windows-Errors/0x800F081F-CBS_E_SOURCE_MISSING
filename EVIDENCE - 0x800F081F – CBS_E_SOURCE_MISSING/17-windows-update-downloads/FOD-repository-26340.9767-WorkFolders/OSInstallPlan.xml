@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OSInstallPlan xmlns="urn:schemas-microsoft-com:os-install-actions">
+    <Downloads OSDownloadSize="380222560"/>
+    <Media>
+    </Media>
+    <OSPackages/>
+    <LXP/>
+    <Tools/>
+    <Driver/>
+    <SafeOSDU/>
+    <SetupDU/>
+    <CritDU/>
+</OSInstallPlan>

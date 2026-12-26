@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Javanese" displayName="Javanese handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-jv-latn-id-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="214" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة الجاوية" description="الكتابة باليد والقلم للغة الجاوية" />
+      <string language="bg-BG" displayName="Ръкописен текст на явански" description="Ръкописен текст и перо за явански" />
+      <string language="cs-CZ" displayName="Jávský rukopis" description="Rukopis a pero pro javánštinu" />
+      <string language="da-DK" displayName="Javanesisk håndskrift" description="Håndskrift og pen til javanesisk" />
+      <string language="de-DE" displayName="Javanische Handschrift" description="Handschrift und Stift für Javanisch" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Ιαβανικών" description="Χειρόγραφο κείμενο και πένα για Ιαβανικά" />
+      <string language="en-GB" displayName="Javanese handwriting" description="Handwriting and pen for Javanese" />
+      <string language="en-US" displayName="Javanese handwriting" description="Handwriting and pen for Javanese" />
+      <string language="es-ES" displayName="Escritura a mano en javanés" description="Escritura a mano y a lápiz en javanés" />
+      <string language="es-MX" displayName="Escritura a mano en javanés" description="Escritura a mano y a lápiz en javanés" />
+      <string language="et-EE" displayName="Käsitsikiri jaava keeles" description="Käsitsikiri ja pliiats jaava keele jaoks" />
+      <string language="fi-FI" displayName="Jaavan käsinkirjoitus" description="Käsinkirjoitus ja kynä jaavalle" />
+      <string language="fr-CA" displayName="Écriture manuscrite en javanais" description="Écriture manuscrite et stylet pour le javanais" />
+      <string language="fr-FR" displayName="Écriture manuscrite en javanais" description="Écriture manuscrite et stylet pour le javanais" />
+      <string language="he-IL" displayName="כתב יד בג'אוואנית" description="כתב יד ועט עבור ג'אוואנית" />
+      <string language="hr-HR" displayName="Javanski rukopis" description="Rukopis i olovka za javanski" />
+      <string language="hu-HU" displayName="Jávai kézírás-felismerés" description="Kézírás-felismerés és tollkezelés jávai nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale giavanese" description="Scrittura manuale e penna per giavanese" />
+      <string language="ja-JP" displayName="ジャワ語の手書き" description="ジャワ語の手書きとペン" />
+      <string language="ko-KR" displayName="일본어 필기" description="일본어 필기 및 펜" />
+      <string language="lt-LT" displayName="Rankraštis javiečių kalba" description="Rankraštis ir liestukas javiečių kalba" />
+      <string language="lv-LV" displayName="Rokraksts javiešu valodā" description="Rokraksts un pildspalva javiešu valodā" />
+      <string language="nb-NO" displayName="Javanesisk håndskrift" description="Håndskrift og penn for javanesisk" />
+      <string language="nl-NL" displayName="Javaans handschrift" description="Handschrift en pen voor Javaans" />
+      <string language="pl-PL" displayName="Pismo ręczne w języku jawajskim" description="Pismo ręczne i pióro dla języka jawajskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Javanese handwriting]לף" description="‏‏أبع[Handwriting and pen for Javanese]לף" />
+      <string language="qps-ploc" displayName="[9bwpq][Ĵανāⁿęѕè нαиδώřιţіņğ !!! !]" description="[M7233][Ħąńďωřįτΐиğ äńð ρēи ƒόя Јανàⁿęŝэ !!! !!! !]" />
+      <string language="pt-BR" displayName="Manuscrito Javanês" description="Manuscrito e caneta para Javanês" />
+      <string language="pt-PT" displayName="Escrita manual para javanês" description="Escrita manual e caneta para javanês" />
+      <string language="ro-RO" displayName="Scris de mână în javaneză" description="Scris de mână și stilou pentru javaneză" />
+      <string language="ru-RU" displayName="Рукописный ввод для яванского языка" description="Рукописный ввод и перо для яванского языка" />
+      <string language="sk-SK" displayName="Písanie rukou – jávčina" description="Písanie rukou a perom pre jávčinu" />
+      <string language="sl-SI" displayName="Rokopis za javanščino" description="Rokopis in pero za javanščino" />
+      <string language="sr-Latn-RS" displayName="Javanski rukopis" description="Rukopis i olovka za javanski jezik" />
+      <string language="sv-SE" displayName="Handskrift för javanesiska" description="Handskrift och penna för javanesiska" />
+      <string language="th-TH" displayName="ลายมือภาษาชวา" description="ลายมือและปากกาสําหรับภาษาชวา" />
+      <string language="tr-TR" displayName="Cavaca el yazısı" description="Cavaca el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: яванська" description="Рукописний текст і перо: яванська" />
+      <string language="zh-CN" displayName="爪哇语手写" description="爪哇语手写和触笔" />
+      <string language="zh-TW" displayName="爪哇文手寫" description="適用於爪哇文的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="jv-latn-id" />
+      </capability>
+    </declareCapability>
+    <update name="68d3e56d8de1da52aa505da97a393e78">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-jv-latn-id-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="5d333fb3ce2b5bb0b45d6997d58cc52f">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-jv-latn-id-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="5451204" />
+  </package>
+</assembly>

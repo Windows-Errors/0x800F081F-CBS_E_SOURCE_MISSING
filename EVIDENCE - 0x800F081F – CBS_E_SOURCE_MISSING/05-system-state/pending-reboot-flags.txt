@@ -1,0 +1,13 @@
+﻿
+
+Name  : CBS_RebootPending
+Value : True
+
+Name  : WindowsUpdate_RebootRequired
+Value : False
+
+Name  : PendingFileRenameOperations
+Value : False
+
+
+

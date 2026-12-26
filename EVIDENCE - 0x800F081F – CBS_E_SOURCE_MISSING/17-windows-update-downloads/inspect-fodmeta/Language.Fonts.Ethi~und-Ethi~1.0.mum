@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Additional font: Nyala" displayName="Ethiopic Supplemental Fonts" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Ethi-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="160" />
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="خطوط تكميلية إثيوبية" description="خطوط تكميلية: نيالا'Nyala'" />
+      <string language="bg-BG" displayName="Допълнителни шрифтове за етиопски" description="Допълнителен шрифт: Nyala" />
+      <string language="cs-CZ" displayName="Doplňková písma pro etiopštinu" description="Další písmo: Nyala" />
+      <string language="da-DK" displayName="Supplerende skrifttyper til etiopisk" description="Ekstra skrifttype: Nyala" />
+      <string language="de-DE" displayName="Zusätzliche Schriftarten für Äthiopisch" description="Zusätzliche Schriftart: Nyala" />
+      <string language="el-GR" displayName="Αιθιοπικές συμπληρωματικές γραμματοσειρές" description="Πρόσθετη γραμματοσειρά: Nyala" />
+      <string language="en-GB" displayName="Ethiopic Supplemental Fonts" description="Additional font: Nyala" />
+      <string language="en-US" displayName="Ethiopic Supplemental Fonts" description="Additional font: Nyala" />
+      <string language="es-ES" displayName="Fuentes etiópicas complementarias" description="Fuente adicional: Nyala" />
+      <string language="es-MX" displayName="Fuentes complementarias para Etiópico" description="Fuente adicional: Nyala" />
+      <string language="et-EE" displayName="Etioopia lisafondid" description="Lisafont: Nyala" />
+      <string language="fi-FI" displayName="Etiopian lisäfontit" description="Lisäfontti: Nyala" />
+      <string language="fr-CA" displayName="Polices supplémentaires pour l'Éthiopie" description="Police supplémentaire: Nyala" />
+      <string language="fr-FR" displayName="Polices éthiopiennes supplémentaires" description="Police supplémentaire : Nyala" />
+      <string language="he-IL" displayName="גופנים אתיופיים משלימים" description="גופן נוסף: Nyala" />
+      <string language="hr-HR" displayName="Etiopski dodatni fontovi" description="Dodatni fontovi: Nyala" />
+      <string language="hu-HU" displayName="Etióp kiegészítő betűtípusok" description="További betűtípus: Nyala" />
+      <string language="it-IT" displayName="Tipi di carattere aggiuntivi etiopici" description="Tipo di carattere aggiuntivo: Nyala" />
+      <string language="ja-JP" displayName="エチオピア文字追加フォント" description="追加フォント: Nyala" />
+      <string language="ko-KR" displayName="게에즈 문자 추가 글꼴" description="추가 글꼴: Nyala" />
+      <string language="lt-LT" displayName="Etiopų papildomi šriftai" description="Papildomas šriftas: „Nyala“" />
+      <string language="lv-LV" displayName="Gēzu valodas papildu fonti" description="Papildu fonts: Nyala" />
+      <string language="nb-NO" displayName="Etiopiske tilleggsskrifter" description="Tilleggsskrift: Nyala" />
+      <string language="nl-NL" displayName="Aanvullende lettertypen voor Ethiopisch" description="Aanvullende lettertypen: Nyala" />
+      <string language="pl-PL" displayName="Etiopski — czcionki dodatkowe" description="Czcionka dodatkowa: Nyala" />
+      <string language="qps-plocm" displayName="‏‏أبع[Ethiopic Supplemental Fonts]לף" description="‏‏أبع[Additional font: Nyala]לף" />
+      <string language="qps-ploc" displayName="[Mx4bc][Ęťĥĩθрΐс Ѕυρρℓèмэⁿтăℓ ₣öήтś !!! !!!]" description="[XvHJ1][Αđδïţìоňǻℓ ƒöйţ: Пÿåŀâ !!! !!]" />
+      <string language="pt-BR" displayName="Fontes Suplementares em Etíope" description="Fonte adicional: Nyala" />
+      <string language="pt-PT" displayName="Tipos de Letra Suplementares Etíopes" description="Tipo de letra adicional: Nyala" />
+      <string language="ro-RO" displayName="Fonturi suplimentare etiopiene" description="Font suplimentar: Nyala" />
+      <string language="ru-RU" displayName="Дополнительные шрифты для эфиопского письма" description="Дополнительный шрифт: Nyala" />
+      <string language="sk-SK" displayName="Doplnkové etiópske písma" description="Ďalšie písmo: Nyala" />
+      <string language="sl-SI" displayName="Dodatne pisave za etiopščino" description="Dodatna pisava: Nyala" />
+      <string language="sr-Latn-RS" displayName="Dodatni fontovi za etiopski" description="Dodatni font: Nyala" />
+      <string language="sv-SE" displayName="Tilläggsteckensnitt för etiopiska" description="Ytterligare teckensnitt: Nyala" />
+      <string language="th-TH" displayName="แบบอักษรเพิ่มเติมของเอธิโอเปีย" description="แบบอักษรเพิ่มเติม: Nyala" />
+      <string language="tr-TR" displayName="Etiyopya Dili İlave Yazı Tipleri" description="Ek yazı tipi: Nyala" />
+      <string language="uk-UA" displayName="Додаткові шрифти для ефіопського письма" description="Додатковий шрифт: Nyala" />
+      <string language="zh-CN" displayName="埃塞俄比亚语补充字体" description="附加字体: Nyala" />
+      <string language="zh-TW" displayName="衣索比亞文補充字型" description="其他字型: Nyala" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Fonts.Ethi" version="1.0" language="und-Ethi" />
+      </capability>
+    </declareCapability>
+    <update name="bb88b2daf0e5292101736b2729f925f8">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Fonts-Ethi-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <packageExtended packageSize="925006" />
+  </package>
+</assembly>

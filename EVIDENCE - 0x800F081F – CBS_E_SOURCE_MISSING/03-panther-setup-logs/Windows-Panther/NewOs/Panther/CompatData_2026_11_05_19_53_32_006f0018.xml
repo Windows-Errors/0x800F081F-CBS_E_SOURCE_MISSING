@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CompatReport xmlns="http://www.microsoft.com/ApplicationExperience/UpgradeAdvisor/01012009" MigXmlFile="e7WZDlzJZk+y2fIw.7.2.2.3.8.5.0.0_APPRAISER_Migration.xml"><System X64Capable="True" X64Running="True"/><Hardware><HardwareItem HardwareType="Setup_BitlockerNoTargetSupport"><CompatibilityInfo BlockingType="None"/></HardwareItem><HardwareItem HardwareType="Setup_TargetIsNonStagedBuild"><CompatibilityInfo BlockingType="None"/></HardwareItem><HardwareItem HardwareType="Setup_LanguagePackDetected"><CompatibilityInfo BlockingType="None"/></HardwareItem><HardwareItem HardwareType="Setup_LicenseActivation"><CompatibilityInfo BlockingType="None"/></HardwareItem><HardwareItem HardwareType="Setup_FeaturesOnDemandDetected"><CompatibilityInfo BlockingType="None"/></HardwareItem><HardwareItem HardwareType="Setup_FlightSigningEnabled"><CompatibilityInfo BlockingType="None"/></HardwareItem><HardwareItem HardwareType="Setup_SecureBoot"><CompatibilityInfo BlockingType="None"/></HardwareItem></Hardware><SystemInfo UplevelEdition="Windows 11" OSMajorVersion="10" OSMinorVersion="0"/>
+	<Devices/>
+	<DriverPackages>
+		<DriverPackage Inf="oem233.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem132.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem168.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem502.inf" BlockMigration="True" HasSignedBinaries="False"/>
+		<DriverPackage Inf="oem74.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem192.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem286.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem290.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem110.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem54.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem325.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem490.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem431.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem316.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem8.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem94.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem488.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem117.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem275.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem267.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem496.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem368.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem232.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem485.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem262.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem205.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem67.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem259.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem193.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem365.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem123.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem103.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem366.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem407.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem374.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem369.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem452.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem27.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem55.inf" BlockMigration="False" HasSignedBinaries="True"/>
+		<DriverPackage Inf="oem242.inf" BlockMigration="False" HasSignedBinaries="True"/>
+	</DriverPackages>
+	<Programs/>
+</CompatReport>

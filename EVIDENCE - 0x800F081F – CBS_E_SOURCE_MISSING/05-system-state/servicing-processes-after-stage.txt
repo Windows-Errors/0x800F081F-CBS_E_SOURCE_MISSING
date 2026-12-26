@@ -1,0 +1,145 @@
+﻿
+
+Name                       : TiWorker
+Id                         : 45780
+PriorityClass              : Normal
+FileVersion                : 10.0.26100.10013 (WinBuild.160101.0800)
+HandleCount                : 377
+WorkingSet                 : 45682688
+PagedMemorySize            : 28508160
+PrivateMemorySize          : 28508160
+VirtualMemorySize          : 278507520
+TotalProcessorTime         : 00:00:25.2500000
+SI                         : 0
+Handles                    : 377
+VM                         : 4573474816
+WS                         : 45682688
+PM                         : 28508160
+NPM                        : 18024
+Path                       : C:\WINDOWS\winsxs\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.26100.10013
+                             _none_51abd6f274a1ba89\TiWorker.exe
+Company                    : Microsoft Corporation
+CPU                        : 25.25
+ProductVersion             : 10.0.26100.10013
+Description                : Windows Modules Installer Worker
+Product                    : Microsoft® Windows® Operating System
+__NounName                 : Process
+BasePriority               : 8
+ExitCode                   : 
+HasExited                  : False
+ExitTime                   : 
+Handle                     : 1364
+SafeHandle                 : Microsoft.Win32.SafeHandles.SafeProcessHandle
+MachineName                : .
+MainWindowHandle           : 0
+MainWindowTitle            : 
+MainModule                 : System.Diagnostics.ProcessModule (TiWorker.exe)
+MaxWorkingSet              : 1413120
+MinWorkingSet              : 204800
+Modules                    : {System.Diagnostics.ProcessModule (TiWorker.exe), System.Diagnostics.ProcessModule 
+                             (ntdll.dll), System.Diagnostics.ProcessModule (KERNEL32.DLL), 
+                             System.Diagnostics.ProcessModule (KERNELBASE.dll)...}
+NonpagedSystemMemorySize   : 18024
+NonpagedSystemMemorySize64 : 18024
+PagedMemorySize64          : 28508160
+PagedSystemMemorySize      : 161456
+PagedSystemMemorySize64    : 161456
+PeakPagedMemorySize        : 188006400
+PeakPagedMemorySize64      : 188006400
+PeakWorkingSet             : 522899456
+PeakWorkingSet64           : 522899456
+PeakVirtualMemorySize      : 1957683200
+PeakVirtualMemorySize64    : 6252650496
+PriorityBoostEnabled       : True
+PrivateMemorySize64        : 28508160
+PrivilegedProcessorTime    : 00:00:14.1406250
+ProcessName                : TiWorker
+ProcessorAffinity          : 16777215
+Responding                 : True
+SessionId                  : 0
+StartInfo                  : System.Diagnostics.ProcessStartInfo
+StartTime                  : 11/19/2026 6:17:03 AM
+SynchronizingObject        : 
+Threads                    : {44112, 9784, 59200, 49576...}
+UserProcessorTime          : 00:00:11.1093750
+VirtualMemorySize64        : 4573474816
+EnableRaisingEvents        : False
+StandardInput              : 
+StandardOutput             : 
+StandardError              : 
+WorkingSet64               : 45682688
+Site                       : 
+Container                  : 
+
+Name                       : TrustedInstaller
+Id                         : 21644
+PriorityClass              : Normal
+FileVersion                : 10.0.26100.8875 (WinBuild.160101.0800)
+HandleCount                : 158
+WorkingSet                 : 12386304
+PagedMemorySize            : 3670016
+PrivateMemorySize          : 3670016
+VirtualMemorySize          : 80257024
+TotalProcessorTime         : 00:00:00.4062500
+SI                         : 0
+Handles                    : 158
+VM                         : 4375224320
+WS                         : 12386304
+PM                         : 3670016
+NPM                        : 10344
+Path                       : C:\WINDOWS\servicing\TrustedInstaller.exe
+Company                    : Microsoft Corporation
+CPU                        : 0.40625
+ProductVersion             : 10.0.26100.8875
+Description                : Windows Modules Installer
+Product                    : Microsoft® Windows® Operating System
+__NounName                 : Process
+BasePriority               : 8
+ExitCode                   : 
+HasExited                  : False
+ExitTime                   : 
+Handle                     : 2612
+SafeHandle                 : Microsoft.Win32.SafeHandles.SafeProcessHandle
+MachineName                : .
+MainWindowHandle           : 0
+MainWindowTitle            : 
+MainModule                 : System.Diagnostics.ProcessModule (TrustedInstaller.exe)
+MaxWorkingSet              : 1413120
+MinWorkingSet              : 204800
+Modules                    : {System.Diagnostics.ProcessModule (TrustedInstaller.exe), 
+                             System.Diagnostics.ProcessModule (ntdll.dll), System.Diagnostics.ProcessModule 
+                             (KERNEL32.DLL), System.Diagnostics.ProcessModule (KERNELBASE.dll)...}
+NonpagedSystemMemorySize   : 10344
+NonpagedSystemMemorySize64 : 10344
+PagedMemorySize64          : 3670016
+PagedSystemMemorySize      : 71032
+PagedSystemMemorySize64    : 71032
+PeakPagedMemorySize        : 3932160
+PeakPagedMemorySize64      : 3932160
+PeakWorkingSet             : 12648448
+PeakWorkingSet64           : 12648448
+PeakVirtualMemorySize      : 80310272
+PeakVirtualMemorySize64    : 4375277568
+PriorityBoostEnabled       : True
+PrivateMemorySize64        : 3670016
+PrivilegedProcessorTime    : 00:00:00.1250000
+ProcessName                : TrustedInstaller
+ProcessorAffinity          : 16777215
+Responding                 : True
+SessionId                  : 0
+StartInfo                  : System.Diagnostics.ProcessStartInfo
+StartTime                  : 11/19/2026 6:17:03 AM
+SynchronizingObject        : 
+Threads                    : {48856, 42020, 58324, 56008...}
+UserProcessorTime          : 00:00:00.2812500
+VirtualMemorySize64        : 4375224320
+EnableRaisingEvents        : False
+StandardInput              : 
+StandardOutput             : 
+StandardError              : 
+WorkingSet64               : 12386304
+Site                       : 
+Container                  : 
+
+
+

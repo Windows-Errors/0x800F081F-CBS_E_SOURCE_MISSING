@@ -1,0 +1,74 @@
+﻿
+Host Name:                     SEO-BEAST
+OS Name:                       Microsoft Windows 11 Pro Insider Preview
+OS Version:                    10.0.26340 N/A Build 26340
+OS Manufacturer:               Microsoft Corporation
+OS Configuration:              Standalone Workstation
+OS Build Type:                 Multiprocessor Free
+Registered Owner:              Owner
+Registered Organization:       N/A
+Product ID:                    00330-81486-01648-AA162
+Original Install Date:         9/1/2026, 9:27:15 AM
+System Boot Time:              11/18/2026, 4:49:02 PM
+System Manufacturer:           Gigabyte Technology Co., Ltd.
+System Model:                  Z890 AORUS MASTER
+System Type:                   x64-based PC
+Processor(s):                  1 Processor(s) Installed.
+                               [01]: Intel64 Family 6 Model 198 Stepping 2 GenuineIntel ~3686 Mhz
+BIOS Version:                  American Megatrends International, LLC. F20, 6/11/2026
+Windows Directory:             C:\WINDOWS
+System Directory:              C:\WINDOWS\system32
+Boot Device:                   \Device\HarddiskVolume1
+System Locale:                 en-us;English (United States)
+Input Locale:                  en-us;English (United States)
+Time Zone:                     (UTC-08:00) Pacific Time (US & Canada)
+Total Physical Memory:         32,228 MB
+Available Physical Memory:     5,279 MB
+Virtual Memory: Max Size:      72,228 MB
+Virtual Memory: Available:     19,028 MB
+Virtual Memory: In Use:        53,200 MB
+Page File Location(s):         C:\pagefile.sys
+                               D:\pagefile.sys
+Domain:                        WORKGROUP
+Logon Server:                  \\SEO-BEAST
+Hotfix(s):                     4 Hotfix(s) Installed.
+                               [01]: KB5127694
+                               [02]: KB5122776
+                               [03]: KB5132193
+                               [04]: KB5132186
+Network Card(s):               3 NIC(s) Installed.
+                               [01]: Bluetooth Device (Personal Area Network)
+                                     Connection Name: Bluetooth Network Connection
+                                     Status:          Media disconnected
+                               [02]: Intel(R) Wi-Fi 7 BE200 320MHz
+                                     Connection Name: Wi-Fi
+                                     DHCP Enabled:    Yes
+                                     DHCP Server:     192.168.0.1
+                                     IP address(es)
+                                     [01]: 192.168.0.135
+                                     [02]: fe80::d202:5602:d60b:2b16
+                                     [03]: 2600:880a:2300:4e50:b04f:1a14:8f05:4266
+                                     [04]: 2600:880a:2300:4e50:446d:f72b:4856:5493
+                                     [05]: 2600:880a:2300:4e50::1290
+                               [03]: Marvell AQtion 10GBASE-T Network Adapter
+                                     Connection Name: Ethernet
+                                     Status:          Hardware not present
+Virtualization-based security: Status: Running
+                               Required Security Properties:
+                                     Base Virtualization Support
+                                     Secure Boot
+                               Available Security Properties:
+                                     Base Virtualization Support
+                                     Secure Boot
+                                     DMA Protection
+                                     Secure Memory Overwrite
+                                     UEFI Code Readonly
+                                     SMM Security Mitigations 1.0
+                                     Mode Based Execution Control
+                                     APIC Virtualization
+                               Services Configured:
+                               Services Running:
+                               App Control for Business policy: Enforced
+                               App Control for Business user mode policy: Off
+                               Security Features Enabled:
+Hyper-V Requirements:          A hypervisor has been detected. Features required for Hyper-V will not be displayed.

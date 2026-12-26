@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Korean" displayName="Korean handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-ko-kr-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="217" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة الكورية" description="الكتابة باليد والقلم للغة الكورية" />
+      <string language="bg-BG" displayName="Ръкопис на корейски език" description="Ръкопис и перо за корейски език" />
+      <string language="cs-CZ" displayName="Rukopis pro korejštinu" description="Rukopis a pero pro korejštinu" />
+      <string language="da-DK" displayName="Koreansk håndskrift" description="Håndskrift og pen til koreansk" />
+      <string language="de-DE" displayName="Handschrift Koreanisch" description="Handschrift und Stift für Koreanisch" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Κορεατικών" description="Χειρόγραφο κείμενο και πένα για Κορεατικά" />
+      <string language="en-GB" displayName="Korean handwriting" description="Handwriting and pen for Korean" />
+      <string language="en-US" displayName="Korean handwriting" description="Handwriting and pen for Korean" />
+      <string language="es-ES" displayName="Escritura en coreano" description="Escritura a mano y a lápiz en coreano" />
+      <string language="es-MX" displayName="Escritura manual en coreano" description="Escritura manual y lápiz para coreano" />
+      <string language="et-EE" displayName="Käsitsikiri korea keeles" description="Käsitsikiri ja pliiats korea keele jaoks" />
+      <string language="fi-FI" displayName="Korean käsinkirjoitus" description="Käsinkirjoitus ja kynä korealle" />
+      <string language="fr-CA" displayName="Écriture manuscrite pour le coréen" description="Écriture manuscrite et stylet pour le coréen" />
+      <string language="fr-FR" displayName="Écriture manuscrite en coréen" description="Écriture manuscrite et stylet pour le coréen" />
+      <string language="he-IL" displayName="כתב יד עבור קוריאנית" description="כתב יד ועט עבור קוריאנית" />
+      <string language="hr-HR" displayName="Korejski rukopis" description="Rukopis i olovka za korejski" />
+      <string language="hu-HU" displayName="Koreai kézírás-felismerés" description="Kézírás-felismerés és tollkezelés koreai nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale coreano" description="Scrittura manuale e penna per coreano" />
+      <string language="ja-JP" displayName="韓国語の手書き" description="韓国語の手書きとペン" />
+      <string language="ko-KR" displayName="한국어 필기" description="한국어 필기 및 펜" />
+      <string language="lt-LT" displayName="Korėjiečių rankraštis" description="Korėjiečių rankraštis ir liestukas" />
+      <string language="lv-LV" displayName="Korejiešu valodas rokraksts" description="Rokraksts un pildspalva korejiešu valodai" />
+      <string language="nb-NO" displayName="Koreansk håndskrift" description="Håndskrift og penn for koreansk" />
+      <string language="nl-NL" displayName="Handgeschreven tekst in het Koreaans" description="Handgeschreven tekst en pen voor Koreaans" />
+      <string language="pl-PL" displayName="Pismo ręczne dla języka koreańskiego" description="Pismo ręczne i pióro dla języka koreańskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Korean handwriting]לף" description="‏‏أبع[Handwriting and pen for Korean]לף" />
+      <string language="qps-ploc" displayName="[2Soem][Ќоřέąή ћаήδωґíτīņģ !!! ]" description="[v7v61][Ηâňđŵяįŧíиğ длđ ρèñ ƒόŗ Ќоґεáή !!! !!! ]" />
+      <string language="pt-BR" displayName="Manuscrito em coreano" description="Manuscrito e caneta para Coreano" />
+      <string language="pt-PT" displayName="Escrita manual em coreano" description="Escrita manual e caneta para coreano" />
+      <string language="ro-RO" displayName="Scriere de mână pentru coreeană" description="Scriere de mână și stilou pentru coreeană" />
+      <string language="ru-RU" displayName="Рукописный ввод для корейского языка" description="Рукописный ввод и перо для корейского языка" />
+      <string language="sk-SK" displayName="Písanie rukou – kórejčina" description="Písanie rukou a perom pre kórejčinu" />
+      <string language="sl-SI" displayName="Rokopis za korejščino" description="Rokopis in pero za korejščino" />
+      <string language="sr-Latn-RS" displayName="Pisanje rukom za koreanski" description="Pisanje rukom i olovka za koreanski" />
+      <string language="sv-SE" displayName="Handskrift för koreanska" description="Handskrift och penna för koreanska" />
+      <string language="th-TH" displayName="ลายมือภาษาเกาหลี" description="ลายมือและปากกาสำหรับภาษาเกาหลี" />
+      <string language="tr-TR" displayName="Korece el yazısı" description="Korece el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: корейська" description="Рукописний текст і перо: корейська" />
+      <string language="zh-CN" displayName="朝鲜语手写" description="朝鲜语的手写和笔" />
+      <string language="zh-TW" displayName="韓文手寫" description="適用於韓文的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="ko-kr" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="ko-kr" />
+      </dependency>
+    </declareCapability>
+    <update name="2020c9a31fb4e119c910c85a32bd4564">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-ko-kr-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="56666df63f043b66b7ed2f5d174f62dd">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-ko-kr-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="18175604" />
+  </package>
+</assembly>

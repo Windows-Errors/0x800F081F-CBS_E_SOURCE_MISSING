@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Slovak" displayName="Slovak handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-sk-sk-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="239" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="كتابة اللغة السلوفاكية بخط اليد" description="الكتابة بخط اليد والقلم للغة السلوفاكية" />
+      <string language="bg-BG" displayName="Ръкописен текст на словашки" description="Ръкописен текст и въвеждане с перо за словашки" />
+      <string language="cs-CZ" displayName="Rukopis pro slovenštinu" description="Funkce pro rukopis a pero pro slovenštinu" />
+      <string language="da-DK" displayName="Slovakisk håndskrift" description="Håndskrift og pen til slovakisk" />
+      <string language="de-DE" displayName="Handschrift Slowakisch" description="Handschrift und Stift für Slowakisch" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Σλοβακικών" description="Χειρόγραφο κείμενο και πένα για Σλοβακικά" />
+      <string language="en-GB" displayName="Slovak handwriting" description="Handwriting and pen for Slovak" />
+      <string language="en-US" displayName="Slovak handwriting" description="Handwriting and pen for Slovak" />
+      <string language="es-ES" displayName="Escritura a mano en eslovaco" description="Escritura a mano y lápiz para eslovaco" />
+      <string language="es-MX" displayName="Escritura manual en eslovaco" description="Escritura manual y lápiz para eslovaco" />
+      <string language="et-EE" displayName="Slovaki keele käsitsikiri" description="Käsitsikiri ja pliiats slovaki keele jaoks" />
+      <string language="fi-FI" displayName="Slovakin käsinkirjoitus" description="Slovakin käsinkirjoitus ja kynä" />
+      <string language="fr-CA" displayName="Écriture manuscrite en slovaque" description="Écriture manuscrite et au stylet pour le slovaque" />
+      <string language="fr-FR" displayName="Écriture manuscrite en slovaque" description="Écriture manuscrite et au stylet pour le slovaque" />
+      <string language="he-IL" displayName="כתב יד בסלובקית" description="כתב יד ועט בסלובקית" />
+      <string language="hr-HR" displayName="Rukopis za slovački" description="Rukopis i olovka za slovački" />
+      <string language="hu-HU" displayName="Szlovák kézírás-felismerés" description="Kézírás-felismerés és tollkezelés szlovák nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale slovacco" description="Scrittura manuale e penna per slovacco" />
+      <string language="ja-JP" displayName="スロバキア語手書き入力" description="スロバキア語の手書き入力とペン" />
+      <string language="ko-KR" displayName="슬로바키아어 필기" description="슬로바키아어 필기 및 펜" />
+      <string language="lt-LT" displayName="Slovakų rankraštis" description="Rankraštis ir rašiklis slovakų kalba" />
+      <string language="lv-LV" displayName="Rakstīšana ar roku slovāku valodā" description="Rakstīšana ar roku un pildspalvu slovāku valodā" />
+      <string language="nb-NO" displayName="Slovakisk håndskrift" description="Håndskrift og penn for slovakisk" />
+      <string language="nl-NL" displayName="Handgeschreven tekst in het Slowaaks" description="Handgeschreven tekst en pen voor het Slowaaks" />
+      <string language="pl-PL" displayName="Pismo ręczne w języku słowackim" description="Pismo ręczne i pióro dla języka słowackiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Slovak handwriting]לף" description="‏‏أبع[Handwriting and pen for Slovak]לף" />
+      <string language="qps-ploc" displayName="[hO1Lv][Śľοναĸ нąńðωѓĩŧìⁿġ !!! ]" description="[yqRmo][Ήâйđẅѓĩťίńğ àňδ рęп ƒоř Ŝĺσνãķ !!! !!! ]" />
+      <string language="pt-BR" displayName="Manuscrito em eslovaco" description="Manuscrito e caneta para eslovaco" />
+      <string language="pt-PT" displayName="Escrita manual em eslovaco" description="Escrita manual e com caneta para eslovaco" />
+      <string language="ro-RO" displayName="Scriere de mână pentru slovacă" description="Scriere de mână și stilou pentru slovacă" />
+      <string language="ru-RU" displayName="Рукописный ввод: словацкий" description="Рукописный ввод и ввод с помощью пера на словацком языке" />
+      <string language="sk-SK" displayName="Písanie rukou v slovenčine" description="Písanie rukou a perom pre slovenčinu" />
+      <string language="sl-SI" displayName="Rokopis v slovaščini" description="Rokopis in pero za slovaščino" />
+      <string language="sr-Latn-RS" displayName="Rukopis za slovački" description="Rukopis i olovka za slovački" />
+      <string language="sv-SE" displayName="Handskrift för slovakiska" description="Handskrift och penna för slovakiska" />
+      <string language="th-TH" displayName="ลายมือภาษาสโลวัก" description="ลายมือและปากกาสำหรับภาษาสโลวัก" />
+      <string language="tr-TR" displayName="Slovakça el yazısı" description="Slovakça için el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: словацька" description="Рукописний текст та перо: словацька" />
+      <string language="zh-CN" displayName="斯洛伐克语手写" description="斯洛伐克语手写和手写笔" />
+      <string language="zh-TW" displayName="斯洛伐克文手寫" description="適用於斯洛伐克文的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="sk-sk" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="sk-sk" />
+      </dependency>
+    </declareCapability>
+    <update name="ec3f35cec0e6f0da5a8be79406f6bb3b">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-sk-sk-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="edd6b9c7c40174493abb2bff8bb29a12">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-sk-sk-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="6210905" />
+  </package>
+</assembly>

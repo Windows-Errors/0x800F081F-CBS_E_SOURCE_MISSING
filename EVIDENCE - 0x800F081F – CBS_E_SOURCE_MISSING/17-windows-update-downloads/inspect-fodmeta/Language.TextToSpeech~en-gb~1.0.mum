@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana, text-to-speech, and Narrator for English (GB)" displayName="English (GB) text-to-speech" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-en-gb-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="327" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تحويل النص إلى كلام باللغة الإنجليزية (بريطانيا)" description="Cortana وتحويل النص إلى كلام والراوي للإنجليزية (GB)" />
+      <string language="bg-BG" displayName="От текст към говор на английски език (ГБ)" description="Cortana, от текст към говор и разказвач за английски език (ГБ)" />
+      <string language="cs-CZ" displayName="Převod textu na řeč pro angličtinu (GB)" description="Cortana, převod textu na řeč a Předčítání pro angličtinu (GB)" />
+      <string language="da-DK" displayName="Engelsk (Storbritannien) tekst-til-tale" description="Cortana, tekst-til-tale og Oplæser til engelsk (Storbritannien)" />
+      <string language="de-DE" displayName="Text-zu-Sprache Englisch (GB)" description="Cortana, Text-zu-Sprache und Sprachausgabe für Englisch (GB)" />
+      <string language="el-GR" displayName="Μετατροπή αγγλικού κειμένου (Η.Β.) σε ομιλία" description="Cortana, μετατροπή κειμένου σε ομιλία και Αφηγητής για Αγγλικά (Η.Β.)" />
+      <string language="en-GB" displayName="English (GB) text-to-speech" description="Cortana, text-to-speech and Narrator for English (GB)" />
+      <string language="en-US" displayName="English (GB) text-to-speech" description="Cortana, text-to-speech, and Narrator for English (GB)" />
+      <string language="es-ES" displayName="Texto a voz en inglés (Reino Unido)" description="Cortana, texto a voz y Narrador para inglés (GB)" />
+      <string language="es-MX" displayName="Texto a voz en inglés (Reino Unido)" description="Cortana, texto a voz y Narrador para inglés (Gran Bretaña)" />
+      <string language="et-EE" displayName="Inglise keele kõnesüntees (UK)" description="Cortana, kõnesüntees ja jutustaja inglise keele jaoks (UK)" />
+      <string language="fi-FI" displayName="Englannin (Yhdistynyt kuningaskunta) teksti puheeksi" description="Cortana, teksti puheeksi ja Lukija englannille (Yhdistynyt kuningaskunta)" />
+      <string language="fr-CA" displayName="Synthèse vocale en anglais (GB)" description="Cortana, synthèse vocale et Narrateur en anglais (GB)" />
+      <string language="fr-FR" displayName="Conversion de texte par synthèse vocale en anglais (GB)" description="Cortana, conversion de texte par synthèse vocale et Narrateur en anglais (GB)" />
+      <string language="he-IL" displayName="טקסט לדיבור עבור אנגלית (בריטניה)" description="Cortana, טקסט לדיבור וקורא טקסטים לאנגלית (בריטניה)" />
+      <string language="hr-HR" displayName="Pretvorba teksta u govor za engleski (UK)" description="Cortana, pretvorba teksta u govor i Pripovjedač za engleski (UK)" />
+      <string language="hu-HU" displayName="Angol (brit) szövegfelolvasás" description="Cortana, szövegfelolvasás és Narrátor (brit) angol nyelven" />
+      <string language="it-IT" displayName="Sintesi vocale inglese (Regno Unito)" description="Cortana, sintesi vocale e Assistente vocale per inglese (Regno Unito)" />
+      <string language="ja-JP" displayName="英語 (英国) の音声合成" description="英国 (英語) の Cortana、音声合成、およびナレーター" />
+      <string language="ko-KR" displayName="영어(GB) 텍스트 음성 변환" description="영어(GB) Cortana, 텍스트 음성 변환 및 내레이터" />
+      <string language="lt-LT" displayName="Anglų (DB) k. modulis „tekstas į kalbą“" description="„Cortana“, „tekstas į kalbą“ ir diktorius anglų kalbai (DB)" />
+      <string language="lv-LV" displayName="Angļu (GB) valodas teksta pārveidošana runā" description="Cortana, teksta pārveidošana runā un diktors angļu valodai (GB)" />
+      <string language="nb-NO" displayName="Engelsk tekst-til-tale (Storbritannia)" description="Cortana, tekst-til-tale og Skjermleser for engelsk (Storbritannia)" />
+      <string language="nl-NL" displayName="Tekst-naar-spraak voor Engels (GB)" description="Cortana, tekst-naar-spraak en Verteller voor Engels (GB)" />
+      <string language="pl-PL" displayName="Zamiana tekstu na mowę dla języka angielskiego (Wielka Brytania)" description="Cortana, zamiana tekstu na mowę i Narrator dla języka angielskiego (Wielka Brytania)" />
+      <string language="qps-plocm" displayName="‏‏أبع[English (GB) text-to-speech]לף" description="‏‏أبع[Cortana, text-to-speech, and Narrator for English (GB)]לף" />
+      <string language="qps-ploc" displayName="[iC1x5][Εňğłīѕĥ (Ģß) ťėхт-ţô-śφëзçђ !!! !!!]" description="[WToej][Ċőŗţąήά, τé×т-ťσ-śφēêćĥ, ªήď Ŋăгŕдŧōг ƒōŕ Єйĝļіѕĥ (Ğβ) !!! !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Conversão de texto em fala em inglês (GB)" description="Cortana, conversão de texto em fala e Narrador para inglês (GB)" />
+      <string language="pt-PT" displayName="Conversão de texto em voz em inglês (Reino Unido)" description="Cortana, conversão de texto em voz e Narrador para Inglês (Reino Unido)" />
+      <string language="ro-RO" displayName="Text transformat în vorbire pentru engleză (RU)" description="Cortana, text transformat în vorbire și Narator pentru engleză (Regatul Unit)" />
+      <string language="ru-RU" displayName="Преобразование текста в речь для английского языка (Соединенное Королевство)" description="Кортана, преобразование текста в речь и экранный диктор для английского языка (Соединенное Королевство)" />
+      <string language="sk-SK" displayName="Prevod textu na reč pre angličtinu (Veľká Británia)" description="Cortana, prevod textu na reč a Moderátor pre angličtinu (Veľká Británia)" />
+      <string language="sl-SI" displayName="Pretvarjanje besedila v govor za angleščino (VB)" description="Cortana, pretvarjanje besedila v govor in Pripovedovalec za angleščino (VB)" />
+      <string language="sr-Latn-RS" displayName="Tekst u govor za engleski (VB)" description="Cortana, tekst u govor i Narator za engleski (VB)" />
+      <string language="sv-SE" displayName="Text till tal för engelska (Storbritannien)" description="Cortana, text till tal och Skärmläsaren för engelska (Storbritannien)" />
+      <string language="th-TH" displayName="การแปลงข้อความเป็นคำพูดภาษาอังกฤษ (สหราชอาณาจักร)" description="Cortana, การแปลงข้อความเป็นคำพูด และผู้บรรยายสำหรับภาษาอังกฤษ (สหราชอาณาจักร)" />
+      <string language="tr-TR" displayName="İngilizce (BK) metin okuma" description="İngilizce (BK) için Cortana, metin okuma ve Ekran okuyucusu" />
+      <string language="uk-UA" displayName="Синтез мовлення: англійська (Великобританія)" description="Cortana, синтез мовлення та екранний диктор: англійська (Великобританія)" />
+      <string language="zh-CN" displayName="英语(英国)的文本到语音转换" description="英语(英国) Cortana、文本到语音转换和讲述人" />
+      <string language="zh-TW" displayName="英文 (英國) 文字轉換語音" description="適用於英文 (英國) 的 Cortana、文字轉換語音與朗讀程式" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="en-gb" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="en-gb" />
+      </dependency>
+    </declareCapability>
+    <update name="e93141e252ecc6a5f0c37ad691dbfa21">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-en-gb-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="d09f643c38d9867f361c0f8105703429">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-en-gb-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="34549217" />
+  </package>
+</assembly>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting [Beta] and pen for Xhosa" displayName="Xhosa handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-xh-za-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="258" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة الخوسا" description="الكتابة باليد [بيتا] والقلم للغة الخوسا" />
+      <string language="bg-BG" displayName="Ръкописен текст на кхоса" description="Ръкописен текст [бета-версия] и писалка за кхоса" />
+      <string language="cs-CZ" displayName="Rukopis v xhoštině" description="Funkce pro rukopis [Beta] a pero pro xhoštinu" />
+      <string language="da-DK" displayName="IsiXhosa håndskrift" description="Håndskrift [beta] og pen til isiXhosa" />
+      <string language="de-DE" displayName="Handschrift isiXhosa" description="Handschrift [Beta] und Stift für isiXhosa" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Ξόσα" description="Χειρόγραφο κείμενο [Beta] και πένα για Ξόσα" />
+      <string language="en-GB" displayName="Xhosa handwriting" description="Handwriting [Beta] and pen for Xhosa" />
+      <string language="en-US" displayName="Xhosa handwriting" description="Handwriting [Beta] and pen for Xhosa" />
+      <string language="es-ES" displayName="Escritura a mano en isiXhosa" description="Escritura a mano [beta] y lápiz para isiXhosa" />
+      <string language="es-MX" displayName="Escritura manual en isiXhosa" description="Escritura a mano [beta] y bolígrafo para Xhosa" />
+      <string language="et-EE" displayName="Käsitsikiri koosa keeles" description="Käsitsikiri [beetaversioon] ja pliiats koosa keele jaoks" />
+      <string language="fi-FI" displayName="Xhosan käsinkirjoitus" description="Käsinkirjoitus [beetaversio] ja kynä xhosalle" />
+      <string language="fr-CA" displayName="Écriture manuscrite en xhosa" description="Écriture manuscrite [bêta] et stylet en xhosa" />
+      <string language="fr-FR" displayName="Écriture manuscrite Xhosa" description="Écriture manuscrite [Bêta] et stylet pour Xhosa" />
+      <string language="he-IL" displayName="כתב יד עבור קוזה" description="כתב יד [ביתא] ועט עבור קוזה" />
+      <string language="hr-HR" displayName="Rukopis za xhosa" description="Rukopis [beta-verzija] i olovka za xhosa" />
+      <string language="hu-HU" displayName="Xhosza kézírás-felismerés" description="Kézírás-felismerés [bétaverzió] és tollkezelés xhosza nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale isiXhosa" description="Scrittura manuale [Beta] e penna per isiXhosa" />
+      <string language="ja-JP" displayName="コサ語手書き入力" description="コサ語の手書き入力 [ベータ版] とペン" />
+      <string language="ko-KR" displayName="코사어 필기" description="코사어 필기 [베타] 및 펜" />
+      <string language="lt-LT" displayName="Kosų rankraštis" description="Kosų rankraštis [beta versija] ir liestukas" />
+      <string language="lv-LV" displayName="Kosu valodas rokraksts" description="Rokraksts [Beta] un pildspalva kosu valodai" />
+      <string language="nb-NO" displayName="Xhosa håndskrift" description="Håndskrift [Beta] og penn for xhosa" />
+      <string language="nl-NL" displayName="Handgeschreven tekst in het Xhosa" description="Handgeschreven tekst [Bèta] en pen voor het Xhosa" />
+      <string language="pl-PL" displayName="Pismo ręczne dla języka xhosa" description="Pismo ręczne [Beta] i pióro dla języka xhosa" />
+      <string language="qps-plocm" displayName="‏‏أبع[Xhosa handwriting]לף" description="‏‏أبع[Handwriting [Beta] and pen for Xhosa]לף" />
+      <string language="qps-ploc" displayName="[41Ocp][χћθşå нāηđẃřîťîňğ !!! ]" description="[KTV1r][Ĥăñđẅяįťîиğ [Ъетā] āŉð ρèή ƒσя Хнσşа !!! !!! !!]" />
+      <string language="pt-BR" displayName="Manuscrito em isiXhosa" description="Manuscrito [beta] e caneta para isiXhosa" />
+      <string language="pt-PT" displayName="Escrita manual em xhosa" description="Escrita manual [Beta] e com caneta para xhosa" />
+      <string language="ro-RO" displayName="Scriere de mână pentru xhosa" description="Scriere de mână [Beta] și stilou pentru xhosa" />
+      <string language="ru-RU" displayName="Рукописный ввод на языке коса" description="Рукописный ввод (бета-версия) и ввод с помощью пера на языке коса" />
+      <string language="sk-SK" displayName="Písanie rukou pre xhoštinu" description="Písanie rukou [Beta] a perom pre xhoštinu" />
+      <string language="sl-SI" displayName="Rokopis za koščino" description="Rokopis [beta] in pero za koščino" />
+      <string language="sr-Latn-RS" displayName="Rukopis za kosa" description="Rukopis [Beta] i olovka za kosa" />
+      <string language="sv-SE" displayName="Handskrift för xhosa" description="Handskrift [Beta] och penna för xhosa" />
+      <string language="th-TH" displayName="ลายมือโซซา" description="ลายมือ [เบต้า] และปากกาสำหรับโซซา" />
+      <string language="tr-TR" displayName="Zosa dili el yazısı" description="Zosa dili için el yazısı [Beta] ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: коса" description="Рукописний текст (бета-версія) і перо: коса" />
+      <string language="zh-CN" displayName="科萨语手写" description="科萨语的手写 [Beta] 和笔" />
+      <string language="zh-TW" displayName="科薩文手寫" description="適用於科薩文的手寫 [搶鮮版 (Beta)] 與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="xh-za" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="xh-za" />
+      </dependency>
+    </declareCapability>
+    <update name="6a10a42608ee153ffda4dac53056dc6a">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-xh-za-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="d9287c95761f1c67724ff7c2e2f9f6a7">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-xh-za-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="8166727" />
+  </package>
+</assembly>

@@ -1,0 +1,10 @@
+﻿
+Deployment Image Servicing and Management tool
+Version: 10.0.28000.1
+
+Image Version: 10.0.26340.9767
+
+Current edition is:
+
+Current Edition : Professional
+The operation completed successfully.

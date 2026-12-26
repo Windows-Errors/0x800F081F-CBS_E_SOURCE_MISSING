@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Handwriting and pen for Assamese" displayName="Assamese handwriting" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-as-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="181" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باليد للغة الأسامية" description="الكتابة باليد والقلم للغة الأسامية" />
+      <string language="bg-BG" displayName="Ръкописен текст на асамски" description="Ръкописен текст и перо за асамски" />
+      <string language="cs-CZ" displayName="Ásámský rukopis" description="Rukopis a pero pro ásámštinu" />
+      <string language="da-DK" displayName="Assamesisk håndskrift" description="Håndskrift og pen til assamesisk" />
+      <string language="de-DE" displayName="Assamesische Handschrift" description="Handschrift und Stift für Assamesisch" />
+      <string language="el-GR" displayName="Χειρόγραφο κείμενο Aσαμικών" description="Χειρόγραφο κείμενο και πένα για Ασαμικά" />
+      <string language="en-GB" displayName="Assamese handwriting" description="Handwriting and pen for Assamese" />
+      <string language="en-US" displayName="Assamese handwriting" description="Handwriting and pen for Assamese" />
+      <string language="es-ES" displayName="Escritura a mano en asamés" description="Escritura a mano y a lápiz en asamés" />
+      <string language="es-MX" displayName="Escritura a mano en asamés" description="Escritura a mano y a lápiz en asamés" />
+      <string language="et-EE" displayName="Käsitsikiri assami keeles" description="Käsitsikiri ja pliiats assami keele jaoks" />
+      <string language="fi-FI" displayName="Assamin käsinkirjoitus" description="Käsinkirjoitus ja kynä assamille" />
+      <string language="fr-CA" displayName="Écriture manuscrite en assamais" description="Écriture manuscrite et stylet pour l’assamais" />
+      <string language="fr-FR" displayName="Écriture manuscrite en assamais" description="Écriture manuscrite et stylet pour l’assamais" />
+      <string language="he-IL" displayName="כתב יד באסמית" description="כתב יד ועט עבור אסמית" />
+      <string language="hr-HR" displayName="Asamski rukopis" description="Rukopis i olovka za asamski" />
+      <string language="hu-HU" displayName="Asszámi kézírás-felismerés" description="Kézírás-felismerés és tollkezelés asszámi nyelven" />
+      <string language="it-IT" displayName="Scrittura manuale assamese" description="Scrittura manuale e penna per assamese" />
+      <string language="ja-JP" displayName="アッサム語の手書き" description="アッサム語の手書きとペン" />
+      <string language="ko-KR" displayName="아삼어 필기" description="아삼어 필기 및 펜" />
+      <string language="lt-LT" displayName="Rankraštis asamų kalba" description="Rankraštis ir liestukas asamų kalba" />
+      <string language="lv-LV" displayName="Rokraksts asamiešu valodā" description="Rokraksts un pildspalva asamiešu valodā" />
+      <string language="nb-NO" displayName="Assamesisk håndskrift" description="Håndskrift og penn for assamesisk" />
+      <string language="nl-NL" displayName="Assamees handschrift" description="Handschrift en pen voor Assamees" />
+      <string language="pl-PL" displayName="Pismo ręczne w języku asamskim" description="Pismo ręczne i pióro dla języka asamskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Assamese handwriting]לף" description="‏‏أبع[Handwriting and pen for Assamese]לף" />
+      <string language="qps-ploc" displayName="[ZOptU][Äŝѕамеşé ĥαņðẅѓĭτілğ !!! !]" description="[HCfcw][Нǻŋðшřīŧīņġ ãиđ ρєñ ƒòґ Ăѕşäмéśε !!! !!! !]" />
+      <string language="pt-BR" displayName="Manuscrito Assamês" description="Manuscrito e caneta para Assamês" />
+      <string language="pt-PT" displayName="Escrita manual para assamês" description="Escrita manual e caneta para assamês" />
+      <string language="ro-RO" displayName="Scris de mână în asameză" description="Scris de mână și stilou pentru asameză" />
+      <string language="ru-RU" displayName="Рукописный ввод для ассамского языка" description="Рукописный ввод и перо для ассамского языка" />
+      <string language="sk-SK" displayName="Písanie rukou – ásamčina" description="Písanie rukou a perom pre ásamčinu" />
+      <string language="sl-SI" displayName="Rokopis za asamščino" description="Rokopis in pero za asamščino" />
+      <string language="sr-Latn-RS" displayName="Asamski rukopis" description="Rukopis i olovka za asamski jezik" />
+      <string language="sv-SE" displayName="Handskrift för assamesiska" description="Handskrift och penna för assamesiska" />
+      <string language="th-TH" displayName="ลายมือภาษาอัสสัม" description="ลายมือและปากกาสําหรับภาษาอัสสัม" />
+      <string language="tr-TR" displayName="Assamca el yazısı" description="Assamca için el yazısı ve kalem" />
+      <string language="uk-UA" displayName="Рукописний текст: асамська" description="Рукописний текст і перо: асамська" />
+      <string language="zh-CN" displayName="阿萨姆语手写" description="阿萨姆语手写和触笔" />
+      <string language="zh-TW" displayName="阿薩姆文手寫" description="適用於阿薩姆文的手寫與手寫筆" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Handwriting" version="1.0" language="as-in" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="as-in" />
+      </dependency>
+    </declareCapability>
+    <update name="2ead449f9ef7e2222f8544844b9721a1">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-as-in-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="8087d4a0ed57140a84c4ee4ee9aa3253">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Handwriting-as-in-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="5755326" />
+  </package>
+</assembly>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana, text-to-speech, and Narrator for Chinese (Taiwan)" displayName="Chinese (Taiwan) text-to-speech" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-zh-tw-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="363" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="تحويل النص إلى كلام باللغة الصينية (تايوان)" description="Cortana وتحويل النص إلى كلام والراوي للصينية (تايوان)" />
+      <string language="bg-BG" displayName="От текст към говор на китайски език (Тайван)" description="Cortana, функция &quot;от текст към говор&quot; и &quot;Разказвач&quot; за китайски език (Тайван)" />
+      <string language="cs-CZ" displayName="Převod textu na řeč pro čínštinu (Tchaj-wan)" description="Cortana, převod textu na řeč a Předčítání pro čínštinu (Tchaj-wan)" />
+      <string language="da-DK" displayName="Kinesisk (Taiwan) tekst-til-tale" description="Cortana, tekst-til-tale og Oplæser til kinesisk (Taiwan)" />
+      <string language="de-DE" displayName="Text-zu-Sprache Chinesisch (Taiwan)" description="Cortana, Text-zu-Sprache und Sprachausgabe für Chinesisch (Taiwan)" />
+      <string language="el-GR" displayName="Μετατροπή κινεζικού κειμένου (Ταϊβάν) σε ομιλία" description="Cortana, μετατροπή κειμένου σε ομιλία και Αφηγητής για Κινεζικά (Ταϊβάν)" />
+      <string language="en-GB" displayName="Chinese (Taiwan) text-to-speech" description="Cortana, text-to-speech and Narrator for Chinese (Taiwan)" />
+      <string language="en-US" displayName="Chinese (Taiwan) text-to-speech" description="Cortana, text-to-speech, and Narrator for Chinese (Taiwan)" />
+      <string language="es-ES" displayName="Texto a voz en chino (Taiwán)" description="Cortana, texto a voz y narrador para chino (Taiwán)" />
+      <string language="es-MX" displayName="Texto a voz en chino (Taiwán)" description="Cortana, texto a voz y Narrador par chino (Taiwán)" />
+      <string language="et-EE" displayName="Hiina keele (Taiwan) kõnesüntees" description="Cortana, kõnesüntees ja jutustaja hiina keele jaoks (Taiwan)" />
+      <string language="fi-FI" displayName="Kiinan (Taiwan) teksti puheeksi" description="Cortana, teksti puheeksi ja Lukija kiinalle (Taiwan)" />
+      <string language="fr-CA" displayName="Synthèse vocale pour le chinois (Taïwan)" description="Cortana, synthèse vocale et Narrateur en chinois (Taïwan)" />
+      <string language="fr-FR" displayName="Conversion de texte par synthèse vocale en chinois (Taïwan)" description="Cortana, conversion de texte par synthèse vocale et Narrateur en chinois (Taïwan)" />
+      <string language="he-IL" displayName="טקסט לדיבור עבור סינית (טיוואן)" description="Cortana, טקסט לדיבור וקורא הטקסטים לסינית (טייוואן)" />
+      <string language="hr-HR" displayName="Tekst u govor na kineskom (Tajvan)" description="Cortana, tekst u govor i pripovjedač za kineski (Tajvan)" />
+      <string language="hu-HU" displayName="Kínai (Tajvan) szövegfelolvasás" description="Cortana, szövegfelolvasás és Narrátor (tajvani) kínai nyelven" />
+      <string language="it-IT" displayName="Sintesi vocale cinese (Taiwan)" description="Cortana, sintesi vocale e Assistente vocale per cinese (Taiwan)" />
+      <string language="ja-JP" displayName="中国語 (台湾) の音声合成" description="中国語 (台湾) の Cortana、音声合成、およびナレーター" />
+      <string language="ko-KR" displayName="중국어(대만) 텍스트 음성 변환" description="중국어(대만) Cortana, 텍스트 음성 변환 및 내레이터" />
+      <string language="lt-LT" displayName="Kinų (Taivanas) k. modulis „tekstas į kalbą“" description="„Cortana“, tekstas į kalbą ir diktorius kinų kalbai (Taivanas)" />
+      <string language="lv-LV" displayName="Ķīniešu (Taivāna) valodas teksta pārveidošana runā" description="Cortana, teksta-runas pārveidotājs un diktors ķīniešu valodai (Taivāna)" />
+      <string language="nb-NO" displayName="Kinesisk tekst-til-tale (Taiwan)" description="Cortana, tekst-til-tale og Skjermleser for kinesisk (Taiwan)" />
+      <string language="nl-NL" displayName="Tekst naar spraak voor Chinees (Taiwan)" description="Cortana, tekst-naar-spraak en Verteller voor Chinees (Taiwan)" />
+      <string language="pl-PL" displayName="Zamiana tekstu na mowę dla języka chińskiego (Tajwan)" description="Funkcja Cortana, zamiana tekstu na mowę i Narrator dla języka chińskiego (Tajwan)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Chinese (Taiwan) text-to-speech]לף" description="‏‏أبع[Cortana, text-to-speech, and Narrator for Chinese (Taiwan)]לף" />
+      <string language="qps-ploc" displayName="[4q78A][Ċђįпεš℮ (Ťăіωåň) ťĕ×ţ-тб-ѕρεеςн !!! !!! ]" description="[281Al][€øŕťâŋă, ŧεжт-ťб-śφě℮сн, åлď Лăґřăţōґ ƒöѓ Сћįňэŝз (Ŧªíẁåŉ) !!! !!! !!! !!! ]" />
+      <string language="pt-BR" displayName="Conversão de texto em fala em chinês (Taiwan)" description="Cortana, conversão de texto em fala e Narrador para chinês (Taiwan)" />
+      <string language="pt-PT" displayName="Conversão de texto em voz em chinês (Taiwan)" description="Cortana, conversão de texto em voz e Narrador para Chinês (Taiwan)" />
+      <string language="ro-RO" displayName="Text transformat în vorbire pentru chineză (Taiwan)" description="Cortana, text transformat în vorbire și Narator pentru chineză (Taiwan)" />
+      <string language="ru-RU" displayName="Преобразование текста в речь для китайского языка (Тайвань)" description="Кортана, преобразование текста в речь и экранный диктор для китайского языка (Тайвань)" />
+      <string language="sk-SK" displayName="Prevod textu na reč – čínština (Taiwan)" description="Cortana, prevod textu na reč a Moderátor pre čínštinu (Taiwan)" />
+      <string language="sl-SI" displayName="Pretvarjanje besedila v govor za kitajščino (Tajvan)" description="Cortana, pretvarjanje besedila v govor in Pripovedovalec za kitajščino (Tajvan)" />
+      <string language="sr-Latn-RS" displayName="Tekst u govor za kineski (Tajvan)" description="Cortana, tekst u govor i Narator za kineski (Tajvan)" />
+      <string language="sv-SE" displayName="Text till tal för kinesiska (Taiwan)" description="Cortana, text till tal och Skärmläsaren för kinesiska (Taiwan)" />
+      <string language="th-TH" displayName="เป็นคำพูด (ไต้หวัน) ภาษาจีน" description="Cortana แปลงข้อความเป็นคำพูด และผู้บรรยายจีน (ไต้หวัน)" />
+      <string language="tr-TR" displayName="Çince (Tayvan) metin okuma" description="Çince (Tayvan) için Cortana, metin okuma ve Ekran Okuyucu" />
+      <string language="uk-UA" displayName="Синтез мовлення: китайська (Тайвань)" description="Cortana, синтез мовлення та екранний диктор: китайська (Тайвань)" />
+      <string language="zh-CN" displayName="繁体中文(台湾)的文本到语音" description="中文(台湾) Cortana、文本到语音转换和讲述人" />
+      <string language="zh-TW" displayName="中文 (台灣) 文字轉換語音" description="適用於中文 (台灣) 的 Cortana、文字轉換語音與朗讀程式" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="zh-tw" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="zh-tw" />
+      </dependency>
+    </declareCapability>
+    <update name="746ed3cc38b2a155308b86dc0cbf0145">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-zh-tw-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="0016b6ccca78a5ac2e384d2bdad782f6">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-TextToSpeech-zh-tw-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="30106244" />
+  </package>
+</assembly>

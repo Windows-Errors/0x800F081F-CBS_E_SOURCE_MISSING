@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling and document searching for Chinese (Taiwan)" displayName="Chinese (Taiwan) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-zh-tw-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="153" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغة الصينية (تايوان)" description="التدقيق الإملائي والبحث في المستند للصينية (تايوان)" />
+      <string language="bg-BG" displayName="Въвеждане на китайски език (Тайван)" description="Правописна проверка и търсене в документи за китайски език (Тайван)" />
+      <string language="cs-CZ" displayName="Psaní v čínštině (Tchaj-wan)" description="Kontrola pravopisu a hledání v dokumentech pro čínštinu (Tchaj-wan)" />
+      <string language="da-DK" displayName="Kinesisk (Taiwan) indtastning" description="Stavekontrol og dokumentsøgning til kinesisk (Taiwan)" />
+      <string language="de-DE" displayName="Eingabe Chinesisch (Taiwan)" description="Rechtschreibprüfung und Dokumentsuche für Chinesisch (Taiwan)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση Κινεζικών (Ταϊβάν)" description="Ορθογραφία και αναζήτηση εγγράφων για Κινεζικά (Ταϊβάν)" />
+      <string language="en-GB" displayName="Chinese (Taiwan) typing" description="Spelling and document searching for Chinese (Taiwan)" />
+      <string language="en-US" displayName="Chinese (Taiwan) typing" description="Spelling and document searching for Chinese (Taiwan)" />
+      <string language="es-ES" displayName="Escritura en chino (Taiwán)" description="Ortografía y búsqueda de documentos para chino (Taiwán)" />
+      <string language="es-MX" displayName="Escritura en chino (Taiwán)" description="Ortografía y búsqueda de documentos para chino (Taiwán)" />
+      <string language="et-EE" displayName="Tippimine hiina keeles (Taiwan)" description="Õigekirjakontroll ja dokumentidest otsimine hiina keele jaoks (Taiwan)" />
+      <string language="fi-FI" displayName="Kiinan (Taiwan) kirjoitus" description="Oikeinkirjoitus ja asiakirjahaku kiinalle (Taiwan)" />
+      <string language="fr-CA" displayName="Saisie en chinois (Taïwan)" description="Orthographe et recherche de document pour le chinois (Taïwan)" />
+      <string language="fr-FR" displayName="Frappe en chinois (Taïwan)" description="Vérification d'orthographe et recherche de documents en chinois (Taïwan)" />
+      <string language="he-IL" displayName="הקלדה עבור סינית (טיוואן)" description="איות וחיפוש מסמכים לסינית (טייוואן)" />
+      <string language="hr-HR" displayName="Tipkanje na kineskom (Tajvan)" description="Provjera pravopisa i pretraživanje dokumenata za kineski (Tajvan)" />
+      <string language="hu-HU" displayName="Kínai (Tajvan) gépelés" description="Helyesírás-ellenőrzés és keresés a dokumentumokban (tajvani) kínai nyelven" />
+      <string language="it-IT" displayName="Digitazione cinese (Taiwan)" description="Controllo ortografia e ricerca di documenti per cinese (Taiwan)" />
+      <string language="ja-JP" displayName="中国語 (台湾) 入力" description="中国語 (台湾) のスペル チェックとドキュメント検索" />
+      <string language="ko-KR" displayName="중국어(대만) 입력" description="중국어(대만) 맞춤법 및 문서 검색" />
+      <string language="lt-LT" displayName="Kinų (Taivanas) rašymas klaviatūra" description="Rašyba ir dokumento ieška kinų kalba (Taivanas)" />
+      <string language="lv-LV" displayName="Ķīniešu (Taivāna) valoda, rakstīšana" description="Pareizrakstība un dokumentu meklēšana ķīniešu valodai (Taivāna)" />
+      <string language="nb-NO" displayName="Kinesisk innskriving (Taiwan)" description="Stavekontroll og dokumentsøk for kinesisk (Taiwan)" />
+      <string language="nl-NL" displayName="Chinees (Taiwan) typen" description="Spelling en documenten doorzoeken voor Chinees (Taiwan)" />
+      <string language="pl-PL" displayName="Pisanie w języku chińskim (Tajwan)" description="Pisownia i przeszukiwanie dokumentów dla języka chińskiego (Tajwan)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Chinese (Taiwan) typing]לף" description="‏‏أبع[Spelling and document searching for Chinese (Taiwan)]לף" />
+      <string language="qps-ploc" displayName="[5At5A][Çĥĭⁿέšε (Ţäϊщàή) ŧŷφΐňğ !!! !!]" description="[uis9g][Şφęľŀîňĝ ªňđ δø¢ũмέйť şеаŕςћĩηğ ƒõґ €ћіňèşε (Тàϊẃăπ) !!! !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Digitação em chinês (Taiwan)" description="Ortografia e pesquisa de documento para chinês (Taiwan)" />
+      <string language="pt-PT" displayName="Escrita em chinês (Taiwan)" description="Ortografia e pesquisa de documentos para Chinês (Taiwan)" />
+      <string language="ro-RO" displayName="Tastare pentru chineză (Taiwan)" description="Ortografie și căutare în documente pentru chineză (Taiwan)" />
+      <string language="ru-RU" displayName="Ввод с клавиатуры для китайского языка (Тайвань)" description="Проверка орфографии и поиск в документе для китайского языка (Тайвань)" />
+      <string language="sk-SK" displayName="Písanie – čínština (Taiwan)" description="Kontrola pravopisu a vyhľadávanie v dokumentoch pre čínštinu (Taiwan)" />
+      <string language="sl-SI" displayName="Tipkanje za kitajščino (Tajvan)" description="Črkovanje in iskanje po dokumentu za kitajščino (Tajvan)" />
+      <string language="sr-Latn-RS" displayName="Kucanje za kineski (Tajvan)" description="Pravopis i pretraživanje dokumenata za kineski (Tajvan)" />
+      <string language="sv-SE" displayName="Skriva på kinesiska (Taiwan)" description="Stavning och dokumentsökning för kinesiska (Taiwan)" />
+      <string language="th-TH" displayName="พิมพ์ภาษาจีน (ไต้หวัน)" description="การสะกดและการค้นหาเอกสารจีน (ไต้หวัน)" />
+      <string language="tr-TR" displayName="Çince (Tayvan) yazma" description="Çince (Tayvan) için yazım denetimi ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту: китайська (Тайвань)" description="Перевірка правопису та пошук у документі: китайська (Тайвань)" />
+      <string language="zh-CN" displayName="繁体中文(台湾)键入" description="中文(台湾)拼写和文档搜索" />
+      <string language="zh-TW" displayName="中文 (台灣) 輸入" description="適用於中文 (台灣) 的拼字檢查與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="zh-tw" />
+      </capability>
+    </declareCapability>
+    <update name="5fd622b5df50c59be01d652013219a13">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-zh-tw-merged-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="3fac444042ef7a2f929a587e353b2fc2">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-TextInput-zh-hk-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="9eced8a4d0f70fec2706a72cd2ff9cd6">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-TextInput-zh-tw-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="c7da91d967c2f4297c38a65db9ddf07f">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-zh-hant-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="8cbf1f826d8cfcf85f085c3adcbe200b">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-OneCore-IME-Chinese-Traditional-Dictionaries-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="543d4d5cb6316d1fc407be0725be4d78">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-zh-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="3b1a912625183f23bee6b48ccedffe55">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-zh-tw-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="122910736" />
+  </package>
+</assembly>

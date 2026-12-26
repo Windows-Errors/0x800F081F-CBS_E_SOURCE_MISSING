@@ -1,0 +1,74 @@
+﻿
+
+Status                                    : OK
+Name                                      : Microsoft Windows 11 Pro Insider 
+                                            Preview|C:\WINDOWS|\Device\Harddisk1\Partition3
+FreePhysicalMemory                        : 5376812
+FreeSpaceInPagingFiles                    : 38299396
+FreeVirtualMemory                         : 19480848
+Caption                                   : Microsoft Windows 11 Pro Insider Preview
+Description                               : 
+InstallDate                               : 9/1/2026 9:27:15 AM
+CreationClassName                         : Win32_OperatingSystem
+CSCreationClassName                       : Win32_ComputerSystem
+CSName                                    : SEO-BEAST
+CurrentTimeZone                           : -480
+Distributed                               : False
+LastBootUpTime                            : 11/18/2026 4:49:02 PM
+LocalDateTime                             : 11/19/2026 6:17:05 AM
+MaxNumberOfProcesses                      : 4294967295
+MaxProcessMemorySize                      : 137438953344
+NumberOfLicensedUsers                     : 0
+NumberOfProcesses                         : 652
+NumberOfUsers                             : 4
+OSType                                    : 18
+OtherTypeDescription                      : 
+SizeStoredInPagingFiles                   : 40960000
+TotalSwapSpaceSize                        : 
+TotalVirtualMemorySize                    : 73960984
+TotalVisibleMemorySize                    : 33000984
+Version                                   : 10.0.26340
+BootDevice                                : \Device\HarddiskVolume1
+BuildNumber                               : 26340
+BuildType                                 : Multiprocessor Free
+CodeSet                                   : 1252
+CountryCode                               : 1
+CSDVersion                                : 
+DataExecutionPrevention_32BitApplications : True
+DataExecutionPrevention_Available         : True
+DataExecutionPrevention_Drivers           : True
+DataExecutionPrevention_SupportPolicy     : 2
+Debug                                     : False
+EncryptionLevel                           : 256
+ForegroundApplicationBoost                : 2
+LargeSystemCache                          : 
+Locale                                    : 0409
+Manufacturer                              : Microsoft Corporation
+MUILanguages                              : {en-US}
+OperatingSystemSKU                        : 48
+Organization                              : 
+OSArchitecture                            : 64-bit
+OSLanguage                                : 1033
+OSProductSuite                            : 256
+PAEEnabled                                : 
+PlusProductID                             : 
+PlusVersionNumber                         : 
+PortableOperatingSystem                   : False
+Primary                                   : True
+ProductType                               : 1
+RegisteredUser                            : Owner
+SerialNumber                              : 00330-81486-01648-AA162
+ServicePackMajorVersion                   : 0
+ServicePackMinorVersion                   : 0
+SuiteMask                                 : 272
+SystemDevice                              : \Device\HarddiskVolume3
+SystemDirectory                           : C:\WINDOWS\system32
+SystemDrive                               : C:
+WindowsDirectory                          : C:\WINDOWS
+PSComputerName                            : 
+CimClass                                  : root/cimv2:Win32_OperatingSystem
+CimInstanceProperties                     : {Caption, Description, InstallDate, Name...}
+CimSystemProperties                       : Microsoft.Management.Infrastructure.CimSystemProperties
+
+
+

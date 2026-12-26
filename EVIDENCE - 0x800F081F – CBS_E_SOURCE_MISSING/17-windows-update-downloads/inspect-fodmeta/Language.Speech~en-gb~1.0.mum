@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana and speech recognition for English (GB)" displayName="English (GB) speech recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-en-gb-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="302" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="التعرّف على الكلام باللغة الإنجليزية (المملكة المتحدة)" description="Cortana والتعرّف على الكلام باللغة الإنجليزية (المملكة المتحدة)" />
+      <string language="bg-BG" displayName="Разпознаване на говор на английски език (Обединеното кралство)" description="Cortana и разпознаване на говор за английски език (Великобритания)" />
+      <string language="cs-CZ" displayName="Rozpoznávání řeči pro angličtinu (Velká Británie)" description="Cortana a rozpoznávání řeči pro angličtinu (Velká Británie)" />
+      <string language="da-DK" displayName="Engelsk (Storbritannien) talegenkendelse" description="Cortana og talegenkendelse til engelsk (Storbritannien)" />
+      <string language="de-DE" displayName="Spracherkennung Englisch (GB)" description="Cortana und Spracherkennung für Englisch (GB)" />
+      <string language="el-GR" displayName="Αναγνώριση ομιλίας Αγγλικών (Μεγάλης Βρετανίας)" description="Cortana και αναγνώριση ομιλίας για Αγγλικά (Μεγάλης Βρετανίας)" />
+      <string language="en-GB" displayName="English (GB) speech recognition" description="Cortana and speech recognition for English (GB)" />
+      <string language="en-US" displayName="English (GB) speech recognition" description="Cortana and speech recognition for English (GB)" />
+      <string language="es-ES" displayName="Reconocimiento de voz en inglés (Reino Unido)" description="Cortana y reconocimiento de voz para inglés (GB)" />
+      <string language="es-MX" displayName="Reconocimiento de voz en inglés (británico)" description="Cortana y reconocimiento de voz para inglés (británico)" />
+      <string language="et-EE" displayName="Inglise keele (Suurbritannia) kõnetuvastus" description="Cortana ja kõnetuvastus inglise keele jaoks (UK)" />
+      <string language="fi-FI" displayName="Englannin (Yhdistynyt kuningaskunta) puheentunnistus" description="Cortana ja puheentunnistus englannille (Cortana ja puheentunnistus englannille (Yhdysvallat))" />
+      <string language="fr-CA" displayName="Reconnaissance vocale de l'anglais (GB)" description="Cortana et reconnaissance vocale de l'anglais (GB)" />
+      <string language="fr-FR" displayName="Reconnaissance vocale en anglais (GB)" description="Cortana et reconnaissance vocale en anglais (GB)" />
+      <string language="he-IL" displayName="זיהוי דיבור עבור אנגלית (בריטניה)" description="Cortana וזיהוי דיבור לאנגלית (בריטניה)" />
+      <string language="hr-HR" displayName="Prepoznavanje govora na engleskom (UK)" description="Cortana i prepoznavanje govora za engleski (VB)" />
+      <string language="hu-HU" displayName="Angol (brit) beszédfelismerés" description="Cortana és beszédfelismerés (brit) angol nyelven" />
+      <string language="it-IT" displayName="Riconoscimento vocale inglese (GB)" description="Cortana e riconoscimento vocale per l”inglese (GB)" />
+      <string language="ja-JP" displayName="英語 (英国) の音声認識" description="英語 (英国) の Cortana と音声認識" />
+      <string language="ko-KR" displayName="영어(영국) 음성 인식" description="영어(영국) Cortana 및 음성 인식" />
+      <string language="lt-LT" displayName="Anglų (DB) kalbėjimo atpažinimas" description="„Cortana“ ir kalbėjimo atpažinimas anglų kalba (DB)" />
+      <string language="lv-LV" displayName="Angļu (GB) valodas runas atpazīšana" description="Cortana un runas atpazīšana angļu valodai (GB)" />
+      <string language="nb-NO" displayName="Engelsk talegjenkjenning (Storbritannia)" description="Cortana og talegjenkjenning for engelsk (Storbritannia)" />
+      <string language="nl-NL" displayName="Spraakherkenning voor Engels (GB)" description="Cortana en spraakherkenning voor Engels (GB)" />
+      <string language="pl-PL" displayName="Rozpoznawanie mowy dla języka angielskiego (Wielka Brytania)" description="Cortana i rozpoznawanie mowy dla języka angielskiego (Wielka Brytania)" />
+      <string language="qps-plocm" displayName="‏‏أبع[English (GB) speech recognition]לף" description="‏‏أبع[Cortana and speech recognition for English (GB)]לף" />
+      <string language="qps-ploc" displayName="[gIuzf][Єлģŀĭśħ (ĠΒ) ѕρέèċħ řĕĉõģŉįτίòπ !!! !!! ]" description="[u9JBz][Čøѓţаиа äπδ śρεέсħ řęсòĝήιтіøŉ ƒôя Έⁿğĺĭšђ (ĢЬ) !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Reconhecimento de fala em inglês (Reino Unido)" description="Cortana e reconhecimento de fala em inglês (Reino Unido)" />
+      <string language="pt-PT" displayName="Reconhecimento de voz em inglês (Reino Unido)" description="Cortana e reconhecimento de voz para Inglês (Reino Unido)" />
+      <string language="ro-RO" displayName="Recunoașterea vorbirii pentru engleză (RU)" description="Cortana și recunoașterea vorbirii pentru engleză (Regatul Unit)" />
+      <string language="ru-RU" displayName="Распознавание речи для английского языка (Соединенное Королевство)" description="Кортана и распознавание речи для английского языка (Соединенное Королевство)" />
+      <string language="sk-SK" displayName="Rozpoznávanie reči – angličtina (Spojené kráľovstvo)" description="Cortana a rozpoznávanie reči pre angličtinu (Veľká Británia)" />
+      <string language="sl-SI" displayName="Prepoznavanje govora za angleščino (VB)" description="Cortana in prepoznavanje govora za angleščino (ZK)" />
+      <string language="sr-Latn-RS" displayName="Prepoznavanje govora za engleski (VB)" description="Cortana i prepoznavanje govora za engleski (VB)" />
+      <string language="sv-SE" displayName="Taligenkänning för engelska (Storbritannien)" description="Cortana och taligenkänning för engelska (Storbritannien)" />
+      <string language="th-TH" displayName="การรู้จำเสียงภาษาอังกฤษ (สหราชอาณาจักร)" description="Cortana าและการรู้จำเสียงสำหรับภาษาอังกฤษ (GB)" />
+      <string language="tr-TR" displayName="İngilizce (BK) konuşma tanıma" description="İngilizce (BK) Cortana ve konuşma tanıma" />
+      <string language="uk-UA" displayName="Розпізнавання мовлення: англійська (СК)" description="Cortana та розпізнавання мовлення: англійська (Великобританія)" />
+      <string language="zh-CN" displayName="英语(英国)语音识别" description="英语(英国) Cortana 和语音识别" />
+      <string language="zh-TW" displayName="英文 (英國) 語音辨識" description="適用於英文 (英國) 的 Cortana 與語音辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Speech" version="1.0" language="en-gb" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="en-gb" />
+      </dependency>
+    </declareCapability>
+    <update name="8e367517e84e3dbacc0b15f54e7b32eb">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-en-gb-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="21cbaba257f073f2d24d66608932e3a9">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-en-gb-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="96411396" />
+  </package>
+</assembly>

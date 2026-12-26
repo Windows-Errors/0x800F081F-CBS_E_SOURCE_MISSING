@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Cortana and speech recognition for French (Canada)" displayName="French (Canada) speech recognition" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-fr-ca-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="307" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="التعرف على الكلام باللغة الفرنسية (كندا)" description="Cortana والتعرف على الكلام للغة الفرنسية (كندا)" />
+      <string language="bg-BG" displayName="Разпознаване на говор за френски (Канада)" description="Cortana и разпознаване на говор за френски (Канада)" />
+      <string language="cs-CZ" displayName="Rozpoznávání řeči pro francouzštinu (Kanada)" description="Cortana a rozpoznávání řeči pro francouzštinu (Kanada)" />
+      <string language="da-DK" displayName="Fransk (Canada) talegenkendelse" description="Cortana og talegenkendelse til fransk (Canada)" />
+      <string language="de-DE" displayName="Französisch (Kanada) Spracherkennung" description="Cortana und Spracherkennung für Französisch (Kanada)" />
+      <string language="el-GR" displayName="Αναγνώριση ομιλίας Γαλλικών (Καναδά)" description="Cortana και αναγνώριση ομιλίας για Γαλλικά (Καναδά)" />
+      <string language="en-GB" displayName="French (Canada) speech recognition" description="Cortana and speech recognition for French (Canada)" />
+      <string language="en-US" displayName="French (Canada) speech recognition" description="Cortana and speech recognition for French (Canada)" />
+      <string language="es-ES" displayName="Reconocimiento de voz en francés (Canadá)" description="Cortana y reconocimiento de voz para francés (Canadá)" />
+      <string language="es-MX" displayName="Reconocimiento de voz en francés (Canadá)" description="Cortana y reconocimiento de voz para francés (Canadá)" />
+      <string language="et-EE" displayName="Prantsuse keele (Kanada) kõnetuvastus" description="Cortana ja kõnetuvastus prantsuse keele jaoks (Kanada)" />
+      <string language="fi-FI" displayName="Ranskan (Kanada) puheentunnistus" description="Cortana ja puheentunnistus ranskalle (Kanada)" />
+      <string language="fr-CA" displayName="Reconnaissance vocale en français (Canada)" description="Cortana et reconnaissance vocale en français (Canada)" />
+      <string language="fr-FR" displayName="Reconnaissance vocale en français (CA)" description="Cortana et reconnaissance vocale en français (CA)" />
+      <string language="he-IL" displayName="זיהוי דיבור לצרפתית (קנדה)" description="Cortana וזיהוי דיבור לצרפתית (קנדה)" />
+      <string language="hr-HR" displayName="Prepoznavanje govora na francuskom (Kanada)" description="Cortana i prepoznavanje govora za francuski (Kanada)" />
+      <string language="hu-HU" displayName="Francia (Kanada) beszédfelismerés" description="Cortana és beszédfelismerés (kanadai) francia nyelven" />
+      <string language="it-IT" displayName="Francese (Canada), riconoscimento vocale" description="Cortana e riconoscimento vocale per francese (Canada)" />
+      <string language="ja-JP" displayName="フランス語 (カナダ) の音声認識" description="フランス語 (カナダ) の Cortana と音声認識" />
+      <string language="ko-KR" displayName="프랑스어(캐나다) 음성 인식" description="프랑스어(캐나다) Cortana 및 음성 인식" />
+      <string language="lt-LT" displayName="Kalbėjimo prancūzų kalba (Kanada) atpažinimas" description="„Cortana“ ir kalbėjimo atpažinimas prancūzų kalba (Kanada)" />
+      <string language="lv-LV" displayName="Franču (Kanāda) valodas runas atpazīšana" description="Cortana un runas atpazīšana franču (Kanāda) valodai" />
+      <string language="nb-NO" displayName="Fransk (Canada) – talegjenkjenning" description="Cortana og talegjenkjenning for fransk (Canada)" />
+      <string language="nl-NL" displayName="Frans (Canada), spraakherkenning" description="Cortana en spraakherkenning voor Frans (Canada)" />
+      <string language="pl-PL" displayName="Rozpoznawanie mowy dla języka francuskiego (Kanada)" description="Cortana i rozpoznawanie mowy dla języka francuskiego (Kanada)" />
+      <string language="qps-plocm" displayName="‏‏أبع[French (Canada) speech recognition]לף" description="‏‏أبع[Cortana and speech recognition for French (Canada)]לף" />
+      <string language="qps-ploc" displayName="[ANWmd][₣ŕεⁿĉĥ (Ćäņąďă) şρėêçђ яěçοģⁿíŧïοи !!! !!! !]" description="[trluJ][Çоѓŧäⁿą ăňð šφèз¢ħ ŕëĉǿġήįтĭóη ƒøŗ ₣řεпċђ (€длáđă) !!! !!! !!! !!]" />
+      <string language="pt-BR" displayName="Reconhecimento de fala em francês (Canadá)" description="Cortana e reconhecimento de fala para francês (Canadá)" />
+      <string language="pt-PT" displayName="Reconhecimento de voz para francês (Canadá)" description="Cortana e reconhecimento de voz para francês (Canadá)" />
+      <string language="ro-RO" displayName="Recunoașterea vorbirii pentru franceză (Canada)" description="Cortana și recunoașterea vorbirii pentru franceză (Canada)" />
+      <string language="ru-RU" displayName="Распознавание речи для французского языка (Канада)" description="Кортана и распознавание речи для французского языка (Канада)" />
+      <string language="sk-SK" displayName="Rozpoznávanie reči – francúzština (Kanada)" description="Cortana a rozpoznávanie reči pre francúzštinu (Kanada)" />
+      <string language="sl-SI" displayName="Prepoznavanje govora za francoščino (Kanada)" description="Cortana in prepoznavanje govora za francoščino (Kanada)" />
+      <string language="sr-Latn-RS" displayName="Prepoznavanje govora za francuski (Kanada)" description="Cortana i prepoznavanje govora za francuski (Kanada)" />
+      <string language="sv-SE" displayName="Taligenkänning för franska (Kanada)" description="Cortana och taligenkänning för franska (Kanada)" />
+      <string language="th-TH" displayName="การรู้จำเสียงภาษาฝรั่งเศส (แคนาดา)" description="Cortana และการรู้จำเสียงสำหรับภาษาฝรั่งเศส (แคนาดา)" />
+      <string language="tr-TR" displayName="Fransızca (Kanada) konuşma tanıma" description="Fransızca (Kanada) için Cortana ve konuşma tanıma" />
+      <string language="uk-UA" displayName="Розпізнавання мовлення: французька мова (Канада)" description="Cortana та розпізнавання мовлення: французька мова (Канада)" />
+      <string language="zh-CN" displayName="法语(加拿大)语音识别" description="法语(加拿大) Cortana 和语音识别" />
+      <string language="zh-TW" displayName="法文 (加拿大) 語音辨識" description="適用於法文 (加拿大) 的 Cortana 與語音辨識" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Speech" version="1.0" language="fr-ca" />
+      </capability>
+      <dependency>
+        <capabilityIdentity name="Language.TextToSpeech" version="1.0" language="fr-ca" />
+      </dependency>
+    </declareCapability>
+    <update name="80267fd3213941b2c746f46fcddc6232">
+      <component>
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-fr-ca-Deployment" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+      </component>
+    </update>
+    <update name="963fd9072e84337d9860e7d3c893b626">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Speech-fr-ca-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="6818329" />
+  </package>
+</assembly>

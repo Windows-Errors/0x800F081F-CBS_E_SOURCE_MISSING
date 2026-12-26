@@ -1,0 +1,50 @@
+﻿2026-11-19 07:51:25, Info                  DISM   PID=44064 TID=41868 Scratch directory set to 'C:\Users\Owner\AppData\Local\Temp\'. - CDISMManager::put_ScratchDir
+2026-11-19 07:51:25, Info                  DISM   PID=44064 TID=41868 DismCore.dll version: 10.0.28000.1 - CDISMManager::FinalConstruct
+2026-11-19 07:51:25, Info                  DISM   Initialized Panther logging at H:\WindowsUpdate-EnterpriseClientSync-Feedback-2026-11-19\01-servicing-logs\DISM\mount-kb5127842-targets-20261119.log
+2026-11-19 07:51:25, Info                  DISM   PID=44064 TID=41868 Successfully loaded the ImageSession at "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM" - CDISMManager::LoadLocalImageSession
+2026-11-19 07:51:25, Info                  DISM   Initialized Panther logging at H:\WindowsUpdate-EnterpriseClientSync-Feedback-2026-11-19\01-servicing-logs\DISM\mount-kb5127842-targets-20261119.log
+2026-11-19 07:51:25, Info                  DISM   DISM Provider Store: PID=44064 TID=41868 Found and Initialized the DISM Logger. - CDISMProviderStore::Internal_InitializeLogger
+2026-11-19 07:51:25, Info                  DISM   Initialized Panther logging at H:\WindowsUpdate-EnterpriseClientSync-Feedback-2026-11-19\01-servicing-logs\DISM\mount-kb5127842-targets-20261119.log
+2026-11-19 07:51:25, Info                  DISM   DISM Manager: PID=44064 TID=41868 Successfully created the local image session and provider store. - CDISMManager::CreateLocalImageSession
+2026-11-19 07:51:25, Info                  DISM   DISM.EXE: 
+2026-11-19 07:51:25, Info                  DISM   DISM.EXE: <----- Starting Dism.exe session ----->
+2026-11-19 07:51:25, Info                  DISM   DISM.EXE: 
+2026-11-19 07:51:25, Info                  DISM   DISM.EXE: Host machine information: OS Version=10.0.26340, Running architecture=amd64, Number of processors=24
+2026-11-19 07:51:25, Info                  DISM   DISM.EXE: Instance information: Parent process=C:\PowerShell-7.7.0-preview\pwsh.exe, Parent process PID=45096
+2026-11-19 07:51:25, Info                  DISM   DISM.EXE: Dism.exe version: 10.0.28000.1
+2026-11-19 07:51:25, Info                  DISM   DISM.EXE: Executing command line: "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\dism.exe" /English /Mount-Wim /WimFile:H:\_working\WindowsUpdate\UUP-26340.9750-EnterpriseClientSync\msu-wim-inspect\Windows11.0-KB5127842-x64.wim /Index:1 /MountDir:H:\_working\WindowsUpdate\repair-source-inspect-9750-targets-20261119 /ReadOnly /LogPath:H:\WindowsUpdate-EnterpriseClientSync-Feedback-2026-11-19\01-servicing-logs\DISM\mount-kb5127842-targets-20261119.log
+[44064.41868] Mounting new image.
+Wim:         [H:\_working\WindowsUpdate\UUP-26340.9750-EnterpriseClientSync\msu-wim-inspect\Windows11.0-KB5127842-x64.wim]
+Image Index: [1]
+Mount Guid:  [d09a2f1b-07c2-4240-a599-1d4a152e137b]
+Mount Path:  [H:\_working\WindowsUpdate\repair-source-inspect-9750-targets-20261119]
+[44064.41868] Wimserv process started for mount guid d09a2f1b-07c2-4240-a599-1d4a152e137b; PID is 44624
+[44624.18936] Registered log file(s) for mount of wim at H:\_working\WindowsUpdate\UUP-26340.9750-EnterpriseClientSync\msu-wim-inspect\Windows11.0-KB5127842-x64.wim.
+[44624.18936] Mount complete.
+2026-11-19 07:51:58, Info                  DISM   DISM.EXE: Image session has been closed. Reboot required=no.
+2026-11-19 07:51:58, Info                  DISM   DISM.EXE: 
+2026-11-19 07:51:58, Info                  DISM   DISM.EXE: <----- Ending Dism.exe session ----->
+2026-11-19 07:51:58, Info                  DISM   DISM.EXE: 
+2026-11-19 07:52:05, Info                  DISM   PID=10432 TID=41816 Scratch directory set to 'C:\Users\Owner\AppData\Local\Temp\'. - CDISMManager::put_ScratchDir
+2026-11-19 07:52:05, Info                  DISM   PID=10432 TID=41816 DismCore.dll version: 10.0.28000.1 - CDISMManager::FinalConstruct
+2026-11-19 07:52:05, Info                  DISM   Initialized Panther logging at H:\WindowsUpdate-EnterpriseClientSync-Feedback-2026-11-19\01-servicing-logs\DISM\mount-kb5127842-targets-20261119.log
+2026-11-19 07:52:05, Info                  DISM   PID=10432 TID=41816 Successfully loaded the ImageSession at "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM" - CDISMManager::LoadLocalImageSession
+2026-11-19 07:52:05, Info                  DISM   Initialized Panther logging at H:\WindowsUpdate-EnterpriseClientSync-Feedback-2026-11-19\01-servicing-logs\DISM\mount-kb5127842-targets-20261119.log
+2026-11-19 07:52:05, Info                  DISM   DISM Provider Store: PID=10432 TID=41816 Found and Initialized the DISM Logger. - CDISMProviderStore::Internal_InitializeLogger
+2026-11-19 07:52:05, Info                  DISM   Initialized Panther logging at H:\WindowsUpdate-EnterpriseClientSync-Feedback-2026-11-19\01-servicing-logs\DISM\mount-kb5127842-targets-20261119.log
+2026-11-19 07:52:05, Info                  DISM   DISM Manager: PID=10432 TID=41816 Successfully created the local image session and provider store. - CDISMManager::CreateLocalImageSession
+2026-11-19 07:52:05, Info                  DISM   DISM.EXE: 
+2026-11-19 07:52:05, Info                  DISM   DISM.EXE: <----- Starting Dism.exe session ----->
+2026-11-19 07:52:05, Info                  DISM   DISM.EXE: 
+2026-11-19 07:52:05, Info                  DISM   DISM.EXE: Host machine information: OS Version=10.0.26340, Running architecture=amd64, Number of processors=24
+2026-11-19 07:52:05, Info                  DISM   DISM.EXE: Instance information: Parent process=C:\PowerShell-7.7.0-preview\pwsh.exe, Parent process PID=45096
+2026-11-19 07:52:05, Info                  DISM   DISM.EXE: Dism.exe version: 10.0.28000.1
+2026-11-19 07:52:05, Info                  DISM   DISM.EXE: Executing command line: "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\dism.exe" /English /Unmount-Wim /MountDir:H:\_working\WindowsUpdate\repair-source-inspect-9750-targets-20261119 /Discard /LogPath:H:\WindowsUpdate-EnterpriseClientSync-Feedback-2026-11-19\01-servicing-logs\DISM\mount-kb5127842-targets-20261119.log
+[44624.18936] Received unmount request.
+[44624.18936] Unmount complete.
+[44624.32240] Wimserv exiting per terminate event.
+[44624.32240] Wimserv stopped.
+2026-11-19 07:52:56, Info                  DISM   DISM.EXE: Image session has been closed. Reboot required=no.
+2026-11-19 07:52:56, Info                  DISM   DISM.EXE: 
+2026-11-19 07:52:56, Info                  DISM   DISM.EXE: <----- Ending Dism.exe session ----->
+2026-11-19 07:52:56, Info                  DISM   DISM.EXE: 

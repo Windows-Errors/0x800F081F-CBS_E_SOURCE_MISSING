@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling and document searching for Gujarati (India)" displayName="Gujarati (India) typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-gu-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="72" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة بلغة الغوجاراتي (الهند)" description="التدقيق الإملائي والبحث في المستند بلغة الغوجاراتي (الهند)" />
+      <string language="bg-BG" displayName="Въвеждане на гуджарати (Индия)" description="Правописна проверка и търсене на документ за гуджарати (Индия)" />
+      <string language="cs-CZ" displayName="Psaní v gudžarátštině (Indie)" description="Kontrola pravopisu a hledání v dokumentech pro gudžarátštinu (Indie)" />
+      <string language="da-DK" displayName="Indtastning på gujarati (Indien)" description="Stavekontrol og dokumentsøgning til gujarati (Indien)" />
+      <string language="de-DE" displayName="Eingabe Gujarati (Indien)" description="Rechtschreibprüfung und Dokumentsuche für Gujarati (Indien)" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Γκουτζαρατικά (Ινδίας)" description="Ορθογραφία και αναζήτηση εγγράφου για Γκουτζαρατικά (Ινδίας)" />
+      <string language="en-GB" displayName="Gujarati (India) typing" description="Spelling and document searching for Gujarati (India)" />
+      <string language="en-US" displayName="Gujarati (India) typing" description="Spelling and document searching for Gujarati (India)" />
+      <string language="es-ES" displayName="Escritura gujarati (India)" description="Ortografía y búsqueda de documentos en gujarati (India)" />
+      <string language="es-MX" displayName="Escritura gujarati (India)" description="Ortografía y búsqueda de documentos en gujarati (India)" />
+      <string language="et-EE" displayName="Tippimine gudžarati (India) keeles" description="Õigekirjakontroll ja dokumentidest otsimine gudžarati (India) keele jaoks" />
+      <string language="fi-FI" displayName="Gudžaratin (Intia) kirjoittaminen" description="Gudžaratin (Intia) oikeinkirjoitus ja asiakirjahaku" />
+      <string language="fr-CA" displayName="Saisie en gujarati (Inde)" description="Orthographe et recherche de document en gujarati (Inde)" />
+      <string language="fr-FR" displayName="Saisie Goudjrati (Inde)" description="Orthographe et recherche de document pour Goudjrati (Inde)" />
+      <string language="he-IL" displayName="הקלדה בגוג'ראטי (הודו)" description="איות וחיפוש מסמכים לגוג'ראטי (הודו)" />
+      <string language="hr-HR" displayName="tipkanje na gudžaratskom (Indija)" description="Provjera pravopisa i pretraživanje dokumenata za gudžaratski (Indija)" />
+      <string language="hu-HU" displayName="Gudzsaráti (India) gépelés" description="Helyesírás-ellenőrzés és keresés a dokumentumokban gudzsaráti (India) nyelven" />
+      <string language="it-IT" displayName="Digitazione gujarati (India)" description="Controllo ortografia e ricerca di documenti per gujarati (India)" />
+      <string language="ja-JP" displayName="グジャラート語 (インド) 入力" description="グジャラート語 (インド) のスペル チェックとドキュメント検索" />
+      <string language="ko-KR" displayName="구자라트어(인도) 입력" description="구자라트어(인도) 맞춤법 및 문서 검색" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra gudžaratų (Indija) kalba" description="Rašyba ir dokumento ieška gudžaratų (Indija) kalba" />
+      <string language="lv-LV" displayName="Gudžaratu valodas (Indija) mašīnrakstīšana" description="Pareizrakstība un dokumentu meklēšana gudžaratu valodai (Indija)" />
+      <string language="nb-NO" displayName="Gujarati (India) inntasting" description="Stavekontroll og dokumentsøk for Gujarati (India)" />
+      <string language="nl-NL" displayName="Gujarati (India) typen" description="Spelling en documenten doorzoeken voor Gujarati (India)" />
+      <string language="pl-PL" displayName="Pisanie w języku gudżarati (Indie)" description="Pisownia i przeszukiwanie dokumentów dla języka gudżarati (Indie)" />
+      <string language="qps-plocm" displayName="‏‏أبع[Gujarati (India) typing]לף" description="‏‏أبع[Spelling and document searching for Gujarati (India)]לף" />
+      <string language="qps-ploc" displayName="[lJeaI][Ĝűјâŕäтι (Ìиđĩà) ťуφìήğ !!! !!]" description="[dcKmp][Šρĕľļίήğ åŋď δŏċϋmзйţ ѕėąяçħĩήğ ƒõя Ġùĵаŗǻţί (İńðĭά) !!! !!! !!! !!!]" />
+      <string language="pt-BR" displayName="Digitação em guzerate (Índia)" description="Ortografia e pesquisa em documento para guzerate (Índia)" />
+      <string language="pt-PT" displayName="Escrita em guzarate (Índia)" description="Ortografia e pesquisa de documentos para guzarate (Índia)" />
+      <string language="ro-RO" displayName="Tastare pentru gujarati (India)" description="Ortografie și căutare în documente pentru gujarati (India)" />
+      <string language="ru-RU" displayName="Ввод на языке гуджарати (Индия)" description="Проверка орфографии и поиск в документе для языка гуджарати (Индия)" />
+      <string language="sk-SK" displayName="Písanie v gudžarátčine (India)" description="Kontrola pravopisu a vyhľadávanie v dokumentoch pre gudžarátčinu (India)" />
+      <string language="sl-SI" displayName="Vnašanje v gudžaratščini (Indija)" description="Črkovanje in iskanje po dokumentu za gudžaratščino (Indija)" />
+      <string language="sr-Latn-RS" displayName="Kucanje za gudžarati (Indija)" description="Pravopis i pretraživanje dokumenata za gudžarati (Indija)" />
+      <string language="sv-SE" displayName="Skriva på gujarati (Indien)" description="Stavning och dokumentsökning för gujarati (Indien)" />
+      <string language="th-TH" displayName="การพิมพ์ภาษาคุชราตี (อินเดีย)" description="การสะกดและการค้นหาเอกสารภาษาคุชราตี (อินเดีย)" />
+      <string language="tr-TR" displayName="Gucerat dili (Hindistan) yazısı" description="Gucerat dili (Hindistan) için yazım denetimi ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту: гуджараті (Індія)" description="Перевірка орфографії та пошук у документах: гуджараті (Індія)" />
+      <string language="zh-CN" displayName="古吉拉特语(印度)输入法" description="古吉拉特语(印度)拼写和文档搜索" />
+      <string language="zh-TW" displayName="古吉拉特文 (印度) 輸入" description="適用於古吉拉特文 (印度) 的拼字檢查與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="gu-in" />
+      </capability>
+    </declareCapability>
+    <update name="2aeb3e22637a2075fb4987892ef6a51a">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-TextInput-gu-in-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="8346673d060c1c7f1b6e1fd730f1d69a">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-Common-bn-gu-kn-ml-etc-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="dec61df400a61fe66f74af9c9e0f58dd">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-gu-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="3bce91cae6332548239abe50de2e4e3a">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-gu-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="3d6bcb0921a1d8701558b2bcd5bb1660">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-gu-in-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="14607709" />
+  </package>
+</assembly>

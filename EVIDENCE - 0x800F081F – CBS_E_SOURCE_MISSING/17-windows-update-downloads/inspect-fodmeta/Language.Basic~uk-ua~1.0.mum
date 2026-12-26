@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Spelling and document searching for Ukrainian" displayName="Ukrainian typing" copyright="Copyright (c) Microsoft Corporation. All Rights Reserved" supportInformation="http://support.microsoft.com/?kbid=777777">
+  <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-uk-ua-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+  <package identifier="KB777778" releaseType="OnDemand Pack">
+    <mum2:customInformation xmlns:mum2="urn:schemas-microsoft-com:asm.v3">
+      <mum2:FodInformation Id="144" />
+      <mum2:OptionalFeatures SchemaVersion="1.0">
+        <mum2:SettingsPageOptions Visibility="installed" FeatureType="language" ManageFeatureSettings="page=SettingsPageTimeRegionLanguage" />
+      </mum2:OptionalFeatures>
+    </mum2:customInformation>
+    <localizedStrings>
+      <string language="ar-SA" displayName="الكتابة باللغو الأوكرانية" description="التدقيق الإملائي والبحث في المستند للأوكرانية" />
+      <string language="bg-BG" displayName="Въвеждане на украински" description="Правописна проверка и търсене в документи за украински език" />
+      <string language="cs-CZ" displayName="Psaní v ukrajinštině" description="Kontrola pravopisu a hledání v dokumentech pro ukrajinštinu" />
+      <string language="da-DK" displayName="Indtastning på ukrainsk" description="Stavekontrol og dokumentsøgning til ukrainsk" />
+      <string language="de-DE" displayName="Eingabe Ukrainisch" description="Rechtschreibprüfung und Dokumentsuche für Ukrainisch" />
+      <string language="el-GR" displayName="Πληκτρολόγηση στα Ουκρανικά" description="Ορθογραφία και αναζήτηση εγγράφων για Ουκρανικά" />
+      <string language="en-GB" displayName="Ukrainian typing" description="Spelling and document searching for Ukrainian" />
+      <string language="en-US" displayName="Ukrainian typing" description="Spelling and document searching for Ukrainian" />
+      <string language="es-ES" displayName="Escritura de ucraniano" description="Ortografía y búsqueda de documentos para ucraniano" />
+      <string language="es-MX" displayName="Escritura en ucraniano" description="Ortografía y búsqueda de documentos para ucraniano" />
+      <string language="et-EE" displayName="Tippimine ukraina keeles" description="Õigekirjakontroll ja dokumentidest otsimine ukraina keele jaoks" />
+      <string language="fi-FI" displayName="Ukrainan kirjoittaminen" description="Oikeinkirjoitus ja asiakirjahaku ukrainalle" />
+      <string language="fr-CA" displayName="Écriture ukrainienne" description="Orthographe et recherche de document pour l'ukrainien" />
+      <string language="fr-FR" displayName="Saisie en ukrainien" description="Vérification d'orthographe et recherche de documents en ukrainien" />
+      <string language="he-IL" displayName="הקלדה באוקראינית" description="איות וחיפוש מסמכים לאוקראינית" />
+      <string language="hr-HR" displayName="Ukrajinski - tipkanje" description="Provjera pravopisa i pretraživanje dokumenata za ukrajinski" />
+      <string language="hu-HU" displayName="Ukrán gépelés" description="Helyesírás-ellenőrzés és keresés a dokumentumokban ukrán nyelven" />
+      <string language="it-IT" displayName="Digitazione ucraino" description="Controllo ortografia e ricerca di documenti per ucraino" />
+      <string language="ja-JP" displayName="ウクライナ語入力" description="ウクライナ語のスペル チェックとドキュメント検索" />
+      <string language="ko-KR" displayName="우크라이나어 입력" description="우크라이나어 맞춤법 및 문서 검색" />
+      <string language="lt-LT" displayName="Rašymas klaviatūra ukrainiečių kalba" description="Rašyba ir dokumento ieška ukrainiečių kalba" />
+      <string language="lv-LV" displayName="Ukraiņu valodas mašīnrakstīšana" description="Pareizrakstība un dokumentu meklēšana ukraiņu valodai" />
+      <string language="nb-NO" displayName="Ukrainsk inntasting" description="Stavekontroll og dokumentsøk for ukrainsk" />
+      <string language="nl-NL" displayName="Oekraïens typen" description="Spelling en documenten doorzoeken voor Oekraïens" />
+      <string language="pl-PL" displayName="Pisanie w języku ukraińskim" description="Pisownia i przeszukiwanie dokumentów dla języka ukraińskiego" />
+      <string language="qps-plocm" displayName="‏‏أبع[Ukrainian typing]לף" description="‏‏أبع[Spelling and document searching for Ukrainian]לף" />
+      <string language="qps-ploc" displayName="[fIYkd][Ûкґάìⁿíąŉ τỳφιňĝ !!! ]" description="[P2O6x][Śрéŀŀįⁿğ дπď ðŏćμmêņť şëâгċђĭиğ ƒбя Úķѓǻīŉĭāň !!! !!! !!! !]" />
+      <string language="pt-BR" displayName="Digitação de ucraniano" description="Ortografia e pesquisa de documento para ucraniano" />
+      <string language="pt-PT" displayName="Escrita em ucraniano" description="Ortografia e pesquisa de documentos para Ucraniano" />
+      <string language="ro-RO" displayName="Tastare pentru ucraineană" description="Ortografie și căutare în documente pentru ucraineană" />
+      <string language="ru-RU" displayName="Ввод на украинском языке" description="Проверка орфографии и поиск в документе для украинского языка" />
+      <string language="sk-SK" displayName="Písanie v ukrajinčine" description="Kontrola pravopisu a vyhľadávanie v dokumentoch pre ukrajinčinu" />
+      <string language="sl-SI" displayName="Vnašanje v ukrajinščini" description="Črkovanje in iskanje po dokumentu za ukrajinščino" />
+      <string language="sr-Latn-RS" displayName="Ukrajinski: kucanje" description="Pravopis i pretraživanje dokumenata za ukrajinski" />
+      <string language="sv-SE" displayName="Skriva på ukrainska" description="Stavning och dokumentsökning för ukrainska" />
+      <string language="th-TH" displayName="การพิมพ์ภาษายูเครน" description="การสะกดและการค้นหาเอกสารยูเครน" />
+      <string language="tr-TR" displayName="Ukrayna dili yazısı" description="Ukrayna dili için yazım denetimi ve belge arama" />
+      <string language="uk-UA" displayName="Введення тексту українською мовою" description="Перевірка правопису та пошук у документі: українська" />
+      <string language="zh-CN" displayName="乌克兰语输入法" description="乌克兰语拼写和文档搜索" />
+      <string language="zh-TW" displayName="烏克蘭文輸入" description="適用於烏克蘭文的拼字檢查與文件搜尋" />
+    </localizedStrings>
+    <declareCapability>
+      <capability>
+        <capabilityIdentity name="Language.Basic" version="1.0" language="uk-ua" />
+      </capability>
+    </declareCapability>
+    <update name="526334a2863f3e5d4c6da4c2977014a7">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-Common-id-ms-uk-vi-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="65250913034676143e0103967298db33">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="LanguageFeatures-WordBreaking-uk-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="65e4392f3ceaf7eff9d61cf35ed457a7">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-Spelling-Dictionaries-uk-Package" version="10.0.26100.1" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <update name="e929ad0fe74bff48f476124edeeb48d1">
+      <package contained="false" integrate="hidden">
+        <assemblyIdentity name="Microsoft-Windows-LanguageFeatures-Basic-uk-ua-Package" version="10.0.26100.1" processorArchitecture="wow64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" />
+      </package>
+    </update>
+    <packageExtended packageSize="21215176" />
+  </package>
+</assembly>
