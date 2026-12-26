@@ -1,5 +1,7 @@
 # 0x800F081F – CBS_E_SOURCE_MISSING
 
+![Windows Errors — 0x800F081F CBS_E_SOURCE_MISSING](header.jpg)
+
 **Windows servicing, missing repair sources, package dependencies, and component-store recovery.**
 
 `0x800F081F` (`CBS_E_SOURCE_MISSING`) means Component-Based Servicing (CBS) could not locate the source for a required package or file. The named update is not necessarily the missing item: investigate the exact package or component identity, version, architecture, and language that CBS cannot resolve before choosing a repair source. An update that installs after removing an optional feature does not, by itself, establish that the original missing source was repaired or that the component store is healthy.
