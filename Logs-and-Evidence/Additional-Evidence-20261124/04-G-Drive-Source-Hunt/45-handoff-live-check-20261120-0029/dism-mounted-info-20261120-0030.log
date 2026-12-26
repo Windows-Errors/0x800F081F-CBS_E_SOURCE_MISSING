@@ -1,0 +1,19 @@
+﻿2026-11-19 16:30:18, Info                  DISM   PID=45888 TID=43188 Scratch directory set to 'C:\Users\Owner\AppData\Local\Temp\'. - CDISMManager::put_ScratchDir
+2026-11-19 16:30:18, Info                  DISM   PID=45888 TID=43188 DismCore.dll version: 10.0.28000.1 - CDISMManager::FinalConstruct
+2026-11-19 16:30:18, Info                  DISM   Initialized Panther logging at G:\Cumulative-Baseline-26340-Insider-2026-11-19\45-handoff-live-check-20261120-0029\dism-mounted-info-20261120-0030.log
+2026-11-19 16:30:18, Info                  DISM   PID=45888 TID=43188 Successfully loaded the ImageSession at "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM" - CDISMManager::LoadLocalImageSession
+2026-11-19 16:30:18, Info                  DISM   Initialized Panther logging at G:\Cumulative-Baseline-26340-Insider-2026-11-19\45-handoff-live-check-20261120-0029\dism-mounted-info-20261120-0030.log
+2026-11-19 16:30:18, Info                  DISM   DISM Provider Store: PID=45888 TID=43188 Found and Initialized the DISM Logger. - CDISMProviderStore::Internal_InitializeLogger
+2026-11-19 16:30:18, Info                  DISM   Initialized Panther logging at G:\Cumulative-Baseline-26340-Insider-2026-11-19\45-handoff-live-check-20261120-0029\dism-mounted-info-20261120-0030.log
+2026-11-19 16:30:18, Info                  DISM   DISM Manager: PID=45888 TID=43188 Successfully created the local image session and provider store. - CDISMManager::CreateLocalImageSession
+2026-11-19 16:30:18, Info                  DISM   DISM.EXE: 
+2026-11-19 16:30:18, Info                  DISM   DISM.EXE: <----- Starting Dism.exe session ----->
+2026-11-19 16:30:18, Info                  DISM   DISM.EXE: 
+2026-11-19 16:30:18, Info                  DISM   DISM.EXE: Host machine information: OS Version=10.0.26340, Running architecture=amd64, Number of processors=24
+2026-11-19 16:30:18, Info                  DISM   DISM.EXE: Instance information: Parent process=C:\PowerShell-7.7.0-preview\pwsh.exe, Parent process PID=27568
+2026-11-19 16:30:18, Info                  DISM   DISM.EXE: Dism.exe version: 10.0.28000.1
+2026-11-19 16:30:18, Info                  DISM   DISM.EXE: Executing command line: "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\dism.exe" /English /Get-MountedWimInfo /LogPath:G:\Cumulative-Baseline-26340-Insider-2026-11-19\45-handoff-live-check-20261120-0029\dism-mounted-info-20261120-0030.log
+2026-11-19 16:30:18, Info                  DISM   DISM.EXE: Image session has been closed. Reboot required=no.
+2026-11-19 16:30:18, Info                  DISM   DISM.EXE: 
+2026-11-19 16:30:18, Info                  DISM   DISM.EXE: <----- Ending Dism.exe session ----->
+2026-11-19 16:30:18, Info                  DISM   DISM.EXE: 

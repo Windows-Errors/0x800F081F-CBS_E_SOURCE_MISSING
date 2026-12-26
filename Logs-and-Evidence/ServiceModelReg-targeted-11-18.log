@@ -1,0 +1,16 @@
+[Info]CLocalizationHelper::LoadResourceLibrary current directory C:\Windows\Microsoft.NET\Framework64\v4.0.30319\[Info]CLocalizationHelper::LoadResourceLibrary Vista detected[Info]Installation options:[Info]Operation: 1[Info]Package: 28[Info]processorArchitecture=AMD64; isWowProcess=0; is64bit=1[Info]CEnvironmentHelper::DetectVNextInstallation. Found v4.0 installed.[Info]CEnvironmentHelper::DetectVNextInstallation. Path found: C:\Windows\Microsoft.NET\Framework64\v4.0.30319\[Info]CEnvironmentHelper::DetectVNextInstallation. Exe path: C:\Windows\Microsoft.NET\Framework64\v4.0.30319\SMSvcHost.exeMicrosoft (R) WCF/WF registration tool version 4.5.0.0 
+Copyright (c) Microsoft Corporation.  All rights reserved. 
+ 
+Administration utility that manages the installation and uninstallation of 
+WCF and WF components on a single machine. 
+
+[Error]This tool is not supported on this version of Windows. Administrators should instead install/uninstall Windows Communication Foundation features using the 'Turn Windows Features On/Off' dialog, or the dism command line tool.
+
+
+
+
+
+
+
+
+

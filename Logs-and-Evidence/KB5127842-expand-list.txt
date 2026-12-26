@@ -1,0 +1,5 @@
+Microsoft (R) File Expansion Utility
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+Can't open input file: h:\_working\windowsupdate\uup-26340.10013-enterpriseclientsync\windows11.0-kb5127842-x64.clean.msu.
+

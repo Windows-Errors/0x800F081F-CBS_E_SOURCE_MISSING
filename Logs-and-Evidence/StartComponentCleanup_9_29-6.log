@@ -1,0 +1,271 @@
+﻿2026-09-29 23:26:35, Info                  DISM   PID=44492 TID=15172 Temporarily setting the scratch directory. This may be overridden by user later. - CDISMManager::FinalConstruct
+2026-09-29 23:26:35, Info                  DISM   PID=44492 TID=15172 Scratch directory set to 'C:\Users\Owner\AppData\Local\Temp\'. - CDISMManager::put_ScratchDir
+2026-09-29 23:26:35, Info                  DISM   PID=44492 TID=15172 DismCore.dll version: 10.0.28000.1839 - CDISMManager::FinalConstruct
+2026-09-29 23:26:35, Info                  DISM   PID=44492 TID=15172 Local image session has not been created, creating now. - CDISMManager::CreateLocalImageSession
+2026-09-29 23:26:35, Info                  DISM   Initialized Panther logging at C:\LOGS\DISM\StartComponentCleanup_9_29-6.log
+2026-09-29 23:26:35, Info                  DISM   PID=44492 TID=15172 Attempting to load the Dism stack from "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM" - CDISMManager::LoadLocalImageSession
+2026-09-29 23:26:35, Info                  DISM   PID=44492 TID=15172 Successfully loaded the ImageSession at "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM" - CDISMManager::LoadLocalImageSession
+2026-09-29 23:26:35, Info                  DISM   Initialized Panther logging at C:\LOGS\DISM\StartComponentCleanup_9_29-6.log
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Found and Initialized the DISM Logger. - CDISMProviderStore::Internal_InitializeLogger
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Cannot get the provider PE Provider because it was not found in the provider map - CDISMProviderStore::Internal_GetProvider(hr:0x80070032)
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Failed to get and initialize the PE Provider. Continuing by assuming that it is not a WinPE image. - CDISMProviderStore::Final_OnConnect
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Finished initializing the Provider Map. - CDISMProviderStore::Final_OnConnect
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Getting Provider DISMLogger - CDISMProviderStore::GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Provider has previously been initialized. Returning the existing instance. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Image Session: PID=44492 TID=15172 Obtained the local logger instance. Configured the local session to use it. - CDISMImageSession::get_ProviderStore
+2026-09-29 23:26:35, Info                  DISM   Initialized Panther logging at C:\LOGS\DISM\StartComponentCleanup_9_29-6.log
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Getting Provider DISMLogger - CDISMProviderStore::GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Provider has previously been initialized. Returning the existing instance. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Manager: PID=44492 TID=15172 Successfully created the local image session and provider store. - CDISMManager::CreateLocalImageSession
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Getting Provider DISMLogger - CDISMProviderStore::GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Provider has previously been initialized. Returning the existing instance. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: 
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: <----- Starting Dism.exe session ----->
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: 
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Host machine information: OS Version=10.0.26340, Running architecture=amd64, Number of processors=24
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Instance information: Parent process=C:\WINDOWS\System32\cmd.exe, Parent process PID=29628
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Dism.exe version: 10.0.28000.1839
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Executing command line: DISM  /Online /Cleanup-Image /StartComponentCleanup /LogPath:"C:\LOGS\DISM\StartComponentCleanup_9_29-6.log" /LogLevel:4
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! - CDISMProviderStore::GetProviderCollection
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Getting the collection of providers from a local provider store type. - CDISMProviderStore::GetProviderCollection
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! - CDISMProviderStore::GetProviderCollection
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Loading Provider from location C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\MetaDeployProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Failed to load the provider: C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\MetaDeployProvider.dll. - CDISMProviderStore::Internal_GetProvider(hr:0x8007007e)
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Loading Provider from location C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\ImagingProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Connecting to the provider located at C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\ImagingProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Loading Provider from location C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\WimProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Connecting to the provider located at C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\WimProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Loading Provider from location C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\SiloedPackageProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Connecting to the provider located at C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\SiloedPackageProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Loading Provider from location C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\OSImageProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Connecting to the provider located at C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\OSImageProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Loading Provider from location C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\FolderProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Connecting to the provider located at C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\FolderProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Loading Provider from location C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\DeployProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Connecting to the provider located at C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\DeployProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Loading Provider from location C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\FfuProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Connecting to the provider located at C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\FfuProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Loading Provider from location C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\DUTProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Failed to load the provider: C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\DUTProvider.dll. - CDISMProviderStore::Internal_GetProvider(hr:0x8007007e)
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Loading Provider from location C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\VHDProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Connecting to the provider located at C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\DISM\VHDProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Got the collection of providers. Now enumerating them to build the command table.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: GenericImagingManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: GenericImagingManager.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: WimManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: WimManager.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: SiloedPackageManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: SiloedPackageManager.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: OSImageManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: OSImageManager.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: FolderManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: FolderManager does not support command lines.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: DeployManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: DeployManager.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: FfuManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: FfuManager.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: DISM Log Provider
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: DISM Log Provider does not support command lines.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: VHDManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: VHDManager does not support command lines.
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Getting Provider FolderManager - CDISMProviderStore::GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=44492 TID=15172 Provider has previously been initialized. Returning the existing instance. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Manager: PID=44492 TID=15172 physical location path: C:\ - CDISMManager::CreateImageSession
+2026-09-29 23:26:35, Info                  DISM   DISM Manager: PID=44492 TID=15172 Event name for current DISM session is Global\{0019B3A7-B979-47E0-9782-79784228D671} - CDISMManager::CheckSessionAndLock
+2026-09-29 23:26:35, Info                  DISM   DISM Manager: PID=44492 TID=15172 Create session event 0x00000000000002A4 for current DISM session and event name is Global\{0019B3A7-B979-47E0-9782-79784228D671}  - CDISMManager::CheckSessionAndLock
+2026-09-29 23:26:35, Info                  DISM   DISM Manager: PID=44492 TID=15172 Targeting the DISM provider store at "C:\WINDOWS\System32\Dism" - CDISMManager::CreateImageSessionFromLocation
+2026-09-29 23:26:35, Info                  DISM   DISM Manager: PID=44492 TID=15172 Copying DISM from "C:\WINDOWS\System32\Dism" - CDISMManager::CreateImageSessionFromLocation
+2026-09-29 23:26:35, Info                  DISM   DISM Manager: PID=44492 TID=15172 No Sandbox was created, DISM running in-place. - CDISMManager::CreateImageSessionFromLocation
+2026-09-29 23:26:35, Info                  DISM   DISM Manager: PID=44492 TID=15172 Attempting to load the Dism stack from "C:\WINDOWS\System32\Dism" - CDISMManager::LoadRemoteImageSession
+2026-09-29 23:26:35, Info                  DISM   DismHostLib: PID=44492 TID=15172 Attempting to use runtime-registered DISM host per process configuration - DismCreateObjectInHostFromCLSID
+2026-09-29 23:26:35, Info                  DISM   DismHostLib: PID=44492 TID=15172 Attempting CoCreateInstance on DismHost: Number of tries = 1 - DismCreateObjectInHostFromCLSID
+2026-09-29 23:26:35, Info                  DISM   DISM Manager: PID=44492 TID=15172 Successfully loaded the ImageSession at "C:\WINDOWS\System32\Dism" - CDISMManager::LoadRemoteImageSession
+2026-09-29 23:26:35, Info                  DISM   DISM Image Session: PID=50764 TID=40508 Instantiating the Provider Store. - CDISMImageSession::get_ProviderStore
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Initializing a provider store for the IMAGE session type. - CDISMProviderStore::Final_OnConnect
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\OSProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Connecting to the provider located at C:\WINDOWS\System32\Dism\OSProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM OS Provider: PID=50764 TID=40508 Defaulting SystemPath to C:\ - CDISMOSServiceManager::Final_OnConnect
+2026-09-29 23:26:35, Info                  DISM   DISM OS Provider: PID=50764 TID=40508 Defaulting Windows folder to C:\Windows - CDISMOSServiceManager::Final_OnConnect
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Attempting to initialize the logger from the Image Session. - CDISMProviderStore::Final_OnConnect
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\LogProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Connecting to the provider located at C:\WINDOWS\System32\Dism\LogProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   Initialized Panther logging at C:\LOGS\DISM\StartComponentCleanup_9_29-6.log
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Found and Initialized the DISM Logger. - CDISMProviderStore::Internal_InitializeLogger
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\PEProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Failed to load the provider: C:\WINDOWS\System32\Dism\PEProvider.dll. - CDISMProviderStore::Internal_GetProvider(hr:0x8007007e)
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Failed to get and initialize the PE Provider. Continuing by assuming that it is not a WinPE image. - CDISMProviderStore::Final_OnConnect
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Finished initializing the Provider Map. - CDISMProviderStore::Final_OnConnect
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Getting Provider DISMLogger - CDISMProviderStore::GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has previously been initialized. Returning the existing instance. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Image Session: PID=50764 TID=40508 Obtained the image's logger instance. Configured the image session to use it. - CDISMImageSession::get_ProviderStore
+2026-09-29 23:26:35, Info                  DISM   Initialized Panther logging at C:\LOGS\DISM\StartComponentCleanup_9_29-6.log
+2026-09-29 23:26:35, Info                  DISM   Initialized Panther logging at C:\LOGS\DISM\StartComponentCleanup_9_29-6.log
+2026-09-29 23:26:35, Info                  DISM   DISM Manager: PID=44492 TID=15172 Image session successfully loaded from location: C:\WINDOWS\System32\Dism - CDISMManager::CreateImageSession
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Getting Provider OSServices - CDISMProviderStore::GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has previously been initialized. Returning the existing instance. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Target image information: OS Version=10.0.26340.9482, Image architecture=amd64
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Image session version: 10.0.26100.9352
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! - CDISMProviderStore::GetProviderCollection
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Getting the collection of providers from an image provider store type. - CDISMProviderStore::GetProviderCollection
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! - CDISMProviderStore::GetProviderCollection
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\TransmogProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Connecting to the provider located at C:\WINDOWS\System32\Dism\TransmogProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Encountered a servicing provider, performing additional servicing initializations. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Transmog Provider: PID=50764 TID=40508 Current image session is [ONLINE] - CTransmogManager::GetMode
+2026-09-29 23:26:35, Info                  DISM   DISM Transmog Provider: PID=50764 TID=40508 Audit Mode: [No] - CTransmogManager::Initialize
+2026-09-29 23:26:35, Info                  DISM   DISM Transmog Provider: PID=50764 TID=40508 GetProductType: ProductType = [WinNT] - CTransmogManager::GetProductType
+2026-09-29 23:26:35, Info                  DISM   DISM Transmog Provider: PID=50764 TID=40508 Product Type: [WinNT] - CTransmogManager::Initialize
+2026-09-29 23:26:35, Info                  DISM   DISM Transmog Provider: PID=50764 TID=40508 Product Type ServerNT : [No] - CTransmogManager::Initialize
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\MsuProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Connecting to the provider located at C:\WINDOWS\System32\Dism\MsuProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Encountered a servicing provider, performing additional servicing initializations. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\ProvProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Connecting to the provider located at C:\WINDOWS\System32\Dism\ProvProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Encountered a servicing provider, performing additional servicing initializations. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\EdgeProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Connecting to the provider located at C:\WINDOWS\System32\Dism\EdgeProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Encountered a servicing provider, performing additional servicing initializations. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\OfflineSetupProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Connecting to the provider located at C:\WINDOWS\System32\Dism\OfflineSetupProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Encountered a servicing provider, performing additional servicing initializations. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\UnattendProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Connecting to the provider located at C:\WINDOWS\System32\Dism\UnattendProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Encountered a servicing provider, performing additional servicing initializations. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\SysprepProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Connecting to the provider located at C:\WINDOWS\System32\Dism\SysprepProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Encountered a servicing provider, performing additional servicing initializations. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\EmbeddedProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Failed to load the provider: C:\WINDOWS\System32\Dism\EmbeddedProvider.dll. - CDISMProviderStore::Internal_GetProvider(hr:0x8007007e)
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\IntlProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Connecting to the provider located at C:\WINDOWS\System32\Dism\IntlProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Encountered a servicing provider, performing additional servicing initializations. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\CbmrProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Connecting to the provider located at C:\WINDOWS\System32\Dism\CbmrProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Encountered a servicing provider, performing additional servicing initializations. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\AssocProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Connecting to the provider located at C:\WINDOWS\System32\Dism\AssocProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Encountered a servicing provider, performing additional servicing initializations. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\IBSProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Connecting to the provider located at C:\WINDOWS\System32\Dism\IBSProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Encountered a servicing provider, performing additional servicing initializations. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\SmiProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Connecting to the provider located at C:\WINDOWS\System32\Dism\SmiProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Encountered a servicing provider, performing additional servicing initializations. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\MsiProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Connecting to the provider located at C:\WINDOWS\System32\Dism\MsiProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Encountered a servicing provider, performing additional servicing initializations. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM OS Provider: PID=50764 TID=40508 Determined System directory to be C:\Windows\System32 - CDISMOSServiceManager::get_SystemDirectory
+2026-09-29 23:26:35, Info                  DISM   DISM MSI Manager: PID=50764 TID=40508 Already loading from image, will load msi.dll from image directly as well - CMsiApi::Initialize
+2026-09-29 23:26:35, Info                  DISM   DISM MSI Manager: PID=50764 TID=40508 Loading 'C:\Windows\System32\Msi.dll'. - CMsiApi::Initialize
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\DmiProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Connecting to the provider located at C:\WINDOWS\System32\Dism\DmiProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Encountered a servicing provider, performing additional servicing initializations. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  CSI    00000001 Shim considered [l:123]'\??\C:\WINDOWS\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.26100.9577_none_a51ce25b7753a1f8\wcp.dll' : got STATUS_SUCCESS
+2026-09-29 23:26:35, Info                  DISM   DISM Driver Manager: PID=50764 TID=40508 Further logs for driver related operations can be found in the target operating system at %WINDIR%\inf\setupapi.offline.log - CDriverManager::Initialize
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\RecoveryProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Connecting to the provider located at C:\WINDOWS\System32\Dism\RecoveryProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Encountered a servicing provider, performing additional servicing initializations. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\GenericProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Connecting to the provider located at C:\WINDOWS\System32\Dism\GenericProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Encountered a servicing provider, performing additional servicing initializations. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\CbsProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Connecting to the provider located at C:\WINDOWS\System32\Dism\CbsProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Encountered a servicing provider, performing additional servicing initializations. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Package Manager: PID=50764 TID=40508 Finished initializing the CbsConUI Handler. - CCbsConUIHandler::Initialize
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Getting Provider MsuManager - CDISMProviderStore::GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has previously been initialized. Returning the existing instance. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Package Manager: PID=50764 TID=40508 CBS is being initialized for online use. More information about CBS actions can be located at: %windir%\logs\CBS\CBS.log - CDISMPackageManager::Initialize
+2026-09-29 23:26:35, Info                  DISM   DISM Package Manager: PID=50764 TID=40508 Calling CoCreateInstance to Create CbsSession - CDISMPackageManager::CreateCbsSession
+2026-09-29 23:26:35, Info                  DISM   DISM Package Manager: PID=50764 TID=40508 Loaded servicing stack for online use. - CDISMPackageManager::CreateCbsSession
+2026-09-29 23:26:35, Info                  CSI    00000001 Shim considered [l:123]'\??\C:\WINDOWS\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.26100.9577_none_a51ce25b7753a1f8\wcp.dll' : got STATUS_SUCCESS
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\AppxProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Connecting to the provider located at C:\WINDOWS\System32\Dism\AppxProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Encountered a servicing provider, performing additional servicing initializations. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\TemplateProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Failed to load the provider: C:\WINDOWS\System32\Dism\TemplateProvider.dll. - CDISMProviderStore::Internal_GetProvider(hr:0x8007007e)
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has not previously been encountered. Attempting to initialize the provider. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Loading Provider from location C:\WINDOWS\System32\Dism\SetupPlatformProvider.dll - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Connecting to the provider located at C:\WINDOWS\System32\Dism\SetupPlatformProvider.dll. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Encountered a servicing provider, performing additional servicing initializations. - CDISMProviderStore::Internal_LoadProvider
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Got the collection of providers. Now enumerating them to build the command table.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: Edition Manager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: Edition Manager.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: MsuManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: MsuManager does not support command lines.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: ProvManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: ProvManager.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: EdgeManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: EdgeManager.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: OfflineSetupManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: OfflineSetupManager.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: DISM Unattend Manager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: DISM Unattend Manager.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: SysprepManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: SysprepManager.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: IntlManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: IntlManager.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: CbmrManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: CbmrManager.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: AssocManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: AssocManager.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: IBSManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: IBSManager does not support command lines.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: SmiManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: SmiManager does not support command lines.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: OSServices
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: OSServices does not support command lines.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: MsiManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: MsiManager.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: DISM Log Provider
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: DISM Log Provider does not support command lines.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: DriverManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: DriverManager.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: RecoveryManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: RecoveryManager.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: GenericManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: GenericManager.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: DISM Package Manager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: DISM Package Manager.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: AppxManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: AppxManager.
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Attempting to add the commands from provider: SetupPlatformManager
+2026-09-29 23:26:35, Info                  DISM   DISM.EXE: Succesfully registered commands for the provider: SetupPlatformManager.
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Getting Provider DISM Package Manager - CDISMProviderStore::GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Provider Store: PID=50764 TID=40508 Provider has previously been initialized. Returning the existing instance. - CDISMProviderStore::Internal_GetProvider
+2026-09-29 23:26:35, Info                  DISM   DISM Package Manager: PID=50764 TID=40508 Processing the top level command token(cleanup-image). - CPackageManagerCLIHandler::Private_ValidateCmdLine
+2026-09-29 23:26:35, Info                  DISM   DISM Package Manager: PID=50764 TID=40508 Attempting to route to appropriate command handler. - CPackageManagerCLIHandler::ExecuteCmdLine
+2026-09-29 23:26:35, Info                  DISM   DISM Package Manager: PID=50764 TID=40508 Routing the command... - CPackageManagerCLIHandler::ExecuteCmdLine
+2026-09-29 23:26:35, Info                  DISM   DISM Package Manager: PID=50764 TID=40508 CBS session options=0x400100! - CDISMPackageManager::Internal_Finalize

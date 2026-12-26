@@ -1,0 +1,872 @@
+﻿2026-11-20 06:29:05, Info                         [windeploy.exe] ------------------------------------------------
+2026-11-20 06:29:05, Info                         [windeploy.exe] WinDeploy.exe launched with command-line []...
+2026-11-20 06:29:05, Info                         [windeploy.exe] LogBootDeviceInfo:The firmware boot device ARC path is [multi(0)disk(0)rdisk(0)partition(1)] and NT path is [\Device\Harddisk1\Partition1].
+2026-11-20 06:29:05, Info                         [windeploy.exe] LogBootDeviceInfo:The system boot device ARC path is [multi(0)disk(0)rdisk(0)partition(3)] and NT path is [\Device\Harddisk1\Partition3].
+2026-11-20 06:29:05, Info                         [windeploy.exe] Waiting for essential OOBE services to start...
+2026-11-20 06:29:05, Info                         [windeploy.exe] Essential OOBE services started successfully.
+2026-11-20 06:29:05, Info                         [windeploy.exe] Windeploy: Executing PreSysprep commands
+2026-11-20 06:29:05, Info                         [windeploy.exe] FbeExecuteExtensions: Launching process(es) in inclusive mode
+2026-11-20 06:29:05, Info                         [windeploy.exe] ExecuteCommandFromValue: Executing command line: C:\$WINDOWS.~BT\Sources\SetupPlatform.exe /presysprep
+2026-11-20 06:29:12, Info                         [windeploy.exe] ExecuteCommandFromValue: Command line execution succeeded; exit code [0]
+2026-11-20 06:29:12, Info                         [windeploy.exe] FbeExecuteExtensions: Processed 1 extension(s)
+2026-11-20 06:29:12, Info                         [windeploy.exe] Found generalization state [0x4], setup.exe completion flag [False] --> launching setup.exe.
+2026-11-20 06:29:12, Info                         [windeploy.exe] Windeploy: Running default setup.
+2026-11-20 06:29:12, Info                         [windeploy.exe] Launching [C:\WINDOWS\system32\oobe\setup.exe]...
+2026-11-20 06:30:15, Info                         [windeploy.exe] Process exited with exit code [0x0]
+2026-11-20 06:30:15, Info                         [windeploy.exe] Found completion flag [True], reboot requested flag [True] --> rebooting computer before proceeding with deployment...
+2026-11-20 06:30:15, Info                         [windeploy.exe] Windeploy: Executing PostSysprep commands
+2026-11-20 06:30:15, Info                         [windeploy.exe] FbeExecuteExtensions: Launching process(es) in inclusive mode
+2026-11-20 06:30:15, Info                         [windeploy.exe] ExecuteCommandFromValue: Executing command line: C:\$WINDOWS.~BT\Sources\SetupPlatform.exe /postsysprep
+2026-11-20 06:30:39, Info                         [windeploy.exe] ExecuteCommandFromValue: Command line execution succeeded; exit code [0]
+2026-11-20 06:30:39, Info                         [windeploy.exe] FbeExecuteExtensions: Processed 1 extension(s)
+2026-11-20 06:30:39, Info                         [windeploy.exe] OrchestrateAreOnlyOOBEServicesRunning: Found a non-OOBE service AppHostSvc
+2026-11-20 06:30:39, Info                         [windeploy.exe] OrchestrateDetermineComputerNameChange: Checking computer name change conditions:
+2026-11-20 06:30:39, Info                         [windeploy.exe]   Did Setup change computer name? FALSE
+2026-11-20 06:30:39, Info                         [windeploy.exe]   Could OOBE change computer name? TRUE
+2026-11-20 06:30:39, Info                         [windeploy.exe] ShouldShutdownAfterSetup: Checking reboot conditions:
+2026-11-20 06:30:39, Info                         [windeploy.exe]   Are only OOBE services running? FALSE
+2026-11-20 06:30:39, Info                         [windeploy.exe]   Is there a computer name change? TRUE
+2026-11-20 06:30:39, Info                         [windeploy.exe]   Was Winlogon reboot requested? TRUE
+2026-11-20 06:30:39, Info                         [windeploy.exe]   Is Upgrade in progress? TRUE
+2026-11-20 06:30:39, Info                         [windeploy.exe]   Is this Audit mode boot? FALSE
+2026-11-20 06:30:39, Info                         [windeploy.exe] Reboot required after setup.exe and PostSysprep commands, before launching OOBE.
+2026-11-20 06:30:39, Info                         [windeploy.exe] Making sure that SystemSetupInProgress is cleared.
+2026-11-20 06:30:39, Info                         [windeploy.exe] An immediate reboot or shutdown was requested/required...
+2026-11-20 06:30:39, Info                         [windeploy.exe] Refreshing the boot sequence.
+2026-11-20 06:30:39, Info                         [windeploy.exe] Flushing registry to disk...
+2026-11-20 06:30:39, Info                         [windeploy.exe] Flush took 16 ms.
+2026-11-20 06:30:39, Info                         [windeploy.exe] WinDeploy.exe exiting with code [0x0]
+2026-11-20 06:31:54, Info                         [windeploy.exe] ------------------------------------------------
+2026-11-20 06:31:54, Info                         [windeploy.exe] WinDeploy.exe launched with command-line []...
+2026-11-20 06:31:54, Info                         [windeploy.exe] LogBootDeviceInfo:The firmware boot device ARC path is [multi(0)disk(0)rdisk(0)partition(1)] and NT path is [\Device\Harddisk1\Partition1].
+2026-11-20 06:31:54, Info                         [windeploy.exe] LogBootDeviceInfo:The system boot device ARC path is [multi(0)disk(0)rdisk(0)partition(3)] and NT path is [\Device\Harddisk1\Partition3].
+2026-11-20 06:31:54, Info                         [windeploy.exe] Waiting for essential OOBE services to start...
+2026-11-20 06:31:54, Info                         [windeploy.exe] Essential OOBE services started successfully.
+2026-11-20 06:31:54, Info                         [windeploy.exe] Windeploy: Executing PreOOBE commands
+2026-11-20 06:31:54, Info                         [windeploy.exe] FbeExecuteExtensions: Launching process(es) in inclusive mode
+2026-11-20 06:31:54, Info                         [windeploy.exe] ExecuteCommandFromValue: Executing command line: C:\$WINDOWS.~BT\Sources\SetupPlatform.exe /preoobe
+2026-11-20 06:33:54, Info                         [windeploy.exe] ExecuteCommandFromValue: Command line execution succeeded; exit code [0]
+2026-11-20 06:33:54, Info                         [windeploy.exe] FbeExecuteExtensions: Processed 1 extension(s)
+2026-11-20 06:33:54, Info                         [windeploy.exe] Uninstall is active; will not publish WNF notification
+2026-11-20 06:33:54, Info                         [windeploy.exe] Client OS detected.
+2026-11-20 06:33:54, Info                         [windeploy.exe] Restoring system default power request before OOBE
+2026-11-20 06:33:54, Info                         [windeploy.exe] Launching [C:\WINDOWS\system32\oobe\oobeldr.exe /system /quiet]...
+2026-11-20 06:33:54, Info                         [oobeldr.exe] OOBELdr.exe launched with command-line [/system /quiet]...
+2026-11-20 06:33:54, Info                         [oobeldr.exe] OrchestrateUpdateImageState: Updating image state from [IMAGE_STATE_SPECIALIZE_RESEAL_TO_OOBE] --> [IMAGE_STATE_UNDEPLOYABLE]
+2026-11-20 06:33:54, Info                         [oobeldr.exe] Parsing command line arguments...
+2026-11-20 06:33:54, Info                         [oobeldr.exe] Parsing the following command line: [/system /quiet]
+2026-11-20 06:33:54, Info                         [oobeldr.exe] Status for unattend pass [oobeSystem] = 0x0
+2026-11-20 06:33:54, Info                         [oobeldr.exe] UnattendSearchRW: Skipping because Upgrade is in progress.
+2026-11-20 06:33:54, Info                         [oobeldr.exe] UnattendSearchRO: Skipping because Upgrade is in progress.
+2026-11-20 06:33:54, Info                         [oobeldr.exe] Found no unattend file for oobeSystem pass; skipping pass.
+2026-11-20 06:33:54, Info                         [oobeldr.exe] Successfully ran oobeSystem pass.
+2026-11-20 06:33:54, Info                         [oobeldr.exe] Waiting for essential OOBE services to start...
+2026-11-20 06:33:54, Info                         [oobeldr.exe] OrchestrateWaitForOOBEServices: Wait was already done; not waiting again
+2026-11-20 06:33:54, Info                         [oobeldr.exe] Essential OOBE services started successfully.
+2026-11-20 06:33:54, Info                         [oobeldr.exe] Launching [C:\WINDOWS\system32\oobe\msoobe.exe]...
+2026-11-20 06:33:54, Info                         [msoobe.exe] ----------------------------------------------------------
+2026-11-20 06:33:54, Info                         [msoobe.exe] Starting OOBE
+2026-11-20 06:33:54, Info                         [msoobe.exe] Calculated OOBE STARTUP FLAGS: [0x00000003]
+2026-11-20 06:33:54, Info                         [msoobe.exe] Service audiosrv is already running without invoking StartService()
+2026-11-20 06:33:54, Info                         [msoobe.exe] Beginning wait for service audiosrv (initial state SERVICE_RUNNING, desired state SERVICE_RUNNING)
+2026-11-20 06:33:54, Info                         [msoobe.exe] Service audiosrv successfully reports in state SERVICE_RUNNING
+2026-11-20 06:33:54, Info                         [msoobe.exe] Successfully created first boot reg key
+2026-11-20 06:33:54, Info                         [msoobe.exe] No previous OOBE Stats found in registry
+2026-11-20 06:33:54, Info                         [msoobe.exe] Loading OOBE plugin ComputerName Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Loading OOBE plugin End Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Loading OOBE plugin Enterprise Provisioning Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Plugin Enterprise Provisioning Plugin should not run
+2026-11-20 06:33:54, Info                         [msoobe.exe] Loading OOBE plugin Eula Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Loading EULA file for language [en-US], region [US], channel [Retail], edition [Professional]
+2026-11-20 06:33:54, Info                         [msoobe.exe] Successfully retrieved EULA path [C:\Program Files\WindowsApps\Microsoft.LanguageExperiencePacken-US_26100.143.158.0_neutral__8wekyb3d8bbwe\Windows\System32\en-US\Licenses\_Default\Professional\license.rtf]
+2026-11-20 06:33:54, Info                         [msoobe.exe] No OEM Eula specified.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Loading OOBE plugin HidPairing Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Plugin HidPairing Plugin should not run
+2026-11-20 06:33:54, Info                         [msoobe.exe] Loading OOBE plugin Language Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Found [1] UI languages
+2026-11-20 06:33:54, Info                         [msoobe.exe] Successfully added language English (United States)
+2026-11-20 06:33:54, Info                         [msoobe.exe] Posted cache change notification for setting UI_SUPPORTED_LANGIDS.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Posted cache change notification for setting LANGUAGE.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Posted cache change notification for setting LANGISO639.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Loading OOBE plugin LocalUser Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Plugin LocalUser Plugin should not run
+2026-11-20 06:33:54, Info                         [msoobe.exe] Loading OOBE plugin Misc Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Added IOOBEGlobalSettingsCacheListener Misc Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Loading OOBE plugin OEMRegistration Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Plugin OEMRegistration Plugin should not run
+2026-11-20 06:33:54, Info                         [msoobe.exe] Loading OOBE plugin PID Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Added IOOBEGlobalSettingsCacheListener PID Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Loading OOBE plugin ProtectPC Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Loading OOBE plugin Region Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Loading OOBE plugin RetailDemo Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Loading OOBE plugin TimeDate Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Added IOOBEGlobalSettingsCacheListener TimeDate Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Loading OOBE plugin User OOBE Preparation Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Plugin User OOBE Preparation Plugin should not run
+2026-11-20 06:33:54, Info                         [msoobe.exe] Loading OOBE plugin Wireless Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Loading OOBE plugin ZDP Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Found SkipZDP value in Setup reg key
+2026-11-20 06:33:54, Info                         [msoobe.exe] Plugin ZDP Plugin should not run
+2026-11-20 06:33:54, Info                         [msoobe.exe] Parsing oobe.xml files...
+2026-11-20 06:33:54, Info                         [msoobe.exe] Failed to load oobe.xml file at C:\WINDOWS\system32\oobe\info\oobe.xml with hr=0x80070003
+2026-11-20 06:33:54, Info                         [msoobe.exe] Failed to load oobe.xml file at C:\WINDOWS\system32\oobe\info\default\oobe.xml with hr=0x80070003
+2026-11-20 06:33:54, Info                         [msoobe.exe] Failed to load oobe.xml file at C:\WINDOWS\system32\oobe\info\244\oobe.xml with hr=0x80070003
+2026-11-20 06:33:54, Info                         [msoobe.exe] Failed to load oobe.xml file at C:\WINDOWS\system32\oobe\info\default\1033\oobe.xml with hr=0x80070003
+2026-11-20 06:33:54, Info                         [msoobe.exe] Failed to load oobe.xml file at C:\WINDOWS\system32\oobe\info\244\1033\oobe.xml with hr=0x80070003
+2026-11-20 06:33:54, Info                         [msoobe.exe] Loading EULA file for language [en-US], region [US], channel [Retail], edition [Professional]
+2026-11-20 06:33:54, Info                         [msoobe.exe] Successfully retrieved EULA path [C:\Program Files\WindowsApps\Microsoft.LanguageExperiencePacken-US_26100.143.158.0_neutral__8wekyb3d8bbwe\Windows\System32\en-US\Licenses\_Default\Professional\license.rtf]
+2026-11-20 06:33:54, Info                         [msoobe.exe] No OEM Eula specified.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Service wlansvc is already running without invoking StartService()
+2026-11-20 06:33:54, Info                         [msoobe.exe] Beginning wait for service wlansvc (initial state SERVICE_RUNNING, desired state SERVICE_RUNNING)
+2026-11-20 06:33:54, Info                         [msoobe.exe] Service wlansvc successfully reports in state SERVICE_RUNNING
+2026-11-20 06:33:54, Info                         [msoobe.exe] Successfully executed initial mandatory task for plugin Wireless Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Attempting to start asynchronous notify ui language change.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Successfully executed initial mandatory task for plugin Language Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Posted cache change notification for setting GLOBALIZATIONCOMMITTED.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Successfully executed initial mandatory task for plugin Region Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] TASK: Begin running task NotifyUILanguageChange...
+2026-11-20 06:33:54, Info                         [msoobe.exe] Posted cache change notification for setting NOTIFYLANGUAGEDONE.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Successfully verified and committed UI language settings
+2026-11-20 06:33:54, Info                         [msoobe.exe] Beginning wait for service wlidsvc (initial state SERVICE_START_PENDING, desired state SERVICE_START_PENDING)
+2026-11-20 06:33:54, Info                         [msoobe.exe] Service wlidsvc successfully reports in state SERVICE_START_PENDING
+2026-11-20 06:33:54, Info                         [msoobe.exe] Failed to open event to start up services [0x80070002]
+2026-11-20 06:33:54, Info                         [msoobe.exe] TASK: Begin running task WaitForService...
+2026-11-20 06:33:54, Info                         [msoobe.exe] Posted cache change notification for setting COMPUTERNAME.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Successfully executed initial mandatory task for plugin ComputerName Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Posted cache change notification for setting PRODUCTKEYSTATUS.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Service netprofm is already running without invoking StartService()
+2026-11-20 06:33:54, Info                         [msoobe.exe] Beginning wait for service netprofm (initial state SERVICE_RUNNING, desired state SERVICE_RUNNING)
+2026-11-20 06:33:54, Info                         [msoobe.exe] Service netprofm successfully reports in state SERVICE_RUNNING
+2026-11-20 06:33:54, Info                         [msoobe.exe] Launched background PID install task from plugin's Initial Mandatory Tasks
+2026-11-20 06:33:54, Info                         [msoobe.exe] TASK: End successfully running task WaitForService
+2026-11-20 06:33:54, Info                         [msoobe.exe] Posted cache change notification for setting PRODUCTKEYSTATUS.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Successfully executed initial mandatory task for plugin PID Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] ExecuteInitialMandatoryTasks not implemented for plugin Eula Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Successfully executed initial mandatory task for plugin ProtectPC Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Successfully executed initial mandatory task for plugin TimeDate Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Successfully executed initial mandatory task for plugin RetailDemo Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] TASK: Begin running task InstallPid...
+2026-11-20 06:33:54, Info                         [msoobe.exe] TASK: Begin running task RemoveRetailDemoDataTask...
+2026-11-20 06:33:54, Info                         [msoobe.exe] Retail Demo mode is not enabled, removing demo accounts if they exist.
+2026-11-20 06:33:54, Info                         [msoobe.exe] TASK: Begin running task CreateDirectoryJunctions...
+2026-11-20 06:33:54, Info                         [msoobe.exe] Creating directory junctions
+2026-11-20 06:33:54, Info                         [msoobe.exe] Successfully executed initial mandatory task for plugin Misc Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] ExecuteInitialMandatoryTasks not implemented for plugin End Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Service Schedule is already running without invoking StartService()
+2026-11-20 06:33:54, Info                         [msoobe.exe] Found SkipMachineOOBE unattend setting.  Not showing wizard.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Beginning wait for service Schedule (initial state SERVICE_RUNNING, desired state SERVICE_RUNNING)
+2026-11-20 06:33:54, Info                         [msoobe.exe] Service Schedule successfully reports in state SERVICE_RUNNING
+2026-11-20 06:33:54, Info                         [msoobe.exe] TASK: End successfully running task RemoveRetailDemoDataTask
+2026-11-20 06:33:54, Info                         [msoobe.exe] Service wlansvc is already running without invoking StartService()
+2026-11-20 06:33:54, Info                         [msoobe.exe] Beginning wait for service wlansvc (initial state SERVICE_RUNNING, desired state SERVICE_RUNNING)
+2026-11-20 06:33:54, Info                         [msoobe.exe] Service wlansvc successfully reports in state SERVICE_RUNNING
+2026-11-20 06:33:54, Info                         [msoobe.exe] Connected interface is found. GUID: !GUID!
+2026-11-20 06:33:54, Info                         [msoobe.exe] Wlan interface guid and profile name are saved.
+2026-11-20 06:33:54, Info                         [msoobe.exe] ExecuteFinalMandatoryTasks failed for plugin Wireless Plugin with hr=0x80070002
+2026-11-20 06:33:54, Info                         [msoobe.exe] Processing cache change notification for setting UI_SUPPORTED_LANGIDS.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Processing cache change notification for setting LANGUAGE.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Processing cache change notification for setting LANGISO639.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Processing cache change notification for setting GLOBALIZATIONCOMMITTED.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Processing cache change notification for setting NOTIFYLANGUAGEDONE.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Processing cache change notification for setting COMPUTERNAME.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Processing cache change notification for setting PRODUCTKEYSTATUS.
+2026-11-20 06:33:54, Info                         [msoobe.exe] TASK: Begin running task WindowsRecoveryEnvironment...
+2026-11-20 06:33:54, Info                         [msoobe.exe] TASK: Begin running task QueueArsSystemTasksTask...
+2026-11-20 06:33:54, Info                         [msoobe.exe] Installing Windows Recovery Environment
+2026-11-20 06:33:54, Info                         [msoobe.exe] Enter WinReOobeInstall
+2026-11-20 06:33:54, Info                         [msoobe.exe] Posted cache change notification for setting NETWORKSTATUS.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Connectivity changed: Internet detected
+2026-11-20 06:33:54, Info                         [msoobe.exe] Successfully created Internet listener
+2026-11-20 06:33:54, Info                         [msoobe.exe] Processing cache change notification for setting PRODUCTKEYSTATUS.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Processing cache change notification for setting NETWORKSTATUS.
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem336.inf: Import time: 134320880150060000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem367.inf: Import time: 134320880132350000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem327.inf: Import time: 134320880128340000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem195.inf: Import time: 134394751093190000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem169.inf: Import time: 134320880140990000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem214.inf: Import time: 134320880134570000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem212.inf: Import time: 134320880136830000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem93.inf: Import time: 134394751097280000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem239.inf: Import time: 134394751100470000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem433.inf: Import time: 134394751103170000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem113.inf: Import time: 134394751105970000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem53.inf: Import time: 134320880124130000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem431.inf: Import time: 134394751089800000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem49.inf: Import time: 134323576874500000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem442.inf: Import time: 134323576877740000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem252.inf: Import time: 134243660969960000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem77.inf: Import time: 134320880152350000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem418.inf: Import time: 134320880154350000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem257.inf: Import time: 134371585887300000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem394.inf: Import time: 134319479176870000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem186.inf: Import time: 134320880156540000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem48.inf: Import time: 134203976646830000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem448.inf: Import time: 134320880158530000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem308.inf: Import time: 134320880160690000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem325.inf: Import time: 134320880162630000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem118.inf: Import time: 134394751111840000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem15.inf: Import time: 134320880166320000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem497.inf: Import time: 134320880168160000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem194.inf: Import time: 134320880170190000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem147.inf: Import time: 134320880172190000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem61.inf: Import time: 134394751116370000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem332.inf: Import time: 134320880176580000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem60.inf: Import time: 134394751119480000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem237.inf: Import time: 134394751122600000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem324.inf: Import time: 134394751125190000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem83.inf: Import time: 134394751127540000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem18.inf: Import time: 134394751137830000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem284.inf: Import time: 134394751129980000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem417.inf: Import time: 134394751132730000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem294.inf: Import time: 134394751135170000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem425.inf: Import time: 134320880197940000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem313.inf: Import time: 134320880200050000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem321.inf: Import time: 134320880202110000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem462.inf: Import time: 134320880204100000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem266.inf: Import time: 134320880180350000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem459.inf: Import time: 134394622745670000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem264.inf: Import time: 134394622714360000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem8.inf: Import time: 134396557420630000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem52.inf: Import time: 134342340258170000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem351.inf: Import time: 134323577149240000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem348.inf: Import time: 134327134739490000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem426.inf: Import time: 134244800566640000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem135.inf: Import time: 134320880206430000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem104.inf: Import time: 134394751143320000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem349.inf: Import time: 134320880210430000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem248.inf: Import time: 134320880212360000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem424.inf: Import time: 134320880214200000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem290.inf: Import time: 134244800729290000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem254.inf: Import time: 134320880216400000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem441.inf: Import time: 134394751147500000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem82.inf: Import time: 134320880220120000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem430.inf: Import time: 134394751150440000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem456.inf: Import time: 134243314053220000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem454.inf: Import time: 134209185910740000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem352.inf: Import time: 134320880223890000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem2.inf: Import time: 134396557265750000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem7.inf: Import time: 134396557419820000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem5.inf: Import time: 134358526777110000
+2026-11-20 06:33:54, Info                         [msoobe.exe] TASK: End successfully running task CreateDirectoryJunctions
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem12.inf: Import time: 134343350123120000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem450.inf: Import time: 134323576840000000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem363.inf: Import time: 134323576895700000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem51.inf: Import time: 134323577032330000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem152.inf: Import time: 134323577046990000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem140.inf: Import time: 134211718184710000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem378.inf: Import time: 134265699062510000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem383.inf: Import time: 134326983518340000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem416.inf: Import time: 134319566276350000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem407.inf: Import time: 134319566343950000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem415.inf: Import time: 134209190611790000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem375.inf: Import time: 134209190614130000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem115.inf: Import time: 134323576781380000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem106.inf: Import time: 134209190619960000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem129.inf: Import time: 134209190622270000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem373.inf: Import time: 134326918175640000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem292.inf: Import time: 134394762665170000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem173.inf: Import time: 134394751154360000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem379.inf: Import time: 134394751156890000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem401.inf: Import time: 134394751159310000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem280.inf: Import time: 134320880237480000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem97.inf: Import time: 134320880240530000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem268.inf: Import time: 134320880225730000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem465.inf: Import time: 134320880227730000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem149.inf: Import time: 134194733989410000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem260.inf: Import time: 134319566400550000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem447.inf: Import time: 134342340286160000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem80.inf: Import time: 134323577049640000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem474.inf: Import time: 134323577053070000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem163.inf: Import time: 134323577055800000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem291.inf: Import time: 134342340289860000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem201.inf: Import time: 134326951221030000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem386.inf: Import time: 134342340304820000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem153.inf: Import time: 134351880887890000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem283.inf: Import time: 134351880890920000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem1.inf: Import time: 134396557264940000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem75.inf: Import time: 134394763590200000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem211.inf: Import time: 134394763576320000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem270.inf: Import time: 134394763602560000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem256.inf: Import time: 134394404150670000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem446.inf: Import time: 134320880242790000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem361.inf: Import time: 134320880245090000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem279.inf: Import time: 134320880247850000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem103.inf: Import time: 134320880250310000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem411.inf: Import time: 134320880252360000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem259.inf: Import time: 134320880258460000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem301.inf: Import time: 134320880260450000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem141.inf: Import time: 134320880262470000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem287.inf: Import time: 134320880264310000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem455.inf: Import time: 134320880254470000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem342.inf: Import time: 134320880256460000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem119.inf: Import time: 134327135039470000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem485.inf: Import time: 134327135067300000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem240.inf: Import time: 134202328683140000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem376.inf: Import time: 134202328679090000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem20.inf: Import time: 134310444457920000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem98.inf: Import time: 134310444462790000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem467.inf: Import time: 134342340314150000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem14.inf: Import time: 134320880266300000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem496.inf: Import time: 134203995336010000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem38.inf: Import time: 134265707756280000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem6.inf: Import time: 134396557418880000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem314.inf: Import time: 134208888592890000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem395.inf: Import time: 134208888590470000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem134.inf: Import time: 134394751169410000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem180.inf: Import time: 134262583141660000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem360.inf: Import time: 134373822092450000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem403.inf: Import time: 134323586979900000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem400.inf: Import time: 134319566477540000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem142.inf: Import time: 134319566567640000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem495.inf: Import time: 134320880271530000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem330.inf: Import time: 134394751173440000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem55.inf: Import time: 134394751176320000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem44.inf: Import time: 134351864935490000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem354.inf: Import time: 134262583146670000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem0.inf: Import time: 134396557264140000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem162.inf: Import time: 134262583117220000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem121.inf: Import time: 134351880894230000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem69.inf: Import time: 134351880896360000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem396.inf: Import time: 134320880278010000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem42.inf: Import time: 134320880275730000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem154.inf: Import time: 134320880280090000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem404.inf: Import time: 134320880282030000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem366.inf: Import time: 134320880284230000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem41.inf: Import time: 134320880286340000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem13.inf: Import time: 134320880288220000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem47.inf: Import time: 134320880290190000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem305.inf: Import time: 134320880292210000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem320.inf: Import time: 134262583128710000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem224.inf: Import time: 134320880294320000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem226.inf: Import time: 134320880296460000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem188.inf: Import time: 134320880298480000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem493.inf: Import time: 134394751184610000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem293.inf: Import time: 134394751187480000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem258.inf: Import time: 134394751190310000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem468.inf: Import time: 134394751192830000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem457.inf: Import time: 134394751195540000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem242.inf: Import time: 134366721975570000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem243.inf: Import time: 134262583112570000
+2026-11-20 06:33:54, Info                         [msoobe.exe] AppReadinessService QueueSystemTasks result [hr=0x00000000]
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem109.inf: Import time: 134216377699910000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem172.inf: Import time: 134394751205790000
+2026-11-20 06:33:54, Info                         [msoobe.exe] TASK: End successfully running task QueueArsSystemTasksTask
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem261.inf: Import time: 134320880322530000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem392.inf: Import time: 134320880312590000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem263.inf: Import time: 134320880314510000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem176.inf: Import time: 134320880316390000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem398.inf: Import time: 134394751200090000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem409.inf: Import time: 134320880320450000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem86.inf: Import time: 134320880331180000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem45.inf: Import time: 134320880324880000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem319.inf: Import time: 134320880327250000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem161.inf: Import time: 134320880329190000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem200.inf: Import time: 134320880310490000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem111.inf: Import time: 134394402768060000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem63.inf: Import time: 134319566635310000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem475.inf: Import time: 134319566697250000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem377.inf: Import time: 134394751208450000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem288.inf: Import time: 134209146766290000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem202.inf: Import time: 134301544304880000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem156.inf: Import time: 134301544306590000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem234.inf: Import time: 134366721978800000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem130.inf: Import time: 134396240273760000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem138.inf: Import time: 134394374814210000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem81.inf: Import time: 134326985117430000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem500.inf: Import time: 134218415042080000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem190.inf: Import time: 134361827382830000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem453.inf: Import time: 134326985122380000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem478.inf: Import time: 134326985124380000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem96.inf: Import time: 134301544298050000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem192.inf: Import time: 134323577174610000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem236.inf: Import time: 134393905454940000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem477.inf: Import time: 134326989209960000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem490.inf: Import time: 134326989443900000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem472.inf: Import time: 134244800651150000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem123.inf: Import time: 134327134753390000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem235.inf: Import time: 134244800806430000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem277.inf: Import time: 134394374822150000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem380.inf: Import time: 134326985977310000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem228.inf: Import time: 134326985985310000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem199.inf: Import time: 134326985993030000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem391.inf: Import time: 134326986000400000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem262.inf: Import time: 134326986007410000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem146.inf: Import time: 134326986014590000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem22.inf: Import time: 134326986021870000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem155.inf: Import time: 134326986036410000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem249.inf: Import time: 134326986063310000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem387.inf: Import time: 134326986070770000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem299.inf: Import time: 134326986077870000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem317.inf: Import time: 134326986085360000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem329.inf: Import time: 134326986092580000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem250.inf: Import time: 134326986099840000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem466.inf: Import time: 134326986107140000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem43.inf: Import time: 134326986114620000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem265.inf: Import time: 134326986124990000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem498.inf: Import time: 134326986136000000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem110.inf: Import time: 134326986145720000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem158.inf: Import time: 134326986155960000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem451.inf: Import time: 134326986165440000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem406.inf: Import time: 134326986176200000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem133.inf: Import time: 134326986187740000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem275.inf: Import time: 134326986207630000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem364.inf: Import time: 134326986224310000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem486.inf: Import time: 134326986279460000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem34.inf: Import time: 134326986297110000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem100.inf: Import time: 134326986305170000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem159.inf: Import time: 134326986313060000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem17.inf: Import time: 134326986320320000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem207.inf: Import time: 134326986327470000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem435.inf: Import time: 134326986334670000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem247.inf: Import time: 134326986342300000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem11.inf: Import time: 134326986349690000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem285.inf: Import time: 134326986357170000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem484.inf: Import time: 134326986364910000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem443.inf: Import time: 134326986372710000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem458.inf: Import time: 134326986380440000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem219.inf: Import time: 134326986387770000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem244.inf: Import time: 134326986394850000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem372.inf: Import time: 134326986402190000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem439.inf: Import time: 134326986422860000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem54.inf: Import time: 134326986447270000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem183.inf: Import time: 134326986472370000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem101.inf: Import time: 134326986480120000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem307.inf: Import time: 134326986487430000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem227.inf: Import time: 134326986495420000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem223.inf: Import time: 134326986502570000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem208.inf: Import time: 134326986510000000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem253.inf: Import time: 134326986517070000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem32.inf: Import time: 134326986526870000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem16.inf: Import time: 134326986564890000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem198.inf: Import time: 134326986586760000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem177.inf: Import time: 134326986594240000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem483.inf: Import time: 134326986601940000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem185.inf: Import time: 134326986610620000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem304.inf: Import time: 134326986619190000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem385.inf: Import time: 134326986628380000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem420.inf: Import time: 134326986636980000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem23.inf: Import time: 134326986644720000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem218.inf: Import time: 134326986665160000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem282.inf: Import time: 134326986681500000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem222.inf: Import time: 134326986695570000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem125.inf: Import time: 134326986703200000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem145.inf: Import time: 134326986710570000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem120.inf: Import time: 134326986717860000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem311.inf: Import time: 134326986724950000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem30.inf: Import time: 134326986732260000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem132.inf: Import time: 134326986739870000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem73.inf: Import time: 134326986749650000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem399.inf: Import time: 134326986790260000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem444.inf: Import time: 134326986815430000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem205.inf: Import time: 134326986823340000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem488.inf: Import time: 134326986831950000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem412.inf: Import time: 134326986847990000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem274.inf: Import time: 134326986855400000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem413.inf: Import time: 134326986862860000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem368.inf: Import time: 134326986870110000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem27.inf: Import time: 134326986889720000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem471.inf: Import time: 134326986913480000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem333.inf: Import time: 134326986938820000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem421.inf: Import time: 134326986960290000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem414.inf: Import time: 134326986967530000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem381.inf: Import time: 134326986974940000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem460.inf: Import time: 134326986982220000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem341.inf: Import time: 134326986989870000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem108.inf: Import time: 134326986997310000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem67.inf: Import time: 134326987004630000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem19.inf: Import time: 134326987012090000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem72.inf: Import time: 134326987023890000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem267.inf: Import time: 134326987058810000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem302.inf: Import time: 134326987088380000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem271.inf: Import time: 134326987096210000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem112.inf: Import time: 134326987104020000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem438.inf: Import time: 134326987111260000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem428.inf: Import time: 134326987118820000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem482.inf: Import time: 134326987126260000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem182.inf: Import time: 134326987133700000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem350.inf: Import time: 134326987148040000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem71.inf: Import time: 134326987189370000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem255.inf: Import time: 134326987210140000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem393.inf: Import time: 134326987222740000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem318.inf: Import time: 134326987229790000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem452.inf: Import time: 134326987237210000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem315.inf: Import time: 134326987244550000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem410.inf: Import time: 134326987252520000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem233.inf: Import time: 134326987260170000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem107.inf: Import time: 134326987267260000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem25.inf: Import time: 134326987279420000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem402.inf: Import time: 134326987300800000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem479.inf: Import time: 134326987323490000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem165.inf: Import time: 134326987346530000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem494.inf: Import time: 134326987353730000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem300.inf: Import time: 134326987361190000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem164.inf: Import time: 134326987379570000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem50.inf: Import time: 134326987402740000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem150.inf: Import time: 134326987411960000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem346.inf: Import time: 134326987419450000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem389.inf: Import time: 134326987443900000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem469.inf: Import time: 134326987465520000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem369.inf: Import time: 134326987472730000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem197.inf: Import time: 134326987480720000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem28.inf: Import time: 134326987488110000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem492.inf: Import time: 134326987507550000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem209.inf: Import time: 134326987530380000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem124.inf: Import time: 134326987538480000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem94.inf: Import time: 134326987545980000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem136.inf: Import time: 134326987553170000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem33.inf: Import time: 134326987560740000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem31.inf: Import time: 134217242700130000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem338.inf: Import time: 134326987567910000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem171.inf: Import time: 134326987575920000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem476.inf: Import time: 134326987583930000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem388.inf: Import time: 134326987596500000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem184.inf: Import time: 134326987630370000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem269.inf: Import time: 134326987659030000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem174.inf: Import time: 134326987666840000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem355.inf: Import time: 134326987674310000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem335.inf: Import time: 134326987682180000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem217.inf: Import time: 134326987689900000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem276.inf: Import time: 134326987697630000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem95.inf: Import time: 134326987704750000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem357.inf: Import time: 134326987719310000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem326.inf: Import time: 134326987753920000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem65.inf: Import time: 134326987779010000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem331.inf: Import time: 134326987796500000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem206.inf: Import time: 134326987803690000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem215.inf: Import time: 134326987811130000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem36.inf: Import time: 134326987818350000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem131.inf: Import time: 134326987825550000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem76.inf: Import time: 134326987843000000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem298.inf: Import time: 134326987863250000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem429.inf: Import time: 134326987874090000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem347.inf: Import time: 134326987883460000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem334.inf: Import time: 134326987893250000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem306.inf: Import time: 134326987904090000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem181.inf: Import time: 134326987913420000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem127.inf: Import time: 134326987946280000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem29.inf: Import time: 134326987964610000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem144.inf: Import time: 134326987977960000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem37.inf: Import time: 134326987986040000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem88.inf: Import time: 134326987993340000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem461.inf: Import time: 134326988000630000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem70.inf: Import time: 134326988009440000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem481.inf: Import time: 134326988018350000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem89.inf: Import time: 134326988026220000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem168.inf: Import time: 134326988034710000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem128.inf: Import time: 134326988044840000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem62.inf: Import time: 134326988055980000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem137.inf: Import time: 134326988066280000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem499.inf: Import time: 134326988078110000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem213.inf: Import time: 134326988088190000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem251.inf: Import time: 134326988098340000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem405.inf: Import time: 134326988108100000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem337.inf: Import time: 134326988170810000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem356.inf: Import time: 134326988178020000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem35.inf: Import time: 134326988185700000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem278.inf: Import time: 134326988193070000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem273.inf: Import time: 134326988200260000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem312.inf: Import time: 134326988207620000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem191.inf: Import time: 134326988215410000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem91.inf: Import time: 134326988222680000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem193.inf: Import time: 134326988239860000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem487.inf: Import time: 134326988274510000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem238.inf: Import time: 134326988294220000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem365.inf: Import time: 134326988306540000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem24.inf: Import time: 134326988314060000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem68.inf: Import time: 134326988337080000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem432.inf: Import time: 134326988359230000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem116.inf: Import time: 134326988369850000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem99.inf: Import time: 134326988380190000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem221.inf: Import time: 134326988387550000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem56.inf: Import time: 134326988394730000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem59.inf: Import time: 134326988402010000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem210.inf: Import time: 134326988409920000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem295.inf: Import time: 134326988458020000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem390.inf: Import time: 134326988493120000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem345.inf: Import time: 134326988500960000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem245.inf: Import time: 134326988508150000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem58.inf: Import time: 134326988515630000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem170.inf: Import time: 134326988522940000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem166.inf: Import time: 134326988530090000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem423.inf: Import time: 134326988537530000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem157.inf: Import time: 134326988555710000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem359.inf: Import time: 134326988586690000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem122.inf: Import time: 134326988607960000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem87.inf: Import time: 134326988624550000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem105.inf: Import time: 134326988632440000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem46.inf: Import time: 134326988640940000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem232.inf: Import time: 134326988648770000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem26.inf: Import time: 134326988659830000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem374.inf: Import time: 134326988670530000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem422.inf: Import time: 134326988679810000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem57.inf: Import time: 134326985126420000
+2026-11-20 06:33:54, Info                         [msoobe.exe] Successfully notified UI language change
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem21.inf: Import time: 134326985119890000
+2026-11-20 06:33:54, Info                         [msoobe.exe] Posted cache change notification for setting NOTIFYLANGUAGEDONE.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Processing cache change notification for setting NOTIFYLANGUAGEDONE.
+2026-11-20 06:33:54, Info                         [msoobe.exe] TASK: End successfully running task NotifyUILanguageChange
+2026-11-20 06:33:54, Info                         [msoobe.exe] Successfully executed final mandatory task for plugin Language Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem473.inf: Import time: 134208323753430000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem66.inf: Import time: 134319565896620000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem440.inf: Import time: 134371576905620000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem445.inf: Import time: 134371576854370000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem179.inf: Import time: 134371576865650000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem40.inf: Import time: 134371576842960000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem160.inf: Import time: 134371576848790000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem353.inf: Import time: 134371576837730000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem303.inf: Import time: 134371576860040000
+2026-11-20 06:33:54, Info                         [msoobe.exe] Region Plugin successfully set default Dvd region
+2026-11-20 06:33:54, Info                         [msoobe.exe] TASK: Begin running task InitializeUpLevelInputMethodsTask...
+2026-11-20 06:33:54, Info                         [msoobe.exe] Downlevel Locale name not found.  Skipping Uplevel Input Method Initialization.
+2026-11-20 06:33:54, Info                         [msoobe.exe] TASK: End successfully running task InitializeUpLevelInputMethodsTask
+2026-11-20 06:33:54, Info                         [msoobe.exe] Successfully executed final mandatory task for plugin Region Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem296.inf: Import time: 134371576891950000
+2026-11-20 06:33:54, Info                         [msoobe.exe] ExecuteFinalMandatoryTasks not implemented for plugin ComputerName Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem480.inf: Import time: 134342335941570000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem148.inf: Import time: 134350702824120000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem419.inf: Import time: 134194733992400000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem328.inf: Import time: 134358526768710000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem3.inf: Import time: 134396557413630000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem246.inf: Import time: 134350702818820000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem9.inf: Import time: 134396557611060000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem370.inf: Import time: 134342340261640000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem64.inf: Import time: 134342340307570000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem464.inf: Import time: 134342340302640000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem322.inf: Import time: 134217236475680000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem344.inf: Import time: 134350702867450000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem10.inf: Import time: 134396557664390000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem286.inf: Import time: 134342340299750000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem225.inf: Import time: 134342340310410000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem340.inf: Import time: 134342340303970000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem85.inf: Import time: 134342340303350000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem408.inf: Import time: 134342340296750000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem189.inf: Import time: 134342340293220000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem362.inf: Import time: 134324393859040000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem437.inf: Import time: 134288411442500000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem92.inf: Import time: 134301544323940000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem436.inf: Import time: 134203976788170000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem491.inf: Import time: 134197477815050000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem196.inf: Import time: 134197477740270000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem229.inf: Import time: 134197477753070000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem323.inf: Import time: 134265707760450000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem204.inf: Import time: 134323576763940000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem297.inf: Import time: 134282619923110000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem316.inf: Import time: 134326982520790000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem470.inf: Import time: 134282620212230000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem449.inf: Import time: 134323576767920000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem167.inf: Import time: 134262583144850000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem343.inf: Import time: 134350702825240000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem102.inf: Import time: 134343350122350000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem4.inf: Import time: 134396557415420000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem220.inf: Import time: 134371575636610000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem230.inf: Import time: 134371575672630000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem39.inf: Import time: 134361822361310000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem117.inf: Import time: 134371577482270000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem175.inf: Import time: 134394621387110000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem74.inf: Import time: 134362902083370000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem143.inf: Import time: 134393930459120000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem187.inf: Import time: 134393930205050000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem434.inf: Import time: 134389314294460000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem151.inf: Import time: 134361940727560000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem272.inf: Import time: 134326985128750000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem382.inf: Import time: 134323577061730000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem79.inf: Import time: 134209615765070000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem339.inf: Import time: 134328176916060000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem281.inf: Import time: 134262583150420000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem309.inf: Import time: 134208325279350000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem371.inf: Import time: 134262583125880000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem397.inf: Import time: 134211718212700000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem84.inf: Import time: 134217240029690000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem231.inf: Import time: 134326985131650000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem90.inf: Import time: 134326985134600000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem489.inf: Import time: 134326985434030000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem358.inf: Import time: 134326985140270000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem310.inf: Import time: 134326985137360000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem384.inf: Import time: 134323577095060000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem289.inf: Import time: 134326985143370000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem114.inf: Import time: 134262583139790000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem178.inf: Import time: 134218421349930000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem139.inf: Import time: 134218421352380000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem463.inf: Import time: 134262583115450000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem126.inf: Import time: 134348324112180000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem203.inf: Import time: 134373816534230000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem78.inf: Import time: 134270147486140000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem216.inf: Import time: 134209299537210000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem241.inf: Import time: 134326984283130000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreGetLatestDriverImportDate: oem427.inf: Import time: 134394402770600000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreSetDriverEpoch: Driver epoch: 134396557664390000
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreSetRecoveryDirectorySecurity: Checking for recovery dir [C:\Recovery]
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreSetRecoveryDirectorySecurity: Recovery dir already exists, nothing to do
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreTraceHostInstallType: Install type: 14
+2026-11-20 06:33:54, Info                         [msoobe.exe] CheckRegKey Reg get value (PushButtonReset) failed. with error 0x2
+2026-11-20 06:33:54, Info                         [msoobe.exe] Failed to clear WIM file trusted state: 0x2
+2026-11-20 06:33:54, Info                         [msoobe.exe] Failed to clear WIM file hash: 0x2
+2026-11-20 06:33:54, Info                         [msoobe.exe] Update enhanced config info is enabled.
+2026-11-20 06:33:54, Info                         [msoobe.exe] WinRE is installed
+2026-11-20 06:33:54, Info                         [msoobe.exe] Loading boot index 1
+2026-11-20 06:33:54, Info                         [msoobe.exe] winreValidateWimFile took 125 ms.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Installed product key ((null))
+2026-11-20 06:33:54, Info                         [msoobe.exe] Posted cache change notification for setting PRODUCTKEYSTATUS.
+2026-11-20 06:33:54, Info                         [msoobe.exe] TASK: End successfully running task InstallPid
+2026-11-20 06:33:54, Info                         [msoobe.exe] Processing cache change notification for setting PRODUCTKEYSTATUS.
+2026-11-20 06:33:54, Info                         [msoobe.exe] Successfully executed final mandatory task for plugin PID Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] ExecuteFinalMandatoryTasks not implemented for plugin Eula Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] ExecuteFinalMandatoryTasks not implemented for plugin ProtectPC Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Successfully executed final mandatory task for plugin TimeDate Plugin
+2026-11-20 06:33:54, Info                         [msoobe.exe] Successfully executed final mandatory task for plugin RetailDemo Plugin
+2026-11-20 06:33:55, Info                         [msoobe.exe] WinReValidateRecoveryWimInternal took 1093 ms.
+2026-11-20 06:33:55, Info                         [msoobe.exe] WinReOobeInstall Resetting WinRE recovery action
+2026-11-20 06:33:55, Info                         [msoobe.exe] Enter WinReSetRecoveryAction
+2026-11-20 06:33:55, Info                         [msoobe.exe] Parameters: Operation: 5, OperationParam: NULL, Permanent: FALSE, ConfigWinDir: NULL
+2026-11-20 06:33:55, Info                         [msoobe.exe] WinRE config file path: C:\WINDOWS\system32\Recovery\ReAgent.xml
+2026-11-20 06:33:55, Info                         [msoobe.exe] Update enhanced config info is enabled.
+2026-11-20 06:33:55, Info                         [msoobe.exe] WinRE is installed
+2026-11-20 06:33:55, Info                         [msoobe.exe] WinRE is installed at: \\?\GLOBALROOT\device\harddisk1\partition4\Recovery\WindowsRE
+2026-11-20 06:33:55, Info                         [msoobe.exe] System is WimBoot: FALSE
+2026-11-20 06:33:55, Info                         [msoobe.exe] WinRE image validated
+2026-11-20 06:33:55, Info                         [msoobe.exe] Update enhanced config info is enabled.
+2026-11-20 06:33:55, Info                         [msoobe.exe] WinRE is installed
+2026-11-20 06:33:55, Info                         [msoobe.exe] Exit WinReSetRecoveryAction return value: 1, last error: 0x0
+2026-11-20 06:33:55, Info                         [msoobe.exe] WinReOobeInstall Resealing volume if necessary
+2026-11-20 06:33:55, Info                         [msoobe.exe] WinReOobeInstall WinRE installation in OOBE completed
+2026-11-20 06:33:55, Info                         [msoobe.exe] Exit WinReOobeInstall return value: 1
+2026-11-20 06:33:55, Info                         [msoobe.exe] Successfully installed Windows Recovery Environment
+2026-11-20 06:33:55, Info                         [msoobe.exe] TASK: End successfully running task WindowsRecoveryEnvironment
+2026-11-20 06:33:55, Info                         [msoobe.exe] TASK: Begin running task ResetNotificationTimerTask...
+2026-11-20 06:33:55, Info                         [msoobe.exe] TASK: End successfully running task ResetNotificationTimerTask
+2026-11-20 06:33:55, Info                         [msoobe.exe] Successfully executed final mandatory task for plugin Misc Plugin
+2026-11-20 06:33:55, Info                         [msoobe.exe] ExecuteFinalMandatoryTasks not implemented for plugin End Plugin
+2026-11-20 06:33:55, Info                         [msoobe.exe] Ensuring netprofm task is complete.
+2026-11-20 06:33:55, Info                         [msoobe.exe] Wrote End-of-OOBE Timestamp to Registry
+2026-11-20 06:33:55, Info                         [msoobe.exe] License for msoobe-FirstLogonAnim-MayBeDisabled is false
+2026-11-20 06:33:55, Info                         [msoobe.exe] Host returned successfully
+2026-11-20 06:33:55, Info                         [msoobe.exe] Ending OOBE
+2026-11-20 06:33:55, Info                         [msoobe.exe] ----------------------------------------------------------
+2026-11-20 06:33:55, Info                         [oobeldr.exe] OrchestrateUpdateImageState: Updating image state from [IMAGE_STATE_UNDEPLOYABLE] --> [IMAGE_STATE_COMPLETE]
+2026-11-20 06:33:55, Info                         [oobeldr.exe] OOBELdr.exe exiting with code [0x0]...
+2026-11-20 06:33:55, Info                         [windeploy.exe] Process exited with exit code [0x0]
+2026-11-20 06:33:55, Info                         [windeploy.exe] Setting Setup power request before PostOOBE commands
+2026-11-20 06:33:55, Info                         [windeploy.exe] Windeploy: Executing PostOOBE commands
+2026-11-20 06:33:55, Info                         [windeploy.exe] FbeExecuteExtensions: Launching process(es) in inclusive mode
+2026-11-20 06:33:55, Info                         [windeploy.exe] ExecuteCommandFromValue: Executing command line: C:\$WINDOWS.~BT\Sources\SetupPlatform.exe /postoobe
+2026-11-20 06:34:00, Info                         [windeploy.exe] ExecuteCommandFromValue: Command line execution succeeded; exit code [0]
+2026-11-20 06:34:00, Info                         [windeploy.exe] FbeExecuteExtensions: Processed 1 extension(s)
+2026-11-20 06:34:00, Info                         [windeploy.exe] Publishing WNF notification to indicate OOBE completion
+2026-11-20 06:34:00, Info                         [windeploy.exe] OrchestrateWnfPublishOobeCompletion: Publishing WNF event for OOBE completion; OOBE completion flag = TRUE
+2026-11-20 06:34:00, Info                         [windeploy.exe] Creating UpgradeComplete value.
+2026-11-20 06:34:00, Info                         [windeploy.exe] Client OS detected.
+2026-11-20 06:34:00, Info                         [windeploy.exe] Flushing registry to disk...
+2026-11-20 06:34:00, Info                         [windeploy.exe] Flush took 0 ms.
+2026-11-20 06:34:00, Info                         [windeploy.exe] Setting Setup power request before running cleanup
+2026-11-20 06:34:00, Info                         [windeploy.exe] Executing move/cleanup commands
+2026-11-20 06:34:00, Info                         [windeploy.exe] ExecuteMoveFromValue: Executing move of C:\$WINDOWS.~BT to C:\Windows.old\$WINDOWS.~BT
+2026-11-20 06:34:00, Info                         [windeploy.exe] MoveDirectoryEx: Source: [C:\$WINDOWS.~BT], Dest: [C:\Windows.old\$WINDOWS.~BT] completed successfully
+2026-11-20 06:34:00, Info                         [windeploy.exe] ExecuteMove: Move done (C:\$WINDOWS.~BT -> C:\Windows.old\$WINDOWS.~BT)
+2026-11-20 06:34:00, Info                         [windeploy.exe] ExecuteMoveFromValue: ExecuteMove returned result: 0
+2026-11-20 06:34:00, Info                         [windeploy.exe] WinDeploy.exe exiting with code [0x0]
+2026-11-20 14:55:50, Info                         [RelPost.exe] Enter WinReGetLogDirPath
+2026-11-20 14:55:50, Info                         [RelPost.exe] Update enhanced config info is enabled.
+2026-11-20 14:55:50, Info                         [RelPost.exe] WinRE is installed
+2026-11-20 14:55:50, Info                         [RelPost.exe] Exit WinReGetLogDirPath return error code: 0x0
+2026-11-20 14:55:50, Info                         [RelPost.exe] Enter WinReSetTriggerFile
+2026-11-20 14:55:50, Info                         [RelPost.exe] Parameters: DirName: \\?\GLOBALROOT\device\harddisk2\partition4\Recovery\Logs, fDelete: 1
+2026-11-20 14:55:50, Warning                      [RelPost.exe] WinReSetTriggerFile failed to delete file (0x2) in file base\diagnosis\srt\reagent2\reagent\logfile.cpp line 237
+2026-11-20 14:55:50, Info                         [RelPost.exe] Exit WinReSetTriggerFile return error code: 0x2
+2026-11-20 20:03:00, Info                         [RelPost.exe] Enter WinReGetLogDirPath
+2026-11-20 20:03:00, Info                         [RelPost.exe] Update enhanced config info is enabled.
+2026-11-20 20:03:01, Info                         [RelPost.exe] WinRE is installed
+2026-11-20 20:03:01, Info                         [RelPost.exe] Exit WinReGetLogDirPath return error code: 0x0
+2026-11-20 20:03:01, Info                         [RelPost.exe] Enter WinReSetTriggerFile
+2026-11-20 20:03:01, Info                         [RelPost.exe] Parameters: DirName: \\?\GLOBALROOT\device\harddisk2\partition4\Recovery\Logs, fDelete: 1
+2026-11-20 20:03:01, Warning                      [RelPost.exe] WinReSetTriggerFile failed to delete file (0x2) in file base\diagnosis\srt\reagent2\reagent\logfile.cpp line 237
+2026-11-20 20:03:01, Info                         [RelPost.exe] Exit WinReSetTriggerFile return error code: 0x2
+2026-11-20 20:19:36, Info                         [RelPost.exe] Enter WinReGetLogDirPath
+2026-11-20 20:19:36, Info                         [RelPost.exe] Update enhanced config info is enabled.
+2026-11-20 20:19:36, Info                         [RelPost.exe] WinRE is installed
+2026-11-20 20:19:36, Info                         [RelPost.exe] Exit WinReGetLogDirPath return error code: 0x0
+2026-11-20 20:19:36, Info                         [RelPost.exe] Enter WinReSetTriggerFile
+2026-11-20 20:19:36, Info                         [RelPost.exe] Parameters: DirName: \\?\GLOBALROOT\device\harddisk2\partition4\Recovery\Logs, fDelete: 1
+2026-11-20 20:19:36, Warning                      [RelPost.exe] WinReSetTriggerFile failed to delete file (0x2) in file base\diagnosis\srt\reagent2\reagent\logfile.cpp line 237
+2026-11-20 20:19:36, Info                         [RelPost.exe] Exit WinReSetTriggerFile return error code: 0x2
+2026-11-20 20:37:26, Info                         [RelPost.exe] Enter WinReGetLogDirPath
+2026-11-20 20:37:26, Info                         [RelPost.exe] Update enhanced config info is enabled.
+2026-11-20 20:37:27, Info                         [RelPost.exe] WinRE is installed
+2026-11-20 20:37:27, Info                         [RelPost.exe] Exit WinReGetLogDirPath return error code: 0x0
+2026-11-20 20:37:27, Info                         [RelPost.exe] Enter WinReSetTriggerFile
+2026-11-20 20:37:27, Info                         [RelPost.exe] Parameters: DirName: \\?\GLOBALROOT\device\harddisk2\partition4\Recovery\Logs, fDelete: 1
+2026-11-20 20:37:27, Warning                      [RelPost.exe] WinReSetTriggerFile failed to delete file (0x2) in file base\diagnosis\srt\reagent2\reagent\logfile.cpp line 237
+2026-11-20 20:37:27, Info                         [RelPost.exe] Exit WinReSetTriggerFile return error code: 0x2
+2026-11-21 02:18:00, Info                         [RelPost.exe] Enter WinReGetLogDirPath
+2026-11-21 02:18:00, Info                         [RelPost.exe] Update enhanced config info is enabled.
+2026-11-21 02:18:00, Info                         [RelPost.exe] WinRE is installed
+2026-11-21 02:18:00, Info                         [RelPost.exe] Exit WinReGetLogDirPath return error code: 0x0
+2026-11-21 02:18:00, Info                         [RelPost.exe] Enter WinReSetTriggerFile
+2026-11-21 02:18:00, Info                         [RelPost.exe] Parameters: DirName: \\?\GLOBALROOT\device\harddisk2\partition4\Recovery\Logs, fDelete: 1
+2026-11-21 02:18:00, Warning                      [RelPost.exe] WinReSetTriggerFile failed to delete file (0x2) in file base\diagnosis\srt\reagent2\reagent\logfile.cpp line 237
+2026-11-21 02:18:00, Info                         [RelPost.exe] Exit WinReSetTriggerFile return error code: 0x2
+2026-11-22 03:56:45, Info                         [RelPost.exe] Enter WinReGetLogDirPath
+2026-11-22 03:56:45, Info                         [RelPost.exe] Update enhanced config info is enabled.
+2026-11-22 03:56:45, Info                         [RelPost.exe] WinRE is installed
+2026-11-22 03:56:45, Info                         [RelPost.exe] Exit WinReGetLogDirPath return error code: 0x0
+2026-11-22 03:56:45, Info                         [RelPost.exe] Enter WinReSetTriggerFile
+2026-11-22 03:56:45, Info                         [RelPost.exe] Parameters: DirName: \\?\GLOBALROOT\device\harddisk2\partition4\Recovery\Logs, fDelete: 1
+2026-11-22 03:56:45, Warning                      [RelPost.exe] WinReSetTriggerFile failed to delete file (0x2) in file base\diagnosis\srt\reagent2\reagent\logfile.cpp line 237
+2026-11-22 03:56:45, Info                         [RelPost.exe] Exit WinReSetTriggerFile return error code: 0x2
+2026-11-22 11:26:27, Info                         [RelPost.exe] Enter WinReGetLogDirPath
+2026-11-22 11:26:27, Info                         [RelPost.exe] Update enhanced config info is enabled.
+2026-11-22 11:26:28, Info                         [RelPost.exe] WinRE is installed
+2026-11-22 11:26:28, Info                         [RelPost.exe] Exit WinReGetLogDirPath return error code: 0x0
+2026-11-22 11:26:28, Info                         [RelPost.exe] Enter WinReSetTriggerFile
+2026-11-22 11:26:28, Info                         [RelPost.exe] Parameters: DirName: \\?\GLOBALROOT\device\harddisk2\partition4\Recovery\Logs, fDelete: 1
+2026-11-22 11:26:28, Warning                      [RelPost.exe] WinReSetTriggerFile failed to delete file (0x2) in file base\diagnosis\srt\reagent2\reagent\logfile.cpp line 237
+2026-11-22 11:26:28, Info                         [RelPost.exe] Exit WinReSetTriggerFile return error code: 0x2
+2026-11-22 18:08:10, Info                         [RelPost.exe] Enter WinReGetLogDirPath
+2026-11-22 18:08:10, Info                         [RelPost.exe] Update enhanced config info is enabled.
+2026-11-22 18:08:10, Info                         [RelPost.exe] WinRE is installed
+2026-11-22 18:08:10, Info                         [RelPost.exe] Exit WinReGetLogDirPath return error code: 0x0
+2026-11-22 18:08:10, Info                         [RelPost.exe] Enter WinReSetTriggerFile
+2026-11-22 18:08:10, Info                         [RelPost.exe] Parameters: DirName: \\?\GLOBALROOT\device\harddisk2\partition4\Recovery\Logs, fDelete: 1
+2026-11-22 18:08:10, Warning                      [RelPost.exe] WinReSetTriggerFile failed to delete file (0x2) in file base\diagnosis\srt\reagent2\reagent\logfile.cpp line 237
+2026-11-22 18:08:10, Info                         [RelPost.exe] Exit WinReSetTriggerFile return error code: 0x2
+2026-11-22 18:25:03, Info                         [RelPost.exe] Enter WinReGetLogDirPath
+2026-11-22 18:25:03, Info                         [RelPost.exe] Update enhanced config info is enabled.
+2026-11-22 18:25:03, Info                         [RelPost.exe] WinRE is installed
+2026-11-22 18:25:03, Info                         [RelPost.exe] Exit WinReGetLogDirPath return error code: 0x0
+2026-11-22 18:25:03, Info                         [RelPost.exe] Enter WinReSetTriggerFile
+2026-11-22 18:25:03, Info                         [RelPost.exe] Parameters: DirName: \\?\GLOBALROOT\device\harddisk2\partition4\Recovery\Logs, fDelete: 1
+2026-11-22 18:25:03, Warning                      [RelPost.exe] WinReSetTriggerFile failed to delete file (0x2) in file base\diagnosis\srt\reagent2\reagent\logfile.cpp line 237
+2026-11-22 18:25:03, Info                         [RelPost.exe] Exit WinReSetTriggerFile return error code: 0x2
+2026-11-23 19:00:25, Info                         [RelPost.exe] Enter WinReGetLogDirPath
+2026-11-23 19:00:25, Info                         [RelPost.exe] Update enhanced config info is enabled.
+2026-11-23 19:00:25, Info                         [RelPost.exe] WinRE is installed
+2026-11-23 19:00:25, Info                         [RelPost.exe] Exit WinReGetLogDirPath return error code: 0x0
+2026-11-23 19:00:25, Info                         [RelPost.exe] Enter WinReSetTriggerFile
+2026-11-23 19:00:25, Info                         [RelPost.exe] Parameters: DirName: \\?\GLOBALROOT\device\harddisk2\partition4\Recovery\Logs, fDelete: 1
+2026-11-23 19:00:25, Warning                      [RelPost.exe] WinReSetTriggerFile failed to delete file (0x2) in file base\diagnosis\srt\reagent2\reagent\logfile.cpp line 237
+2026-11-23 19:00:25, Info                         [RelPost.exe] Exit WinReSetTriggerFile return error code: 0x2
+2026-11-23 19:07:24, Info                         [RelPost.exe] Enter WinReGetLogDirPath
+2026-11-23 19:07:24, Info                         [RelPost.exe] Update enhanced config info is enabled.
+2026-11-23 19:07:24, Info                         [RelPost.exe] WinRE is installed
+2026-11-23 19:07:24, Info                         [RelPost.exe] Exit WinReGetLogDirPath return error code: 0x0
+2026-11-23 19:07:24, Info                         [RelPost.exe] Enter WinReSetTriggerFile
+2026-11-23 19:07:24, Info                         [RelPost.exe] Parameters: DirName: \\?\GLOBALROOT\device\harddisk2\partition4\Recovery\Logs, fDelete: 1
+2026-11-23 19:07:24, Warning                      [RelPost.exe] WinReSetTriggerFile failed to delete file (0x2) in file base\diagnosis\srt\reagent2\reagent\logfile.cpp line 237
+2026-11-23 19:07:24, Info                         [RelPost.exe] Exit WinReSetTriggerFile return error code: 0x2
+2026-11-23 19:10:09, Info                         [RelPost.exe] Enter WinReGetLogDirPath
+2026-11-23 19:10:09, Info                         [RelPost.exe] Update enhanced config info is enabled.
+2026-11-23 19:10:10, Info                         [RelPost.exe] WinRE is installed
+2026-11-23 19:10:10, Info                         [RelPost.exe] Exit WinReGetLogDirPath return error code: 0x0
+2026-11-23 19:10:10, Info                         [RelPost.exe] Enter WinReSetTriggerFile
+2026-11-23 19:10:10, Info                         [RelPost.exe] Parameters: DirName: \\?\GLOBALROOT\device\harddisk2\partition4\Recovery\Logs, fDelete: 1
+2026-11-23 19:10:10, Warning                      [RelPost.exe] WinReSetTriggerFile failed to delete file (0x2) in file base\diagnosis\srt\reagent2\reagent\logfile.cpp line 237
+2026-11-23 19:10:10, Info                         [RelPost.exe] Exit WinReSetTriggerFile return error code: 0x2
+2026-11-23 19:21:12, Info                         [taskhostw.exe] Enter WinReValidateRecoveryWim
+2026-11-23 19:21:12, Info                         [taskhostw.exe] Update enhanced config info is enabled.
+2026-11-23 19:21:13, Info                         [taskhostw.exe] WinRE is installed
+2026-11-23 19:21:13, Info                         [taskhostw.exe] Loading boot index 1
+2026-11-23 19:21:13, Info                         [taskhostw.exe] winreValidateWimFile took 125 ms.
+2026-11-23 19:21:13, Info                         [taskhostw.exe] WinReValidateRecoveryWimInternal took 1766 ms.
+2026-11-23 19:21:13, Info                         [taskhostw.exe] Exit WinReValidateRecoveryWim return value: 1, last error: 0x0
+2026-11-23 19:21:15, Info                         [taskhostw.exe] Enter WinReConfigureTask
+2026-11-23 19:21:15, Info                         [taskhostw.exe] Parameters: TaskFolder: \Microsoft\Windows\RecoveryEnvironment, TaskName: VerifyWinRE, WinReTaskAction, 1
+2026-11-23 19:21:16, Info                         [taskhostw.exe] Exit WinReConfigureTask return error code: 0x0
